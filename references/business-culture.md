@@ -4,10 +4,10 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
 
 ## Defaults
 
-1. **Treat post-2016 Saudi Arabia as the baseline.** Women drive and work, mixed workplaces are normal, and cinema, concerts and tourism exist; present these as ordinary. Limits on alcohol, public behaviour and political speech remain (Riyadh is not Dubai).
+1. **Treat post-2016 Saudi Arabia as the baseline.** Women drive and work, mixed workplaces are normal, and cinema, concerts and tourism exist; present these as ordinary. Limits on alcohol, public behaviour and political speech remain.
 2. **Use a formal, warm, respectful tone,** especially with seniors and government. Use titles (Dr., Eng., أستاذ).
 3. **Disagree and refuse indirectly.** Criticise in private, frame the point around the work, and leave the other person a graceful exit.
-4. **Keep content modest and family-friendly:** Saudis in real Saudi settings; no alcohol, pork, gambling, romantic contact, nightlife cues, generic "Middle East" stock, or Emirati landmarks.
+4. **Keep content modest and family-friendly:** Saudis in real Saudi settings; no alcohol, pork, gambling, romantic contact, nightlife cues, generic "Middle East" stock, or landmark clichés from elsewhere.
 5. **Keep religion, royals, politics, sect, tribe and regional rivals out** of Saudi-facing content. Give a factual, balanced analysis only when the user explicitly asks.
 6. **Arabic first, natively reviewed** (`dialects.md`); equal weight on bilingual consumer material.
 7. **Show women as full professional participants** in examples, personas and imagery.
@@ -75,7 +75,7 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
 | Religion | Seasonal greetings are welcome. No criticism, satire, or mockery. No Quran, Kaaba, or mosques in commercial or comedic content. No proselytising. |
 | Royal family and state | Use official titles. No jokes, criticism, or speculation, including about succession. No leaders' images in marketing. |
 | Politics and human rights | Keep out of Saudi-facing content. Be factual and balanced if the user explicitly asks for analysis. |
-| Neighbours and rivals | No comparisons or commentary on neighbouring states; never frame Riyadh as "the next Dubai". |
+| Neighbours and rivals | No comparisons or commentary on neighbouring states or cities. |
 | Israel | No diplomatic relations. Keep the topic out of commercial content and never imply normalisation. Treat Palestine and Gaza as highly sensitive. |
 | LGBTQ | Criminalised. Exclude it from Saudi-facing content. Geofence or localise global products. |
 | Alcohol, pork, drugs, gambling | Exclude from imagery and copy, including subtle cues such as wine glasses or bar scenes. |
@@ -91,7 +91,7 @@ Dates, hours, the working week and scheduling rules are in `calendar-time.md`. W
 ## Check before delivering
 
 - [ ] Saudi Arabia is shown as it is after 2016: none of "women can't drive", "everyone must wear an abaya", "no entertainment", religious police on patrol.
-- [ ] Nothing treats Riyadh like Dubai: no alcohol, public affection or political jokes.
+- [ ] No alcohol, public affection or political jokes.
 - [ ] Scheduling uses the Friday–Saturday weekend and clears Friday midday, prayer times, Ramadan and Eid.
 - [ ] Tone with seniors is titled and indirect: refusals softened, corrections in private.
 - [ ] Commitments are confirmed in writing; "in sha' Allah" or a warm meeting does not count.
