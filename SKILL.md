@@ -1,3 +1,4 @@
+<!-- Maintenance: review monthly; if a month has passed since the last update, re-verify regulated figures, fees, licences, quotas and dates. -->
 ---
 name: saudi-context
 description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy or poetry for Saudi readers, business in KSA, Saudi-facing software (RTL, riyal, Hijri, IDs, IBAN, plates), ZATCA, VAT, PDPL or Saudization, and Ramadan or holiday scheduling.
@@ -20,6 +21,8 @@ Apply these defaults to every Saudi task. Open only the references the task need
 9. **Sample copy is direction; hard rules are fixed.** Adapt example lines to the brand. Fixed: Arabic on tax invoices, VAT-inclusive consumer prices, PDPL duties, flag rules, ID/IBAN/VAT shapes, the plate mapping.
 
 **Dates age.** Figures are as of 2026. In a later year, re-verify regulated figures and recompute moving dates (Ramadan, Eid and Hajj move about 11 days earlier each Gregorian year). Dated examples show a format, not the current value.
+
+**Maintenance.** Review this skill at least monthly. If a month has passed since the last update, re-verify regulated figures, fees, licences, quotas and dates, and refresh any "as of" notes before relying on them.
 
 ## References
 

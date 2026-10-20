@@ -51,6 +51,10 @@ The skill is guidance only — no code or tests.
 - Sample copy is illustrative; hard legal and format rules are stated as such.
 - This skill is orientation, not legal, tax or immigration advice.
 
+## Maintenance
+
+Review this skill at least monthly. If a month has passed since the last update, re-verify regulated figures, fees, licences, quotas and dates, and refresh any "as of" notes before relying on them.
+
 ## License
 
 [Unlicense](LICENSE) (public domain), except `references/assets/saudi-riyal-symbol.svg`, which is SAMA's artwork under SAMA's terms.
