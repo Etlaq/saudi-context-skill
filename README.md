@@ -1,6 +1,6 @@
 # Saudi Context
 
-An Agent Skill with defaults for work **in or for Saudi Arabia**: Arabic register and dialect, tone, copy and marketing, sales, operations, culture, calendar and time, software localization (RTL, the riyal sign, form fields, vehicle plates) and compliance (ZATCA, VAT, PDPL). Each file gives defaults, decisions and pass/fail checks.
+An Agent Skill with defaults for work **in or for Saudi Arabia**: Arabic register and dialect, tone, copy and marketing, sales, operations, culture, calendar and time, software localization (RTL, the riyal sign, form fields, vehicle plates), business automation (company setup, HR, Saudization, government platforms, tax and e-invoicing, PDPL), and compliance (ZATCA, VAT, PDPL). It covers content and business automation alike. Each file gives defaults, decisions and pass/fail checks.
 
 ## Install
 
@@ -25,6 +25,7 @@ The skill is guidance only — no code or tests.
 - **Forms & fields** — entry, storage, validation, masking; per-field shapes and option lists
 - **Vehicle plates** — the 17-letter mapping, reading order, plate form and storage
 - **Compliance** — VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency
+- **Business automation** — company setup, HR, Saudization, government platforms, forms and fields, tax and e-invoicing, data protection
 - **Sources** — precedence, claim labels, which authority to check
 
 ## Files
