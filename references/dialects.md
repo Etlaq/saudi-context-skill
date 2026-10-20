@@ -85,7 +85,7 @@ Royal titles follow genealogy, not office; «معالي» vs «سعادة» foll
 
 ### White Najdi (educated spoken Saudi)
 
-The urban Riyadh variety, without rural or Bedouin markers and with MSA vocabulary blended in. It is the voice of government campaigns, banks, telecoms, delivery apps and Saudi customer service.
+A label coined in this skill for a neutral, educated Saudi spoken register: urban Najdi with rural and Bedouin markers stripped out and MSA vocabulary blended in. It is the voice of government campaigns, banks, telecoms, delivery apps and Saudi customer service. No published source names "white Najdi" as a linguistic category; treat the term as a product default and use the client's or reviewer's own name for the register when they have one.
 - Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» (pan-Saudi; «أبي/تبي» more Najdi), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك».
 - Replace with the forms above: kaskasa spellings («عليتس»), heavy Bedouin or local slang, «گ/ڨ» for ق (write ق), «أنتو» in formal channels.
 - Keep MSA spelling for shared words (ق, ذ, ث, ظ, ـة) and the shadda where it disambiguates («مرّة» very vs «مرة» once).
