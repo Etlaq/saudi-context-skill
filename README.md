@@ -54,7 +54,7 @@ The skill is guidance only — no code or tests.
 
 ## Maintenance
 
-Review this skill at least monthly. If a month has passed since the last update, re-verify regulated figures, fees, licences, quotas and dates, and refresh any "as of" notes before relying on them.
+Review this skill at least monthly. If a month has passed since the last update, consider updating regulated figures, fees, licences, quotas and dates, and refresh any "as of" notes before relying on them.
 
 ## License
 
