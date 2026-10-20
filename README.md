@@ -1,20 +1,31 @@
-# saudi-context
+# Saudi Context
 
-An Agent Skill with defaults for work in or for Saudi Arabia: Arabic register and dialect, tone, copy and marketing, sales, operations, culture, calendar and time, software localization (RTL, the riyal sign, form fields, vehicle plates) and compliance (ZATCA, VAT, PDPL). Each file gives defaults, decisions and pass/fail checks.
+An Agent Skill with defaults for work **in or for Saudi Arabia**: Arabic register and dialect, tone, copy and marketing, sales, operations, culture, calendar and time, software localization (RTL, the riyal sign, form fields, vehicle plates) and compliance (ZATCA, VAT, PDPL). Each file gives defaults, decisions and pass/fail checks.
 
 ## Install
 
 ```sh
-npx skills add <owner>/saudi-context-skill
+npx skills add Etlaq/saudi-context-skill
 ```
 
-Or clone it so that `SKILL.md` sits at `~/.claude/skills/saudi-context/SKILL.md`:
+Or clone so `SKILL.md` sits at `~/.claude/skills/saudi-context/SKILL.md`:
 
 ```sh
-git clone https://github.com/<owner>/saudi-context-skill ~/.claude/skills/saudi-context
+git clone https://github.com/Etlaq/saudi-context-skill ~/.claude/skills/saudi-context
 ```
 
-The skill is guidance only, with no code or tests.
+The skill is guidance only — no code or tests.
+
+## What it covers
+
+- **Language & tone** — register, dialect, communication defaults, copywriting, marketing, sales, operations, business culture
+- **Arabic quality** — an `arabic-slop.md` pass on every Arabic deliverable; Saudi verse forms, quoting and scansion (`poetry.md`)
+- **Time & calendar** — Asia/Riyadh, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan, Eid, prayer times, date storage
+- **Localization** — RTL, bidi, digits, the riyal sign, typography, UI copy mechanics
+- **Forms & fields** — entry, storage, validation, masking; per-field shapes and option lists
+- **Vehicle plates** — the 17-letter mapping, reading order, plate form and storage
+- **Compliance** — VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency
+- **Sources** — precedence, claim labels, which authority to check
 
 ## Files
 
@@ -23,14 +34,14 @@ The skill is guidance only, with no code or tests.
 | `SKILL.md` | Global defaults and the routing table |
 | `references/dialects.md`, `communication-defaults.md`, `copywriting.md`, `marketing.md`, `sales-ecommerce.md`, `operations.md`, `business-culture.md` | Language, tone, content and business practice |
 | `references/arabic-slop.md`, `references/poetry.md` | Tells of AI-generated and translated Arabic, and the pass that removes them; Saudi verse forms, quoting, scansion and copyright |
-| `references/calendar-time.md` | Time zone, the Saudi week, Hijri (Umm al-Qura), holidays, Ramadan and Eid, prayer times, date storage |
+| `references/calendar-time.md` | Time zone, the Saudi week, Hijri, holidays, Ramadan and Eid, prayer times, date storage |
 | `references/arabic-ui.md` | RTL, bidi, digits, the riyal sign, typography, UI copy mechanics |
 | `references/forms-and-fields.md`, `references/fields/*.md` | Form entry, storage, validation and masking; per-field shapes and option lists |
 | `references/license-plates.md` | The 17-letter plate mapping, reading order, plate form and storage |
 | `references/tax-einvoicing.md`, `references/data-protection.md` | ZATCA and VAT; PDPL, field privacy classes and residency |
 | `references/sources.md` | Source precedence, claim labels and which authority to check |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
-| `research/` | Maintainers only: the research record, recorded disagreements and notes. Reference files cite it as evidence; the skill's routing table does not load it |
+| `research/` | Maintainers only: research record, recorded disagreements and notes. Reference files cite it as evidence; the routing table does not load it |
 
 ## Conventions
 
