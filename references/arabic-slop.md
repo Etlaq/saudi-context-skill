@@ -134,7 +134,7 @@ Run this on every Arabic deliverable:
 
 ## Sources
 
-The [A] calques rest on published Arabic usage guidance and the Microsoft Saudi guide; the [D] words on 2025 detection papers whose lists vary by model. Re-check the [W] items as Arabic sources appear. Full evidence: `research/reports/Arabic AI slop and poetry.md`.
+The [A] calques rest on published Arabic usage guidance and the Microsoft Saudi guide; the [D] words on 2025 detection papers whose lists vary by model. Re-check the [W] items as Arabic sources appear. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
 
 - Saudi Ministry of Culture, «العربية الأعجمية.. خطيئة لغة الترجمة» (2023): https://engage.moc.gov.sa/saudi-criticism-lab/library-page/article-44/
 - Microsoft Arabic (Saudi Arabia) Style Guide: https://download.microsoft.com/download/5/6/d/56d1774f-ac3f-4ad9-80af-a6dfd5df419d/ara-sau-StyleGuide.pdf

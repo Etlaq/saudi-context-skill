@@ -91,7 +91,7 @@ Copyright Protection Law (Royal Decree م/41, 1424H, amended 2018):
 
 ## Sources
 
-Nabati meter names and mappings vary by source and region; confirm them with the poet. Confirm competition names and seasons before citing them, and read Article 15 of the Copyright Law before relying on any quotation exception. Full evidence: `research/reports/Arabic AI slop and poetry.md`.
+Nabati meter names and mappings vary by source and region; confirm them with the poet. Confirm competition names and seasons before citing them, and read Article 15 of the Copyright Law before relying on any quotation exception. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
 
 - Year of Arabic Poetry 2023: https://www.aljazeera.net/culture/2023/2/9/احتفاء-بقيمته-المحورية-في-الثقافة ; https://aawsat.com/node/4761411
 - Nabati poetry and meters: https://ar.wikipedia.org/wiki/شعر_نبطي ; https://sotor.com/بحور-الشعر-النبطي/ (secondary-only) ; Asian Ethnology: https://asianethnology.org/article/1016/download
