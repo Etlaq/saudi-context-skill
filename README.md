@@ -1,0 +1,45 @@
+# saudi-context
+
+An Agent Skill with defaults for work in or for Saudi Arabia: Arabic register and dialect, tone, copy and marketing, sales, operations, culture, calendar and time, software localization (RTL, the riyal sign, form fields, vehicle plates) and compliance (ZATCA, VAT, PDPL). Each file gives defaults, decisions and pass/fail checks.
+
+## Install
+
+```sh
+npx skills add <owner>/saudi-context-skill
+```
+
+Or clone it so that `SKILL.md` sits at `~/.claude/skills/saudi-context/SKILL.md`:
+
+```sh
+git clone https://github.com/<owner>/saudi-context-skill ~/.claude/skills/saudi-context
+```
+
+The skill is guidance only, with no code or tests.
+
+## Files
+
+| Path | Contents |
+|---|---|
+| `SKILL.md` | Global defaults and the routing table |
+| `references/dialects.md`, `communication-defaults.md`, `copywriting.md`, `marketing.md`, `sales-ecommerce.md`, `operations.md`, `business-culture.md` | Language, tone, content and business practice |
+| `references/arabic-slop.md`, `references/poetry.md` | Tells of AI-generated and translated Arabic, and the pass that removes them; Saudi verse forms, quoting, scansion and copyright |
+| `references/calendar-time.md` | Time zone, the Saudi week, Hijri (Umm al-Qura), holidays, Ramadan and Eid, prayer times, date storage |
+| `references/arabic-ui.md` | RTL, bidi, digits, the riyal sign, typography, UI copy mechanics |
+| `references/forms-and-fields.md`, `references/fields/*.md` | Form entry, storage, validation and masking; per-field shapes and option lists |
+| `references/license-plates.md` | The 17-letter plate mapping, reading order, plate form and storage |
+| `references/tax-einvoicing.md`, `references/data-protection.md` | ZATCA and VAT; PDPL, field privacy classes and residency |
+| `references/sources.md` | Source precedence, claim labels and which authority to check |
+| `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
+| `research/` | Maintainers only: the research record, recorded disagreements and notes. Reference files cite it as evidence; the skill's routing table does not load it |
+
+## Conventions
+
+- Reference files use the same sections: Defaults, Decision guide, Core knowledge, Check before delivering, Sources (which opens with where to verify). Facts are as of 2026.
+- Each rule has one owner file; other files point to it.
+- Claims keep their label wherever they are repeated. `references/sources.md` defines the set: **verify**, **unverified**, **secondary-only**, **inferred**, **de facto**, **product default**, **not publicly documented**.
+- Sample copy is illustrative; hard legal and format rules are stated as such.
+- This skill is orientation, not legal, tax or immigration advice.
+
+## License
+
+[Unlicense](LICENSE) (public domain), except `references/assets/saudi-riyal-symbol.svg`, which is SAMA's artwork under SAMA's terms.

@@ -1,0 +1,113 @@
+# Communication Defaults by Channel
+
+Tone and conventions per channel: government, B2B, consumer, social, service, transactional, one-to-one.
+
+## Defaults
+
+- **Arabic first.** Arabic is the authoritative version; English is a complete companion of equal depth, written by hand.
+- **Government tone:** formal, impersonal, calm, factual; plain words with no emoji, slang, puns or superlatives. The user is «المستفيد».
+- **Consumer tone:** warm, proud, family-centred, lightly witty, local.
+- **Service tone:** hospitable and fast ("أبشر" energy); return greetings («وعليكم السلام»), use name + title, mirror the customer's language and register.
+- **Transactional messages:** short neutral MSA (or bilingual), state the purpose, Western digits for codes.
+- **Humour stays observational,** aimed at everyday life, and national feeling comes from green and heritage cues. Off-limits topics, plus the flag, emblem and leaders' images: `business-culture.md`. Humour mechanics: `copywriting.md`.
+- **Respect the rhythm** (`calendar-time.md`): send outside Friday midday prayer and Maghrib/iftar; shift sends later in Ramadan.
+
+## Decision guide
+
+| Context | Language | Register | Tone | Dates |
+|---|---|---|---|---|
+| Government portal / notice | Arabic default, English toggle | Administrative MSA | Formal, reassuring | Hijri + Gregorian on official notices; Gregorian in service UI |
+| Corporate / B2B | Bilingual; English-first acceptable for B2B tech/finance | MSA or plain professional English | Confident, measured | Gregorian |
+| Consumer marketing | Arabic first | White Najdi; local dialect when targeting a region | Warm, playful | Gregorian; occasions by name |
+| Customer service | Customer's language | Polite white Najdi with MSA anchors | Hospitable | As the customer writes them |
+| SMS / OTP / push | Arabic or bilingual | Short MSA | Neutral, explicit | Gregorian |
+
+By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialect and warmth; resolve a problem → apologise, act, then follow up in writing.
+
+**Ask the user when:** brand voice is unknown; audience region, gender or nationality mix is unknown; the piece is for a government entity; content involves a promotion, influencer, health/financial/property claim, or SMS marketing; leaders, state symbols or official entities would appear.
+
+## Core knowledge
+
+### Government websites and portals
+- `lang="ar" dir="rtl"` by default; English toggle in the header.
+- Impersonal phrasing: «يُمكن للمستفيد…»، «تُقدَّم الخدمة عبر…». Use established Arabic terms («منصة», not «بورتال»).
+- A service page usually covers: وصف الخدمة، المتطلبات، خطوات الخدمة، مدة الإنجاز، رسوم الخدمة، الأسئلة الشائعة، ابدأ الخدمة.
+- Expected elements on registered portals: a `gov.sa` domain, the Digital Government Authority (DGA) registration banner/badge, accessibility tools and a skip link, privacy notice and personal-data rights pages, contact/complaints channels, and a cookie banner with a reject option.
+- Label external links that leave `gov.sa`; use one digit system per page, Western or Arabic-Indic (`arabic-ui.md`).
+- Prefer the DGA national design system (Platforms Code, كود المنصات) for government work; target at least WCAG 2.1 AA with RTL screen-reader testing.
+- Name the state in full on first mention («المملكة العربية السعودية» / "the Kingdom of Saudi Arabia"), then «المملكة» / "the Kingdom". Use current official entity names; entities get renamed. Leader titles: `dialects.md`.
+
+### Corporate and B2B
+- Arabic-first for consumer-facing firms and government bidders.
+- Show trust signals: CR/Unified Number, VAT number, registered address, a Saudi office and `+966` number, relevant licences/certifications.
+- Use titles in bios («المهندس»، «الدكتور»), order by seniority. Link to Vision 2030 only where genuine.
+- Claim only what is evidenced: government endorsement only when given, government logos only with approval, "No. 1 in the Kingdom" only when verifiable.
+
+### Consumer marketing
+- Dialect by target region (`dialects.md`): national campaigns → white Najdi; Jeddah/Makkah → Hijazi; Eastern Province → Gulf flavour, each reviewed by a local.
+- Seasonal tone and lines (Ramadan without party framing), including keeping Founding Day (22 Feb) and National Day (23 Sep) distinct: `copywriting.md`.
+- Imagery: contemporary Saudi people and places, women in competent visible roles; taboos in `business-culture.md`.
+- Regulated areas — ad labelling («إعلان») and the Mawthooq licence, the MoC discount licence and genuine before/after prices, e-commerce disclosures, sector claim approval: the regulatory map in `marketing.md`, required disclosures in `sales-ecommerce.md`.
+- Substantiate superlatives, keep urgency genuine, disclose any conditions on "free", certify any «حلال» claim, and compete without disparaging competitors.
+
+### Social media
+- X: news, announcements, public complaints. Official accounts post MSA with a label («#تنويه») and a link; acknowledge complaints publicly once, then move to DM.
+- Snapchat, TikTok: dialect, face-to-camera, fast hooks, native creators. Instagram: polished visuals, Arabic-first captions. LinkedIn: professional MSA or English. WhatsApp: default messaging; marketing is opt-in only.
+- Arabic hashtags use underscores (#اليوم_الوطني_السعودي). Pause promotional content during national mourning.
+
+### Customer service
+- WhatsApp Business is the expected channel; IVR is Arabic-first. Bots must offer a route to a human («التحدث مع موظف»).
+- Phrases: open «حيّاك الله في [العلامة]، معك [الاسم]، كيف أقدر أخدمك؟»; acknowledge «أبشر»; wait «لحظات من وقتك لو سمحت»; apologise «نعتذر لك عن الإزعاج، وحقك علينا»; close «هل فيه شي ثاني أقدر أخدمك فيه؟» / «في أمان الله».
+- Address by name and title («أستاذ خالد» / «أستاذة نورة») in place of Egyptian «حضرتك» (`dialects.md`); use neutral phrasing when gender is unknown.
+- Resolve first, keep any disagreement out of public view, compensate discreetly, and leave customers free to use regulator complaint channels.
+
+### Transactional messaging
+- SMS is regulated by the telecom regulator (CST): registered sender IDs by message type, explicit opt-in for promotional SMS, prompt opt-out, and quiet hours for promotional sends (different in Ramadan). OTP/service messages are exempt from quiet hours.
+- An OTP message carries the purpose, the validity period and a do-not-share warning:
+```
+رمز التحقق لتسجيل الدخول إلى [الخدمة]: 482913
+صالح لمدة 5 دقائق. لا تشارك الرمز مع أي شخص.
+Your [Service] login code: 482913. Valid 5 min. Don't share it.
+```
+- Payment OTPs name the amount and merchant. Emails: Arabic block first (`dir="rtl"`), subject in the user's language. Apply SMS-style quiet hours to marketing pushes too.
+- **OTP** (**product default** from a Saudi app's specification or UX review): 6 digits, stored hashed, 5-minute expiry, 5 attempts, 3 sends per 15 minutes, through a Saudi SMS provider with the sender name registered before launch.
+- **Errors from the backend** carry a code; the app renders the message in the user's language.
+
+### One-to-one business communication
+- Email: open «السلام عليكم ورحمة الله وبركاته،» then «أرجو أن تكونوا بخير.»; use titles and the respectful plural; ask softly («نأمل التكرم بـ…»); close «وتقبلوا خالص التحية والتقدير». In English, "Dear Eng. Khalid," and "Kindly…" are normal.
+- WhatsApp: greet in full and identify yourself before the ask (a bare "Hi" reads as abrupt); business hours; ask before sending voice notes to new or senior contacts; confirm decisions in writing.
+- Saying no: soften, give a reason, offer an alternative («نعتذر منكم، يصعب علينا الالتزام بهذا الموعد، ونقترح…»). Read «نشوف» / «إن شاء الله خير» as "not yet" and ask for a concrete next step.
+
+### Timing
+- Post on weekday evenings and weekend nights (working week: `calendar-time.md`).
+- In Ramadan, move activity and support shifts later; content and viewing peak at night. Product notifications follow the Ramadan quiet hours and no-catch-up rule in `calendar-time.md`.
+- Push and lock-screen text that reveals fasting or prayer (suhoor, iftar, prayer reminders) gets an optional neutral cover, e.g. «عندك تذكير في [اسم التطبيق]».
+- Service messages (order status, security, OTP) can go any time.
+
+### Same message, three contexts
+Scheduled maintenance, Sunday 01:00–03:00:
+- Official: «#تنويه | تُجرى أعمال صيانة مجدولة على منصة [الاسم] يوم الأحد [التاريخ الهجري] الموافق [التاريخ الميلادي]، من الساعة 1:00 حتى 3:00 صباحًا. شاكرين تفهمكم.»
+- Marketing banner: «نحدّث التطبيق عشانك 🛠️ الليلة من 1 إلى 3 بيكون متوقف شوي، ونرجع لك بتجربة أحلى!»
+- Customer service: «حيّاك الله أستاذ محمد، حبينا نبلغك إن التطبيق بيكون تحت الصيانة الليلة من 1 إلى 3. لو احتجت أي شي، أبشر، إحنا موجودين.»
+
+## Check before delivering
+
+- [ ] Arabic-first, natively written; conversational vocabulary passes the `dialects.md` checks.
+- [ ] Each channel matches its Defaults tone: ads warm, government and legal text free of dialect, emoji and jokes.
+- [ ] Idioms recreated in Arabic; openers are full greetings, not "Hi [Name]!"; the November sale is «الجمعة البيضاء», not "Black Friday".
+- [ ] Honorifics, acronyms and entity names are real and current.
+- [ ] Every discount, influencer post and promotional SMS notes its licence or consent requirement.
+- [ ] Every printed fee, hotline number and URL is checked against its source.
+- [ ] Marketing sends miss Friday prayer and iftar and follow Ramadan quiet hours.
+- [ ] Decisions are confirmed in writing (`business-culture.md`); a voice note is not a confirmation.
+
+## Sources
+
+Before shipping, check advertising, discount, influencer, SMS, e-commerce and government-web rules with the regulator (MoC, GAMR, CST, DGA, SAMA, SFDA, REGA) or a licensed SMS provider's current compliance guide. Confirm leader titles and entity names against official media.
+
+- DGA (Digital Government Authority): https://dga.gov.sa
+- Ministry of Commerce: https://mc.gov.sa
+- CST telecom complaints and regulation: https://www.cst.gov.sa
+- CST-licensed provider SMS compliance guide: https://taqnyat.sa/assets/download/compliance-en.pdf
+- Mawthooq influencer licence overview: https://saudipedia.com/en/what-is-the-mawthooq-license
+- E-Commerce Law summary: https://www.globalcompliancenews.com/2020/03/16/saudi-arabia-regulates-e-commerce/

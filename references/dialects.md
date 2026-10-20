@@ -1,0 +1,151 @@
+# Saudi Arabic: Registers & Dialects
+
+Dialect notes generalise: speech varies by city, background and generation, and younger Saudis level toward the Riyadh-centred "white" norm.
+
+## Defaults
+
+- **"Saudi Arabic" with no other information** → MSA for documents; white Najdi for conversational copy.
+- **Official, legal, binding, quotable or archived text** (laws, contracts, T&Cs, privacy policies, letters, circulars) → MSA in Saudi administrative style throughout.
+- **Help-centre, government/bank/telecom body text, SMS/OTP** → plain, short MSA with Saudi word choices («جوال»، «رمز التحقق»، «الهوية الوطنية»).
+- **App UI buttons and labels** → MSA verbal nouns («تسجيل الدخول»، «متابعة»، «إرسال»). Warm microcopy (onboarding, empty states, success) may use white Najdi if the brand voice is casual.
+- **National marketing, social posts, customer service, voice-over, anything personal or friendly** → white Najdi: warm, polite, understood everywhere.
+- **Regional targeting** (Jeddah/Makkah, Eastern Province, the south) → the local dialect when a local writes or reviews it; otherwise white Najdi.
+- **One register per sentence.** Different registers across UI elements (an MSA button under a dialect headline) are fine.
+- **Gender:** verbal nouns and impersonal wording for UI labels and system text; the generic masculine imperative for marketing CTAs, as Saudi brands use it (`copywriting.md`). Keep one gender throughout a message.
+- **Saudi terminology:** «نظام» (not «قانون») for Saudi statutes, «جوال» (not «موبايل»), «الهوية الوطنية» (not «بطاقة») / «هوية مقيم».
+- **Native Saudi review before launch** for anything customer-facing, from the target region. Without a reviewer, say so in the delivery and list the lines that most need it.
+
+## Decision guide
+
+- **Addressed to an official or institution** → official letter format with the correct honorific (below).
+- **Customer already writing in a register** → mirror it (MSA in, MSA out).
+
+**Ask the user when:** the brand voice (formal vs playful) is unknown and the copy is customer-facing; a regional campaign is requested but no local reviewer exists; the recipient's exact title or rank is unknown (royal, minister vs deputy minister); or the audience gender for a targeted campaign is unclear.
+
+## Core knowledge
+
+### Saudi official written style
+
+Official Saudi writing is fully standard MSA in grammar and spelling. It reads as Saudi (not Egyptian, Levantine or Emirati MSA) through administrative formulae and terms such as «إفادة»، «المشفوعات»، «حيال»، «ما يلزم».
+
+#### Official letter skeleton (خطاب رسمي)
+Follow the issuing body's own template where one exists.
+```
+                                         [شعار الجهة واسمها]
+الرقم: ........
+التاريخ: ../../١٤٤٨هـ  الموافق ../../٢٠٢٦م
+المرفقات: ........
+الموضوع: ........
+
+سعادة/ ........ مدير عام ........                  المحترم
+
+السلام عليكم ورحمة الله وبركاته، وبعد:
+
+فإشارةً إلى خطاب سعادتكم رقم (...) وتاريخ ../../....هـ بشأن ........،
+نفيد سعادتكم بأنه ........
+
+وعليه، نأمل التكرم بالاطلاع والإيعاز بما يلزم.
+
+وتقبلوا سعادتكم خالص التحية والتقدير،،،
+
+                                         [المسمى الوظيفي]
+                                         [الاسم]
+                                         [التوقيع]
+```
+- Use the title-based pronoun throughout («سعادتكم»، «معاليكم»، «سموكم») in place of a bare «أنتم».
+- The institution usually speaks in the first-person plural («نفيدكم»).
+- «وبعد:» and «،،،» are conventions; modern e-correspondence often drops «،،،».
+- Dates: follow the issuing body's template. Traditionally Hijri first, then «الموافق» and Gregorian; many bodies now lead with Gregorian. Generate Hijri dates programmatically (see `calendar-time.md`). Keep digits consistent within a document.
+
+#### Key formulae
+| Function | Common phrases |
+|---|---|
+| Reference | «إشارةً إلى…»، «بناءً على…»، «إلحاقًا بخطابنا رقم…» |
+| Informing | «نفيدكم بأن…»، «نحيطكم علمًا بأن…» |
+| Requesting | «نأمل التكرم بـ…»، «نرجو التكرم بالاطلاع والإفادة» |
+| Attaching | «تجدون برفقه…»، «مرفق طيه…» |
+| Consequence | «وعليه…»، «وبناءً عليه…» |
+| Closing | «وتقبلوا خالص التحية والتقدير»، «شاكرين ومقدرين تعاونكم» |
+
+Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُعمل به») over chains of «يتمّ + مصدر». Name the state in full («المملكة العربية السعودية») on first mention, then «المملكة». Legal instruments: «نظام»، «اللائحة التنفيذية»، «تعميم»، «قرار وزاري»، «أمر ملكي»، «مرسوم ملكي».
+
+#### Honorifics (ألقاب)
+| Recipient | Title | Pronoun / suffix |
+|---|---|---|
+| The King | «خادم الحرمين الشريفين الملك …» | «حفظه الله» |
+| Sons and patrilineal grandsons of kings | «صاحب السمو الملكي الأمير/الأميرة» | «سموّكم» |
+| Other members of the royal family | «صاحب السمو» | «سموّكم» |
+| Ministers, officials of minister rank, and deputy ministers at the top civil-service grade (المرتبة الممتازة) | «معالي» | «معاليكم» |
+| Senior officials below minister rank (directors general, many ambassadors) | «سعادة» | «سعادتكم» |
+| Religious scholars, judges | «فضيلة الشيخ …» | «فضيلتكم» |
+| Others (formal) | «الأستاذ/ة»، «الدكتور/ة»، «المهندس/ة» | «المحترم/ة» |
+| Organisations | «السادة/ شركة … المحترمين» | — |
+
+Royal titles follow genealogy, not office; «معالي» vs «سعادة» follows rank. When unsure, copy the title exactly as the recipient's own office or official media uses it, or ask. Use one suffix only («حفظه الله» for royals and very senior figures, «المحترم» otherwise).
+
+### White Najdi (educated spoken Saudi)
+
+The urban Riyadh variety, without rural or Bedouin markers and with MSA vocabulary blended in. It is the voice of government campaigns, banks, telecoms, delivery apps and Saudi customer service.
+- Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» (pan-Saudi; «أبي/تبي» more Najdi), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك».
+- Replace with the forms above: kaskasa spellings («عليتس»), heavy Bedouin or local slang, «گ/ڨ» for ق (write ق), «أنتو» in formal channels.
+- Keep MSA spelling for shared words (ق, ذ, ث, ظ, ـة) and the shadda where it disambiguates («مرّة» very vs «مرة» once).
+
+Examples:
+> حيّاك الله! سجّل برقم جوالك، وبنرسل لك رمز التحقق خلال ثواني.
+> ما وصلك الرمز؟ اضغط «إعادة الإرسال».
+> أبشر، تمّت الموافقة على طلبك، وبنبلغك أول ما يطلع للتوصيل.
+> يعطيك العافية على صبرك، المشكلة انحلّت، ولو احتجت شي ثاني إحنا بالخدمة.
+- **Benchmark for product copy:** formal Saudi Arabic with a Najdi feel, as a Riyadh bank, Absher or STC writes it. On that scale «تبغى» reads too dialectal for most app screens (a Saudi app's UX review, product judgement).
+
+### Regional dialects (orientation only)
+
+- **Najdi** (Riyadh, Qassim, Ha'il, much Bedouin speech): the prestige base for white Najdi.
+- **Hijazi** (Jeddah, Makkah, Madinah, Taif): «إيش»، «فين»، «دحين»، future «حـ» («حنرسلك»), «كدا»، «برضو». These are genuinely Hijazi, not Egyptian; keep them in Hijazi copy. Hijazi ق is /g/ or [q], never a glottal stop, and negation is «مو», never Egyptian «مش».
+- **Eastern Province / Gulf**: urban speech is close to Najdi with Gulf items («وايد»). Community-specific features (e.g. Qatifi) are not general Eastern Province markers.
+- **South and North**: highly diverse. Use white Najdi or MSA unless a local writer is involved; imitated regional dialect reads as mockery.
+
+#### High-value vocabulary
+Rows are common, well-attested usage; regional forms outside the table vary by speaker.
+
+| Meaning | MSA | White / Najdi | Hijazi | Egyptian/Levantine (non-Saudi; replace) |
+|---|---|---|---|---|
+| what? | ماذا | وش | إيش | إيه / شو |
+| where? | أين | وين | فين | — |
+| now | الآن | الحين | دحين | دلوقتي / هلّق |
+| I want | أريد | أبغى / أبي | أبغى | عايز / بدّي |
+| very | جدًا | مرّة | مرّة | أوي / كتير |
+| not (+ adj.) | ليس | مو | مو | مش |
+| OK / good | حسنًا | زين / تمام | طيب / تمام | منيح |
+| like this | هكذا | كذا | كدا | كده / هيك |
+| because | لأنّ | عشان | عشان | علشان |
+| future | سـ | بـ (بنرسل) | حـ (حنرسل) | رح |
+| welcome | أهلًا وسهلًا | حيّاك / هلا | أهلين / حيّاك | — |
+| thanks for your effort | شكرًا | يعطيك العافية | يعطيك العافية | — |
+
+The same message in three registers ("Your request has been approved"):
+- Official MSA: «نفيدكم بأنه تمّت الموافقة على طلبكم رقم (…).»
+- Plain MSA (app/SMS): «تمّت الموافقة على طلبك.»
+- White Najdi (service): «أبشر، طلبك انقبل.» (not Egyptian-style «اتقبل»)
+
+## Check before delivering
+
+- [ ] **Saudi, not Egyptian:** conversational copy uses the White/Najdi or Hijazi columns of the vocabulary table; none of «عايز»، «دلوقتي»، «مش»، «أوي»، «إيه» (what), «حضرتك», or «اتـ» passives («اتقبل», «اتلغى»; Saudi «انقبل»).
+- [ ] **Saudi, not Levantine:** none of «بدّي»، «هلّق»، «شو»، «هيك»، «منيح»، «عم + verb»، «رح».
+- [ ] **Saudi, not other Gulf:** national copy has none of the Kuwaiti/Emirati «شلون»، «جذي»، «شحالك».
+- [ ] **Saudi terms** from Defaults are used in documents.
+- [ ] **Register:** legal, financial and official text is MSA throughout; each sentence holds one register.
+- [ ] **Greetings and idioms** are Arabic originals («أهلًا أحمد» / «حيّاك الله يا أحمد» for «هاي أحمد!»), with no "Dear user" calques.
+- [ ] **Honorifics:** one title and one suffix per recipient; royal and ministerial titles confirmed.
+- [ ] **Religious formulae** appear only in letters and occasion greetings; UI and ad copy stay plain.
+- [ ] **Gender:** one gender per message, neutral nouns where they work.
+
+## Sources
+
+Dialect usage is practice-based, not codified. Confirm official titles against the recipient's own office or the Saudi Press Agency, statute names against official legal databases, and letter format against the issuing body's template.
+
+- Wikipedia, Najdi Arabic: https://en.wikipedia.org/wiki/Najdi_Arabic
+- Wikipedia, Hejazi Arabic: https://en.wikipedia.org/wiki/Hejazi_Arabic
+- Wikipedia, Gulf Arabic: https://en.wikipedia.org/wiki/Gulf_Arabic
+- Wikipedia, House of Saud (royal styles): https://en.wikipedia.org/wiki/House_of_Saud
+- Saudi administrative letter phrasing: https://tryadel.sa/blog/دليل-صياغة-الخطابات-والمكاتبات-الادارية-الاحترافية
+- Ministry of Finance leadership page (title usage example): https://mof.gov.sa/about/Ministryleaders

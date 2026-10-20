@@ -1,0 +1,69 @@
+# Fields: Business & Money
+
+CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage. Invoice fields: `../tax-einvoicing.md`.
+
+## Defaults
+
+- **New forms ask for the Unified National Number** (الرقم الوطني الموحد): 10 digits starting with `7`. Forms that must accept pre-2025 documents also accept a legacy CR number.
+- **VAT number:** 15 digits, first and last `3`, displayed ungrouped.
+- **IBAN:** store 24 characters, upper case, no spaces; display in groups of four, LTR; derive and show the bank name; mask it outside the owner's own payout screen.
+- **Money:** store integer halalas (1 SAR = 100 halalas; `bigint` above 2^53). ISO 4217 `SAR`, minor unit 2.
+- **Validate CR, UNN and VAT numbers by shape only:** no check digit is published for them.
+
+## Decision guide
+
+- **Label by what it is:** "الرقم الوطني الموحد" / "Unified National Number" for `7…` numbers; "رقم السجل التجاري" / "CR number" otherwise; "السجل التجاري أو الرقم الوطني الموحد" when both are accepted.
+- **Unknown bank code in a valid IBAN:** accept it and show no bank name; reject unknown codes only if the app maintains the bank list.
+- **Salary fields:** split basic, housing and other allowances, each in halalas. Read any minimum wage or Saudization threshold from configuration: the SAR 4,000 Nitaqat figure for counting a Saudi as a full employee is secondary-only and **not verified** on the Ministry of Human Resources and Social Development (HRSD) site.
+
+## Core knowledge
+
+| Identifier | Shape | Check | Status |
+|---|---|---|---|
+| Unified National Number | `^7\d{9}$` | none published | **Length 10 is inferred** from secondary sources and samples; one Ministry of Commerce guide also shows a 9-digit sample. Keep a way to relax it. |
+| Legacy CR number | `^\d{10}$` | none published | Old prefixes (1010 Riyadh, 4030 Jeddah) are folklore with no official source: treat them as opaque digits, not a location code. Whether old numbers stay valid as identifiers is **not publicly documented**. |
+| VAT registration number | `^3\d{13}3$` | none beyond the shape | ZATCA rules BR-KSA-40 (seller) and BR-KSA-44 (buyer). An 11th digit `1` marks a VAT group (informational only). |
+| TIN | `^\d{10}$` | none published | A different field from the VAT number. |
+| Saudi IBAN | `SA` + 2 check digits + 2-digit bank code + 18 account digits = 24 | ISO 13616 mod-97 = 1 | SAMA examples `SA0380000000608010167519` and `SA3915000999103143430001` pass. The layout is from the ISO/SWIFT registry (SWIFT itself unreachable; secondary). |
+
+- The Commercial Register Law came into force on 3 April 2025: one register per establishment, no branch registers, CRs confirmed annually instead of renewed. SAMA Circular 106900951 adopts the UNN "beginning with (7)" as the sole identifier in place of the CR number.
+- **Bank codes:** SAMA publishes no code-to-bank list. The table below is secondary, corroborated by SAMA's examples for codes 80 (Al Rajhi) and 15 (AlBilad). Legacy codes of merged banks (Samba 40 → SNB; Alawwal 50 → SAB) map to the current bank by public merger history. Codes for digital banks (STC Bank, Saudi Digital Bank, D360, Vision Bank) are **not publicly documented**. Arabic bank names come from SAMA's licensed-banks page, which still shows pre-merger names and has no Emirates NBD row; the current Arabic names for SNB, SAB and Emirates NBD are from general knowledge (**unverified**).
+
+| Code | Bank (Arabic) | Bank (English) |
+|---|---|---|
+| `05` | مصرف الإنماء | Alinma Bank |
+| `10` | البنك الأهلي السعودي | Saudi National Bank |
+| `15` | بنك البلاد | Bank AlBilad |
+| `20` | بنك الرياض | Riyad Bank |
+| `30` | البنك العربي الوطني | Arab National Bank |
+| `40` | البنك الأهلي السعودي (سابقًا سامبا) | Saudi National Bank (formerly Samba) |
+| `45` | البنك السعودي الأول | Saudi Awwal Bank |
+| `50` | البنك السعودي الأول (سابقًا البنك الأول) | Saudi Awwal Bank (formerly Alawwal Bank) |
+| `55` | البنك السعودي الفرنسي | Banque Saudi Fransi |
+| `60` | بنك الجزيرة | Bank AlJazira |
+| `65` | البنك السعودي للاستثمار | Saudi Investment Bank |
+| `80` | مصرف الراجحي | Al Rajhi Bank |
+| `90` | بنك الخليج الدولي - السعودية | Gulf International Bank Saudi Arabia |
+| `95` | بنك الإمارات دبي الوطني | Emirates NBD |
+
+- An "official example" IBAN on one bank's FAQ fails mod-97: check every example before using it in tests.
+- **Amount input:** accept `1234.5`, `1,234.50` and `١٬٢٣٤٫٥` (U+066C thousands, U+066B decimal); grouping only in valid positions (reject `1,5`); at most two decimals. The Arabic comma `،` is punctuation, not a number separator.
+- **Display:** format halalas as `1,234.50` (comma thousands, exactly two decimals unless the contract says otherwise) in both languages, with the riyal sign per `../arabic-ui.md`. Label refunds and discounts with words (`خصم`, `مسترد`) as well as any minus sign.
+- **IBAN entry:** keep the `SA` prefix editable; error copy can point to the bank app: «رقم الآيبان غير صحيح. قارنه بتطبيق بنكك.» (example wording).
+
+## Check before delivering
+
+- [ ] CR, UNN and VAT numbers are checked by shape only; CR prefixes stay undecoded.
+- [ ] The 10-digit UNN length is labelled inferred.
+- [ ] The bank name is derived from the IBAN.
+- [ ] Money is stored as integer halalas; `1,5` is rejected.
+- [ ] VAT numbers are shown ungrouped; IBANs stay out of URLs and logs.
+
+## Sources
+
+Re-check the Ministry of Commerce (MoC) and SAMA for UNN details and any published bank-code list; confirm payment and KYC rules with SAMA and the payment provider.
+
+- SAMA circular on the Commercial Register Law: https://rulebook.sama.gov.sa/en/node/10428 ; MoC: https://mc.gov.sa/en/mediacenter/News/Pages/06-07-25-03.aspx
+- ZATCA XML Implementation Standard v1.2 (BR-KSA-40, BR-KSA-44): https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf
+- SAMA IBAN checker and licensed-banks page; SWIFT IBAN registry mirror: https://raw.githubusercontent.com/globalcitizen/php-iban/master/registry.txt
+- Inferred: the 10-digit UNN length. Secondary-only: the IBAN layout, the bank-code mapping. Full record: `research/sources-and-research.md`.

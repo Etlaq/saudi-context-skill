@@ -1,0 +1,128 @@
+# Data Protection & Residency
+
+PDPL, field classification, masking, cross-border transfers, hosting residency.
+
+## Defaults
+- **Apply Saudi PDPL** to any processing of personal data about people in KSA, including processing done abroad. Regulator: **SDAIA**.
+- **Consent is the default lawful basis.** Make it specific, clear, freely given and easy to withdraw; store a consent receipt (time, version, text).
+- **Explicit opt-in** for sensitive data, credit data, marketing and fully automated decisions. Sensitive data rests on explicit consent only (legitimate interest is excluded) and stays out of marketing.
+- **National ID/Iqama numbers, passport numbers, IBANs, phones, emails and addresses are personal data** (not sensitive) under the PDPL. Minimize them, mask them in UI and logs, and delete on schedule; masking is often a sector or contractual requirement.
+- **Build data-subject rights in:** self-serve access/export, correction and deletion, answered within 30 days, with an audit log.
+- **Keep a breach runbook** (see Breach notification).
+- **Every cross-border transfer needs a legal route** (adequacy, SDAIA safeguards such as unmodified SCCs, or a specific exemption). List every sub-processor and its country.
+- **Default to in-Kingdom hosting** (storage, backups, logs) for government, critical-infrastructure, finance (SAMA-regulated) or health clients, and have their compliance team confirm data classification.
+- **Privacy notice and consent text in Arabic and English:** purpose, legal basis, retention, recipients, transfers and rights.
+
+## Decision guide
+**Ask the user when:**
+- the client is government, a government-owned company, critical infrastructure, a bank/insurer/fintech, or healthcare: hosting location and data classification are their regulators' call.
+- the product handles sensitive data (health, biometrics, religion, criminal records, etc.), children's data, or credit data.
+- data, logs, backups, analytics, AI/LLM APIs or support access will leave KSA, or a foreign SaaS sub-processor is involved.
+- the product is offered to the public at scale or combines datasets (likely needs an impact assessment).
+
+**Depends on context:**
+- **Hosting region:** commercial B2C apps can often use foreign regions with a valid transfer route; regulated sectors usually can't. Check current availability and the CST licence class on the provider's region page before committing.
+- **Controller registration:** required for public entities, controllers of sensitive data, controllers whose main activity is processing personal data, and individuals processing beyond personal or family use. **DPO:** required for large-scale public-entity processing, regular systematic monitoring, or core sensitive-data processing. Confirm against SDAIA's rules.
+- **Children / people lacking capacity:** consent comes from the legal guardian; verify the guardian's authority.
+
+## Core knowledge
+
+### PDPL concepts
+| Concept | What to know |
+|---|---|
+| Law | Personal Data Protection Law (Royal Decree M/19, 2021; amended by M/148, 2023). In force 14 Sep 2023; enforced since 14 Sep 2024. |
+| Regulator | SDAIA, via the National Data Governance Platform. A move of competence to NDMO was discussed; no evidence it has happened (unverified). |
+| Scope | Processing in KSA, and processing abroad of data about people in KSA |
+| Lawful bases | Consent (default); explicit consent for sensitive data, credit data and automated decisions; data subject's actual interest when unreachable; law or agreement; public-entity security/judicial needs; legitimate interest (excluded for sensitive data; documented assessment first) |
+| Sensitive data (Art. 1) | Racial/ethnic origin; religious, intellectual or political belief; security and criminal data; biometric; genetic; health; data indicating unknown parentage. Credit and location data were **removed** in 2023, but credit data still needs explicit consent. |
+| Rights | Be informed, access, copy in a readable format, correction, destruction. Respond within 30 days (extendable by 30 with advance notice and reasons). |
+| Records / DPIA | Records of processing are mandatory; impact assessment for public-facing products, sensitive data and combined datasets. |
+| Penalties | Administrative: warning or fine up to SAR 5M (can double for repeats). Criminal: up to 2 years and/or SAR 3M for disclosing sensitive data with intent to harm or for benefit. |
+- **Citation trap:** health data is sensitive through the Art. 1 definitions and Art. 23; Art. 5 has no paragraph 3, though "Art. 5(3)" is often cited. Quote the gazetted Arabic text.
+- SDAIA's DPO rules give "health and fitness data through wearables" as an example of processing that needs a DPO (**verify** the current rule).
+
+### Breach notification
+- Notify **SDAIA within 72 hours** of becoming aware, where the breach may harm data subjects or their rights.
+- Notify affected data subjects **without undue delay** if harm is likely, with guidance on protecting themselves.
+- Keep a breach record for every breach, notified or not.
+
+### Cross-border transfers
+- A transfer must not prejudice national security or vital interests, and protection must stay no lower than the PDPL's (Art. 29).
+- Legal routes (Transfer Regulation, amended Sep 2024):
+  1. **Adequacy:** the destination is on SDAIA's list (whether a list has been published is unverified).
+  2. **Appropriate safeguards:** SDAIA Standard Contractual Clauses (four modules, governed by Saudi law, used unmodified), binding common rules for groups, or accreditation certificates.
+  3. **Narrow exemptions:** e.g. one-off limited transfers, a service the data subject requested, central processing within a group. Most exclude sensitive data.
+- Keep a **risk assessment** for safeguard and exemption transfers, and for continuous or large-scale sensitive-data transfers.
+- **Tooling counts:** logs, backups, analytics, error tracking, AI/LLM APIs and support tooling that copy personal data abroad are transfers. A CDN that terminates TLS outside the Kingdom sees the data in clear; use DNS-only routing or a Saudi-pinned region where residency matters (PDPL Art. 29).
+
+### Classifying form fields
+
+| Field | PDPL class | Mask in UI | Keep out of |
+|---|---|---|---|
+| National ID, Iqama, border number, passport number | Personal (identifier) | `••••••7890` outside the owner's own entry and review | URLs, query strings, analytics, logs, error reports, browser storage |
+| Passport or ID **image** | Sensitive (biometric photo) | no thumbnails in lists | browser storage |
+| Names, date of birth | Personal | show age or year where enough | — |
+| Gender | Personal; ask only if needed | — | — |
+| Nationality | Personal; **sensitive if it reveals ethnic origin** | — | ethnicity inference |
+| Mobile, email | Personal | `+966 5• ••• 4567`, `s•••@example.sa` in admin lists | logs (OTP codes) |
+| National Address | Personal | street and building in admin lists | analytics |
+| IBAN | Personal (financial) | `SA•• •••• … 7519` | anywhere but the payout flow |
+| Salary | Personal; credit data when used for financing | role-restricted | peer-visible lists |
+| CR / UNN, VAT number | Business identifier (personal for sole proprietors) | no | — |
+| MRN, insurance member id, sick-leave code, any health detail | **Sensitive (health)** | always, outside the clinical flow | browser storage, third-party scripts, analytics |
+| Religion (including fasting mode and prayer-break preferences, **inferred**: see `calendar-time.md`), criminal record, unknown parentage | **Sensitive** | — | forms, unless the law requires it |
+
+Mask identifiers in lists and logs to the last four characters. Field formats: `forms-and-fields.md`.
+
+### Frontend rules
+- Keep identifiers and sensitive data in memory only; form drafts containing them stay out of `localStorage`, `sessionStorage` and IndexedDB.
+- Mask by default with a "show" toggle on the owner's own screen. `autoComplete="off"` for ID fields on shared-device flows.
+- Error reporting and analytics get field names and message keys only, without values.
+- Exclude third-party scripts (chat widgets, heatmaps) from sensitive fields, or leave them unloaded on those routes.
+- **Health consent:** a separate, versioned consent from the terms, re-asked when its version changes, e.g. «أوافق على معالجة بياناتي الصحية… لغرض تدريبي فقط، واطلاع مدربي عليها.» A minor's flow adds a guardian line: «(لمن هم دون 18 سنة) أنا وليّ أمر المتدرب، وأوافق… نيابةً عنه.» (draft wording from a Saudi app's terms).
+- **Unknown age counts as a minor** until stated. Hide a minor's name on public content.
+- **Rights requests:** support access, export, correction, deletion, objection and consent withdrawal as distinct request types; staff access to health data uses a time-boxed grant with a recorded reason.
+- Serve the privacy policy and terms from the product itself, with an offline copy in apps, so consent screens work without an external host.
+
+### Sector residency
+| Regime | What it means for hosting |
+|---|---|
+| **NCA ECC-2:2024** | Government bodies, their companies and critical-infrastructure operators. The ECC-1 in-Kingdom hosting control was removed; localization now sits with the NDMO/SDAIA data-management rules (their text unverified). |
+| **NCA CCC-2:2024** | Cloud providers and tenants serving those entities. |
+| **Government Cloud First Policy** | Data classified Level 1–2 must be in the government cloud; lower levels may use CST-licensed providers. |
+| **CST cloud regulations** | Providers are licensed by class; higher classes may host more sensitive government data. |
+| **SAMA** | Cyber Security Framework; material outsourcing (including cloud) needs SAMA no-objection, with justification for any provider outside KSA (secondary-only; SAMA sites were unreachable). Check the SAMA Rulebook. |
+
+As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) and an Alibaba partner region (Riyadh) were reported GA; Microsoft is expected in November 2026 and AWS in December 2026, and neither was live yet. Confirm on the provider's region page.
+
+### Engineering checklist
+- [ ] Data map: classify each field, flag sensitive and credit data, record the lawful basis per purpose.
+- [ ] Granular consent with stored receipts and one-click withdrawal.
+- [ ] Export, correction and deletion endpoints with a 30-day SLA timer.
+- [ ] Incident runbook with a 72-hour SDAIA clock and subject notice templates.
+- [ ] Sub-processor list with countries and transfer route; risk assessment kept.
+- [ ] Residency confirmed with the client for regulated sectors, including backups, logs and support access location.
+- [ ] Controller registration and DPO where required; DPIA before launch.
+- [ ] IDs and phones minimized, expired and masked to the last four characters in logs.
+
+## Check before delivering
+- [ ] PDPL is assessed on its own terms; GDPR compliance is not taken as proof (consent default, own transfer rules and SCCs).
+- [ ] Legitimate interest appears only with a documented assessment, and never for sensitive data.
+- [ ] The sensitive-data list is the 2023 one, without credit or location data (old law-firm summaries still list them).
+- [ ] IDs, IBANs and phones are called personal data; health is the sensitive example.
+- [ ] SCC transfers use SDAIA's SCCs, unmodified.
+- [ ] Government, bank and hospital projects default to in-Kingdom hosting, and cloud region availability was checked on the provider's page.
+
+## Sources
+Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud region status. For compliance decisions, confirm with the official texts (SDAIA, NCA, the SAMA Rulebook) and with counsel.
+
+- PDPL text (SDAIA): https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL
+- Implementing Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2
+- Transfer Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/RegulationonPersonalDataTransferOutsidetheKingdom
+- SDAIA Standard Contractual Clauses: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/StandardContractualClauses
+- Controller registration rules: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/Rulesandguidelinesp2
+- NCA ECC-2:2024: https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf ; CCC: https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/
+- CST Cloud Computing Services Provisioning Regulations: https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1550 ; Cloud First Policy: https://www.mcit.gov.sa/sites/default/files/ksa_cloud_first_policy_en.pdf
+- Second sources: DLA Piper https://www.dlapiperdataprotection.com/index.html?c=SA&t=law ; Mayer Brown (2023, 2024); Latham & Watkins (2023).
+- Cloud regions: Google https://docs.cloud.google.com/docs/dammam-region-access ; Oracle https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm ; Microsoft https://news.microsoft.com/source/emea/2026/02/microsoft-confirms-saudi-arabia-datacenter-region-available-for-customers-to-run-cloud-workloads-from-q4-2026/ ; AWS https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia
+- Unverified or secondary-only: SAMA Cyber Security Framework and outsourcing details (secondary-only); SAMA in-Kingdom cloud requirement (unverified); NDMO classification and localization text (unverified); whether SDAIA has published an adequacy list (none found in 2026 searches; no official statement fetched); a move of competence to NDMO (unverified); the AWS region code and the Alibaba partner operator (unverified).

@@ -1,0 +1,88 @@
+# Tax & E-Invoicing (ZATCA)
+
+VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields. VAT shape: `fields/business-and-money.md`.
+
+## Defaults
+- The authority is **ZATCA**, the Zakat, Tax and Customs Authority (هيئة الزكاة والضريبة والجمارك). The e-invoicing program is **Fatoora** (الفوترة الإلكترونية).
+- The standard VAT rate is **15%** since 1 July 2020 (5% from 1 January 2018 to 30 June 2020). Read the rate from configuration with an effective date; components hold no hard-coded `0.15`.
+- **Prices shown to consumers include VAT.** Invoices break out the VAT amount.
+- Invoices are **generated electronically by a compliant system** (Phase 1). Word, Excel, editable PDF and handwritten invoices fail this.
+- **Arabic is mandatory** on tax invoices; bilingual Arabic/English is fine. The invoice may use Western or Arabic-Indic digits; the XML takes Western digits.
+- For Phase 2 integration, **recommend a ZATCA-qualified e-invoicing provider**, or, if the user is building it, the official ZATCA SDK and sandbox for the crypto and XML.
+- Validate VAT numbers by their published shape only (`fields/business-and-money.md`); use real numbers and no invented check digit.
+- Keep invoices for **at least 6 years** (longer for capital assets).
+- Treat money as decimal or integer halalas and round to 2 places as ZATCA specifies (per line and per document); mismatches are rejected.
+- Signing, submission and the compliant Phase 2 QR belong to a backend or provider. The frontend collects data and displays the invoice a backend or provider returns; any total it computes is a display estimate.
+
+## Decision guide
+- **B2B/B2G or B2C?** This decides the invoice type, so ask if it's unclear:
+  - B2B/B2G → **standard tax invoice** (فاتورة ضريبية). It needs the buyer's VAT number (when registered), and in Phase 2 it must be **cleared** by ZATCA before it goes to the buyer.
+  - B2C → **simplified tax invoice** (فاتورة ضريبية مبسطة). In Phase 2 it is **reported** to ZATCA within 24 hours. A seller may also use it for B2B supplies under SAR 1,000.
+- **Is the business in a Phase 2 wave?** ZATCA notifies each wave at least 6 months ahead, by revenue in reference years, and the thresholds keep falling. Ask whether they've been notified. If not, Phase 1 rules still apply, but design for Phase 2.
+- **Build or buy?** Steer toward a qualified provider or ERP module unless the team will maintain the full integration (onboarding, signing, hash chain, API errors, spec updates).
+- **Is VAT 15% for this supply?** Some supplies are zero-rated (exports, international transport, certain medicines and medical equipment, qualifying precious metals) and some are exempt (certain financial services, residential rent). If the supply might fall into one of these, ask.
+- **Is the business VAT-registered?** Registration is mandatory above a turnover threshold (commonly cited as SAR 375,000 a year, voluntary above SAR 187,500; **unverified**, no official text fetched). If unsure, flag it.
+
+## Core knowledge
+
+**E-invoicing phases.**
+- **Phase 1 (Generation)**, from 4 Dec 2021: invoices are generated and stored electronically, and simplified invoices carry a QR code.
+- **Phase 2 (Integration)**, from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn; Wave 25 (announced 24 Jul 2026) covers revenue above SAR 187,500 in any of 2022–2025, with integration by 1 Feb 2027. Check ZATCA's roll-out page for the business's wave.
+
+**Phase 2 technical essentials.**
+- Format is **UBL 2.1 XML**. A PDF/A-3 with the XML embedded is allowed for sharing, but the XML is the legal invoice.
+- **CSID** (Cryptographic Stamp Identifier): each device or solution is onboarded through ZATCA's compliance and production APIs, with an OTP from the Fatoora portal, a CSR, compliance-check invoices and then a production CSID. Renew before expiry; keep private keys in secure storage.
+- **Cryptographic stamp**: an ECDSA signature, a SHA-256 invoice hash, a previous-invoice-hash (PIH) chain, an invoice counter and a UUID.
+- **QR code**: TLV (1-byte tag, 1-byte length, UTF-8 value), then Base64, up to 700 characters (an older guide said 500). Tags 1–5: seller name, VAT number, timestamp, total with VAT, VAT total. Phase 2 adds the hash (6), signature (7), public key (8) and, for simplified invoices, ZATCA's signature over the stamp certificate (9). The one-byte length means a very long Arabic seller name may not fit in tag 1 (inferred).
+- Credit and debit notes reference the original invoice and give a reason. Correct mistakes with a note; an issued invoice stays unedited and undeleted.
+- The solution must block deleting or editing issued invoices, resetting the counter, changing the system time, uncontrolled access and exporting the stamping keys.
+- Check XML and QR output with ZATCA's SDK and validator before going live.
+
+**Invoice content (VAT Implementing Regulations, Art. 53).**
+- Standard: issue date and sequential number; supplier VAT number, name and address; buyer name, address and VAT number where applicable; supply date if different; description and quantity; unit price excluding VAT; discounts; taxable amount, rate and VAT **in SAR**; the reason when the standard rate doesn't apply; the total including VAT.
+- Simplified: issue date; supplier name, address and VAT number; description; total; VAT amount, or a statement that the total includes it. No buyer VAT number.
+- Display: subtotal before VAT (`المجموع قبل الضريبة`), VAT at the rate (`ضريبة القيمة المضافة 15%`), total including VAT (`الإجمالي شامل الضريبة`); the QR scannable at print size. The titles فاتورة ضريبية / فاتورة ضريبية مبسطة are required.
+
+**E-invoice fields a form collects** (XML Implementation Standard v1.2):
+
+| Field | Rule | Constraint |
+|---|---|---|
+| Buyer VAT number | BR-KSA-44 | `^3\d{13}3$`; absent on export invoices (BR-KSA-46) |
+| Buyer name | BR-KSA-42 | required on standard invoices |
+| Other buyer ID when no VAT number | BR-KSA-14, BR-KSA-81 | scheme `TIN CRN MOM MLS 700 SAG NAT GCC IQA PAS OTH` |
+| Seller ID scheme | BR-KSA-08 | `CRN MOM MLS 700 SAG OTH` |
+| Buyer address (country SA) | BR-KSA-63, BR-KSA-67 | street, building number, postal code (5 digits), city, district, country |
+| Seller building number / postal code | BR-KSA-37 / BR-KSA-66 | 4 digits / 5 digits |
+| Dates | BR-KSA-F-01 | Gregorian `YYYY-MM-DD`, never Hijri |
+| Amounts | BT-110, BT-112 | Western digits |
+
+The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commercial Register Law. BR-KSA-14's inline list omits `PAS` while its bullets include it.
+
+**Other taxes.**
+- **Zakat** (2.5% of the zakat base) for Saudi/GCC-owned businesses.
+- **Corporate income tax** (20%) on the non-Saudi ownership share.
+- Withholding tax on payments to non-residents.
+- Excise tax on tobacco, sugary drinks and energy drinks.
+- **RETT** (Real Estate Transaction Tax), 5%, on property disposals (not VAT).
+
+## Check before delivering
+- [ ] VAT is 15%.
+- [ ] "ZATCA-compliant" is said only of invoices from a compliant system.
+- [ ] Every tax invoice has Arabic and the correct title (فاتورة ضريبية / فاتورة ضريبية مبسطة).
+- [ ] Standard (B2B) invoices are cleared, with the buyer's VAT number where applicable; simplified (B2C) invoices are reported.
+- [ ] The QR is TLV + Base64; QR and signing come from the SDK, a qualified provider or the backend.
+- [ ] The XML uses Gregorian dates and Western digits.
+- [ ] Amounts are decimal or integer halalas and round like the XML totals.
+- [ ] Phase 2 wave deadlines and thresholds were checked against ZATCA.
+- [ ] Zakat, VAT and RETT are kept distinct.
+
+## Sources
+Check rates, wave thresholds and technical specs every time against ZATCA's e-invoicing regulations, the XML and security standards, the roll-out page, the developer portal, the SDK and the sandbox.
+
+- ZATCA e-invoicing (Fatoora): https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx ; roll-out phases: https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx ; Wave 25: https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx
+- E-Invoicing Detailed Guidelines: https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf
+- XML Implementation Standard v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf ; Security Features Standards v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_Security_Features_Implementation_Standards_vF.pdf
+- VAT Implementing Regulations (English, unofficial translation): https://zatca.gov.sa/en/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law_EN.pdf ; ZATCA VAT: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+- Developer portal and SDK: https://sandbox.zatca.gov.sa
+- Second sources: PwC tax summaries (rate history); EY and KPMG (Wave 25).
+- Unverified or secondary-only: registration thresholds of SAR 375,000 and 187,500 (repeated across 2026 secondary sources; no official text fetched); VAT rate history (secondary-only); waves 1–23 thresholds and dates (secondary-only or unverified); penalty amounts, reportedly SAR 5,000–50,000 per violation (secondary-only); the article number for record retention (unverified); QR tag 9's official wording is garbled in ZATCA's text.
