@@ -59,7 +59,7 @@ Tests that compare formatted strings strip U+200E, U+200F and U+061C first.
 ### Saudi Riyal sign
 
 - Approved 20 February 2025; designed and published by SAMA as SVG, PNG and EPS. Encoded as U+20C1 SAUDI RIYAL SIGN in Unicode 17.0 (September 2025).
-- SAMA's usage rules as widely reported: the sign sits **to the left of the number in every language, with a space**; keep its proportions, clear space and contrast, and use the artwork as published, without redrawing, distorting or mirroring it.
+- SAMA's usage rules as widely reported: the sign sits **to the left of the number in every language, with a space**; keep its proportions, clear space and contrast, and use the artwork as published, without redrawing, distorting or mirroring it. SAMA's guidelines also say to align the sign with the text direction; read that as placement of the glyph, not as mirroring or repositioning it relative to the number.
 - U+FDFC `﷼` is a generic "rial" ligature, not the Saudi sign.
 - Font support is thin: common Arabic web-font subsets end their `unicode-range` before U+20C1, while some current full system fonts include it. A developer machine may show the glyph while users see tofu, so confirm support on the fonts users actually get.
 - The bundled artwork is [assets/saudi-riyal-symbol.svg](assets/saudi-riyal-symbol.svg), a copy of SAMA's download.
@@ -68,7 +68,7 @@ Tests that compare formatted strings strip U+200E, U+200F and U+061C first.
 |---|---|
 | Prices, totals, cards, tables | The SAMA SVG inline in `currentColor`, with screen-reader text and no line break between sign and number (`white-space: nowrap`) |
 | A verified self-hosted font that contains U+20C1 | The glyph, from an `@font-face` limited to `unicode-range: U+20C1`, first in the stack, with a fallback |
-| Plain text: SMS, email subject, push, CSV, PDF without embedded font, `<title>`, clipboard | Arabic `1,234.50 ر.س`; English `SAR 1,234.50` |
+| Plain text: SMS, email subject, push, CSV, PDF without embedded font, `<title>`, clipboard | Arabic `1,234.50 ر.س`; English `SAR 1,234.50` (logical order: the sign renders on the visual left in RTL and stays unmirrored) |
 | Data and APIs | ISO `SAR` plus the amount; halalas where the provider wants minor units |
 | Accessible name | `ريال سعودي` / `Saudi riyals` |
 

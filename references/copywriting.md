@@ -104,7 +104,7 @@ Buttons: a verb in 1–3 words with no full stop. Keep one register per screen.
 - **B2B one-pager (MSA):** challenge → solution → three quantified outcomes → why us (local team, local data hosting, ZATCA-ready, Saudization) → CTA.
 - **Press release (MSA):**
   1. Headline.
-  2. Dateline «الرياض، ١٩ أكتوبر ٢٠٢٦م –».
+  2. Dateline «الرياض، 19 أكتوبر 2026م –».
   3. Lead paragraph (who, what, when, where), then details.
   4. A quote with the speaker's exact title.
   5. A «نبذة عن [الشركة]» boilerplate, a media contact, and «-انتهى-».

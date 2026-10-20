@@ -80,7 +80,7 @@ Also relevant: Nafath (national login), MISA (foreign investment, RHQ), Najiz (l
 - **Signage:** shop signs need Arabic, with any foreign-language name secondary. Follow the city's guide on Balady.
 
 ### HR letter outlines
-Follow the company's approved templates where they exist, and the conventions in `dialects.md`. Use bilingual letterhead and include a reference number. Write both dates, for example `التاريخ: ١٤٤٨/٠٥/٠٨هـ الموافق ٢٠٢٦/١٠/١٩م`. Use gendered forms where needed (السيد/السيدة، يعمل/تعمل).
+Follow the company's approved templates where they exist, and the conventions in `dialects.md`. Use bilingual letterhead and include a reference number. Write both dates, for example `التاريخ: 1448/05/08هـ الموافق 2026/10/19م`. Use gendered forms where needed (السيد/السيدة، يعمل/تعمل).
 
 - **Offer letter (عرض وظيفي):** job title, start date, location; contract type (fixed or indefinite) and probation; basic pay, housing and transport allowances, other benefits; hours and annual leave "as per the Labor Law"; a clause that the offer is subject to Qiwa contract documentation and that the Arabic text prevails; the deadline to sign.
 - **Salary certificate (تعريف بالراتب):** addressed "To whom it may concern" (إلى من يهمه الأمر); the company's Unified Number; the employee's name, nationality, and ID or Iqama number; job title and start date; total salary in figures and words, with the breakdown; the line "issued at the employee's request without liability"; signature and stamp.
