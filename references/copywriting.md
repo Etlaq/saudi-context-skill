@@ -5,7 +5,7 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 ## Defaults
 
 1. **Write in Arabic first and transcreate.** Start from the insight and the offer and write the Arabic line from them. Translate literally only specs, legal text and UI strings that must match.
-2. **Register** (`dialects.md`): consumer copy (ads, social, apps, push) in white Najdi; corporate, B2B, B2G, finance disclosures, legal and press releases in MSA. A Najdi headline over an MSA body is fine; each line stays in one register.
+2. **Register** (`dialects.md`): consumer copy (ads, social, apps, push) in neutral Saudi spoken Arabic; corporate, B2B, B2G, finance disclosures, legal and press releases in MSA. A Najdi headline over an MSA body is fine; each line stays in one register.
 3. **Lead with the concrete benefit** in consumer copy (a number, a time, a price). B2B and B2G copy is measured: context first, then evidence, no hard sell.
 4. **Keep it short and rhythmic.** Headlines and slogans of 2–6 words, ideally two balanced clauses (light saj').
 5. **Use generic masculine-singular imperatives** (اطلب، سجّل). Switch to feminine for women-targeted brands, to plural for family or social posts, or use gender-neutral nouns («التسجيل مجاني»).

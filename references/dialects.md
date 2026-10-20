@@ -1,15 +1,15 @@
 # Saudi Arabic: Registers & Dialects
 
-Dialect notes generalise: speech varies by city, background and generation, and younger Saudis level toward the Riyadh-centred "white" norm.
+Dialect notes generalise: speech varies by city, background and generation, and younger Saudis level toward the Riyadh-centred neutral spoken norm.
 
 ## Defaults
 
-- **"Saudi Arabic" with no other information** → MSA for documents; white Najdi for conversational copy.
+- **"Saudi Arabic" with no other information** → MSA for documents; neutral Saudi spoken Arabic for conversational copy.
 - **Official, legal, binding, quotable or archived text** (laws, contracts, T&Cs, privacy policies, letters, circulars) → MSA in Saudi administrative style throughout.
 - **Help-centre, government/bank/telecom body text, SMS/OTP** → plain, short MSA with Saudi word choices («جوال»، «رمز التحقق»، «الهوية الوطنية»).
-- **App UI buttons and labels** → MSA verbal nouns («تسجيل الدخول»، «متابعة»، «إرسال»). Warm microcopy (onboarding, empty states, success) may use white Najdi if the brand voice is casual.
-- **National marketing, social posts, customer service, voice-over, anything personal or friendly** → white Najdi: warm, polite, understood everywhere.
-- **Regional targeting** (Jeddah/Makkah, Eastern Province, the south) → the local dialect when a local writes or reviews it; otherwise white Najdi.
+- **App UI buttons and labels** → MSA verbal nouns («تسجيل الدخول»، «متابعة»، «إرسال»). Warm microcopy (onboarding, empty states, success) may use neutral Saudi spoken Arabic if the brand voice is casual.
+- **National marketing, social posts, customer service, voice-over, anything personal or friendly** → neutral Saudi spoken Arabic: warm, polite, understood everywhere.
+- **Regional targeting** (Jeddah/Makkah, Eastern Province, the south) → the local dialect when a local writes or reviews it; otherwise neutral Saudi spoken Arabic.
 - **One register per sentence.** Different registers across UI elements (an MSA button under a dialect headline) are fine.
 - **Gender:** verbal nouns and impersonal wording for UI labels and system text; the generic masculine imperative for marketing CTAs, as Saudi brands use it (`copywriting.md`). Keep one gender throughout a message.
 - **Saudi terminology:** «نظام» (not «قانون») for Saudi statutes, «جوال» (not «موبايل»), «الهوية الوطنية» (not «بطاقة») / «هوية مقيم».
@@ -83,9 +83,9 @@ Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُ�
 
 Royal titles follow genealogy, not office; «معالي» vs «سعادة» follows rank. When unsure, copy the title exactly as the recipient's own office or official media uses it, or ask. Use one suffix only («حفظه الله» for royals and very senior figures, «المحترم» otherwise).
 
-### White Najdi (educated spoken Saudi)
+### Neutral Saudi spoken Arabic (educated Najdi base)
 
-A label coined in this skill for a neutral, educated Saudi spoken register: urban Najdi with rural and Bedouin markers stripped out and MSA vocabulary blended in. It is the voice of government campaigns, banks, telecoms, delivery apps and Saudi customer service. No published source names "white Najdi" as a linguistic category; treat the term as a product default and use the client's or reviewer's own name for the register when they have one.
+Urban Najdi with rural and Bedouin markers stripped out and MSA vocabulary blended in. It is the voice of government campaigns, banks, telecoms, delivery apps and Saudi customer service. This is a product default, not a documented linguistic category; use the client's or reviewer's own name for the register when they have one.
 - Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» (pan-Saudi; «أبي/تبي» more Najdi), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك».
 - Replace with the forms above: kaskasa spellings («عليتس»), heavy Bedouin or local slang, «گ/ڨ» for ق (write ق), «أنتو» in formal channels.
 - Keep MSA spelling for shared words (ق, ذ, ث, ظ, ـة) and the shadda where it disambiguates («مرّة» very vs «مرة» once).
@@ -99,15 +99,15 @@ Examples:
 
 ### Regional dialects (orientation only)
 
-- **Najdi** (Riyadh, Qassim, Ha'il, much Bedouin speech): the prestige base for white Najdi.
+- **Najdi** (Riyadh, Qassim, Ha'il, much Bedouin speech): the prestige base for neutral Saudi spoken Arabic.
 - **Hijazi** (Jeddah, Makkah, Madinah, Taif): «إيش»، «فين»، «دحين»، future «حـ» («حنرسلك»), «كدا»، «برضو». These are genuinely Hijazi, not Egyptian; keep them in Hijazi copy. Hijazi ق is /g/ or [q], never a glottal stop, and negation is «مو», never Egyptian «مش».
 - **Eastern Province / Gulf**: urban speech is close to Najdi with Gulf items («وايد»). Community-specific features (e.g. Qatifi) are not general Eastern Province markers.
-- **South and North**: highly diverse. Use white Najdi or MSA unless a local writer is involved; imitated regional dialect reads as mockery.
+- **South and North**: highly diverse. Use neutral Saudi spoken Arabic or MSA unless a local writer is involved; imitated regional dialect reads as mockery.
 
 #### High-value vocabulary
 Rows are common, well-attested usage; regional forms outside the table vary by speaker.
 
-| Meaning | MSA | White / Najdi | Hijazi | Egyptian/Levantine (non-Saudi; replace) |
+| Meaning | MSA | Neutral Saudi spoken / Najdi | Hijazi | Egyptian/Levantine (non-Saudi; replace) |
 |---|---|---|---|---|
 | what? | ماذا | وش | إيش | إيه / شو |
 | where? | أين | وين | فين | — |
@@ -129,7 +129,7 @@ The same message in three registers ("Your request has been approved"):
 
 ## Check before delivering
 
-- [ ] **Saudi, not Egyptian:** conversational copy uses the White/Najdi or Hijazi columns of the vocabulary table; none of «عايز»، «دلوقتي»، «مش»، «أوي»، «إيه» (what), «حضرتك», or «اتـ» passives («اتقبل», «اتلغى»; Saudi «انقبل»).
+- [ ] **Saudi, not Egyptian:** conversational copy uses the Neutral Saudi spoken or Hijazi columns of the vocabulary table; none of «عايز»، «دلوقتي»، «مش»، «أوي»، «إيه» (what), «حضرتك», or «اتـ» passives («اتقبل», «اتلغى»; Saudi «انقبل»).
 - [ ] **Saudi, not Levantine:** none of «بدّي»، «هلّق»، «شو»، «هيك»، «منيح»، «عم + verb»، «رح».
 - [ ] **Saudi, not other Gulf:** national copy has none of the Kuwaiti/Emirati «شلون»، «جذي»، «شحالك».
 - [ ] **Saudi terms** from Defaults are used in documents.

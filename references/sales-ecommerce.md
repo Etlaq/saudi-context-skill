@@ -25,7 +25,7 @@ Online stores, payments, logistics, retail and F&B, B2B and government (B2G) sal
 | Government tender | Use the B2G bid checklist below. Check which procurement rules apply on the tender date | Tender date and entity; Saudi entity or foreign group? |
 | Sales copy, offers | Use `copywriting.md`; a discount needs a licence (`marketing.md`) | Sale dates and licence status |
 
-Register: storefront copy can be warm white Najdi; terms, policies, proposals and anything for government use formal MSA (`dialects.md`).
+Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, policies, proposals and anything for government use formal MSA (`dialects.md`).
 
 ## Core knowledge
 

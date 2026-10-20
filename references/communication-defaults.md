@@ -19,7 +19,7 @@ Tone and conventions per channel: government, B2B, consumer, social, service, tr
 | Government portal / notice | Arabic default, English toggle | Administrative MSA | Formal, reassuring | Hijri + Gregorian on official notices; Gregorian in service UI |
 | Corporate / B2B | Bilingual; English-first acceptable for B2B tech/finance | MSA or plain professional English | Confident, measured | Gregorian |
 | Consumer marketing | Arabic first | White Najdi; local dialect when targeting a region | Warm, playful | Gregorian; occasions by name |
-| Customer service | Customer's language | Polite white Najdi with MSA anchors | Hospitable | As the customer writes them |
+| Customer service | Customer's language | Polite neutral Saudi spoken Arabic with MSA anchors | Hospitable | As the customer writes them |
 | SMS / OTP / push | Arabic or bilingual | Short MSA | Neutral, explicit | Gregorian |
 
 By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialect and warmth; resolve a problem → apologise, act, then follow up in writing.
@@ -44,7 +44,7 @@ By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialec
 - Claim only what is evidenced: government endorsement only when given, government logos only with approval, "No. 1 in the Kingdom" only when verifiable.
 
 ### Consumer marketing
-- Dialect by target region (`dialects.md`): national campaigns → white Najdi; Jeddah/Makkah → Hijazi; Eastern Province → Gulf flavour, each reviewed by a local.
+- Dialect by target region (`dialects.md`): national campaigns → neutral Saudi spoken Arabic; Jeddah/Makkah → Hijazi; Eastern Province → Gulf flavour, each reviewed by a local.
 - Seasonal tone and lines (Ramadan without party framing), including keeping Founding Day (22 Feb) and National Day (23 Sep) distinct: `copywriting.md`.
 - Imagery: contemporary Saudi people and places, women in competent visible roles; taboos in `business-culture.md`.
 - Regulated areas — ad labelling («إعلان») and the Mawthooq licence, the MoC discount licence and genuine before/after prices, e-commerce disclosures, sector claim approval: the regulatory map in `marketing.md`, required disclosures in `sales-ecommerce.md`.

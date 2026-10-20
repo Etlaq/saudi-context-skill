@@ -28,7 +28,7 @@ Every Saudi-specific benchmark from 2025–2026 finds Saudi dialect competence w
 
 ### Inferences
 - Across all sources, the most consistent failure is not wrong slang. It is register: models fall back to MSA, a formal hybrid, or English when asked for Saudi dialect, and they lose pragmatic nuance. A Saudi-context skill should treat register control as the main problem and lexical leakage as secondary.
-- Urban-centric bias in comprehension (Absher) plausibly carries over to generation. "Saudi dialect" from an LLM will probably be a flattened, Riyadh-flavoured white dialect («بيضاء») with no Southern, Eastern or Northern texture. Prompts should name the region or ask for neutral Saudi «بيضاء». [unsourced: "white" / «بيضاء» as a register label is not documented in any source reached.]
+- Urban-centric bias in comprehension (Absher) plausibly carries over to generation. "Saudi dialect" from an LLM will probably be a flattened, Riyadh-flavoured neutral spoken Arabic with no Southern, Eastern or Northern texture. Prompts should name the region or ask for neutral Saudi spoken Arabic.
 - **[unsourced]** Leakage markers to flag, with Saudi equivalents:
   - Egyptian «عايز/عاوز» → Saudi «أبغى/أبي/ودّي»
   - «مش» → «مو/مب»

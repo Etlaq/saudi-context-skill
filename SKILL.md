@@ -10,7 +10,7 @@ Apply these defaults to every Saudi task. Open only the references the task need
 ## Defaults
 
 1. **Name the audience first:** government, B2B, consumer, or staff/expats. Register follows it.
-2. **Arabic first, written natively.** MSA in Saudi administrative style for official and legal text; white Najdi for conversational copy (`dialects.md`). Run the `arabic-slop.md` pass on every Arabic deliverable. When unsure, ship Arabic and English.
+2. **Arabic first, written natively.** MSA in Saudi administrative style for official and legal text; neutral Saudi spoken Arabic for conversational copy (`dialects.md`). Run the `arabic-slop.md` pass on every Arabic deliverable. When unsure, ship Arabic and English.
 3. **Respect hierarchy.** Lead with the relationship, use titles, soften refusals.
 4. **Write for Saudi Arabia today:** tourism, entertainment, mixed workplaces, women driving are ordinary. Keep religion, royals, politics and the flag serious: out of jokes and casual use.
 5. **Use Saudi time:** Asia/Riyadh (UTC+3), week starts Sunday, weekend Friday–Saturday, Friday midday for Jumu'ah. Plan around prayer, Ramadan and the two Eids; Islamic dates stay provisional until announced (`calendar-time.md`).
