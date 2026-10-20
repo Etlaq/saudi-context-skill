@@ -33,14 +33,11 @@ The skill is guidance only — no code or tests.
 | Path | Contents |
 |---|---|
 | `SKILL.md` | Global defaults and the routing table |
-| `references/language/dialects.md`, `references/language/communication-defaults.md`, `references/language/copywriting.md`, `references/business/marketing.md`, `references/business/sales-ecommerce.md`, `references/business/operations.md`, `references/business/business-culture.md` | Language, tone, content and business practice |
-| `references/language/arabic-slop.md`, `references/language/poetry.md` | Tells of AI-generated and translated Arabic, and the pass that removes them; Saudi verse forms, quoting, scansion and copyright |
-| `references/core/calendar-time.md` | Time zone, the Saudi week, Hijri, holidays, Ramadan and Eid, prayer times, date storage |
-| `references/localization/arabic-ui.md` | RTL, bidi, digits, the riyal sign, typography, UI copy mechanics |
-| `references/localization/forms-and-fields.md`, `references/localization/fields/*.md` | Form entry, storage, validation and masking; per-field shapes and option lists |
-| `references/localization/license-plates.md` | The 17-letter plate mapping, reading order, plate form and storage |
-| `references/compliance/tax-einvoicing.md`, `references/compliance/data-protection.md` | ZATCA and VAT; PDPL, field privacy classes and residency |
-| `references/core/sources.md` | Source precedence, claim labels and which authority to check |
+| `references/language/` | Dialects, communication defaults, copywriting, Arabic slop, poetry |
+| `references/business/` | Marketing, sales and e-commerce, operations, business culture |
+| `references/core/` | Calendar and time, sources |
+| `references/localization/` | Arabic UI, forms and fields, license plates, field shapes |
+| `references/compliance/` | Tax and e-invoicing, data protection |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
 | `research/` | Maintainers only: research record, recorded disagreements and notes. Reference files cite it as evidence; the routing table does not load it |
 
