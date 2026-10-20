@@ -118,7 +118,7 @@ Rows are common, well-attested usage; regional forms outside the table vary by s
 | OK / good | حسنًا | زين / تمام | طيب / تمام | منيح |
 | like this | هكذا | كذا | كدا | كده / هيك |
 | because | لأنّ | عشان | عشان | علشان |
-| future | سـ | بـ (بنرسل) | حـ (حنرسل) | رح |
+| future | سـ | بـ (بنرسل) | حـ (حنرسل) | هـ / رح |
 | welcome | أهلًا وسهلًا | حيّاك / هلا | أهلين / حيّاك | — |
 | thanks for your effort | شكرًا | يعطيك العافية | يعطيك العافية | — |
 

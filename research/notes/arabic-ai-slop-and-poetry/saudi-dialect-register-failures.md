@@ -35,7 +35,7 @@ Every Saudi-specific benchmark from 2025–2026 finds Saudi dialect competence w
   - «إزاي» → «كيف»
   - «دلوقتي» → «الحين/ذحين»
   - «كده» → «كذا»
-  - future «هـ/حـ» → «بـ/راح»
+  - future «هـ» (Egyptian/Levantine-flavoured) → «بـ/راح»; note that «حـ» is genuine Hijazi (e.g. «حنرسلك»), not a leak — do not flag it
   - Levantine «هيك» → «كذا»
   - «شو» → «وش/إيش»
   - «هلق/هلأ» → «الحين»

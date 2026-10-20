@@ -62,8 +62,8 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 
 | Formula | Najdi | MSA | Gloss |
 |---|---|---|---|
-| Benefit + time | مقاضيك عند بابك في ٣٠ دقيقة | مشترياتك تصلك خلال ٣٠ دقيقة | Groceries at your door in 30 min |
-| Question → answer | تبي توفّر؟ قسّمها على ٤ | هل ترغب في التوفير؟ قسّط على ٤ دفعات | Want to save? Split it in 4 |
+| Benefit + time | مقاضيك عند بابك في 30 دقيقة | مشترياتك تصلك خلال 30 دقيقة | Groceries at your door in 30 min |
+| Question → answer | تبي توفّر؟ قسّمها على 4 | هل ترغب في التوفير؟ قسّط على 4 دفعات | Want to save? Split it in 4 |
 | Problem → relief | زحمة؟ خلّها علينا | لا داعي لعناء الزحام | Traffic? Leave it to us |
 | Pride | شغل سعودي، بجودة عالمية | صناعة سعودية بمعايير عالمية | Saudi-made, world-class |
 | Family | لأن لمّتكم تستاهل | لأن اجتماع العائلة يستحق الأفضل | Your get-together deserves it |

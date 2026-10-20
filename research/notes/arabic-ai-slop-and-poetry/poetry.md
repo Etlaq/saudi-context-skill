@@ -1,6 +1,6 @@
 # Arabic (فصيح) and Saudi Nabati (نبطي) poetry: forms, meters, culture, LLM failures, tools, rights
 
-Research notes for correcting and extending `/home/cx89/Projects/saudi-context-skill/references/poetry.md`. Research date: 2026-10-20. Items marked **[weak]** rest on a single non-authoritative or aggregator source.
+Research notes for correcting and extending `references/poetry.md`. Research date: 2026-10-20. Items marked **[weak]** rest on a single non-authoritative or aggregator source.
 
 ## 1. Nabati prosody: meters, Khalili relations, rhyme
 
