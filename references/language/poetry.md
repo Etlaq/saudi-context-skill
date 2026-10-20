@@ -69,7 +69,7 @@ Both handle فصيح only and need tashkeel. Nabati drafts need a human poet.
 ### Displaying verse
 
 - Lay each بيت out as two hemistichs side by side, صدر on the right and عجز on the left, with a clear gap; on narrow screens stack the صدر above the عجز and indent the عجز. This is print convention; no web standard defines it.
-- Justify each hemistich to a common width. Kashida (ـ) stretching is the traditional way in print and display art; in live web text, prefer layout (CSS grid, or `text-align: justify` per hemistich) so search and copy-paste keep working (`arabic-ui.md`).
+- Justify each hemistich to a common width. Kashida (ـ) stretching is the traditional way in print and display art; in live web text, prefer layout (CSS grid, or `text-align: justify` per hemistich) so search and copy-paste keep working (`../localization/arabic-ui.md`).
 - Add tashkeel to فصيح verse where pronunciation or meter depends on it. Write Nabati in dialect spelling, keeping ق as ق even when said as /g/.
 - Credit the poet under the verse: «— [اسم الشاعر]». For a commissioned شيلة, credit the poet and the منشد.
 

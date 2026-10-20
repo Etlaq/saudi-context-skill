@@ -55,7 +55,7 @@ Follow the issuing body's own template where one exists.
 - Use the title-based pronoun throughout («سعادتكم»، «معاليكم»، «سموكم») in place of a bare «أنتم».
 - The institution usually speaks in the first-person plural («نفيدكم»).
 - «وبعد:» and «،،،» are conventions; modern e-correspondence often drops «،،،».
-- Dates: follow the issuing body's template. Traditionally Hijri first, then «الموافق» and Gregorian; many bodies now lead with Gregorian. Generate Hijri dates programmatically (see `calendar-time.md`). Keep digits consistent within a document.
+- Dates: follow the issuing body's template. Traditionally Hijri first, then «الموافق» and Gregorian; many bodies now lead with Gregorian. Generate Hijri dates programmatically (see `../core/calendar-time.md`). Keep digits consistent within a document.
 
 #### Key formulae
 | Function | Common phrases |

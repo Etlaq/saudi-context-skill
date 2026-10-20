@@ -9,21 +9,21 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
 3. **Disagree and refuse indirectly.** Criticise in private, frame the point around the work, and leave the other person a graceful exit.
 4. **Keep content modest and family-friendly:** Saudis in real Saudi settings; no alcohol, pork, gambling, romantic contact, nightlife cues, generic "Middle East" stock, or landmark clichés from elsewhere.
 5. **Keep religion, royals, politics, sect, tribe and regional rivals out** of Saudi-facing content. Give a factual, balanced analysis only when the user explicitly asks.
-6. **Arabic first, natively reviewed** (`dialects.md`); equal weight on bilingual consumer material.
+6. **Arabic first, natively reviewed** (`../language/dialects.md`); equal weight on bilingual consumer material.
 7. **Show women as full professional participants** in examples, personas and imagery.
 8. **Describe the country in specific, contemporary terms.** "Mystical", "desert kingdom", desert/camel/oil clichés read as foreign; if a brief relies on them, say so and offer an alternative.
 
 ## Decision guide
 
 - **Who is the audience?** Citizens, residents/workers, visitors, pilgrims, government staff, minors: their workflow, language and documents differ. Many workforce, health, logistics and pilgrim products serve large multilingual resident audiences.
-  - Government or senior executives: formal Arabic (فصحى), honorifics and patience (`dialects.md`).
-  - Young consumers: warmer tone, sometimes light Saudi dialect (`communication-defaults.md`).
+  - Government or senior executives: formal Arabic (فصحى), honorifics and patience (`../language/dialects.md`).
+  - Young consumers: warmer tone, sometimes light Saudi dialect (`../language/communication-defaults.md`).
   - Expats: mixed.
   - Register unclear, or a regional or conservative audience: ask, or take the more conservative choice.
 - **Is it public-facing creative?** Run it through the taboo table below, check imagery for modesty and casting, and apply the flag and emblem rule to National Day work and religious occasions.
 - **Is it a business plan or a pitch?** Build in time for relationships, find the real decision-maker, confirm agreements in writing, and link the pitch to a named Vision 2030 programme or KPI rather than the slogan.
 - **Does it touch government?** Local presence, Arabic documents and localisation (data residency, Saudization, local content) often decide the outcome; procurement runs formally through Etimad (`sales-ecommerce.md`). Keep dealings with officials formal and free of gifts or benefits (anti-bribery law).
-- **Does it state a law, fine, quota or date?** Say it may have changed and point to the official source. Take holiday dates from `calendar-time.md`.
+- **Does it state a law, fine, quota or date?** Say it may have changed and point to the official source. Take holiday dates from `../core/calendar-time.md`.
 
 ## Core knowledge
 
@@ -84,7 +84,7 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
 **Online content carries legal risk.** The Anti-Cyber Crime Law covers content that harms public order, religious values, morals or privacy, including reposts, forwards, and reviews that defame named businesses, and it applies fully to residents. Social-media advertisers need a Mawthooq licence (`marketing.md`).
 
 ### Religious calendar in business
-Dates, hours, the working week and scheduling rules are in `calendar-time.md`. What belongs here is conduct:
+Dates, hours, the working week and scheduling rules are in `../core/calendar-time.md`. What belongs here is conduct:
 - **Ramadan:** in daylight, eat, drink and smoke only in private (offices count as public). Meetings move to late morning or evening, and decisions slow down.
 - **Eid and the last ten days of Ramadan:** extended holidays, and little gets decided. Place launches, deadlines and sales calls outside them.
 
@@ -98,7 +98,7 @@ Dates, hours, the working week and scheduling rules are in `calendar-time.md`. W
 - [ ] Quotas, wage thresholds, fines and programme rules carry a verify note.
 - [ ] Claims about Saudis rest on cited, current data; cultural-dimension scores and invented surveys don't count.
 - [ ] Flag, emblem, leaders' images and Quranic text follow the rules above; maps say "Arabian Gulf".
-- [ ] Saudi-sounding copy is native Saudi Arabic (`dialects.md`); imagery is Saudi.
+- [ ] Saudi-sounding copy is native Saudi Arabic (`../language/dialects.md`); imagery is Saudi.
 - [ ] Contracts are bilingual with a prevailing-language clause.
 - [ ] Nothing offers gifts or lavish hospitality to officials.
 - [ ] Nothing asks about tribe, sect, salary or marital status; personas include women.

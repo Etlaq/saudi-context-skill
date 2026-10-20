@@ -23,9 +23,9 @@ Online stores, payments, logistics, retail and F&B, B2B and government (B2G) sal
 | Retail / F&B | Plan for evening peaks, Ramadan hours, delivery apps as a channel, and franchise rules | Franchisor, franchisee, or owner-operated? |
 | B2B deal | Relationship plan, bilingual proposal, legal review of any local agent/distributor | Who decides, and whether the buyer is government-linked |
 | Government tender | Use the B2G bid checklist below. Check which procurement rules apply on the tender date | Tender date and entity; Saudi entity or foreign group? |
-| Sales copy, offers | Use `copywriting.md`; a discount needs a licence (`marketing.md`) | Sale dates and licence status |
+| Sales copy, offers | Use `../language/copywriting.md`; a discount needs a licence (`marketing.md`) | Sale dates and licence status |
 
-Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, policies, proposals and anything for government use formal MSA (`dialects.md`).
+Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, policies, proposals and anything for government use formal MSA (`../language/dialects.md`).
 
 ## Core knowledge
 
@@ -39,10 +39,10 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 ### Payments and checkout
 - Card and wallet payments dominate. mada (debit) is essential, usually through Apple Pay. BNPL is mainstream for mid- and high-ticket items; show installments on the product page.
 - Cash on delivery has declined but still helps first-time and lower-trust buyers. If offered, show any fee up front and confirm COD orders on WhatsApp.
-- Checkout norms: phone number + SMS OTP login, National Address or short address with a map pin (`forms-and-fields.md`), Arabic RTL, mobile layout.
+- Checkout norms: phone number + SMS OTP login, National Address or short address with a map pin (`../localization/forms-and-fields.md`), Arabic RTL, mobile layout.
 - **Gateways:** local PSPs such as Moyasar, Tap, HyperPay, PayTabs and Checkout.com support mada and Apple Pay on mada; check merchant-of-record options and whether a seller without a CR can onboard. Confirm that a foreign PSP serves Saudi-registered businesses before designing around it (**verify**).
 - **Labels:** «بطاقة مدى أو ائتمانية»، «ادفع بـ Apple Pay»، «البطاقة المنتهية بـ 1234». Show VAT-inclusive totals with the VAT portion: «منها 112.50 ضريبة».
-- **Refunds:** back to the original payment method by default; a credit only when the customer accepts it separately. Make refunds idempotent and issue a credit note against the original invoice (`tax-einvoicing.md`).
+- **Refunds:** back to the original payment method by default; a credit only when the customer accepts it separately. Make refunds idempotent and issue a credit note against the original invoice (`../compliance/tax-einvoicing.md`).
 - **Marketplaces:** record each seller's own ZATCA wave and snapshot their VAT status at the time of sale.
 
 ### Payment states
@@ -62,7 +62,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 
 ### Customer experience and pricing
 - Customers expect fast WhatsApp replies, a named human, polite address, Ramadan night coverage and proactive delay notices. Publish Ramadan support hours in Riyadh time, e.g. «ساعات الرد في رمضان من 21:00 إلى 01:00 بتوقيت الرياض.»
-- **Ramadan and Eid commerce:** the calendar rules — unchanged billing and subscriptions, purchase and delivery windows stated separately in Riyadh time, accepted orders unaffected by a moon-date correction, overnight slots dated by their start — are in `calendar-time.md`.
+- **Ramadan and Eid commerce:** the calendar rules — unchanged billing and subscriptions, purchase and delivery windows stated separately in Riyadh time, accepted orders unaffected by a moon-date correction, overnight slots dated by their start — are in `../core/calendar-time.md`.
 - Reviews matter (Google Maps, marketplace ratings, X). Fake reviews and undisclosed paid endorsements carry legal risk.
 - State warranty terms on the product page; customers expect a locally honoured warranty.
 - Charm prices (99, 149, 199) and round premium prices are both common. Shoppers wait for White Friday, National Day, Ramadan/Eid and official sales seasons; discount rules in `marketing.md`.
@@ -96,7 +96,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - [ ] CR or freelance licence, e-store registration, VAT registration if over the threshold.
 - [ ] Arabic + English storefront, RTL, mobile-first.
 - [ ] Footer: legal name, CR, VAT number, address, WhatsApp/phone, email.
-- [ ] Arabic terms, return policy, privacy policy (`data-protection.md`), delivery times by region.
+- [ ] Arabic terms, return policy, privacy policy (`../compliance/data-protection.md`), delivery times by region.
 - [ ] VAT-inclusive prices, full total before payment, ZATCA e-invoice.
 - [ ] mada, Apple Pay, cards, BNPL; COD optional.
 - [ ] Phone + OTP login; National Address with map pin.
@@ -114,7 +114,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - [ ] Submit on Etimad before the deadline; no direct contact with the evaluation committee.
 
 **B2B proposal outline** (follow the buyer's RFP template when there is one)
-1. خطاب التقديم — Cover letter (formal address, `dialects.md`)
+1. خطاب التقديم — Cover letter (formal address, `../language/dialects.md`)
 2. الملخص التنفيذي — Executive summary
 3. فهم الاحتياج ونطاق العمل — Needs and scope
 4. الحل المقترح والمنهجية — Solution and methodology

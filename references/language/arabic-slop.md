@@ -1,6 +1,6 @@
 # Arabic Slop
 
-Tells that mark Arabic page content, UI and copy as generated or translated, and the pass that removes them. Register: `dialects.md`; formulas: `copywriting.md`; UI mechanics: `arabic-ui.md`.
+Tells that mark Arabic page content, UI and copy as generated or translated, and the pass that removes them. Register: `dialects.md`; formulas: `copywriting.md`; UI mechanics: `../localization/arabic-ui.md`.
 
 Saudi readers rarely object to grammar in AI Arabic. They object to tone: correct but cold, «ركيك», translated in feel. Two problems cause most of it: English structures carried into Arabic, and register drift.
 
@@ -43,7 +43,7 @@ English grammar in Arabic words. These are the tells Arabic editors and the Saud
 | Padding | «في تمام الساعة العاشرة»؛ «بقية الدول الأخرى» | «الساعة العاشرة»؛ «بقية الدول» | [A] |
 | «يلعب دورًا محوريًا» | «تلعب التقنية دورًا محوريًا في…» | Say what it does; or «أسهمت التقنية في…» / «أدّت دورًا» | [A], contested: the Cairo Academy is reported as both rejecting and permitting «لعب دورًا» |
 
-Short UI status lines are not chains: «تم الحفظ» and «تم الإرسال» are the standard confirmation pattern (`arabic-ui.md`). Flag «يتم» in running prose.
+Short UI status lines are not chains: «تم الحفظ» and «تم الإرسال» are the standard confirmation pattern (`../localization/arabic-ui.md`). Flag «يتم» in running prose.
 
 ### Formal filler
 
@@ -101,7 +101,7 @@ Generated landing pages share a template. Saudi brand sites use the clichés too
 | FAQ | Questions nobody asks | What support actually gets: delivery, returns, payment, VAT invoice |
 | Closing CTA | «انضم إلينا في هذه الرحلة» | One verb from the CTA set in `copywriting.md` |
 
-Forms: imperative for marketing CTAs («حمّل التطبيق»، «تسوّق الحين»), verbal noun for system labels, navigation and tooltips («تسجيل الدخول»، «عرض الصفحات بأكملها»). Counts follow Arabic number grammar: «لا يوجد طلاب»، «طالب واحد»، «طالبان», then CLDR plurals (`arabic-ui.md`).
+Forms: imperative for marketing CTAs («حمّل التطبيق»، «تسوّق الحين»), verbal noun for system labels, navigation and tooltips («تسجيل الدخول»، «عرض الصفحات بأكملها»). Counts follow Arabic number grammar: «لا يوجد طلاب»، «طالب واحد»، «طالبان», then CLDR plurals (`../localization/arabic-ui.md`).
 
 ### Example
 
@@ -128,7 +128,7 @@ Run this on every Arabic deliverable:
 - [ ] The slop pass ran; every remaining tell has a reason.
 - [ ] Every claim is concrete and sourced: a number, place, time, feature or licence; nothing invented.
 - [ ] The register is the one asked for, in every line.
-- [ ] Digits follow `arabic-ui.md` (Western by default in digital).
+- [ ] Digits follow `../localization/arabic-ui.md` (Western by default in digital).
 - [ ] Gender and dialect follow `dialects.md`.
 - [ ] Published copy has been read by a native Saudi writer, or the delivery says it still needs that review.
 

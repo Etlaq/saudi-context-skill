@@ -70,9 +70,9 @@ PDPL, field classification, masking, cross-border transfers, hosting residency.
 | Salary | Personal; credit data when used for financing | role-restricted | peer-visible lists |
 | CR / UNN, VAT number | Business identifier (personal for sole proprietors) | no | — |
 | MRN, insurance member id, sick-leave code, any health detail | **Sensitive (health)** | always, outside the clinical flow | browser storage, third-party scripts, analytics |
-| Religion (including fasting mode and prayer-break preferences, **inferred**: see `calendar-time.md`), criminal record, unknown parentage | **Sensitive** | — | forms, unless the law requires it |
+| Religion (including fasting mode and prayer-break preferences, **inferred**: see `../core/calendar-time.md`), criminal record, unknown parentage | **Sensitive** | — | forms, unless the law requires it |
 
-Mask identifiers in lists and logs to the last four characters. Field formats: `forms-and-fields.md`.
+Mask identifiers in lists and logs to the last four characters. Field formats: `../localization/forms-and-fields.md`.
 
 ### Frontend rules
 - Keep identifiers and sensitive data in memory only; form drafts containing them stay out of `localStorage`, `sessionStorage` and IndexedDB.

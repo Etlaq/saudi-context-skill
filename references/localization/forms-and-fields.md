@@ -20,8 +20,8 @@ Cross-field rules for Saudi form fields: modelling, normalizing, validating, sto
 - the audience includes visitors, pilgrims or GCC citizens: they need a passport or border-number path, not a citizen/resident ID check;
 - a field has no public format (GOSI, Qiwa, Ejar, MRN, policy numbers): confirm what the users' documents actually show;
 - the app could call an issuer (SPL, Yakeen, a bank) from a backend: then a short address or an ID can fill the rest server-side;
-- the digit system, calendar (Gregorian, Hijri or both) or riyal renderer isn't set (`arabic-ui.md`, `calendar-time.md`);
-- the product accepts B2B invoices: it needs the full structured National Address and the buyer's VAT number (`tax-einvoicing.md`);
+- the digit system, calendar (Gregorian, Hijri or both) or riyal renderer isn't set (`arabic-ui.md`, `../core/calendar-time.md`);
+- the product accepts B2B invoices: it needs the full structured National Address and the buyer's VAT number (`../compliance/tax-einvoicing.md`);
 - the product handles vehicles (`license-plates.md`).
 
 **Three kinds of field:**
@@ -50,7 +50,7 @@ Every pattern here and in `fields/` runs after digits, bidi marks and spaces are
 | VAT number | Single | 15 digits | `^3\d{13}3$` | `fields/business-and-money.md` |
 | IBAN | Single, bank name derived | `SA` + 22 digits | ISO 13616 mod-97 | `fields/business-and-money.md` |
 | Amount, salary | Single | integer halalas | at most 2 decimals | `fields/business-and-money.md` |
-| Calendar date | Derived | Gregorian key (+ Hijri parts if the document is Hijri) | real date, Umm al-Qura 1300–1600 AH | `calendar-time.md` |
+| Calendar date | Derived | Gregorian key (+ Hijri parts if the document is Hijri) | real date, Umm al-Qura 1300–1600 AH | `../core/calendar-time.md` |
 | Vehicle plate | Derived | type + Latin letters + number | 17-letter set, reversed order | `license-plates.md` |
 | VIN, Istimara, licence, insurance | Single | upper-case string | VIN shape; check digit warns only | `fields/sector-records.md` |
 | Health, education, real estate, employment ids | Single | trimmed string | mostly length only | `fields/sector-records.md` |
@@ -107,7 +107,7 @@ Fields adapt as the user types (plates already do: `license-plates.md`):
 - **Validate on blur and on submit.** `z.input` is what inputs hold; `z.output` is what you store.
 - **Lists** (`fields/lists.md`): store the `id`; derive the label for the current UI language. In a combobox, set `value = id` and index both labels plus known spelling variants (Jazan/Jizan, Asir/Aseer, Makkah/Mecca, Madinah/Medina, Al-Jawf/Al-Jouf, Qassim/Qaseem). Sort by `Intl.Collator(lang)`. Starter lists to maintain in your own code: regions (ISO 3166-2:SA), cities (curated, not exhaustive), banks (unofficial codes), nationalities (GASTAT names, curated adjectives), genders, ZATCA buyer ID schemes, NPHIES patient ID types, university grades.
 - **Identifiers are strings**: no grouping, no arithmetic. Only IBANs (groups of four) and phones have a display grouping.
-- **Masking:** show the last four characters, preserving spacing; per-class rules and worked examples in `data-protection.md`.
+- **Masking:** show the last four characters, preserving spacing; per-class rules and worked examples in `../compliance/data-protection.md`.
 
 ## Check before delivering
 

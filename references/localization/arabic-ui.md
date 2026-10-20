@@ -20,7 +20,7 @@ Arabic-first, bilingual (`ar-SA` / `en-SA`) interfaces: direction, bidi, digits,
 - the digit system isn't set, or the brand prints Arabic-Indic digits;
 - the locale strategy isn't set: static `dir`, a saved choice, or `/ar` and `/en` routes;
 - the riyal renderer isn't set: SVG (default), a verified self-hosted glyph font, or text;
-- the copy register isn't set (`dialects.md`); UI chrome defaults to plain MSA.
+- the copy register isn't set (`../language/dialects.md`); UI chrome defaults to plain MSA.
 
 **Depends on context:**
 - **Mirroring:** mirror what points along the reading direction (back and next arrows, chevrons, breadcrumbs, pagination, send, reply, undo and redo, progress and steppers, sidebar collapse). Keep these unmirrored: logos and payment marks (mada, Apple Pay, Visa), the riyal sign, flags, media controls, clocks, timers, refresh, checkmarks, close, plus and minus, search, the settings gear, charts and axes, maps, numbers, code and photos of real objects. The test: does the icon point "forward in reading"?
@@ -85,7 +85,7 @@ Tests that compare formatted strings strip U+200E, U+200F and U+061C first.
 
 ### UI copy mechanics
 
-Tone and register: `dialects.md`, `communication-defaults.md`, `copywriting.md`.
+Tone and register: `../language/dialects.md`, `../language/communication-defaults.md`, `../language/copywriting.md`.
 
 - Write Arabic from the meaning, not English word order: "Your order has been placed" → `تم استلام طلبك`.
 - Buttons and menu items take the verbal noun (مصدر), which is short and gender-neutral: `حفظ`, `إلغاء`, `متابعة`, `إرسال`. Keep one verb per action across a flow.
@@ -98,7 +98,7 @@ Tone and register: `dialects.md`, `communication-defaults.md`, `copywriting.md`.
 - Turn off native form validation (the `novalidate` attribute; `noValidate` in JSX) and render your own messages; native bubbles follow the browser language, not the page.
 - **Units:** metric throughout. Arabic labels: كم، م، سم، كجم، جم، لتر، °م، م². Put the number, isolated, before the unit: `<bdi>120</bdi> م²`.
 - Sort with an Arabic collator (`Intl.Collator('ar')` in JS, or ICU collation for `ar` elsewhere), not code-point order.
-- **Review** (`dialects.md`): without a fluent Saudi reviewer, say so, list the strings that most need one (legal, payment, error, dialect) and label machine-translated Arabic unreviewed.
+- **Review** (`../language/dialects.md`): without a fluent Saudi reviewer, say so, list the strings that most need one (legal, payment, error, dialect) and label machine-translated Arabic unreviewed.
 - **Status and dialog patterns** (**product default** from a Saudi app's specification or UX review): confirmation «تم + verbal noun» (e.g. «تم الحفظ»), progress «جارٍ + verbal noun» (e.g. «جارٍ الحفظ»), dialog titles as a verbal noun with «؟» («إيقاف التجديد؟»). Buttons on sensitive confirmations name the exact effect («أوقف تذكيرات هذا الجهاز») rather than «موافق». Errors say what happened, what didn't change and what to do: «لم يُحفظ. لم يتغير شيء. أعد المحاولة.»
 - **Gender in UI strings** (**product default** from a Saudi app's specification or UX review): generic masculine is acceptable for second-person address only. First-person strings are written neutrally; strings about a named third person carry masculine and feminine variants (يأكل / تأكل، انضمّ / انضمّت) chosen by that person's declared gender.
 - **Separators:** in Arabic running text, use «،» and words; "·" and dash-separated lists read as untranslated layout.

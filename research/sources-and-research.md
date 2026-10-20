@@ -2,13 +2,13 @@
 
 Maintainers' research record behind this skill: the cross-source disagreements found so far and the full source tables for the forms, fields and plate material. Each reference file carries its own short Sources list; this file holds the detail, kept as found.
 
-Source precedence, claim labels, the scope test and blocked-source handling: see `references/sources.md`.
+Source precedence, claim labels, the scope test and blocked-source handling: see `../references/core/sources.md`.
 
 ## Core knowledge
 
 ### Where to look first
 
-Authority-by-area table: `references/sources.md`.
+Authority-by-area table: `../references/core/sources.md`.
 
 ### Evidence record
 
@@ -381,7 +381,7 @@ The module shows the grey strip with ◀ for both temporary and export. Colours 
 
 ### Arabic UI
 
-- SAMA riyal symbol page, guidelines PDF and SVG download; Unicode 17.0 UnicodeData; CLDR `ar-SA` data; `Intl` probes in Bun 1.4.2 and Chromium (2026-10-19). URLs are in `arabic-ui.md`.
+- SAMA riyal symbol page, guidelines PDF and SVG download; Unicode 17.0 UnicodeData; CLDR `ar-SA` data; `Intl` probes in Bun 1.4.2 and Chromium (2026-10-19). URLs are in `../references/localization/arabic-ui.md`.
 - Font support for U+20C1 was checked on 2026-10-19 against common Arabic web-font packages (their Arabic subsets stop before U+20C1) and a Linux noto-fonts 2026.09 package (Noto Naskh Arabic 2.021 includes it).
 
 ## Common AI mistakes to avoid

@@ -6,8 +6,8 @@ Vehicle (plates: `../license-plates.md`), health, education, real-estate, employ
 
 - **Key people by their MOI number** (ID or Iqama, per `identity.md`) unless the sector requires its own id.
 - **Store sector ids as trimmed strings**, digits normalized, leading zeros kept, no checksum unless one is published. Where no format is public, say so.
-- **Health data is sensitive data** under the PDPL (`../data-protection.md`): collect it only for the health service itself and keep it out of browser storage, analytics and third-party scripts.
-- **Dates on Hijri documents** (deeds, licences): store the Gregorian key plus the Hijri parts (see `../calendar-time.md`).
+- **Health data is sensitive data** under the PDPL (`../../compliance/data-protection.md`): collect it only for the health service itself and keep it out of browser storage, analytics and third-party scripts.
+- **Dates on Hijri documents** (deeds, licences): store the Gregorian key plus the Hijri parts (see `../../core/calendar-time.md`).
 - **A frontend only collects** a sick-leave code, deed number or licence; a human or a backend verifies it against the issuing platform.
 
 ## Decision guide

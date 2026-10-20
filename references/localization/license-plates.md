@@ -17,7 +17,7 @@ Reading, showing, searching, storing Saudi plates: registration, parking, violat
 - **Search or quick lookup:** one field, parsed and normalized, querying the canonical Latin form or the type-prefixed key.
 - **URLs:** use the canonical Latin form (`JBA-3690`).
 - **Dedup across plate types:** only if your domain says numbers are unique across types; no source says so.
-- **Make, model, colour:** only if needed. Istimara serial or owner ID: only with a lawful need (`data-protection.md`).
+- **Make, model, colour:** only if needed. Istimara serial or owner ID: only with a lawful need (`../compliance/data-protection.md`).
 
 ## Core knowledge
 
@@ -65,7 +65,7 @@ From the Traffic Law Executive Regulations, art. 7/1 (primary): private; private
 - Mixed scripts (`ا B ح`) are rejected. Digits typed in the letters field get a "digits go in the digits field" message. Pasting a whole plate into either field fills both.
 - The digits field takes `inputmode="numeric"` (`inputMode="numeric"` in JSX) and accepts ٠-٩, ۰-۹ and 0-9; the schema normalizes, not the input.
 - One letters field, not three boxes: boxes break paste, are announced unlabelled, and in an RTL page a user copying `JBA` types J into the rightmost box, giving a different plate.
-- Write plate messages in formal MSA; review per `dialects.md`.
+- Write plate messages in formal MSA; review per `../language/dialects.md`.
 
 ## Check before delivering
 

@@ -1,15 +1,15 @@
 # Marketing Strategy & Execution (KSA)
 
-Saudi audiences, channels, calendar, regulation, positioning, campaign workflows. Wording: `copywriting.md`.
+Saudi audiences, channels, calendar, regulation, positioning, campaign workflows. Wording: `../language/copywriting.md`.
 
 ## Defaults
 
 1. **Mobile-first, Arabic-first, vertical video.** Arabic is the primary version, English second, plus other languages for expat segments.
 2. **Short-form social leads consumer reach.** Snapchat and TikTok are the core reach channels for under-35s. Meta and Google carry conversion and intent, X news, sports and public conversation, LinkedIn B2B.
-3. **Plan on the Hijri calendar.** Ramadan, Eid al-Fitr, Hajj and Eid al-Adha move ~11 days earlier each Gregorian year; recompute each year's dates (`calendar-time.md`) and mark them provisional until the official announcement.
+3. **Plan on the Hijri calendar.** Ramadan, Eid al-Fitr, Hajj and Eid al-Adha move ~11 days earlier each Gregorian year; recompute each year's dates (`../core/calendar-time.md`) and mark them provisional until the official announcement.
 4. **Time for evenings and weekends.** Thursday night and evenings (~20:00–01:00) are peak. In Ramadan, shift weight to after iftar through late night.
 5. **Build compliance into the plan:** discount and Mawthooq licences, VAT-inclusive prices, consent and opt-out, sector approvals (regulatory map below).
-6. **Localise execution, keep the brand core.** Use Saudi talent, Saudi dialect (`dialects.md`), and real local settings and occasions; generic "Middle East" or Egyptian/Levantine creative reads as foreign.
+6. **Localise execution, keep the brand core.** Use Saudi talent, Saudi dialect (`../language/dialects.md`), and real local settings and occasions; generic "Middle East" or Egyptian/Levantine creative reads as foreign.
 7. **Show trust signals:** Arabic support, local payment methods (mada, Apple Pay, BNPL), clear delivery and returns, verified-seller details.
 8. **Use only benchmarks the user supplies or you can cite**, and mark every statistic, fee or regulatory detail "verify".
 
@@ -57,13 +57,13 @@ Saudi audiences, channels, calendar, regulation, positioning, campaign workflows
 - **Status plus value.** Premium and gifting culture coexist with widespread deal-seeking. Loyalty is strong for heritage local brands and promo-driven in mid-tier categories.
 - **Influencers face scepticism** after licensing changes and past scandals: genuine use beats follower count.
 - **Ramadan reorganises life around iftar and suhoor.** Early in the month, spending goes to groceries and home; in the last 10 days, to fashion, gifts, perfume and electronics for Eid. Malls are busy at night (in-store remains strong). Viewers report ad fatigue, so run fewer, better, story-led spots.
-- **Regions differ.** Najd is conservative-modern and status-oriented. Hijaz is cosmopolitan and trade-minded. Eastern Province uses Gulf dialect and has Bahrain links. The South has a strong local identity and summer tourism (`dialects.md`).
+- **Regions differ.** Najd is conservative-modern and status-oriented. Hijaz is cosmopolitan and trade-minded. Eastern Province uses Gulf dialect and has Bahrain links. The South has a strong local identity and summer tourism (`../language/dialects.md`).
 
 ### Annual calendar (pattern, not dates)
 | Period | Moments | Implication |
 |---|---|---|
 | Hijri, moving | **Ramadan → Eid al-Fitr**, **Hajj → Eid al-Adha** | The two biggest planning anchors. Ramadan falls in ~Feb in 2027 (verify), then earlier each year |
-| 22 Feb | **Founding Day** (heritage, 1727, Diriyah) | Heritage styling, distinct from National Day (`copywriting.md`). Falls inside Ramadan in 2027, so adjust tone |
+| 22 Feb | **Founding Day** (heritage, 1727, Diriyah) | Heritage styling, distinct from National Day (`../language/copywriting.md`). Falls inside Ramadan in 2027, so adjust tone |
 | Jun–Aug | **Summer travel**, domestic summer destinations, gaming and esports season | Travel, BNPL, entertainment, data bundles |
 | Aug–Sep | **Back-to-school** (public schools returned to two semesters from 2025–26, verify) | Electronics, stationery, uniforms |
 | 23 Sep | **National Day** | Biggest patriotic retail moment. Respect flag rules |
@@ -81,7 +81,7 @@ Major events can move venues or dates (the 2026 Esports World Cup moved from Riy
 - **Google Search:** separate Arabic and English campaigns. Cover Arabic spelling variants and transliterated brand names. F&B and retail need a maintained Google Maps/Business Profile.
 - **Influencers:** one large creator for reach plus many micro/nano creators for trust. Verify licences and audience geography (KSA vs wider GCC).
 - **OOH and malls:** concentrated in Riyadh and Jeddah, digital screens growing. Malls suit activations, especially Ramadan nights and summer.
-- **SMS/WhatsApp:** low frequency and promotional labelling; sender IDs, consent, opt-out and sending hours per `communication-defaults.md`.
+- **SMS/WhatsApp:** low frequency and promotional labelling; sender IDs, consent, opt-out and sending hours per `../language/communication-defaults.md`.
 - **Marketplaces and delivery apps:** Noon, Amazon.sa and others for retail, delivery apps for F&B. In-app ads and co-funded promos are major levers.
 
 ### Regulatory map (orientation only; verify every item)
@@ -143,7 +143,7 @@ Major events can move venues or dates (the 2026 Esports World Cup moved from Riy
 - [ ] Segments cover the expat share and its languages; Snapchat is weighted as a core reach channel.
 - [ ] Every discount, giveaway or influencer post names its licence; health, finance and real-estate claims follow the sector regulator.
 - [ ] Creative carries no alcohol, gambling, dating or "party" cues, and no daytime eating in Ramadan.
-- [ ] Founding Day (heritage) and National Day (modern state) stay distinct (`copywriting.md`).
+- [ ] Founding Day (heritage) and National Day (modern state) stay distinct (`../language/copywriting.md`).
 - [ ] Every precise statistic, CPM, fee or market share carries "verify" and a source; reach is reported per platform.
 - [ ] Vision 2030 and government logos, the flag and religious text follow `business-culture.md`.
 

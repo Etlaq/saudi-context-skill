@@ -19,7 +19,7 @@ The skill is guidance only — no code or tests.
 ## What it covers
 
 - **Language & tone** — register, dialect, communication defaults, copywriting, marketing, sales, operations, business culture
-- **Arabic quality** — an `arabic-slop.md` pass on every Arabic deliverable; Saudi verse forms, quoting and scansion (`poetry.md`)
+- **Arabic quality** — an `references/language/arabic-slop.md` pass on every Arabic deliverable; Saudi verse forms, quoting and scansion (`references/language/poetry.md`)
 - **Time & calendar** — Asia/Riyadh, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan, Eid, prayer times, date storage
 - **Localization** — RTL, bidi, digits, the riyal sign, typography, UI copy mechanics
 - **Forms & fields** — entry, storage, validation, masking; per-field shapes and option lists
@@ -33,14 +33,14 @@ The skill is guidance only — no code or tests.
 | Path | Contents |
 |---|---|
 | `SKILL.md` | Global defaults and the routing table |
-| `references/dialects.md`, `communication-defaults.md`, `copywriting.md`, `marketing.md`, `sales-ecommerce.md`, `operations.md`, `business-culture.md` | Language, tone, content and business practice |
-| `references/arabic-slop.md`, `references/poetry.md` | Tells of AI-generated and translated Arabic, and the pass that removes them; Saudi verse forms, quoting, scansion and copyright |
-| `references/calendar-time.md` | Time zone, the Saudi week, Hijri, holidays, Ramadan and Eid, prayer times, date storage |
-| `references/arabic-ui.md` | RTL, bidi, digits, the riyal sign, typography, UI copy mechanics |
-| `references/forms-and-fields.md`, `references/fields/*.md` | Form entry, storage, validation and masking; per-field shapes and option lists |
-| `references/license-plates.md` | The 17-letter plate mapping, reading order, plate form and storage |
-| `references/tax-einvoicing.md`, `references/data-protection.md` | ZATCA and VAT; PDPL, field privacy classes and residency |
-| `references/sources.md` | Source precedence, claim labels and which authority to check |
+| `references/language/dialects.md`, `references/language/communication-defaults.md`, `references/language/copywriting.md`, `references/business/marketing.md`, `references/business/sales-ecommerce.md`, `references/business/operations.md`, `references/business/business-culture.md` | Language, tone, content and business practice |
+| `references/language/arabic-slop.md`, `references/language/poetry.md` | Tells of AI-generated and translated Arabic, and the pass that removes them; Saudi verse forms, quoting, scansion and copyright |
+| `references/core/calendar-time.md` | Time zone, the Saudi week, Hijri, holidays, Ramadan and Eid, prayer times, date storage |
+| `references/localization/arabic-ui.md` | RTL, bidi, digits, the riyal sign, typography, UI copy mechanics |
+| `references/localization/forms-and-fields.md`, `references/localization/fields/*.md` | Form entry, storage, validation and masking; per-field shapes and option lists |
+| `references/localization/license-plates.md` | The 17-letter plate mapping, reading order, plate form and storage |
+| `references/compliance/tax-einvoicing.md`, `references/compliance/data-protection.md` | ZATCA and VAT; PDPL, field privacy classes and residency |
+| `references/core/sources.md` | Source precedence, claim labels and which authority to check |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
 | `research/` | Maintainers only: research record, recorded disagreements and notes. Reference files cite it as evidence; the routing table does not load it |
 
@@ -48,7 +48,7 @@ The skill is guidance only — no code or tests.
 
 - Reference files use the same sections: Defaults, Decision guide, Core knowledge, Check before delivering, Sources (which opens with where to verify). Facts are as of 2026.
 - Each rule has one owner file; other files point to it.
-- Claims keep their label wherever they are repeated. `references/sources.md` defines the set: **verify**, **unverified**, **secondary-only**, **inferred**, **de facto**, **product default**, **not publicly documented**.
+- Claims keep their label wherever they are repeated. `references/core/sources.md` defines the set: **verify**, **unverified**, **secondary-only**, **inferred**, **de facto**, **product default**, **not publicly documented**.
 - Sample copy is illustrative; hard legal and format rules are stated as such.
 - This skill is orientation, not legal, tax or immigration advice.
 

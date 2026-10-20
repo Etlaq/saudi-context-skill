@@ -11,7 +11,7 @@ Time zone, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan and Eid, prayer ti
 - Business dates are **Gregorian**: salaries, budgets, fiscal years, contracts, ZATCA invoices, permit deadlines and calendar exports. Hijri is for display, religious use and some official documents.
 - Where users expect both calendars, show both, with `هـ` after the Hijri year and `م` after the Gregorian. Example: `8 جمادى الأولى 1448 هـ · 19 أكتوبر 2026 م`.
 - Prayer times: compute them per city with the **Umm al-Qura** method from a pinned library version. Keep Friday midday (Jumu'ah) free of meetings, sessions and notifications.
-- **Whether a person fasts or prays is sensitive religious data** (**inferred** from PDPL's sensitive class for religious belief; see `data-protection.md`). Keep fasting mode and personal iftar/suhoor times on the device, out of analytics, notification payloads, exports and staff views. The user switches personal Ramadan features on; date, locale and language say nothing about an individual's fasting. Date-driven Ramadan banners and store-hour overrides are fine.
+- **Whether a person fasts or prays is sensitive religious data** (**inferred** from PDPL's sensitive class for religious belief; see `../compliance/data-protection.md`). Keep fasting mode and personal iftar/suhoor times on the device, out of analytics, notification payloads, exports and staff views. The user switches personal Ramadan features on; date, locale and language say nothing about an individual's fasting. Date-driven Ramadan banners and store-hour overrides are fine.
 
 ## Decision guide
 
@@ -90,7 +90,7 @@ Flag Day (11 March) is a commemoration, not a day off. A public holiday leaves p
 - **Service levels:** response clocks keep running through Ramadan nights and weekends and pause during confirmed Eid holidays. Publish Ramadan support hours in Riyadh time.
 - **Food and marketing:** schedule food promotions, lunch meetings and tight deadlines away from fasting hours and the run-up to Eid. Campaigns state the purchase window and the service window separately, in Riyadh time; a moon-date correction leaves accepted orders unchanged.
 - Subscriptions and billing run through Ramadan and Eid unchanged; a pause is the user's choice, requested without giving a reason.
-- Greetings: "Ramadan Kareem" / "رمضان كريم" or «رمضان مبارك», "Eid Mubarak" / "عيد مبارك". Ramadan product copy (describe the plan, not the person's observance; meal words): `copywriting.md`.
+- Greetings: "Ramadan Kareem" / "رمضان كريم" or «رمضان مبارك», "Eid Mubarak" / "عيد مبارك". Ramadan product copy (describe the plan, not the person's observance; meal words): `../language/copywriting.md`.
 
 ### Eid
 

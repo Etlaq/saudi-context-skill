@@ -9,8 +9,8 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 3. **Lead with the concrete benefit** in consumer copy (a number, a time, a price). B2B and B2G copy is measured: context first, then evidence, no hard sell.
 4. **Keep it short and rhythmic.** Headlines and slogans of 2–6 words, ideally two balanced clauses (light saj').
 5. **Use generic masculine-singular imperatives** (اطلب، سجّل). Switch to feminine for women-targeted brands, to plural for family or social posts, or use gender-neutral nouns («التسجيل مجاني»).
-6. **Use Arabic punctuation and one numeral system per asset.** The digit rule (Western by default in digital, Arabic-Indic as a deliberate choice, often in formal print) is in `arabic-ui.md`.
-7. **Build national feeling from green, heritage patterns and everyday cultural cues.** The flag, the state emblem, leaders' images or names and religious symbols stay out of commercial use (`business-culture.md`).
+6. **Use Arabic punctuation and one numeral system per asset.** The digit rule (Western by default in digital, Arabic-Indic as a deliberate choice, often in formal print) is in `../localization/arabic-ui.md`.
+7. **Build national feeling from green, heritage patterns and everyday cultural cues.** The flag, the state emblem, leaders' images or names and religious symbols stay out of commercial use (`../business/business-culture.md`).
 8. **Use religious phrases sincerely**, as genuine greetings and hopes ("Religious and cultural phrases").
 9. **Mark any line whose naturalness you're unsure of with [verify].**
 
@@ -121,10 +121,10 @@ Buttons: a verb in 1–3 words with no full stop. Keep one register per screen.
 | App Store | Name 30, subtitle 30 |
 | Google Play | Title 30, short description 80 |
 
-**Space.** Arabic often uses fewer words than English but needs more visual room, because Arabic fonts need a larger size and taller line-height. Budget roughly 20–30% extra width; line height is in `arabic-ui.md`.
+**Space.** Arabic often uses fewer words than English but needs more visual room, because Arabic fonts need a larger size and taller line-height. Budget roughly 20–30% extra width; line height is in `../localization/arabic-ui.md`.
 
 ### Seasonal copy
-Dates are in `calendar-time.md`. **Discount advertising needs a MoC licence**, shown with its scannable code and enforced around national days and sales (`marketing.md`).
+Dates are in `../core/calendar-time.md`. **Discount advertising needs a MoC licence**, shown with its scannable code and enforced around national days and sales (`../business/marketing.md`).
 
 | Occasion | Tone | Example lines (check the current year's official identity) |
 |---|---|---|
@@ -142,14 +142,14 @@ Dates are in `calendar-time.md`. **Discount advertising needs a MoC licence**, s
 **Ramadan product copy.** Describe the plan, schedule or offer, never the person's observance: «هذه وجبات الخطة، وليست سجلًا لصيام المتدرب.» Use إفطار only for the fast-breaking meal; breakfast is فطور. Label provisional dates plainly («من المتوقع أن يبدأ رمضان في [التاريخ]. قد تتغير التواريخ بعد الإعلان الرسمي.») and give after-midnight times with the weekday and date («بعد منتصف الليل، في بداية يوم الثلاثاء.»). (Lines from one Saudi app's specification.)
 
 ### Typography and formatting
-- **Punctuation:** ، ؛ ؟ (code points: `arabic-ui.md`); ٪ and ٫ only with Arabic-Indic digits. Pick « » or " " per brand. No space before punctuation. One «!» at most; «…» is fine for a pause.
+- **Punctuation:** ، ؛ ؟ (code points: `../localization/arabic-ui.md`); ٪ and ٫ only with Arabic-Indic digits. Pick « » or " " per brand. No space before punctuation. One «!» at most; «…» is fine for a pause.
 - **Tashkeel:** add vowel marks only to disambiguate or fix pronunciation (سجّل، تسوّق). Choose one tanween style (مجانًا or مجاناً) and use it throughout. Check that marks aren't clipped at small sizes.
 - **Kashida and tatweel (ـ):** logos and display art only; it breaks search, copy-paste and screen readers in body text, UI and searchable text.
-- **Emphasis (Arabic has no letter case), fonts, layout and mirroring:** `arabic-ui.md`.
+- **Emphasis (Arabic has no letter case), fonts, layout and mirroring:** `../localization/arabic-ui.md`.
 
 ### Brand names, loanwords, Arabizi
 - **Latin brand names:** keep the Latin wordmark or use the brand's official Arabic spelling, one per asset.
-- **Bidi in mixed text:** isolate Latin runs (`arabic-ui.md`). Promo codes, URLs and handles stay LTR, ideally at the end of a phrase.
+- **Bidi in mixed text:** isolate Latin runs (`../localization/arabic-ui.md`). Promo codes, URLs and handles stay LTR, ideally at the end of a phrase.
 - **Loanwords** (أونلاين، كاش باك) suit youth and tech brands. Prefer Arabic when equally natural: توصيل over ديليفري, تخفيضات over سيل. MSA and B2G copy should use Arabic terms.
 - **Arabizi** ("3ndna") only in playful youth posts or hashtags where it's the joke; paid-ad body copy, UI, customer service, finance, health, B2B and government copy stay in Arabic script. Light English code-switching («خلّك smart») is fine once per piece in youth social.
 - **Words with an unintended reading** (**product default** from a Saudi app's specification or UX review): «مختلط» suggests mixed-gender (for "hybrid" use «مدمج»); «دورتك» suggests a menstrual period (for a billing cycle use «الشهر»); «موقوف» suggests detained (use «متوقف»); «يصل كل أحد» reads "everyone arrives" (use «كل يوم أحد»); «فيزا تنتهي بـ» assumes Visa (use «البطاقة المنتهية بـ»); «مسح» suggests barcode scanning (for photographing use «تصوير»); «كومبو» suggests a fast-food deal.
@@ -166,14 +166,14 @@ Dates are in `calendar-time.md`. **Discount advertising needs a MoC licence**, s
 - [ ] **Founding Day and National Day kept distinct,** with this year's slogan checked.
 - [ ] **Honorifics match rank** (`dialects.md`): «معالي الوزير», not «سعادة الوزير».
 - [ ] **Imagery reads as Saudi:** Saudi dress, modest styling without intimacy, serving and eating with the right hand, the finjan not filled to the brim, everyday scenes over desert-and-camel clichés.
-- [ ] **Licences:** every advertised sale has an MoC licence; every creator a Mawthooq licence (`marketing.md`).
+- [ ] **Licences:** every advertised sale has an MoC licence; every creator a Mawthooq licence (`../business/marketing.md`).
 - [ ] **Typography:** Arabic punctuation, one numeral system, no tatweel in UI text, bidi correct around brand names, codes and prices.
 - [ ] **Fits the platform:** each field within its limit; the key message survives RTL truncation.
 - [ ] **Uncertain lines marked [verify];** taglines and official slogans quoted only when confirmed.
 
 ## Sources
 
-Before launch, re-check the year's official slogans and identities, platform field limits in each ad console, and advertising rules (`marketing.md`). A native Saudi copywriter reviews every line marked **[verify]**.
+Before launch, re-check the year's official slogans and identities, platform field limits in each ad console, and advertising rules (`../business/marketing.md`). A native Saudi copywriter reviews every line marked **[verify]**.
 
 - National Day identity «عزّنا بطبعنا» (GEA): [Sabq](https://sabq.org/article/u7gw74w), [Communicate Online](https://communicateonline.me/news/saudi-reveals-national-day-2026-brand-identity-built-around-our-pride-is-our-nature/)
 - Founding Day identity «يوم بدينا»: [Asharq Al-Awsat](https://aawsat.com/node/3456066); differences between the two days: [Qoyod](https://www.qoyod.com/en/blog/business-knowledge/founding-day-vs-national-day-in-saudi-arabia/)

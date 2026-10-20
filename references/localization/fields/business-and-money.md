@@ -1,6 +1,6 @@
 # Fields: Business & Money
 
-CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage. Invoice fields: `../tax-einvoicing.md`.
+CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage. Invoice fields: `../../compliance/tax-einvoicing.md`.
 
 ## Defaults
 

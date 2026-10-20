@@ -9,8 +9,8 @@ Tone and conventions per channel: government, B2B, consumer, social, service, tr
 - **Consumer tone:** warm, proud, family-centred, lightly witty, local.
 - **Service tone:** hospitable and fast ("أبشر" energy); return greetings («وعليكم السلام»), use name + title, mirror the customer's language and register.
 - **Transactional messages:** short neutral MSA (or bilingual), state the purpose, Western digits for codes.
-- **Humour stays observational,** aimed at everyday life, and national feeling comes from green and heritage cues. Off-limits topics, plus the flag, emblem and leaders' images: `business-culture.md`. Humour mechanics: `copywriting.md`.
-- **Respect the rhythm** (`calendar-time.md`): send outside Friday midday prayer and Maghrib/iftar; shift sends later in Ramadan.
+- **Humour stays observational,** aimed at everyday life, and national feeling comes from green and heritage cues. Off-limits topics, plus the flag, emblem and leaders' images: `../business/business-culture.md`. Humour mechanics: `copywriting.md`.
+- **Respect the rhythm** (`../core/calendar-time.md`): send outside Friday midday prayer and Maghrib/iftar; shift sends later in Ramadan.
 
 ## Decision guide
 
@@ -33,7 +33,7 @@ By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialec
 - Impersonal phrasing: «يُمكن للمستفيد…»، «تُقدَّم الخدمة عبر…». Use established Arabic terms («منصة», not «بورتال»).
 - A service page usually covers: وصف الخدمة، المتطلبات، خطوات الخدمة، مدة الإنجاز، رسوم الخدمة، الأسئلة الشائعة، ابدأ الخدمة.
 - Expected elements on registered portals: a `gov.sa` domain, the Digital Government Authority (DGA) registration banner/badge, accessibility tools and a skip link, privacy notice and personal-data rights pages, contact/complaints channels, and a cookie banner with a reject option.
-- Label external links that leave `gov.sa`; use one digit system per page, Western or Arabic-Indic (`arabic-ui.md`).
+- Label external links that leave `gov.sa`; use one digit system per page, Western or Arabic-Indic (`../localization/arabic-ui.md`).
 - Prefer the DGA national design system (Platforms Code, كود المنصات) for government work; target at least WCAG 2.1 AA with RTL screen-reader testing.
 - Name the state in full on first mention («المملكة العربية السعودية» / "the Kingdom of Saudi Arabia"), then «المملكة» / "the Kingdom". Use current official entity names; entities get renamed. Leader titles: `dialects.md`.
 
@@ -46,8 +46,8 @@ By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialec
 ### Consumer marketing
 - Dialect by target region (`dialects.md`): national campaigns → neutral Saudi spoken Arabic; Jeddah/Makkah → Hijazi; Eastern Province → Gulf flavour, each reviewed by a local.
 - Seasonal tone and lines (Ramadan without party framing), including keeping Founding Day (22 Feb) and National Day (23 Sep) distinct: `copywriting.md`.
-- Imagery: contemporary Saudi people and places, women in competent visible roles; taboos in `business-culture.md`.
-- Regulated areas — ad labelling («إعلان») and the Mawthooq licence, the MoC discount licence and genuine before/after prices, e-commerce disclosures, sector claim approval: the regulatory map in `marketing.md`, required disclosures in `sales-ecommerce.md`.
+- Imagery: contemporary Saudi people and places, women in competent visible roles; taboos in `../business/business-culture.md`.
+- Regulated areas — ad labelling («إعلان») and the Mawthooq licence, the MoC discount licence and genuine before/after prices, e-commerce disclosures, sector claim approval: the regulatory map in `../business/marketing.md`, required disclosures in `../business/sales-ecommerce.md`.
 - Substantiate superlatives, keep urgency genuine, disclose any conditions on "free", certify any «حلال» claim, and compete without disparaging competitors.
 
 ### Social media
@@ -79,8 +79,8 @@ Your [Service] login code: 482913. Valid 5 min. Don't share it.
 - Saying no: soften, give a reason, offer an alternative («نعتذر منكم، يصعب علينا الالتزام بهذا الموعد، ونقترح…»). Read «نشوف» / «إن شاء الله خير» as "not yet" and ask for a concrete next step.
 
 ### Timing
-- Post on weekday evenings and weekend nights (working week: `calendar-time.md`).
-- In Ramadan, move activity and support shifts later; content and viewing peak at night. Product notifications follow the Ramadan quiet hours and no-catch-up rule in `calendar-time.md`.
+- Post on weekday evenings and weekend nights (working week: `../core/calendar-time.md`).
+- In Ramadan, move activity and support shifts later; content and viewing peak at night. Product notifications follow the Ramadan quiet hours and no-catch-up rule in `../core/calendar-time.md`.
 - Push and lock-screen text that reveals fasting or prayer (suhoor, iftar, prayer reminders) gets an optional neutral cover, e.g. «عندك تذكير في [اسم التطبيق]».
 - Service messages (order status, security, OTP) can go any time.
 
@@ -99,7 +99,7 @@ Scheduled maintenance, Sunday 01:00–03:00:
 - [ ] Every discount, influencer post and promotional SMS notes its licence or consent requirement.
 - [ ] Every printed fee, hotline number and URL is checked against its source.
 - [ ] Marketing sends miss Friday prayer and iftar and follow Ramadan quiet hours.
-- [ ] Decisions are confirmed in writing (`business-culture.md`); a voice note is not a confirmation.
+- [ ] Decisions are confirmed in writing (`../business/business-culture.md`); a voice note is not a confirmation.
 
 ## Sources
 

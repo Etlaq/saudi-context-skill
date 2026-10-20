@@ -41,7 +41,7 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 
 - Upper case, no spaces, `^[A-Z0-9]{1,9}$` (the ICAO MRZ document-number field). **No Saudi-specific pattern is published.** Store the issuing country and the Gregorian expiry with it.
 - When parsing an MRZ, check every check digit (weights 7-3-1; A=10…Z=35; `<`=0).
-- A passport image is sensitive (biometric) data: `../data-protection.md`.
+- A passport image is sensitive (biometric) data: `../../compliance/data-protection.md`.
 
 ### GCC IDs (shape only; warn and still accept)
 
@@ -68,13 +68,13 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 - `بن` / `بنت` (son / daughter of) is usually omitted between parts; keep it only if the document has it. `آل` ("family of") and `ال` belong to the family name: keep them attached to it, whole.
 - `عبدالله` and `عبد الله` both occur; the convention is **not publicly documented**.
 - Honorifics and titles (الأمير، الشيخ، د.، م.) are not name parts; use a separate optional title field.
-- **Search and dedupe:** fold `أ إ آ ٱ` → `ا`, `ة` → `ه`, `ى ئ ی` → `ي`, `ؤ` → `و`, `ک` → `ك`, strip spaces, tatweel and diacritics. (Plates use their own fold onto ى: `license-plates.md`.) Store the folded key separately; the name stays as typed.
+- **Search and dedupe:** fold `أ إ آ ٱ` → `ا`, `ة` → `ه`, `ى ئ ی` → `ي`, `ؤ` → `و`, `ک` → `ك`, strip spaces, tatweel and diacritics. (Plates use their own fold onto ى: `../license-plates.md`.) Store the folded key separately; the name stays as typed.
 - When the English field is empty, an app may offer a transliterated Latin name labelled as a suggestion to match against the passport, submitted only once the user confirms it. On identity-grade forms the user types it.
 
 ### Gender and nationality
 
 - Gender: `"male" | "female"`, labels ذكر / Male, أنثى / Female (ICAO `M`/`F`; no gov.sa form specification was found). Prefer gender-neutral copy over asking for gender to fix grammar.
-- Nationality: ISO 3166-1 alpha-2, with labels (GASTAT names, curated gendered adjectives) from `lists.md`, not `Intl.DisplayNames`. Order: Saudi first, then GCC, then the rest by collation. It is sensitive when it reveals ethnic origin (`../data-protection.md`).
+- Nationality: ISO 3166-1 alpha-2, with labels (GASTAT names, curated gendered adjectives) from `lists.md`, not `Intl.DisplayNames`. Order: Saudi first, then GCC, then the rest by collation. It is sensitive when it reveals ethnic origin (`../../compliance/data-protection.md`).
 - Gender is self-declared, not inferred from the name; say so where it helps («لا نستنتجه من اسمك»). A professional's displayed role (مدرب / مدربة) is a separate field from whom they serve (رجال / نساء / مجموعات مختلطة).
 - Display people by first name plus family name («فيصل الحربي»), not an initial.
 

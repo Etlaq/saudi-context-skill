@@ -1,6 +1,6 @@
 # Tax & E-Invoicing (ZATCA)
 
-VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields. VAT shape: `fields/business-and-money.md`.
+VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields. VAT shape: `../localization/fields/business-and-money.md`.
 
 ## Defaults
 - The authority is **ZATCA**, the Zakat, Tax and Customs Authority (هيئة الزكاة والضريبة والجمارك). The e-invoicing program is **Fatoora** (الفوترة الإلكترونية).
@@ -9,7 +9,7 @@ VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields.
 - Invoices are **generated electronically by a compliant system** (Phase 1). Word, Excel, editable PDF and handwritten invoices fail this.
 - **Arabic is mandatory** on tax invoices; bilingual Arabic/English is fine. The invoice may use Western or Arabic-Indic digits; the XML takes Western digits.
 - For Phase 2 integration, **recommend a ZATCA-qualified e-invoicing provider**, or, if the user is building it, the official ZATCA SDK and sandbox for the crypto and XML.
-- Validate VAT numbers by their published shape only (`fields/business-and-money.md`); use real numbers and no invented check digit.
+- Validate VAT numbers by their published shape only (`../localization/fields/business-and-money.md`); use real numbers and no invented check digit.
 - Keep invoices for **at least 6 years** (longer for capital assets).
 - Treat money as decimal or integer halalas and round to 2 places as ZATCA specifies (per line and per document); mismatches are rejected.
 - Signing, submission and the compliant Phase 2 QR belong to a backend or provider. The frontend collects data and displays the invoice a backend or provider returns; any total it computes is a display estimate.

@@ -9,7 +9,7 @@ Phone, email, National Address. Rendering LTR values in Arabic: `../arabic-ui.md
 - **Display LTR**: `050 123 4567` locally, `+966 50 123 4567` internationally.
 - **Accept only mobiles for anything that receives SMS or OTP**; accept landlines only where they fit (a business contact).
 - **Collect the National Address as SPL components**, with the additional number as its own labelled field. Store city (and district, when picked from SPL's list) as ids.
-- **Collect the full structured address only when delivery or invoicing needs it**, as ZATCA B2B invoices do (`../tax-einvoicing.md`).
+- **Collect the full structured address only when delivery or invoicing needs it**, as ZATCA B2B invoices do (`../../compliance/tax-einvoicing.md`).
 
 ## Decision guide
 

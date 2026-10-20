@@ -14,9 +14,9 @@ Source precedence, claim labels, which authority to check. Each reference lists 
   - **de facto**: common practice with no official basis. The National ID Luhn check is de facto.
   - **product default**: a value or pattern taken from a shipped Saudi product's specification or review, with no official source. A sensible starting point; make it a setting.
   - **not publicly documented**: no public format exists; keep the field free text.
-  - **[verify]**: a copy line whose naturalness a native Saudi copywriter should check; **[verify meter]** is the same for verse (`poetry.md`).
+  - **[verify]**: a copy line whose naturalness a native Saudi copywriter should check; **[verify meter]** is the same for verse (`../language/poetry.md`).
   - **general knowledge**: widely known, not tied to a fetched source.
-  - Evidence tiers **[A] [D] [P] [W]** for Arabic-style tells are defined in `arabic-slop.md`.
+  - Evidence tiers **[A] [D] [P] [W]** for Arabic-style tells are defined in `../language/arabic-slop.md`.
 - **Keep de facto and secondary rules at their label; an official source alone upgrades them.**
 - **Integration claims** also cover "approved" and "government-verified", and Nusuk and Etimad as well as Nafath, Absher, ZATCA and SPL. A mock, link-out, login screen or redirect is not an integration.
 
