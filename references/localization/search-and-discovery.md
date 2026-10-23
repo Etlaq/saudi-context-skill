@@ -1,0 +1,85 @@
+# Search and discovery
+
+How Saudi users find things: Arabic search behaviour, SEO for Saudi sites, app-store discovery, in-site search, and domains. Copy lengths for ads and store listings are in `../language/copywriting.md`; RTL layout in `arabic-ui.md`.
+
+## Defaults
+
+1. **Research keywords in both scripts and both registers.** Saudis search in MSA-ish Arabic, Saudi spoken Arabic, English, and Arabizi; product and brand names often in English. A keyword list has all four where they occur.
+2. **Fold spelling variants at search time, never in stored text.** Show and store the original; normalise only the index and the query (below).
+3. **Arabic pages are first-class pages,** not a translated overlay: own URL, own title and description, own structured data, `hreflang` pairs with the English page.
+4. **Google is the search engine that matters** for web SEO in KSA (**verify** current share); app stores, Snapchat, TikTok and Google Maps are the other discovery surfaces.
+5. **Local signals:** Arabic content written natively, SAR prices VAT-inclusive, a Saudi address and phone, and a Google Business Profile for physical locations.
+6. **Register the trademark before the domain and the handle.** Domain and social handles follow the brand name filed with SAIP.
+
+## Decision guide
+
+| Task | Do |
+|---|---|
+| Keyword list for a site, ad group or store listing | Seed in MSA, Saudi spoken, English and Arabizi; expand with spelling variants; check volumes in Google Keyword Planner set to Saudi Arabia |
+| URL slugs for Arabic pages | Default: Latin, readable slugs (`/ar/delivery-riyadh`), stable across languages (**product default**). Arabic slugs are valid but percent-encode in shared links |
+| Bilingual site structure | Subfolders `/ar/` and `/en/` on one domain, `hreflang="ar-SA"` / `en-SA` plus `x-default`, `<html lang="ar" dir="rtl">` |
+| In-app or site search | Arabic normaliser below on index and query; synonyms for dialect words; typo tolerance |
+| App Store / Google Play listing | Saudi storefront, Arabic listing first; keyword research as above; RTL screenshots with Arabic captions (`../language/copywriting.md` for limits) |
+| Physical stores, restaurants, clinics | Google Business Profile with Arabic and English names, Saudi short address and pin; Snap Map listing; delivery-app listings (`../business/sales-ecommerce.md`) |
+| Choosing a domain | `.com` or `.sa` / `.com.sa` / `.السعودية` (rules below); match the SAIP-registered name |
+
+**Ask the user when:** the brand name is Arabic, English or both (affects slugs, domain and keywords); the site targets Saudi only or the wider Gulf (`hreflang` and wording).
+
+## Core knowledge
+
+### How Saudis search
+
+- **Script and register mix:** «توصيل بقالة», «مقاضي», "grocery delivery", "ta6beeq" (Arabizi, digits for letters) may all lead to one page.
+- **Dialect vocabulary:** people search «جوال» not «هاتف محمول», «مقاضي» alongside «بقالة», «عروض» and «تخفيضات» for sales, «قريب مني» for nearby. Build these into keyword lists and synonyms (`../language/dialects.md`).
+- **Spelling variation is normal:** ة/ه at word end, ى/ي, أ/إ/آ/ا, hamza on ؤ/ئ, optional tashkeel and tatweel, and spaces around «ال» or prefixes.
+- **Voice search** is common on phones; queries are longer and dialectal.
+
+### Arabic normaliser for search (index and query only)
+
+Apply in this order to a copy of the text used for matching:
+1. Unicode NFKC; digits to ASCII (`arabic-ui.md`).
+2. Remove tashkeel (U+064B–U+0652, U+0670) and tatweel (U+0640).
+3. Fold alef forms أ إ آ ٱ → ا; ى → ي; ة → ه; ؤ → و and ئ → ي (or keep hamza forms in a second field for precision).
+4. Lowercase Latin; strip bidi marks (U+200E, U+200F, U+061C, U+2066–U+2069).
+5. Optional light stemming: strip «ال», «و», «ب», «ل», «ف» prefixes when the remainder is long enough; don't use aggressive stemmers for names.
+
+Most search engines ship an Arabic analyser that does steps 2–3 (for example Elasticsearch/OpenSearch `arabic_normalization`); check what it folds and add the missing steps. Never write the folded form back to the record: «مكة» and «مكه» display as typed.
+
+### Web SEO
+
+- `<html lang="ar" dir="rtl">`; `hreflang` pairs on both pages and in the sitemap; canonical per language.
+- Title and meta description written in Arabic for the Arabic page, not translated from English; put the main keyword early (the right side of the title in RTL is the start).
+- Structured data (`Organization`, `LocalBusiness`, `Product`, `FAQPage`) with Arabic `name` and `description`, SAR prices with VAT, Saudi address.
+- Arabic web fonts subset and preloaded so text renders fast on mobile (`arabic-ui.md` typography).
+- Arabic content depth is thinner on the web than English, so well-written Arabic guides and FAQs can rank with less competition (**inferred**).
+
+### App-store discovery
+
+- Set the Saudi storefront's primary language to Arabic where the audience is Arabic-first; add English as a secondary localisation.
+- Name and subtitle carry the core benefit in Arabic; the keyword field holds dialect and MSA synonyms and common misspellings (Apple: not visible to users; don't repeat words already in the name).
+- Screenshots RTL-mirrored with Arabic captions; show SAR prices with the riyal sign (`arabic-ui.md`).
+- Reviews in Arabic matter: reply in the reviewer's register (`../language/communication-defaults.md`).
+
+### Domains and names
+
+- **`.sa` and `.السعودية`** are run by SaudiNIC (nic.sa, under CST). Second-level `.com.sa`, `.net.sa`, `.gov.sa`, `.edu.sa` and others need matching documents, such as a CR for `.com.sa`; direct `.sa` registration has its own eligibility (**verify** current rules on nic.sa).
+- **Trademark first:** file with SAIP (Saudi Authority for Intellectual Property); check Arabic and Latin forms of the name and its transliterations.
+- **Arabic brand names:** pick one official Latin spelling and use it everywhere (domain, handles, store listing); register common misspellings as redirects where cheap.
+- **Social handles:** reserve the same handle on Snapchat, TikTok, Instagram and X before launch.
+
+## Check before delivering
+
+- [ ] Keyword lists include MSA, Saudi spoken, English and Arabizi variants where they occur.
+- [ ] Search folds variants on index and query only; stored and displayed text keeps the original spelling.
+- [ ] Arabic pages have their own title, description, structured data and `hreflang` pair; `lang="ar" dir="rtl"`.
+- [ ] Store listings: Saudi storefront in Arabic, RTL screenshots, SAR prices.
+- [ ] Domain and handles match the SAIP-filed name; `.sa`-family eligibility checked.
+
+## Sources
+
+Domain rules: SaudiNIC (CST). Trademarks: SAIP. Search behaviour above is practitioner guidance, not a survey; check current platform documentation for analysers and store fields.
+
+- SaudiNIC: https://nic.sa
+- SAIP: https://www.saip.gov.sa
+- Google, managing multi-regional and multilingual sites: https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites
+- Elasticsearch Arabic analyzer: https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-lang-analyzer.html#arabic-analyzer

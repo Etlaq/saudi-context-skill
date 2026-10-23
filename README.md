@@ -20,23 +20,26 @@ The skill is guidance only — no code or tests.
 
 - **Language & tone** — register, dialect, communication defaults, copywriting, marketing, sales, operations, business culture
 - **Arabic quality** — an `references/language/arabic-slop.md` pass on every Arabic deliverable; Saudi verse forms, quoting and scansion (`references/language/poetry.md`)
+- **Religious text** — Quran, tafsir and hadith fetched through MCP servers, cited and graded, kept out of commerce
+- **Content production** — social and video scripts, creator briefs, shot lists, content calendar, community replies, AI-generated media
+- **Digital products** — website and app launch (login, messaging, tracking consent, hosting, accessibility, app stores), Arabic SEO and site search, domains
 - **Time & calendar** — Asia/Riyadh, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan, Eid, prayer times, date storage
 - **Localization** — RTL, bidi, digits, the riyal sign, typography, UI copy mechanics
 - **Forms & fields** — entry, storage, validation, masking; per-field shapes and option lists
 - **Vehicle plates** — the 17-letter mapping, reading order, plate form and storage
 - **Compliance** — VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency
 - **Business automation** — company setup, HR, Saudization, government platforms, forms and fields, tax and e-invoicing, data protection
-- **Sources** — precedence, claim labels, which authority to check
+- **Sources & tools** — precedence, claim labels, which authority to check; MCP servers and APIs to query instead of memory
 
 ## Files
 
 | Path | Contents |
 |---|---|
 | `SKILL.md` | Global defaults and the routing table |
-| `references/language/` | Dialects, communication defaults, copywriting, Arabic slop, poetry |
-| `references/business/` | Marketing, sales and e-commerce, operations, business culture |
-| `references/core/` | Calendar and time, sources |
-| `references/localization/` | Arabic UI, forms and fields, license plates, field shapes |
+| `references/language/` | Dialects, communication defaults, copywriting, Arabic slop, poetry, religious text |
+| `references/business/` | Marketing, content production, sales and e-commerce, operations, business culture |
+| `references/core/` | Calendar and time, sources, tools and MCP servers |
+| `references/localization/` | Arabic UI, digital product launch, search and discovery, forms and fields, license plates, field shapes |
 | `references/compliance/` | Tax and e-invoicing, data protection |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
 | `research/` | Maintainers only: research record, recorded disagreements and notes. Reference files cite it as evidence; the routing table does not load it |
