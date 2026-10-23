@@ -1,0 +1,506 @@
+#!/usr/bin/env python3
+"""Saudi form-field normalisers and shape validators (reference implementation).
+
+Stdlib only. Twin of saudi-fields.mjs; both must return the same results.
+Run the self-test with:  python3 -I -B scripts/saudi_fields.py --test
+
+Implements:
+  references/localization/forms-and-fields.md       (cross-field rules, Wiring: message keys)
+  references/localization/fields/identity.md         (national_id)
+  references/localization/fields/contact-and-address.md (mobile)
+  references/localization/fields/business-and-money.md  (vat_number, unified_number, iban, parse_amount)
+  references/localization/search-and-discovery.md    (arabic_search_normalize)
+  references/localization/arabic-ui.md               (normalize_digits)
+  references/core/calendar-time.md                   (gregorian_to_hijri, optional hijridate)
+
+Validation proves SHAPE ONLY. Shape validation is not identity verification:
+identity, account ownership and registration are confirmed by the issuer
+(Absher, Yakeen/Nafath, SPL, the bank, ZATCA) through a backend.
+
+Validators return message keys (e.g. "id.checksum"), never user-facing text;
+the UI looks up the text for the current language (forms-and-fields.md, Wiring).
+
+Patterns use [0-9] with re.fullmatch: in Python, \\d is Unicode-aware and $
+matches before a trailing newline (forms-and-fields.md, Core knowledge).
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+import unicodedata
+from typing import Any, Optional, TypedDict
+
+# --------------------------------------------------------------------------
+# Digits, bidi marks, separators (arabic-ui.md Defaults; forms-and-fields.md)
+# --------------------------------------------------------------------------
+
+# Arabic-Indic U+0660-0669 and Persian (Extended Arabic-Indic) U+06F0-06F9 -> ASCII.
+_DIGITS = {0x0660 + i: ord("0") + i for i in range(10)}
+_DIGITS.update({0x06F0 + i: ord("0") + i for i in range(10)})
+
+# Bidi marks a paste may carry: LRM, RLM, ALM, LRI, RLI, FSI, PDI.
+# U+202A-202E (embeddings/overrides) are deliberately NOT stripped: unexpected
+# controls in identifiers are treated as spoofing (arabic-ui.md) and fail shape.
+_BIDI = {cp: None for cp in (0x200E, 0x200F, 0x061C, 0x2066, 0x2067, 0x2068, 0x2069)}
+
+# Whitespace (incl. NBSP) and dash-like characters, removed only where the
+# field rules say spaces/dashes are accepted (IDs, phones, IBAN, VAT, UNN).
+_SPACE_DASH_RE = re.compile(r"[\s  \-‐-―−]+")
+
+
+def normalize_digits(value: str, strip_spaces_dashes: bool = False) -> str:
+    """Map Arabic-Indic and Persian digits to ASCII and strip bidi marks.
+
+    With strip_spaces_dashes=True, also remove whitespace and dashes
+    (identity.md: "Accept spaces, dashes, Arabic-Indic and Persian digits and
+    pasted bidi marks").
+    """
+    s = str(value).translate(_DIGITS).translate(_BIDI)
+    if strip_spaces_dashes:
+        s = _SPACE_DASH_RE.sub("", s)
+    return s
+
+
+def _res(ok: bool, error_key: Optional[str] = None, **extra: Any) -> dict[str, Any]:
+    out: dict[str, Any] = {"ok": ok, "error_key": error_key}
+    out.update(extra)
+    return out
+
+
+# --------------------------------------------------------------------------
+# National ID / Iqama (identity.md; forms-and-fields.md "Check digits")
+# --------------------------------------------------------------------------
+
+def luhn_ok(digits: str) -> bool:
+    """Plain Luhn mod 10 over an ASCII digit string."""
+    total = 0
+    for i, ch in enumerate(reversed(digits)):
+        n = ord(ch) - 48
+        if i % 2 == 1:
+            n *= 2
+            if n > 9:
+                n -= 9
+        total += n
+    return total % 10 == 0
+
+
+class NationalIdResult(TypedDict):
+    ok: bool
+    value: str
+    kind: Optional[str]
+    luhn_ok: Optional[bool]
+    error_key: Optional[str]
+
+
+def national_id(value: str, citizen_only: bool = False) -> NationalIdResult:
+    """Validate a 10-digit MOI number for citizens (1...) and residents (2...).
+
+    Shape: ^[12][0-9]{9}$ (SAMA Account Opening Rules, Appendix C).
+    kind is derived from the first digit: 1 -> citizen, 2 -> resident.
+
+    Luhn over the 10 digits is DE FACTO, NOT OFFICIAL: SAMA confirms a
+    verification digit exists but the National Information Center does not
+    publish the formula; plain Luhn comes from the community
+    Saudi-ID-Validator. So a Luhn failure is a soft warning: ok stays True
+    (shape valid), luhn_ok is False and error_key is "id.checksum" so the UI
+    can show a calm "check the digits" message and keep an operator override.
+
+    Visitors (3, 5), pilgrims (6) and entities (7) need their own path
+    (passport / border number); they get "id.kind" here.
+    """
+    s = normalize_digits(value, strip_spaces_dashes=True)
+    if s == "":
+        return {"ok": False, "value": s, "kind": None, "luhn_ok": None, "error_key": "id.required"}
+    if not re.fullmatch(r"[0-9]{10}", s):
+        return {"ok": False, "value": s, "kind": None, "luhn_ok": None, "error_key": "id.format"}
+    if s[0] not in "12":
+        return {"ok": False, "value": s, "kind": None, "luhn_ok": None, "error_key": "id.kind"}
+    kind = "citizen" if s[0] == "1" else "resident"
+    if citizen_only and kind != "citizen":
+        return {"ok": False, "value": s, "kind": kind, "luhn_ok": None, "error_key": "id.citizen_only"}
+    lok = luhn_ok(s)
+    # Soft key: shape is valid; the de facto checksum only warns.
+    return {"ok": True, "value": s, "kind": kind, "luhn_ok": lok, "error_key": None if lok else "id.checksum"}
+
+
+# --------------------------------------------------------------------------
+# Mobile (contact-and-address.md; forms-and-fields.md "Dynamic inputs")
+# --------------------------------------------------------------------------
+
+# A pasted label such as "جوال: " or "Mobile -" before the number.
+_LEADING_LABEL_RE = re.compile(r"^[^0-9+]*")
+# Separators people type inside a number: whitespace, dashes, brackets, dots.
+_PHONE_SEP_RE = re.compile(r"[\s  \-‐-―−().]+")
+
+
+def mobile(value: str) -> dict[str, Any]:
+    """Normalise a Saudi mobile to E.164 +9665XXXXXXXX.
+
+    Accepts 05..., 5..., 966..., +966..., 00966... and mixes such as
+    "+966 05...", with Arabic-Indic/Persian digits, spaces, dashes, brackets,
+    bidi marks and a leading pasted label. Validates "5" + 8 digits after
+    stripping the country code and trunk 0; operator prefixes are not checked
+    (numbers are portable).
+
+    state:
+      "partial"  - a valid start ("+", "0", "00", "9", "96", "05"...); hold the
+                   error ("phone.incomplete") until blur.
+      "complete" - e164 holds the stored form.
+      "invalid"  - can no longer become valid (e.g. "95...", a foreign
+                   country code, too many digits, stray characters).
+    """
+    s = normalize_digits(value)
+    s = _LEADING_LABEL_RE.sub("", s.strip())
+    s = _PHONE_SEP_RE.sub("", s)
+
+    def r(state: str, key: Optional[str], e164: Optional[str] = None) -> dict[str, Any]:
+        return {"ok": state == "complete", "state": state, "e164": e164, "error_key": key}
+
+    if s == "":
+        return r("partial", "phone.required")
+    # Extra characters make the field invalid (forms-and-fields.md "Keep every character").
+    if not re.fullmatch(r"\+?[0-9]*", s):
+        return r("invalid", "phone.format")
+
+    if s.startswith("+"):
+        intl = s[1:]
+    elif s.startswith("00"):
+        intl = s[2:]
+    elif s.startswith("9"):
+        intl = s
+    else:
+        intl = None
+
+    if intl is not None:
+        if len(intl) < 3:
+            # "+", "+9", "00", "009", "9", "96"
+            return r("partial", "phone.incomplete") if "966".startswith(intl) else r("invalid", "phone.country")
+        if not intl.startswith("966"):
+            return r("invalid", "phone.country")
+        national = intl[3:]
+    else:
+        national = s
+
+    if national.startswith("0"):  # trunk 0 (also "+966 05...")
+        national = national[1:]
+    if national == "":
+        return r("partial", "phone.incomplete")
+    if national[0] != "5":
+        return r("invalid", "phone.not_mobile")
+    if len(national) < 9:
+        return r("partial", "phone.incomplete")
+    if len(national) > 9:
+        return r("invalid", "phone.too_long")
+    return r("complete", None, "+966" + national)
+
+
+# --------------------------------------------------------------------------
+# Business identifiers (business-and-money.md) - shape only, no checksum
+# --------------------------------------------------------------------------
+
+def vat_number(value: str) -> dict[str, Any]:
+    """VAT registration number: ^3[0-9]{13}3$ (ZATCA BR-KSA-40 / BR-KSA-44).
+
+    No check digit beyond the shape is published. An 11th digit "1" marks a
+    VAT group (informational only).
+    """
+    s = normalize_digits(value, strip_spaces_dashes=True)
+    if s == "":
+        return _res(False, "vat.required", value=s, vat_group=None)
+    if not re.fullmatch(r"3[0-9]{13}3", s):
+        return _res(False, "vat.format", value=s, vat_group=None)
+    return _res(True, None, value=s, vat_group=s[10] == "1")
+
+
+def unified_number(value: str, accept_legacy_cr: bool = False, relax_length: bool = False) -> dict[str, Any]:
+    """Unified National Number: ^7[0-9]{9}$; no check digit is published.
+
+    The 10-digit LENGTH IS INFERRED from secondary sources and samples (one
+    Ministry of Commerce guide shows a 9-digit sample); relax_length=True also
+    accepts 7 + 8 digits. accept_legacy_cr=True also accepts a legacy CR number
+    ^[0-9]{10}$, kept as opaque digits (old prefixes such as 1010/4030 are not
+    a location code).
+    """
+    s = normalize_digits(value, strip_spaces_dashes=True)
+    if s == "":
+        return _res(False, "unn.required", value=s, kind=None)
+    unn_re = r"7[0-9]{8,9}" if relax_length else r"7[0-9]{9}"
+    if re.fullmatch(unn_re, s):
+        return _res(True, None, value=s, kind="unn")
+    if accept_legacy_cr and re.fullmatch(r"[0-9]{10}", s):
+        return _res(True, None, value=s, kind="cr")
+    return _res(False, "unn.format", value=s, kind=None)
+
+
+# Bank codes: SECONDARY, not a SAMA list (SAMA publishes none). Codes 80 and
+# 15 are corroborated by SAMA's IBAN examples; 40 and 50 are legacy codes of
+# merged banks. Arabic names for SNB, SAB and Emirates NBD are UNVERIFIED.
+# Digital-bank codes are not publicly documented. Unknown code -> no name.
+BANKS: dict[str, tuple[str, str]] = {
+    "05": ("مصرف الإنماء", "Alinma Bank"),
+    "10": ("البنك الأهلي السعودي", "Saudi National Bank"),
+    "15": ("بنك البلاد", "Bank AlBilad"),
+    "20": ("بنك الرياض", "Riyad Bank"),
+    "30": ("البنك العربي الوطني", "Arab National Bank"),
+    "40": ("البنك الأهلي السعودي (سابقًا سامبا)", "Saudi National Bank (formerly Samba)"),
+    "45": ("البنك السعودي الأول", "Saudi Awwal Bank"),
+    "50": ("البنك السعودي الأول (سابقًا البنك الأول)", "Saudi Awwal Bank (formerly Alawwal Bank)"),
+    "55": ("البنك السعودي الفرنسي", "Banque Saudi Fransi"),
+    "60": ("بنك الجزيرة", "Bank AlJazira"),
+    "65": ("البنك السعودي للاستثمار", "Saudi Investment Bank"),
+    "80": ("مصرف الراجحي", "Al Rajhi Bank"),
+    "90": ("بنك الخليج الدولي - السعودية", "Gulf International Bank Saudi Arabia"),
+    "95": ("بنك الإمارات دبي الوطني", "Emirates NBD"),
+}
+
+
+def _mod97(s: str) -> int:
+    rearranged = s[4:] + s[:4]
+    numeric = "".join(str(int(c, 36)) for c in rearranged)
+    return int(numeric) % 97
+
+
+def iban(value: str) -> dict[str, Any]:
+    """Saudi IBAN: 24 chars, ^SA[0-9]{4}[A-Z0-9]{18}$, ISO 13616 mod-97 == 1.
+
+    Layout SA + 2 check digits + 2-digit bank code + 18 account characters
+    (ISO/SWIFT registry, secondary). A mod-97-valid IBAN is still unconfirmed:
+    account ownership is confirmed by the bank.
+    """
+    s = normalize_digits(value, strip_spaces_dashes=True).upper()
+    base = {"value": s, "bank_code": None, "bank_ar": None, "bank_en": None}
+    if s == "":
+        return _res(False, "iban.required", **base)
+    if not s.startswith("SA"):
+        return _res(False, "iban.country", **base)
+    if len(s) != 24:
+        return _res(False, "iban.length", **base)
+    if not re.fullmatch(r"SA[0-9]{4}[A-Z0-9]{18}", s):
+        return _res(False, "iban.format", **base)
+    if _mod97(s) != 1:
+        return _res(False, "iban.checksum", **base)
+    code = s[4:6]
+    ar, en = BANKS.get(code, (None, None))
+    return _res(True, None, value=s, bank_code=code, bank_ar=ar, bank_en=en)
+
+
+# --------------------------------------------------------------------------
+# Amounts (business-and-money.md "Amount input")
+# --------------------------------------------------------------------------
+
+_AMOUNT_RE = re.compile(r"(?P<int>[0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)(?:\.(?P<frac>[0-9]+))?")
+
+
+def parse_amount(value: str) -> dict[str, Any]:
+    """Parse an amount to integer halalas (1 SAR = 100 halalas), never via float.
+
+    Accepts 1234.5, 1,234.50 and ١٬٢٣٤٫٥ (U+066C thousands, U+066B decimal).
+    Grouping only in valid positions (rejects 1,5); at most 2 decimals.
+    The Arabic comma U+060C is punctuation, not a separator, and is rejected.
+    Not specified by the reference, so rejected here: a sign, a leading ".5",
+    a trailing ".", and spaces as group separators. Unit prices and quantities
+    (more decimals, ZATCA) need a different parser at their own scale.
+    """
+    s = normalize_digits(value).strip().replace("٬", ",").replace("٫", ".")
+    if s == "":
+        return _res(False, "amount.required", halalas=None)
+    m = _AMOUNT_RE.fullmatch(s)
+    if not m:
+        key = "amount.grouping" if re.fullmatch(r"[0-9,]+(?:\.[0-9]*)?", s) and "," in s else "amount.format"
+        return _res(False, key, halalas=None)
+    frac = m.group("frac") or ""
+    if len(frac) > 2:
+        return _res(False, "amount.decimals", halalas=None)
+    whole = m.group("int").replace(",", "")
+    return _res(True, None, halalas=int(whole) * 100 + int(frac.ljust(2, "0")))
+
+
+# --------------------------------------------------------------------------
+# Arabic search normaliser (search-and-discovery.md) - index and query only
+# --------------------------------------------------------------------------
+
+_TASHKEEL_RE = re.compile(r"[ً-ْٰـ]")
+_FOLD = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ی": "ي", "ک": "ك", "ة": "ه", "ؤ": "و", "ئ": "ي"})
+_FOLD_NO_HAMZA = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ی": "ي", "ک": "ك", "ة": "ه"})
+# "Long enough" is not defined by the reference; this minimum is a choice.
+STEM_MIN_REMAINDER = 3
+
+
+def _light_stem(token: str) -> str:
+    if token[:1] in ("و", "ف") and len(token) - 1 >= STEM_MIN_REMAINDER:
+        token = token[1:]
+    if token[:1] in ("ب", "ل") and len(token) - 1 >= STEM_MIN_REMAINDER:
+        token = token[1:]
+    if token.startswith("ال") and len(token) - 2 >= STEM_MIN_REMAINDER:
+        token = token[2:]
+    return token
+
+
+def arabic_search_normalize(text: str, fold_hamza: bool = True, light_stem: bool = False) -> str:
+    """Fold spelling variants for matching. Apply to the index and the query
+    ONLY; never write the result back to the record.
+
+    1. Unicode NFKC; digits to ASCII.
+    2. Remove tashkeel (U+064B-U+0652, U+0670) and tatweel (U+0640).
+    3. Fold أ إ آ ٱ -> ا; ى ی -> ي; ک -> ك; ة -> ه; ؤ -> و and ئ -> ي
+       (fold_hamza=False keeps ؤ/ئ, for a second, more precise field).
+    4. Lowercase Latin; strip bidi marks.
+    5. Optional light stemming of «ال», «و», «ب», «ل», «ف» prefixes when the
+       remainder is at least STEM_MIN_REMAINDER letters. Don't use it for names.
+    """
+    s = unicodedata.normalize("NFKC", text)
+    s = normalize_digits(s)  # also strips bidi marks (step 4), harmless here
+    s = _TASHKEEL_RE.sub("", s)
+    s = s.translate(_FOLD if fold_hamza else _FOLD_NO_HAMZA)
+    s = s.lower().translate(_BIDI)
+    if light_stem:
+        s = " ".join(_light_stem(t) for t in s.split())
+    return s
+
+
+# --------------------------------------------------------------------------
+# Hijri (calendar-time.md "Hijri implementation") - optional hijridate
+# --------------------------------------------------------------------------
+
+# hijridate bounds: 1343-01-01 to 1500-12-30 AH (1924-08-01 to 2077-11-16).
+# ICU (the .mjs twin) covers 1300-1600 AH. Pin one converter and share its
+# bounds: a pipeline using both must reject outside 1343-1500 AH.
+HIJRIDATE_MIN_YEAR = 1343
+HIJRIDATE_MAX_YEAR = 1500
+
+try:  # optional dependency; skipped when not installed
+    from hijridate import Gregorian as _Gregorian  # type: ignore
+except ImportError:  # pragma: no cover
+    _Gregorian = None
+
+
+def gregorian_to_hijri(year: int, month: int, day: int) -> dict[str, Any]:
+    """Gregorian -> Umm al-Qura via hijridate, if installed."""
+    if _Gregorian is None:
+        return _res(False, "date.converter_missing", hijri=None)
+    try:
+        h = _Gregorian(year, month, day).to_hijri()
+    except OverflowError:
+        return _res(False, "date.hijri_out_of_range", hijri=None)
+    except ValueError:
+        return _res(False, "date.invalid", hijri=None)
+    if not HIJRIDATE_MIN_YEAR <= h.year <= HIJRIDATE_MAX_YEAR:
+        return _res(False, "date.hijri_out_of_range", hijri=None)
+    return _res(True, None, hijri={"year": h.year, "month": h.month, "day": h.day})
+
+
+# --------------------------------------------------------------------------
+# Self-test (vectors from the reference files)
+# --------------------------------------------------------------------------
+
+def _self_test() -> int:
+    passed = failed = skipped = 0
+
+    def check(name: str, got: Any, want: Any) -> None:
+        nonlocal passed, failed
+        if got == want:
+            passed += 1
+        else:
+            failed += 1
+            print(f"FAIL {name}: got {got!r}, want {want!r}")
+
+    # Digits and bidi (arabic-ui.md, identity.md)
+    check("digits arabic-indic", normalize_digits("٠١٢٣٤٥٦٧٨٩"), "0123456789")
+    check("digits persian", normalize_digits("۰۱۲۳۴۵۶۷۸۹"), "0123456789")
+    check("bidi strip", normalize_digits("‎⁨123⁩‏؜"), "123")
+    check("spaces/dashes", normalize_digits("10 000-000 08", True), "1000000008")
+
+    # National ID (identity.md vectors)
+    r = national_id("1000000008")
+    check("id luhn valid", (r["ok"], r["kind"], r["luhn_ok"], r["error_key"]), (True, "citizen", True, None))
+    r = national_id("1000000000")
+    check("id luhn invalid (soft)", (r["ok"], r["luhn_ok"], r["error_key"]), (True, False, "id.checksum"))
+    check("id resident kind", national_id("2000000006")["kind"], "resident")
+    check("id arabic-indic", national_id("١٠٠٠٠٠٠٠٠٨")["value"], "1000000008")
+    check("id visitor -> kind", national_id("3000000004")["error_key"], "id.kind")
+    check("id short", national_id("100000000")["error_key"], "id.format")
+    check("id trailing newline", national_id("1000000008\n")["ok"], True)  # whitespace stripped
+    check("id citizen only", national_id("2000000006", citizen_only=True)["error_key"], "id.citizen_only")
+    check("id rtl override", national_id("‮1000000008")["error_key"], "id.format")
+
+    # Mobile (contact-and-address.md, arabic-ui.md checklist)
+    want = "+966501234567"
+    for inp in ["0501234567", "501234567", "966501234567", "+966501234567", "00966501234567",
+                "+966 0501234567", "+966 50 123 4567", "050-123-4567", "(050) 123 4567",
+                "٠٥٠١٢٣٤٥٦٧", "۰۵۰۱۲۳۴۵۶۷", "‎+966 50 123 4567‏", "جوال: 0501234567"]:
+        check(f"mobile {inp!r}", mobile(inp)["e164"], want)
+    for inp in ["", "+", "0", "00", "9", "96", "05", "+966", "00966", "+9665", "050123"]:
+        check(f"mobile partial {inp!r}", mobile(inp)["state"], "partial")
+    for inp, key in [("95", "phone.country"), ("+44 7700 900123", "phone.country"),
+                     ("0112345678", "phone.not_mobile"), ("05012345678", "phone.too_long"),
+                     ("05o1234567", "phone.format"), ("+9675", "phone.country")]:
+        r = mobile(inp)
+        check(f"mobile invalid {inp!r}", (r["state"], r["error_key"]), ("invalid", key))
+
+    # VAT (business-and-money.md, arabic-ui.md fixture)
+    r = vat_number("300000000000003")
+    check("vat shape", (r["ok"], r["vat_group"]), (True, False))
+    check("vat group 11th digit", vat_number("300000000010003")["vat_group"], True)
+    check("vat bad last digit", vat_number("300000000000004")["error_key"], "vat.format")
+    check("vat 14 digits", vat_number("30000000000003")["error_key"], "vat.format")
+
+    # UNN / CR (shape only, length inferred)
+    check("unn ok", unified_number("7001234567")["kind"], "unn")
+    check("unn 9 digits strict", unified_number("700123456")["error_key"], "unn.format")
+    check("unn 9 digits relaxed", unified_number("700123456", relax_length=True)["ok"], True)
+    check("cr rejected by default", unified_number("1010123456")["ok"], False)
+    check("cr legacy accepted", unified_number("1010123456", accept_legacy_cr=True)["kind"], "cr")
+
+    # IBAN (SAMA examples)
+    r = iban("SA0380000000608010167519")
+    check("iban SAMA 1", (r["ok"], r["bank_code"], r["bank_en"]), (True, "80", "Al Rajhi Bank"))
+    r = iban("SA3915000999103143430001")
+    check("iban SAMA 2", (r["ok"], r["bank_code"], r["bank_en"]), (True, "15", "Bank AlBilad"))
+    check("iban grouped", iban("SA03 8000 0000 6080 1016 7519")["ok"], True)
+    check("iban lower + arabic digits", iban("sa٠٣80000000608010167519")["ok"], True)
+    check("iban corrupted", iban("SA0380000000608010167518")["error_key"], "iban.checksum")
+    check("iban length", iban("SA038000000060801016751")["error_key"], "iban.length")
+    check("iban country", iban("GB0380000000608010167519")["error_key"], "iban.country")
+    check("iban format", iban("SA03X0000000608010167519")["error_key"], "iban.format")
+
+    # Amounts (business-and-money.md)
+    check("amount 1234.5", parse_amount("1234.5")["halalas"], 123450)
+    check("amount 1,234.50", parse_amount("1,234.50")["halalas"], 123450)
+    check("amount arabic", parse_amount("١٬٢٣٤٫٥")["halalas"], 123450)
+    check("amount int", parse_amount("12")["halalas"], 1200)
+    check("amount big", parse_amount("90,071,992,547,409.93")["halalas"], 9007199254740993)
+    check("amount 1,5", parse_amount("1,5")["error_key"], "amount.grouping")
+    check("amount 12,34,567", parse_amount("12,34,567")["error_key"], "amount.grouping")
+    check("amount 3 decimals", parse_amount("1.234")["error_key"], "amount.decimals")
+    check("amount arabic comma", parse_amount("1،5")["error_key"], "amount.format")
+    check("amount negative", parse_amount("-5")["error_key"], "amount.format")
+
+    # Search normaliser (search-and-discovery.md)
+    check("search mecca", arabic_search_normalize("مكة"), arabic_search_normalize("مكه"))
+    check("search alef/tashkeel", arabic_search_normalize("إِسْلامـــيّة"), "اسلاميه")
+    check("search ya", arabic_search_normalize("مستشفى"), "مستشفي")
+    check("search persian ya/kaf", arabic_search_normalize("کتابی"), "كتابي")
+    check("search hamza fold", arabic_search_normalize("مسؤول بيئة"), "مسوول بييه")
+    check("search hamza kept", arabic_search_normalize("مسؤول", fold_hamza=False), "مسؤول")
+    check("search latin+digits", arabic_search_normalize("‏iPhone ١٦"), "iphone 16")
+    check("search stem", arabic_search_normalize("والمدينة بالرياض", light_stem=True), "مدينه رياض")
+    check("search stem short", arabic_search_normalize("باب", light_stem=True), "باب")
+
+    # Hijri (calendar-time.md) - only if hijridate is importable
+    if _Gregorian is None:
+        skipped += 3
+        print("SKIP hijri: hijridate not installed (optional; bounds 1343-1500 AH)")
+    else:
+        check("hijri 2026-10-19", gregorian_to_hijri(2026, 10, 19)["hijri"], {"year": 1448, "month": 5, "day": 8})
+        check("hijri below bound", gregorian_to_hijri(1900, 1, 1)["error_key"], "date.hijri_out_of_range")
+        check("hijri above bound", gregorian_to_hijri(2100, 1, 1)["error_key"], "date.hijri_out_of_range")
+
+    print(f"saudi_fields.py: {passed} passed, {failed} failed, {skipped} skipped")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    if "--test" in sys.argv[1:]:
+        sys.exit(_self_test())
+    print("usage: python3 -I -B saudi_fields.py --test")

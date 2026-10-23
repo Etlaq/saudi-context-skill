@@ -115,7 +115,7 @@ This file owns the page structure for Saudi consumer pages; the lines follow `..
 | E-commerce | Show seller identity and registration, full price, delivery and return terms. No misleading e-ads | MoC (E-Commerce Law 2019) |
 | Messaging | Sender-ID registration, opt-out, DND, limited sending hours | CST |
 | Personal data | Marketing needs consent and easy opt-out. Rules were under consultation in 2026 | SDAIA (PDPL) |
-| Regulated categories | Health, food, cosmetics: SFDA (pre-approval for many ads). Finance: SAMA (APR disclosure). Real estate: REGA ad licence. Healthcare services: MoH | Sector regulators |
+| Regulated categories | Health, food, cosmetics: SFDA (pre-approval for many ads). Finance: SAMA advertising rules (Arabic, the financing term and APR, a SAMA-supervision statement, compliance sign-off before publishing; **verify**; `../sectors/fintech.md`). Real estate: REGA ad licence plus the broker's name and licence number on every ad (Brokerage Law Art. 10(7); `../sectors/real-estate.md`). Healthcare services: MoH | Sector regulators |
 | Banned | Alcohol, gambling/betting, lotteries, pork, tobacco/vape ads, adult content, dating | — |
 - **Health and fitness apps:** general wellness (calorie and diet tracking) stays outside medical-device rules; claims to diagnose, treat or manage disease, or outcome promises ("lose 5 kg"), can make an app a medical device (SFDA MDS-G025; **verify**). Review claims each release and keep a standing disclaimer that the plan is general guidance.
 - **Coaches and trainers:** claim "licensed" only with the Ministry of Sport credential; leave out before-and-after photos, guarantees, treatment wording («علاج، تأهيل»), images of minors and supplements SFDA hasn't licensed (a Saudi app's coach terms citing the Sports Law and SFDA).
@@ -127,6 +127,15 @@ This file owns the page structure for Saudi consumer pages; the lines follow `..
 - **Vision 2030:** align through specific contributions (jobs, local sourcing, tourism, quality of life). Use official logos only with permission.
 - **CSR:** Ramadan giving, community and health causes. Route donations through licensed platforms such as Ehsan.
 - **Sponsorship:** football (club rivalries run deep, so choose fit or neutrality), entertainment seasons, combat sports, esports, motorsport, culture and film.
+
+### Research with Saudi users
+
+- **Recruit to the real audience:** Saudis and residents, the right nationalities and languages, the right cities; panels skew to Riyadh and Jeddah, so set city quotas.
+- **Moderation:** a woman researcher for women participants is the safe default for in-home and one-to-one sessions, and expected by many participants; mixed groups suit professional B2B topics (**product default**). Offer remote sessions; some women participants prefer camera off.
+- **Language:** run sessions in the participant's language; Saudi spoken Arabic for consumers. Translate survey items by transcreation, not literally (`../language/transcreation.md`), and pilot them with five people first.
+- **Timing:** avoid prayer times and Friday midday; in Ramadan, schedule after iftar.
+- **Consent and data:** a recorded session is personal data, and video is biometric once used to identify someone: written consent, a stated retention period and transfer rules (`../compliance/data-protection.md`). Pay incentives by bank transfer or voucher, recorded.
+- **Sensitive topics** (religion, politics, royals, tribe, income): avoid them unless the study needs them, and then use anonymous surveys.
 
 ### Measurement principles
 - Tracking setup and its PDPL duties: Performance marketing, above.

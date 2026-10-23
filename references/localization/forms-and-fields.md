@@ -46,7 +46,7 @@ Every pattern here and in `fields/` runs after digits, bidi marks and spaces are
 | Mobile | Single | E.164 `+9665XXXXXXXX` | `5` + 8 digits | `fields/contact-and-address.md` |
 | Landline, toll-free, unified | Single | E.164 or national | per range | `fields/contact-and-address.md` |
 | National Address | Mixed | components; city and district ids | per component | `fields/contact-and-address.md` |
-| CR / Unified National Number | Single | 10 digits (`7…` for UNN) | shape only, no checksum | `fields/business-and-money.md` |
+| CR / Unified National Number | Single | 10 digits (`7…` for UNN; UNN length **inferred**) | shape only, no checksum | `fields/business-and-money.md` |
 | VAT number | Single | 15 digits | `^3\d{13}3$` | `fields/business-and-money.md` |
 | IBAN | Single, bank name derived | `SA` + 2 check digits + 20 (2 bank + 18 account) | ISO 13616 mod-97 | `fields/business-and-money.md` |
 | Amount, salary | Single | integer halalas | at most 2 decimals | `fields/business-and-money.md` |
@@ -60,7 +60,7 @@ Every pattern here and in `fields/` runs after digits, bidi marks and spaces are
 
 | Algorithm | Field | Status |
 |---|---|---|
-| Luhn mod 10 | National ID / Iqama | **De facto, not official.** SAMA confirms a verification digit exists; the National Information Center does not publish the formula. A failure shows a calm "check the digits" message and keeps an operator override. |
+| Luhn mod 10 | National ID / Iqama | **De facto, not official.** SAMA confirms a verification digit exists; the National Information Center does not publish the formula. A failure shows a calm "check the digits" message; the user can confirm the number as typed and continue, and the record is flagged for issuer verification (**product default**). |
 | ICAO 9303 7-3-1 | Passport MRZ | Official |
 | ISO 13616 mod 97 | IBAN | Official |
 | 49 CFR 565 / EU 2021/535 mod 11 | VIN position 9 | Official for North America and for EU new M, N, O types from 6 July 2022; not for every market or older vehicle. Warn and still accept |

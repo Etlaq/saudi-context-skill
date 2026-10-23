@@ -63,6 +63,15 @@ Include, in Arabic and English:
 - Releases: written model and location releases; consent before filming any member of the public (Public Decency regulation).
 - Text in images: Arabic shaping and RTL checked by a native reader; numbers and prices per `../localization/arabic-ui.md`.
 
+### Brand and visual direction
+
+- **Contemporary Saudi, not "Arabian":** today's Saudi brands lean on clean modern type, a confident local colour, real people and Saudi cities, with heritage used as a precise reference (Najdi mud-brick geometry, Sadu weave, Al-Qatt Al-Asiri colour blocks, Hijazi roshan screens) rather than generic arabesques, lanterns or desert gradients (**product default**).
+- **Name the heritage source** when using a pattern: Sadu for the North and Najd, Al-Qatt Al-Asiri for Asir, roshan for Hijaz; mixing them reads as a costume.
+- **Arabic logotype first** for Saudi-facing brands: design the Arabic wordmark with the Latin one, matched in weight and x-height feel, not a Latin logo with Arabic added later. Commission a custom Arabic logotype for a national brand; a stock font with letter-spacing is the usual tell.
+- **Type pairing:** one Arabic family with a matching Latin, or a deliberate pair (geometric Kufi display + Naskh text). Mechanics: `../localization/arabic-ui.md` (Typography).
+- **Green** reads national: it fits national-day work but makes every brand look alike; pick an ownable colour for the rest of the year.
+- **Calligraphy:** commission a calligrapher for hero lettering; never decorate with sacred text or the name of God (`business-culture.md`).
+
 ### Calendar and lead times
 
 The annual calendar and its moments are in `marketing.md`; dates in `../core/calendar-time.md`.
@@ -80,6 +89,14 @@ The annual calendar and its moments are in `marketing.md`; dates in `../core/cal
 - Complaints: acknowledge publicly within hours, apologise once, move details to DM or WhatsApp («نتواصل معك على الخاص الحين»), never ask for ID numbers or card data in public.
 - Hide or report: insults to religion, the state or leadership, and personal data posted in comments. Don't argue about religion or politics.
 - Escalate legal threats, regulator mentions and media enquiries to a named owner.
+
+### Arabic voice-over, audio and subtitles
+
+- **Cast the voice to the audience:** a Saudi voice in neutral Saudi spoken Arabic for consumer ads, MSA for corporate, legal lines and government work (`../language/dialects.md`). A Levantine or Egyptian voice reads as foreign.
+- **Synthetic voices:** cloud TTS offers `ar-SA` voices, but they are mostly MSA in tone; dialect voices vary by vendor. Test with a native listener, and get written consent before cloning any real voice (AI rules below; **verify** current vendor dialect support).
+- **Read speed:** about 2–2.5 Arabic words per second (`../language/copywriting.md`).
+- **Subtitles (SRT/WebVTT):** Arabic lines with a trailing Latin word, number or punctuation often render with the punctuation on the wrong side. Start each Arabic cue with U+200F (RLM), isolate Latin runs, and test in the actual player (YouTube, TikTok, Snap, Instagram); burned-in captions avoid player bugs. Keep lines under about 42 characters, two lines at most.
+- **Music** rules: Short-video script template, above.
 
 ### AI-generated content
 

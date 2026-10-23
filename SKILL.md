@@ -2,7 +2,7 @@
 name: saudi-context
 description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, or poetry for Saudi readers; marketing, sales or business in KSA; building Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO, launch); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; and Ramadan or holiday scheduling.
 ---
-<!-- Maintenance: last updated 2026-10-20. Review monthly; if a month has passed since the last update, update the whole skill fully and bump the date. -->
+<!-- Maintenance: last updated 2026-10-24. Review monthly; if a month has passed since the last update, update the whole skill fully and bump the date. -->
 
 # Saudi Context
 
@@ -22,7 +22,7 @@ Apply these defaults to every Saudi task. Open only the references the task need
 
 **Dates age.** Figures are as of 2026. In a later year, re-verify regulated figures and recompute moving dates (Ramadan, Eid and Hajj move about 11 days earlier each Gregorian year). Dated examples show a format, not the current value.
 
-**Last updated 2026-10-20.** If more than a month has passed, tell the user the skill is due for a full update. Don't rewrite it during an ordinary task; verify any regulated figure, fee, licence, quota or date before relying on it.
+**Last updated 2026-10-24.** If more than a month has passed, tell the user the skill is due for a full update. Don't rewrite it during an ordinary task; verify any regulated figure, fee, licence, quota or date before relying on it.
 
 ## References
 
@@ -31,6 +31,7 @@ Apply these defaults to every Saudi task. Open only the references the task need
 | Register, dialect, official letters, honorifics | `references/language/dialects.md` |
 | Tone per channel: government, B2B, consumer, social, service, SMS, email | `references/language/communication-defaults.md` |
 | Headlines, CTAs, ads, app and seasonal copy | `references/language/copywriting.md` |
+| Transcreating from English, brand voice, termbase, UI strings and Arabic plurals | `references/language/transcreation.md` |
 | Arabic that reads as AI-written or translated | `references/language/arabic-slop.md` |
 | Quoting, commissioning or drafting verse | `references/language/poetry.md` |
 | Quran, tafsir or hadith: quoting via MCP, citation, grades | `references/language/religious-text.md` |
@@ -49,6 +50,9 @@ Apply these defaults to every Saudi task. Open only the references the task need
 | VAT, invoices, ZATCA e-invoicing | `references/compliance/tax-einvoicing.md` |
 | PDPL, field privacy classes, data residency | `references/compliance/data-protection.md` |
 | Source precedence, claim labels, which authority to check | `references/core/sources.md` |
+| Sector rules: food and beverage, real estate, tourism and hospitality, fintech | `references/sectors/*.md` |
+| Complete examples to adapt: Ramadan campaign, landing page, sign-up flow, B2G letter, store policies | `references/examples/*.md` |
+| Tested validators and normalisers (IDs, phone, VAT, IBAN, amounts, Arabic search, Hijri) | `scripts/README.md` |
 | Live tools and MCP servers (Quran, hadith, poetry, Hijri, statistics, company and address data) | `references/core/tools.md` |
 
 Tasks often span files: a Ramadan campaign needs `references/business/marketing.md`, `references/business/content-production.md`, `references/language/copywriting.md` and `references/core/calendar-time.md`; a new app needs `references/localization/digital-product-launch.md` first; a sign-up form needs `references/localization/forms-and-fields.md`, `references/localization/arabic-ui.md` and `references/compliance/data-protection.md`.

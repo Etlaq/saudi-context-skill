@@ -93,7 +93,7 @@ Tone and register: `../language/dialects.md`, `../language/communication-default
 - Validation says what is wrong and how to fix it: `رقم الجوال غير صحيح. مثال: 0501234567`, not a bare `خطأ!` or `إدخال غير صالح`.
 - Arabic punctuation: `،` U+060C, `؛` U+061B, `؟` U+061F. Buttons, labels and titles end without a full stop.
 - Saudi UI vocabulary, as common usage: رقم الجوال (not المحمول or الموبايل), رمز التحقق (OTP), تسجيل الدخول, السلة, إتمام الطلب, العنوان الوطني, الرقم الضريبي.
-- **Plurals:** Arabic has six CLDR categories: `zero` (0), `one` (1), `two` (2), `few` (3–10), `many` (11–99), `other` (100–102 and so on). Use CLDR plural rules (`Intl.PluralRules("ar")` in JS, or your i18n library's ICU plural support) with a full message per form, rather than one `${n} منتج` for every n.
+- **Plurals:** Arabic has six CLDR categories: `zero` (0), `one` (1), `two` (2), `few` (n % 100 in 3–10: 3–10, 103–110…), `many` (n % 100 in 11–99: 11–99, 111…), `other` (100–102, 200–202…, and decimals). Worked ICU example: `../language/transcreation.md`. Use CLDR plural rules (`Intl.PluralRules("ar")` in JS, or your i18n library's ICU plural support) with a full message per form, rather than one `${n} منتج` for every n.
 - **One catalog key per sentence**, with placeholders, instead of concatenated fragments: gender and agreement change. Same keys in `ar` and `en`, parity checked in a test.
 - Turn off native form validation (the `novalidate` attribute; `noValidate` in JSX) and render your own messages; native bubbles follow the browser language, not the page.
 - **Units:** metric throughout. Arabic labels: كم، م، سم، كجم، جم، لتر، °م، م². Put the number, isolated, before the unit: `<bdi>120</bdi> م²`.

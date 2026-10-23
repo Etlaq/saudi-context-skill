@@ -1,0 +1,465 @@
+#!/usr/bin/env node
+// Saudi form-field normalisers and shape validators (reference implementation).
+//
+// ESM, no dependencies. Twin of saudi_fields.py; both must return the same results.
+// Run the self-test with:  node scripts/saudi-fields.mjs --test
+//
+// Implements:
+//   references/localization/forms-and-fields.md          (cross-field rules, Wiring: message keys)
+//   references/localization/fields/identity.md            (nationalId)
+//   references/localization/fields/contact-and-address.md (mobile)
+//   references/localization/fields/business-and-money.md  (vatNumber, unifiedNumber, iban, parseAmount)
+//   references/localization/search-and-discovery.md       (arabicSearchNormalize)
+//   references/localization/arabic-ui.md                  (normalizeDigits)
+//   references/core/calendar-time.md                      (gregorianToHijri via Intl/ICU)
+//
+// Validation proves SHAPE ONLY. Shape validation is not identity verification:
+// identity, account ownership and registration are confirmed by the issuer
+// (Absher, Yakeen/Nafath, SPL, the bank, ZATCA) through a backend.
+//
+// Validators return message keys (e.g. "id.checksum"), never user-facing text;
+// the UI looks up the text for the current language (forms-and-fields.md, Wiring).
+// Patterns use [0-9], not \d, to match the Python twin exactly.
+
+// ---------------------------------------------------------------------------
+// Digits, bidi marks, separators (arabic-ui.md Defaults; forms-and-fields.md)
+// ---------------------------------------------------------------------------
+
+// Bidi marks a paste may carry: LRM, RLM, ALM, LRI, RLI, FSI, PDI.
+// U+202A-202E (embeddings/overrides) are deliberately NOT stripped: unexpected
+// controls in identifiers are treated as spoofing (arabic-ui.md) and fail shape.
+const BIDI_RE = /[‎‏؜⁦-⁩]/g;
+// Whitespace (incl. NBSP) and dash-like characters, removed only where the
+// field rules say spaces/dashes are accepted (IDs, phones, IBAN, VAT, UNN).
+const SPACE_DASH_RE = /[\s  \-‐-―−]+/g;
+
+/**
+ * Map Arabic-Indic (U+0660-0669) and Persian (U+06F0-06F9) digits to ASCII and
+ * strip bidi marks. With stripSpacesDashes, also remove whitespace and dashes
+ * (identity.md: "Accept spaces, dashes, Arabic-Indic and Persian digits and
+ * pasted bidi marks").
+ */
+export function normalizeDigits(value, stripSpacesDashes = false) {
+  let s = String(value)
+    .replace(/[٠-٩]/g, (c) => String(c.charCodeAt(0) - 0x0660))
+    .replace(/[۰-۹]/g, (c) => String(c.charCodeAt(0) - 0x06f0))
+    .replace(BIDI_RE, "");
+  if (stripSpacesDashes) s = s.replace(SPACE_DASH_RE, "");
+  return s;
+}
+
+// ---------------------------------------------------------------------------
+// National ID / Iqama (identity.md; forms-and-fields.md "Check digits")
+// ---------------------------------------------------------------------------
+
+/** Plain Luhn mod 10 over an ASCII digit string. */
+export function luhnOk(digits) {
+  let total = 0;
+  for (let i = 0; i < digits.length; i++) {
+    let n = digits.charCodeAt(digits.length - 1 - i) - 48;
+    if (i % 2 === 1) {
+      n *= 2;
+      if (n > 9) n -= 9;
+    }
+    total += n;
+  }
+  return total % 10 === 0;
+}
+
+/**
+ * Validate a 10-digit MOI number for citizens (1...) and residents (2...).
+ *
+ * Shape: ^[12][0-9]{9}$ (SAMA Account Opening Rules, Appendix C).
+ * kind is derived from the first digit: 1 -> citizen, 2 -> resident.
+ *
+ * Luhn over the 10 digits is DE FACTO, NOT OFFICIAL: SAMA confirms a
+ * verification digit exists but the National Information Center does not
+ * publish the formula; plain Luhn comes from the community Saudi-ID-Validator.
+ * So a Luhn failure is a soft warning: ok stays true (shape valid), luhn_ok is
+ * false and error_key is "id.checksum" so the UI can show a calm "check the
+ * digits" message and keep an operator override.
+ *
+ * Visitors (3, 5), pilgrims (6) and entities (7) need their own path
+ * (passport / border number); they get "id.kind" here.
+ */
+export function nationalId(value, { citizenOnly = false } = {}) {
+  const s = normalizeDigits(value, true);
+  const fail = (key, kind = null) => ({ ok: false, value: s, kind, luhn_ok: null, error_key: key });
+  if (s === "") return fail("id.required");
+  if (!/^[0-9]{10}$/.test(s)) return fail("id.format");
+  if (s[0] !== "1" && s[0] !== "2") return fail("id.kind");
+  const kind = s[0] === "1" ? "citizen" : "resident";
+  if (citizenOnly && kind !== "citizen") return fail("id.citizen_only", kind);
+  const lok = luhnOk(s);
+  // Soft key: shape is valid; the de facto checksum only warns.
+  return { ok: true, value: s, kind, luhn_ok: lok, error_key: lok ? null : "id.checksum" };
+}
+
+// ---------------------------------------------------------------------------
+// Mobile (contact-and-address.md; forms-and-fields.md "Dynamic inputs")
+// ---------------------------------------------------------------------------
+
+// A pasted label such as "جوال: " or "Mobile -" before the number.
+const LEADING_LABEL_RE = /^[^0-9+]*/;
+// Separators people type inside a number: whitespace, dashes, brackets, dots.
+const PHONE_SEP_RE = /[\s  \-‐-―−().]+/g;
+
+/**
+ * Normalise a Saudi mobile to E.164 +9665XXXXXXXX.
+ *
+ * Accepts 05..., 5..., 966..., +966..., 00966... and mixes such as "+966 05...",
+ * with Arabic-Indic/Persian digits, spaces, dashes, brackets, bidi marks and a
+ * leading pasted label. Validates "5" + 8 digits after stripping the country
+ * code and trunk 0; operator prefixes are not checked (numbers are portable).
+ *
+ * state:
+ *   "partial"  - a valid start ("+", "0", "00", "9", "96", "05"...); hold the
+ *                error ("phone.incomplete") until blur.
+ *   "complete" - e164 holds the stored form.
+ *   "invalid"  - can no longer become valid (e.g. "95...", a foreign country
+ *                code, too many digits, stray characters).
+ */
+export function mobile(value) {
+  let s = normalizeDigits(value).trim().replace(LEADING_LABEL_RE, "").replace(PHONE_SEP_RE, "");
+  const r = (state, key, e164 = null) => ({ ok: state === "complete", state, e164, error_key: key });
+
+  if (s === "") return r("partial", "phone.required");
+  // Extra characters make the field invalid (forms-and-fields.md "Keep every character").
+  if (!/^\+?[0-9]*$/.test(s)) return r("invalid", "phone.format");
+
+  let intl = null;
+  if (s.startsWith("+")) intl = s.slice(1);
+  else if (s.startsWith("00")) intl = s.slice(2);
+  else if (s.startsWith("9")) intl = s;
+
+  let national;
+  if (intl !== null) {
+    if (intl.length < 3) {
+      // "+", "+9", "00", "009", "9", "96"
+      return "966".startsWith(intl) ? r("partial", "phone.incomplete") : r("invalid", "phone.country");
+    }
+    if (!intl.startsWith("966")) return r("invalid", "phone.country");
+    national = intl.slice(3);
+  } else {
+    national = s;
+  }
+
+  if (national.startsWith("0")) national = national.slice(1); // trunk 0 (also "+966 05...")
+  if (national === "") return r("partial", "phone.incomplete");
+  if (national[0] !== "5") return r("invalid", "phone.not_mobile");
+  if (national.length < 9) return r("partial", "phone.incomplete");
+  if (national.length > 9) return r("invalid", "phone.too_long");
+  return r("complete", null, "+966" + national);
+}
+
+// ---------------------------------------------------------------------------
+// Business identifiers (business-and-money.md) - shape only, no checksum
+// ---------------------------------------------------------------------------
+
+/**
+ * VAT registration number: ^3[0-9]{13}3$ (ZATCA BR-KSA-40 / BR-KSA-44).
+ * No check digit beyond the shape is published. An 11th digit "1" marks a VAT
+ * group (informational only).
+ */
+export function vatNumber(value) {
+  const s = normalizeDigits(value, true);
+  if (s === "") return { ok: false, error_key: "vat.required", value: s, vat_group: null };
+  if (!/^3[0-9]{13}3$/.test(s)) return { ok: false, error_key: "vat.format", value: s, vat_group: null };
+  return { ok: true, error_key: null, value: s, vat_group: s[10] === "1" };
+}
+
+/**
+ * Unified National Number: ^7[0-9]{9}$; no check digit is published.
+ *
+ * The 10-digit LENGTH IS INFERRED from secondary sources and samples (one
+ * Ministry of Commerce guide shows a 9-digit sample); relaxLength also accepts
+ * 7 + 8 digits. acceptLegacyCr also accepts a legacy CR number ^[0-9]{10}$,
+ * kept as opaque digits (old prefixes such as 1010/4030 are not a location code).
+ */
+export function unifiedNumber(value, { acceptLegacyCr = false, relaxLength = false } = {}) {
+  const s = normalizeDigits(value, true);
+  if (s === "") return { ok: false, error_key: "unn.required", value: s, kind: null };
+  const unnRe = relaxLength ? /^7[0-9]{8,9}$/ : /^7[0-9]{9}$/;
+  if (unnRe.test(s)) return { ok: true, error_key: null, value: s, kind: "unn" };
+  if (acceptLegacyCr && /^[0-9]{10}$/.test(s)) return { ok: true, error_key: null, value: s, kind: "cr" };
+  return { ok: false, error_key: "unn.format", value: s, kind: null };
+}
+
+// Bank codes: SECONDARY, not a SAMA list (SAMA publishes none). Codes 80 and 15
+// are corroborated by SAMA's IBAN examples; 40 and 50 are legacy codes of merged
+// banks. Arabic names for SNB, SAB and Emirates NBD are UNVERIFIED. Digital-bank
+// codes are not publicly documented. Unknown code -> no name.
+export const BANKS = {
+  "05": ["مصرف الإنماء", "Alinma Bank"],
+  "10": ["البنك الأهلي السعودي", "Saudi National Bank"],
+  "15": ["بنك البلاد", "Bank AlBilad"],
+  "20": ["بنك الرياض", "Riyad Bank"],
+  "30": ["البنك العربي الوطني", "Arab National Bank"],
+  "40": ["البنك الأهلي السعودي (سابقًا سامبا)", "Saudi National Bank (formerly Samba)"],
+  "45": ["البنك السعودي الأول", "Saudi Awwal Bank"],
+  "50": ["البنك السعودي الأول (سابقًا البنك الأول)", "Saudi Awwal Bank (formerly Alawwal Bank)"],
+  "55": ["البنك السعودي الفرنسي", "Banque Saudi Fransi"],
+  "60": ["بنك الجزيرة", "Bank AlJazira"],
+  "65": ["البنك السعودي للاستثمار", "Saudi Investment Bank"],
+  "80": ["مصرف الراجحي", "Al Rajhi Bank"],
+  "90": ["بنك الخليج الدولي - السعودية", "Gulf International Bank Saudi Arabia"],
+  "95": ["بنك الإمارات دبي الوطني", "Emirates NBD"],
+};
+
+function mod97(s) {
+  const rearranged = s.slice(4) + s.slice(0, 4);
+  let numeric = "";
+  for (const c of rearranged) numeric += parseInt(c, 36).toString();
+  // Chunked remainder: the numeric string is far beyond Number precision.
+  let rem = 0;
+  for (let i = 0; i < numeric.length; i += 7) {
+    rem = Number(String(rem) + numeric.slice(i, i + 7)) % 97;
+  }
+  return rem;
+}
+
+/**
+ * Saudi IBAN: 24 chars, ^SA[0-9]{4}[A-Z0-9]{18}$, ISO 13616 mod-97 === 1.
+ * Layout SA + 2 check digits + 2-digit bank code + 18 account characters
+ * (ISO/SWIFT registry, secondary). A mod-97-valid IBAN is still unconfirmed:
+ * account ownership is confirmed by the bank.
+ */
+export function iban(value) {
+  const s = normalizeDigits(value, true).toUpperCase();
+  const fail = (key) => ({ ok: false, error_key: key, value: s, bank_code: null, bank_ar: null, bank_en: null });
+  if (s === "") return fail("iban.required");
+  if (!s.startsWith("SA")) return fail("iban.country");
+  if (s.length !== 24) return fail("iban.length");
+  if (!/^SA[0-9]{4}[A-Z0-9]{18}$/.test(s)) return fail("iban.format");
+  if (mod97(s) !== 1) return fail("iban.checksum");
+  const code = s.slice(4, 6);
+  const [ar, en] = BANKS[code] ?? [null, null];
+  return { ok: true, error_key: null, value: s, bank_code: code, bank_ar: ar, bank_en: en };
+}
+
+// ---------------------------------------------------------------------------
+// Amounts (business-and-money.md "Amount input")
+// ---------------------------------------------------------------------------
+
+const AMOUNT_RE = /^([0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)(?:\.([0-9]+))?$/;
+
+/**
+ * Parse an amount to integer halalas (1 SAR = 100 halalas) as a BigInt, built
+ * from the digit strings, never via float (business-and-money.md: bigint above
+ * 2^53). Note JSON.stringify throws on BigInt; convert at the boundary.
+ *
+ * Accepts 1234.5, 1,234.50 and ١٬٢٣٤٫٥ (U+066C thousands, U+066B decimal).
+ * Grouping only in valid positions (rejects 1,5); at most 2 decimals.
+ * The Arabic comma U+060C is punctuation, not a separator, and is rejected.
+ * Not specified by the reference, so rejected here: a sign, a leading ".5",
+ * a trailing ".", and spaces as group separators. Unit prices and quantities
+ * (more decimals, ZATCA) need a different parser at their own scale.
+ */
+export function parseAmount(value) {
+  const s = normalizeDigits(value).trim().replace(/٬/g, ",").replace(/٫/g, ".");
+  if (s === "") return { ok: false, error_key: "amount.required", halalas: null };
+  const m = AMOUNT_RE.exec(s);
+  if (!m) {
+    const key = /^[0-9,]+(?:\.[0-9]*)?$/.test(s) && s.includes(",") ? "amount.grouping" : "amount.format";
+    return { ok: false, error_key: key, halalas: null };
+  }
+  const frac = m[2] ?? "";
+  if (frac.length > 2) return { ok: false, error_key: "amount.decimals", halalas: null };
+  const whole = m[1].replace(/,/g, "");
+  return { ok: true, error_key: null, halalas: BigInt(whole) * 100n + BigInt(frac.padEnd(2, "0")) };
+}
+
+// ---------------------------------------------------------------------------
+// Arabic search normaliser (search-and-discovery.md) - index and query only
+// ---------------------------------------------------------------------------
+
+const TASHKEEL_RE = /[ً-ْٰـ]/g;
+const FOLD = { "أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ی": "ي", "ک": "ك", "ة": "ه", "ؤ": "و", "ئ": "ي" };
+const FOLD_RE = /[أإآٱىیکةؤئ]/g;
+const FOLD_NO_HAMZA_RE = /[أإآٱىیکة]/g;
+// "Long enough" is not defined by the reference; this minimum is a choice.
+export const STEM_MIN_REMAINDER = 3;
+
+function lightStem(token) {
+  // Array.from counts code points, like Python len().
+  const len = (t) => Array.from(t).length;
+  if ((token[0] === "و" || token[0] === "ف") && len(token) - 1 >= STEM_MIN_REMAINDER) token = token.slice(1);
+  if ((token[0] === "ب" || token[0] === "ل") && len(token) - 1 >= STEM_MIN_REMAINDER) token = token.slice(1);
+  if (token.startsWith("ال") && len(token) - 2 >= STEM_MIN_REMAINDER) token = token.slice(2);
+  return token;
+}
+
+/**
+ * Fold spelling variants for matching. Apply to the index and the query ONLY;
+ * never write the result back to the record.
+ *
+ * 1. Unicode NFKC; digits to ASCII.
+ * 2. Remove tashkeel (U+064B-U+0652, U+0670) and tatweel (U+0640).
+ * 3. Fold أ إ آ ٱ -> ا; ى ی -> ي; ک -> ك; ة -> ه; ؤ -> و and ئ -> ي
+ *    (foldHamza=false keeps ؤ/ئ, for a second, more precise field).
+ * 4. Lowercase Latin; strip bidi marks.
+ * 5. Optional light stemming of «ال», «و», «ب», «ل», «ف» prefixes when the
+ *    remainder is at least STEM_MIN_REMAINDER letters. Don't use it for names.
+ */
+export function arabicSearchNormalize(text, { foldHamza = true, lightStem: stem = false } = {}) {
+  let s = String(text).normalize("NFKC");
+  s = normalizeDigits(s); // also strips bidi marks (step 4), harmless here
+  s = s.replace(TASHKEEL_RE, "");
+  s = s.replace(foldHamza ? FOLD_RE : FOLD_NO_HAMZA_RE, (c) => FOLD[c]);
+  s = s.toLowerCase().replace(BIDI_RE, "");
+  if (stem) s = s.split(/\s+/).filter(Boolean).map(lightStem).join(" ");
+  return s;
+}
+
+// ---------------------------------------------------------------------------
+// Hijri (calendar-time.md "Hijri implementation") - Intl / ICU islamic-umalqura
+// ---------------------------------------------------------------------------
+
+// ICU's Umm al-Qura table covers 1300-1600 AH; outside it ICU silently falls
+// back to the arithmetic calendar (older ICU builds covered 1318-1480).
+// Python hijridate covers 1343-1500 AH. Pin one converter and share its bounds:
+// a pipeline using both must reject outside 1343-1500 AH.
+export const ICU_MIN_YEAR = 1300;
+export const ICU_MAX_YEAR = 1600;
+
+const HIJRI_FMT = new Intl.DateTimeFormat("en-SA-u-ca-islamic-umalqura-nu-latn", {
+  timeZone: "UTC",
+  year: "numeric",
+  month: "numeric",
+  day: "numeric",
+});
+
+/**
+ * Gregorian -> Umm al-Qura parts. The date is fixed at 12:00 UTC and formatted
+ * in the UTC zone to avoid off-by-one errors at midnight.
+ */
+export function gregorianToHijri(year, month, day, { minYear = ICU_MIN_YEAR, maxYear = ICU_MAX_YEAR } = {}) {
+  const fail = (key) => ({ ok: false, error_key: key, hijri: null });
+  if (HIJRI_FMT.resolvedOptions().calendar !== "islamic-umalqura") return fail("date.converter_missing");
+  const d = new Date(Date.UTC(year, month - 1, day, 12));
+  d.setUTCFullYear(year); // Date.UTC maps years 0-99 to 1900-1999
+  if (Number.isNaN(d.getTime()) || d.getUTCMonth() !== month - 1 || d.getUTCDate() !== day) return fail("date.invalid");
+  const parts = Object.fromEntries(HIJRI_FMT.formatToParts(d).map((p) => [p.type, p.value]));
+  const hijri = { year: Number(parts.year), month: Number(parts.month), day: Number(parts.day) };
+  if (!(hijri.year >= minYear && hijri.year <= maxYear)) return fail("date.hijri_out_of_range");
+  return { ok: true, error_key: null, hijri };
+}
+
+// ---------------------------------------------------------------------------
+// Self-test (vectors from the reference files)
+// ---------------------------------------------------------------------------
+
+function selfTest() {
+  let passed = 0;
+  let failed = 0;
+  const eq = (a, b) => JSON.stringify(a, (_, v) => (typeof v === "bigint" ? `${v}n` : v)) ===
+    JSON.stringify(b, (_, v) => (typeof v === "bigint" ? `${v}n` : v));
+  const check = (name, got, want) => {
+    if (eq(got, want)) passed++;
+    else {
+      failed++;
+      console.log(`FAIL ${name}: got ${String(JSON.stringify(got, (_, v) => (typeof v === "bigint" ? `${v}n` : v)))}, want ${JSON.stringify(want, (_, v) => (typeof v === "bigint" ? `${v}n` : v))}`);
+    }
+  };
+
+  // Digits and bidi (arabic-ui.md, identity.md)
+  check("digits arabic-indic", normalizeDigits("٠١٢٣٤٥٦٧٨٩"), "0123456789");
+  check("digits persian", normalizeDigits("۰۱۲۳۴۵۶۷۸۹"), "0123456789");
+  check("bidi strip", normalizeDigits("‎⁨123⁩‏؜"), "123");
+  check("spaces/dashes", normalizeDigits("10 000-000 08", true), "1000000008");
+
+  // National ID (identity.md vectors)
+  let r = nationalId("1000000008");
+  check("id luhn valid", [r.ok, r.kind, r.luhn_ok, r.error_key], [true, "citizen", true, null]);
+  r = nationalId("1000000000");
+  check("id luhn invalid (soft)", [r.ok, r.luhn_ok, r.error_key], [true, false, "id.checksum"]);
+  check("id resident kind", nationalId("2000000006").kind, "resident");
+  check("id arabic-indic", nationalId("١٠٠٠٠٠٠٠٠٨").value, "1000000008");
+  check("id visitor -> kind", nationalId("3000000004").error_key, "id.kind");
+  check("id short", nationalId("100000000").error_key, "id.format");
+  check("id trailing newline", nationalId("1000000008\n").ok, true);
+  check("id citizen only", nationalId("2000000006", { citizenOnly: true }).error_key, "id.citizen_only");
+  check("id rtl override", nationalId("‮1000000008").error_key, "id.format");
+
+  // Mobile (contact-and-address.md, arabic-ui.md checklist)
+  const want = "+966501234567";
+  for (const inp of ["0501234567", "501234567", "966501234567", "+966501234567", "00966501234567",
+    "+966 0501234567", "+966 50 123 4567", "050-123-4567", "(050) 123 4567",
+    "٠٥٠١٢٣٤٥٦٧", "۰۵۰۱۲۳۴۵۶۷", "‎+966 50 123 4567‏", "جوال: 0501234567"]) {
+    check(`mobile ${JSON.stringify(inp)}`, mobile(inp).e164, want);
+  }
+  for (const inp of ["", "+", "0", "00", "9", "96", "05", "+966", "00966", "+9665", "050123"]) {
+    check(`mobile partial ${JSON.stringify(inp)}`, mobile(inp).state, "partial");
+  }
+  for (const [inp, key] of [["95", "phone.country"], ["+44 7700 900123", "phone.country"],
+    ["0112345678", "phone.not_mobile"], ["05012345678", "phone.too_long"],
+    ["05o1234567", "phone.format"], ["+9675", "phone.country"]]) {
+    r = mobile(inp);
+    check(`mobile invalid ${JSON.stringify(inp)}`, [r.state, r.error_key], ["invalid", key]);
+  }
+
+  // VAT (business-and-money.md, arabic-ui.md fixture)
+  r = vatNumber("300000000000003");
+  check("vat shape", [r.ok, r.vat_group], [true, false]);
+  check("vat group 11th digit", vatNumber("300000000010003").vat_group, true);
+  check("vat bad last digit", vatNumber("300000000000004").error_key, "vat.format");
+  check("vat 14 digits", vatNumber("30000000000003").error_key, "vat.format");
+
+  // UNN / CR (shape only, length inferred)
+  check("unn ok", unifiedNumber("7001234567").kind, "unn");
+  check("unn 9 digits strict", unifiedNumber("700123456").error_key, "unn.format");
+  check("unn 9 digits relaxed", unifiedNumber("700123456", { relaxLength: true }).ok, true);
+  check("cr rejected by default", unifiedNumber("1010123456").ok, false);
+  check("cr legacy accepted", unifiedNumber("1010123456", { acceptLegacyCr: true }).kind, "cr");
+
+  // IBAN (SAMA examples)
+  r = iban("SA0380000000608010167519");
+  check("iban SAMA 1", [r.ok, r.bank_code, r.bank_en], [true, "80", "Al Rajhi Bank"]);
+  r = iban("SA3915000999103143430001");
+  check("iban SAMA 2", [r.ok, r.bank_code, r.bank_en], [true, "15", "Bank AlBilad"]);
+  check("iban grouped", iban("SA03 8000 0000 6080 1016 7519").ok, true);
+  check("iban lower + arabic digits", iban("sa٠٣80000000608010167519").ok, true);
+  check("iban corrupted", iban("SA0380000000608010167518").error_key, "iban.checksum");
+  check("iban length", iban("SA038000000060801016751").error_key, "iban.length");
+  check("iban country", iban("GB0380000000608010167519").error_key, "iban.country");
+  check("iban format", iban("SA03X0000000608010167519").error_key, "iban.format");
+
+  // Amounts (business-and-money.md)
+  check("amount 1234.5", parseAmount("1234.5").halalas, 123450n);
+  check("amount 1,234.50", parseAmount("1,234.50").halalas, 123450n);
+  check("amount arabic", parseAmount("١٬٢٣٤٫٥").halalas, 123450n);
+  check("amount int", parseAmount("12").halalas, 1200n);
+  check("amount big", parseAmount("90,071,992,547,409.93").halalas, 9007199254740993n);
+  check("amount 1,5", parseAmount("1,5").error_key, "amount.grouping");
+  check("amount 12,34,567", parseAmount("12,34,567").error_key, "amount.grouping");
+  check("amount 3 decimals", parseAmount("1.234").error_key, "amount.decimals");
+  check("amount arabic comma", parseAmount("1،5").error_key, "amount.format");
+  check("amount negative", parseAmount("-5").error_key, "amount.format");
+
+  // Search normaliser (search-and-discovery.md)
+  check("search mecca", arabicSearchNormalize("مكة"), arabicSearchNormalize("مكه"));
+  check("search alef/tashkeel", arabicSearchNormalize("إِسْلامـــيّة"), "اسلاميه");
+  check("search ya", arabicSearchNormalize("مستشفى"), "مستشفي");
+  check("search persian ya/kaf", arabicSearchNormalize("کتابی"), "كتابي");
+  check("search hamza fold", arabicSearchNormalize("مسؤول بيئة"), "مسوول بييه");
+  check("search hamza kept", arabicSearchNormalize("مسؤول", { foldHamza: false }), "مسؤول");
+  check("search latin+digits", arabicSearchNormalize("‏iPhone ١٦"), "iphone 16");
+  check("search stem", arabicSearchNormalize("والمدينة بالرياض", { lightStem: true }), "مدينه رياض");
+  check("search stem short", arabicSearchNormalize("باب", { lightStem: true }), "باب");
+
+  // Hijri (calendar-time.md): 19 October 2026 = 8 Jumada I 1448
+  check("hijri calendar resolved", HIJRI_FMT.resolvedOptions().calendar, "islamic-umalqura");
+  check("hijri 2026-10-19", gregorianToHijri(2026, 10, 19).hijri, { year: 1448, month: 5, day: 8 });
+  check("hijri today 2026-10-24", gregorianToHijri(2026, 10, 24).hijri, { year: 1448, month: 5, day: 13 });
+  check("hijri invalid date", gregorianToHijri(2026, 2, 30).error_key, "date.invalid");
+  check("hijri below ICU bound", gregorianToHijri(1850, 1, 1).error_key, "date.hijri_out_of_range");
+  check("hijri above ICU bound", gregorianToHijri(2200, 1, 1).error_key, "date.hijri_out_of_range");
+  check("hijri hijridate bounds", gregorianToHijri(1900, 1, 1, { minYear: 1343, maxYear: 1500 }).error_key, "date.hijri_out_of_range");
+
+  console.log(`saudi-fields.mjs: ${passed} passed, ${failed} failed (node ${process.version}, ICU ${process.versions.icu})`);
+  return failed ? 1 : 0;
+}
+
+if (process.argv.includes("--test")) {
+  process.exitCode = selfTest();
+}

@@ -64,7 +64,7 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
 - **Zakat** for Saudi/GCC-owned businesses: 2.5% of the zakat base for a **Hijri** year. A zakat year of another length is pro-rated by days (2.5% ÷ Hijri-year days × actual days; about 2.5777% for a 365-day Gregorian year). Take the period rule from the current Zakat Implementing Regulation (**verify** article and wording).
 - **Corporate income tax** (20%, **verify**) on the non-Saudi ownership share.
 - Withholding tax on payments to non-residents.
-- Excise tax on tobacco, sugary drinks and energy drinks.
+- Excise tax on tobacco, sugary drinks and energy drinks; sweetened drinks moved to sugar-content tiers from 1 Jan 2026 (**secondary-only**, KPMG and Argaam; **verify** rates with ZATCA).
 - **RETT** (Real Estate Transaction Tax), 5% (**verify**), on property disposals (not VAT).
 
 ## Check before delivering

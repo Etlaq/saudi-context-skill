@@ -97,7 +97,7 @@ Mask identifiers in lists and logs to the last four characters. Field formats: `
 | **NCA CCC-2:2024** | Cloud providers and tenants serving those entities. |
 | **Government Cloud First Policy** (MCIT, October 2020; earlier text a February 2019 draft; approval status **unverified**) | Government entities (excluding SAMA and defence/security bodies). Level 1–2 (top secure, secure) data goes to the government cloud (NIC) if it meets the requirements, otherwise approved internal hosting; Level 3 (restricted) needs NDMO approval for commercial government cloud; Level 4 (open) may use commercial government cloud providers. **verify** against current DGA/NDMO rules. |
 | **CST cloud regulations** | Providers are licensed by class; higher classes may host more sensitive government data. |
-| **SAMA** | Cyber Security Framework; material outsourcing (including cloud) needs SAMA no-objection, with justification for any provider outside KSA (secondary-only; SAMA sites were unreachable). Check the SAMA Rulebook. |
+| **SAMA** | Cyber Security Framework; cloud use needs SAMA approval before contracting, and in principle only cloud services located in Saudi Arabia; services outside need explicit SAMA approval (SAMA Rulebook, Cloud Computing; **verify** the current version). |
 
 As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) and an Alibaba partner region (Riyadh) were reported GA; Microsoft is expected in November 2026 and AWS in December 2026, and neither was live yet. Confirm on the provider's region page.
 
@@ -126,6 +126,7 @@ Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud reg
 
 - PDPL text (SDAIA): https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL
 - Implementing Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2
+- SAMA Rulebook, Cloud Computing: https://rulebook.sama.gov.sa/en/343-cloud-computing-0
 - Transfer Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/RegulationonPersonalDataTransferOutsidetheKingdom
 - SDAIA Standard Contractual Clauses: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/StandardContractualClauses
 - Controller registration rules: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/Rulesandguidelinesp2
@@ -133,4 +134,4 @@ Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud reg
 - CST Cloud Computing Services Provisioning Regulations: https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1550 ; Cloud First Policy (October 2020): https://www.mcit.gov.sa/sites/default/files/cloud_policy_en.pdf ; February 2019 draft: https://www.mcit.gov.sa/sites/default/files/ksa_cloud_first_policy_en.pdf
 - Second sources: DLA Piper https://www.dlapiperdataprotection.com/index.html?c=SA&t=law ; Mayer Brown (2023, 2024); Latham & Watkins (2023).
 - Cloud regions: Google https://docs.cloud.google.com/docs/dammam-region-access ; Oracle https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm ; Microsoft https://news.microsoft.com/source/emea/2026/02/microsoft-confirms-saudi-arabia-datacenter-region-available-for-customers-to-run-cloud-workloads-from-q4-2026/ ; AWS https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia
-- Unverified or secondary-only: SAMA Cyber Security Framework and outsourcing details (secondary-only); SAMA in-Kingdom cloud requirement (unverified); NDMO classification and localization text (unverified); whether SDAIA has published an adequacy list (none found in 2026 searches; no official statement fetched); a move of competence to NDMO (unverified); the AWS region code and the Alibaba partner operator (unverified).
+- Unverified or secondary-only: SAMA Cyber Security Framework details beyond cloud (secondary-only); NDMO classification and localization text (unverified); whether SDAIA has published an adequacy list (none found in 2026 searches; no official statement fetched); a move of competence to NDMO (unverified); the AWS region code and the Alibaba partner operator (unverified).

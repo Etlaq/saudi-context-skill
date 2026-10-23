@@ -20,7 +20,8 @@ Tone and conventions per channel: government, B2B, consumer, social, service, tr
 | Corporate / B2B | Bilingual; English-first acceptable for B2B tech/finance | MSA or plain professional English | Confident, measured | Gregorian |
 | Consumer marketing | Arabic first | Neutral Saudi spoken; local dialect when targeting a region | Warm, playful | Gregorian; occasions by name |
 | Customer service | Customer's language | Polite neutral Saudi spoken Arabic with MSA anchors | Hospitable | As the customer writes them |
-| SMS / OTP / push | Arabic or bilingual | Short MSA | Neutral, explicit | Gregorian |
+| Transactional SMS / OTP / push | Arabic or bilingual | Short MSA | Neutral, explicit | Gregorian |
+| Marketing push / SMS | Arabic first | Neutral Saudi spoken (`copywriting.md`) | Warm, brief | Gregorian; occasions by name |
 
 By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialect and warmth; resolve a problem → apologise, act, then follow up in writing.
 
@@ -65,10 +66,10 @@ By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialec
 - SMS is regulated by the telecom regulator (CST): registered sender IDs by message type, explicit opt-in for promotional SMS, prompt opt-out, and quiet hours for promotional sends (different in Ramadan). OTP/service messages are exempt from quiet hours.
 - An OTP message carries the purpose, the validity period and a do-not-share warning:
 ```
-رمز التحقق لتسجيل الدخول إلى [الخدمة]: 482913
-صالح لمدة 5 دقائق. لا تشارك الرمز مع أي شخص.
-Your [Service] login code: 482913. Valid 5 min. Don't share it.
+رمز دخول [الخدمة]: 482913
+صالح 5 دقائق. لا تشاركه مع أحد.
 ```
+Keep the Arabic message within one UCS-2 segment (70 characters; `copywriting.md`); send the English version separately to English-language users rather than both in one message.
 - Payment OTPs name the amount and merchant. Emails: Arabic block first (`dir="rtl"`), subject in the user's language. Apply SMS-style quiet hours to marketing pushes too.
 - **OTP** (**product default** from a Saudi app's specification or UX review): 6 digits, stored hashed, 5-minute expiry, 5 attempts, 3 sends per 15 minutes, through a Saudi SMS provider with the sender name registered before launch.
 - **Errors from the backend** carry a code; the app renders the message in the user's language.

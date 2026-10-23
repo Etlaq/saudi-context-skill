@@ -14,7 +14,7 @@ Or clone so `SKILL.md` sits at `~/.claude/skills/saudi-context/SKILL.md`:
 git clone https://github.com/Etlaq/saudi-context-skill ~/.claude/skills/saudi-context
 ```
 
-The skill is guidance only — no code or tests.
+The skill is guidance plus small reference scripts (`scripts/`, Python and JavaScript, with self-tests).
 
 ## What it covers
 
@@ -29,6 +29,9 @@ The skill is guidance only — no code or tests.
 - **Vehicle plates** — the 17-letter mapping, reading order, plate form and storage
 - **Compliance** — VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency
 - **Business automation** — company setup, HR, Saudization, government platforms, forms and fields, tax and e-invoicing, data protection
+- **Transcreation** — English-to-Saudi-Arabic workflow, brand-voice template, termbase, Arabic plurals
+- **Sectors** — food and beverage, real estate, tourism and hospitality, fintech
+- **Worked examples** — Ramadan campaign, landing page, sign-up flow, B2G letter, store policies
 - **Sources & tools** — precedence, claim labels, which authority to check; MCP servers and APIs to query instead of memory
 
 ## Files
@@ -36,7 +39,11 @@ The skill is guidance only — no code or tests.
 | Path | Contents |
 |---|---|
 | `SKILL.md` | Global defaults and the routing table |
-| `references/language/` | Dialects, communication defaults, copywriting, Arabic slop, poetry, religious text |
+| `references/language/` | Dialects, communication defaults, copywriting, transcreation, Arabic slop, poetry, religious text |
+| `references/sectors/` | Food and beverage, real estate, tourism and hospitality, fintech |
+| `references/examples/` | Complete worked examples to adapt |
+| `scripts/` | Reference validators and normalisers with self-tests |
+| `CHANGELOG.md` | Change sets; read before editing |
 | `references/business/` | Marketing, content production, sales and e-commerce, operations, business culture |
 | `references/core/` | Calendar and time, sources, tools and MCP servers |
 | `references/localization/` | Arabic UI, digital product launch, search and discovery, forms and fields, license plates, field shapes |

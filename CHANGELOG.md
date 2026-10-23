@@ -1,0 +1,29 @@
+# Changelog
+
+One entry per change set, newest first. Several agents (Claude, Codex, GPT) work on this repo: run one editing session at a time, read this file and `git log` before starting, and add an entry when you finish.
+
+## 2026-10-24
+
+- **Worked examples:** Ramadan campaign, landing page, sign-up flow, B2G letter, store policies (`references/examples/`).
+- **New references:** `references/language/transcreation.md` (workflow, brand-voice template, termbase, Arabic plurals) and `references/sectors/` (food and beverage, real estate, tourism and hospitality, fintech).
+- **Reference scripts:** `scripts/` (field validators, phone normaliser, Arabic search normaliser, amount parser, Hijri), with self-tests.
+- **New sections:**
+  - brand and visual direction; Arabic voice-over and subtitles (`content-production.md`);
+  - subscriptions and BNPL placement (`sales-ecommerce.md`);
+  - research with Saudi users (`marketing.md`).
+- **Consistency fixes from the new files:** marketing vs transactional push register; one-segment OTP template; minister suffix «المحترم»; ID check-digit failure lets the user continue (flagged); search folds Persian ی/ک; Arabic plural ranges; SAMA cloud rule sourced to the SAMA Rulebook; finance and real-estate ad rules expanded; sugar-tier excise noted (secondary-only).
+- **Manual evaluation:** 8 tasks; 8 routing and consistency fixes (`research/reports/manual-evaluation-2026-10.md`).
+- **Codex audit (`research/reports/content-audit-2026-10-23.md`):** F01–F29 applied. Covers the expat contract term, EOSB, health insurance, PDPL lawful bases, transfers and ID copies, NPHIES, names, money precision, e-invoicing applicability, zakat, RHQ, the 2026 Copyright Law, Qafiyah and Nabati, and poetry tools.
+- **More new references:** `religious-text.md` (Quran, tafsir and hadith via MCP), `content-production.md`, `search-and-discovery.md`, `digital-product-launch.md`, `tools.md`.
+- **SMEs and startups** (`operations.md`); **performance marketing, B2B/LinkedIn, landing pages** (`marketing.md`).
+
+## 2026-10-23
+
+- Fixed the frontmatter: an HTML comment above `---` hid the skill's description.
+- Bounded the maintenance note: agents flag a due update instead of rewriting the skill mid-task.
+- Applied the findings from four reviewers and from GPT. Among them: MISA licence → registration, ID-image classification, Saudization dates, e-commerce return window, procurement law date, IBAN alphanumerics, plate wording, the slop-pass comma rule, honorifics, and the "neutral Saudi spoken" register name.
+- Added Qafiyah (poetry reference and MCP) to `poetry.md`.
+
+## 2026-10-20
+
+- Initial skill, reorganised into `references/` subfolders; register renamed from "white Najdi"; monthly maintenance note.

@@ -39,9 +39,9 @@ How Saudi users find things: Arabic search behaviour, SEO for Saudi sites, app-s
 Apply in this order to a copy of the text used for matching:
 1. Unicode NFKC; digits to ASCII (`arabic-ui.md`).
 2. Remove tashkeel (U+064B–U+0652, U+0670) and tatweel (U+0640).
-3. Fold alef forms أ إ آ ٱ → ا; ى → ي; ة → ه; ؤ → و and ئ → ي (or keep hamza forms in a second field for precision).
+3. Fold alef forms أ إ آ ٱ → ا; ى and Persian ی → ي; Persian ک → ك; ة → ه; ؤ → و and ئ → ي (or keep hamza forms in a second field for precision).
 4. Lowercase Latin; strip bidi marks (U+200E, U+200F, U+061C, U+2066–U+2069).
-5. Optional light stemming: strip «ال», «و», «ب», «ل», «ف» prefixes when the remainder is long enough; don't use aggressive stemmers for names.
+5. Optional light stemming: strip «ال», «و», «ب», «ل», «ف» prefixes when at least 3 letters remain; don't use aggressive stemmers for names.
 
 Most search engines ship an Arabic analyser that does steps 2–3 (for example Elasticsearch/OpenSearch `arabic_normalization`); check what it folds and add the missing steps. Never write the folded form back to the record: «مكة» and «مكه» display as typed.
 

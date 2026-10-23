@@ -1,0 +1,120 @@
+# Example: Arabic-first landing page for a grocery app
+
+Purpose: a complete Arabic landing page for a consumer grocery-delivery app, in the section order `../business/marketing.md` sets, with its English counterpart and meta tags.
+
+> **Pattern: adapt, don't copy.** «رفّ» (Raff) and every identifier below are invented placeholders. Each `[fill]` is a real figure from the business or the line is cut; reviews are real, attributed customers or nothing. Legal text needs a lawyer's review.
+
+**Rules applied**
+- Section order, trust strip, delivery and returns: [../business/marketing.md](../business/marketing.md) (Landing pages)
+- Lines: Saudi spoken H1, verb-first CTAs, MSA FAQ: [../language/copywriting.md](../language/copywriting.md)
+- Required disclosures, 7-day window, B2C VAT-inclusive prices: [../business/sales-ecommerce.md](../business/sales-ecommerce.md)
+- Riyal sign, Western digits, bidi isolation, RTL: [../localization/arabic-ui.md](../localization/arabic-ui.md)
+- Arabic title and description, `hreflang`: [../localization/search-and-discovery.md](../localization/search-and-discovery.md)
+- Tracking consent before pixels: [../localization/digital-product-launch.md](../localization/digital-product-launch.md)
+- Slop pass and page-content patterns: [../language/arabic-slop.md](../language/arabic-slop.md)
+
+**Rendering notes.** Prices below are shown in plain text (`9 ر.س`); on the page, one component renders the SAMA riyal SVG to the left of the number with a space, accessible name «ريال سعودي». Phone, CR, VAT number and URLs sit in `<bdi dir="ltr">`. Page: `lang="ar-SA" dir="rtl"` at `/`, English at `/en/`.
+
+## Meta (Arabic page)
+
+| Tag | Value |
+|---|---|
+| `<title>` | توصيل مقاضي البيت خلال 45 دقيقة في الرياض \| رفّ |
+| meta description | اطلب خضارك ومقاضي البيت من تطبيق رفّ، ويوصلك الطلب خلال 45 دقيقة في أحياء الرياض المشمولة. ادفع بمدى أو Apple Pay أو تابي. |
+| `og:locale` | `ar_SA`, alternate `en_SA` |
+
+"45 دقيقة" is a `[fill]`: the measured median for the named service zone, or remove it.
+
+## Page (Arabic)
+
+**1. Hero**
+
+> # مقاضيك عند بابك خلال 45 دقيقة
+> في أحياء الرياض المشمولة، من الساعة 7 صباحًا إلى 1 بعد منتصف الليل.
+> رسوم التوصيل 9 ر.س شاملة الضريبة، ومجانًا للطلبات فوق 150 ر.س.
+> **[حمّل التطبيق]**
+
+**2. Benefits, each with its proof**
+
+| Benefit (Saudi spoken heading) | Proof line (MSA) |
+|---|---|
+| توصيل خلال 45 دقيقة | متوسط زمن التوصيل في الرياض خلال آخر 90 يومًا: [fill] دقيقة. |
+| خضار وفاكهة طازجة، أو نبدّلها | إذا وصلك صنف تالف، صوّره من التطبيق خلال 24 ساعة، ونستبدله أو نعيد قيمته. |
+| اختر موعد التوصيل اللي يناسبك | مواعيد كل ساعة، ويمكنك تغيير الموعد قبل تجهيز الطلب. |
+| ادفع بالطريقة اللي تريحك | مدى، وApple Pay، والبطاقات الائتمانية، والتقسيط مع تابي. |
+
+Four benefits because the product has four; a fifth needs its own proof.
+
+**3. Trust strip**
+
+> شركة رفّ للتجارة
+> الرقم الموحد: 7000000000 (مثال)، الرقم الضريبي: 300000000000003 (مثال)
+> متجر موثّق في المركز السعودي للأعمال [شارة business.sa بعد التحقق من طريقة عرضها الحالية]
+> [شعارات وسائل الدفع: مدى، Apple Pay، Visa، Mastercard، تابي]
+> «[نص مراجعة حقيقية]»، [الاسم الأول] من [المدينة]
+
+Logos stay unmirrored. Real reviews only, with the customer's permission; no stock names.
+
+**4. Delivery and returns**
+
+| المنطقة | مدة التوصيل | الرسوم (شاملة الضريبة) |
+|---|---|---|
+| الرياض، الأحياء المشمولة | خلال 45 دقيقة، أو في الموعد الذي تختاره | 9 ر.س، ومجانًا فوق 150 ر.س |
+| الرياض، باقي الأحياء | في اليوم التالي | 15 ر.س |
+| خارج الرياض | لا نوصّل حاليًا | — |
+
+> **الاسترجاع:** يحق لك إرجاع المنتجات غير القابلة للتلف خلال 7 أيام من الاستلام، بحالتها الأصلية ودون استخدام. تُستثنى الأطعمة الطازجة والمبرّدة، ويُستبدل التالف منها أو تُعاد قيمته وفق سياسة الطازج أعلاه. [سياسة الاسترجاع كاملة]
+> **الدعم:** واتساب +966 5X XXX XXXX يوميًا من 8:00 صباحًا إلى 12:00 منتصف الليل بتوقيت الرياض.
+
+Map the statutory window and exclusions to the current E-Commerce Law text (**verify**); store policy in `store-policies.md`.
+
+**5. FAQ (MSA)**
+
+- **ما طرق الدفع المتاحة؟** بطاقة مدى، وApple Pay، والبطاقات الائتمانية، والتقسيط عبر تابي. لا نقبل الدفع عند الاستلام حاليًا.
+- **هل الأسعار شاملة ضريبة القيمة المضافة؟** نعم، جميع الأسعار المعروضة شاملة الضريبة، وتصلك فاتورة ضريبية إلكترونية مع كل طلب.
+- **ما المناطق التي تخدمونها؟** نوصّل حاليًا داخل الرياض فقط. أدخل عنوانك في التطبيق لتعرف مدة التوصيل إلى حيّك.
+- **كيف أُرجع منتجًا؟** اختر الطلب من «طلباتي» ثم «إرجاع منتج». نستلم المنتج من بابك، ونعيد المبلغ إلى وسيلة الدفع الأصلية خلال [fill] أيام عمل من استلامه.
+- **ماذا لو وصل منتج تالف أو ناقص؟** أبلغنا من التطبيق خلال 24 ساعة مع صورة، ونستبدله أو نعيد قيمته.
+- **هل يشمل الضمان الأجهزة الصغيرة؟** نعم، تخضع الأجهزة لضمان الشركة المصنّعة المذكور في صفحة كل منتج.
+
+**6. Closing CTA**
+
+> ## مقاضي الأسبوع؟ خلّها علينا
+> **[حمّل التطبيق]**   [كلّمنا على واتساب]
+
+## Page (English)
+
+Transcreated for English readers, not a word-for-word copy; same facts, same `[fill]` slots.
+
+| Tag | Value |
+|---|---|
+| `<title>` | Grocery delivery in 45 minutes in Riyadh \| Raff |
+| meta description | Order fresh produce and household groceries on the Raff app, delivered within 45 minutes in covered Riyadh districts. Pay with mada, Apple Pay or Tabby. |
+
+> # Groceries at your door in 45 minutes
+> Covered Riyadh districts, 7 am to 1 am. Delivery SAR 9 incl. VAT; free over SAR 150.
+> **[Download the app]**
+
+**Benefits:** *Delivery in 45 minutes* (Riyadh median, last 90 days: [fill] min) · *Fresh, or we replace it* (photo a damaged item in the app within 24 hours; we replace or refund it) · *Pick your slot* (hourly slots, changeable until packing starts) · *Pay your way* (mada, Apple Pay, credit cards, Tabby instalments).
+
+**Trust strip:** Raff Trading Company · CR / Unified No. 7000000000 (placeholder) · VAT No. 300000000000003 (placeholder) · Business Platform verified store · payment logos · real reviews with first name and city.
+
+**Delivery and returns:** covered Riyadh districts within 45 minutes or your slot (SAR 9, free over SAR 150); other Riyadh districts next day (SAR 15); outside Riyadh not yet served. Return non-perishable items unused within 7 days of delivery; fresh and chilled food is excluded and covered by the freshness promise. WhatsApp support daily 8 am–midnight, Riyadh time.
+
+**FAQ**
+- **How can I pay?** mada, Apple Pay, credit cards, or Tabby instalments. We don't take cash on delivery yet.
+- **Do prices include VAT?** Yes. Every price shown includes VAT, and each order comes with an electronic tax invoice.
+- **Where do you deliver?** Riyadh only for now. Enter your address in the app to see the delivery time to your district.
+- **How do I return an item?** Open the order in "My orders" and choose "Return an item". We collect it from your door and refund the original payment method within [fill] business days of receiving it.
+- **What if an item arrives damaged or missing?** Tell us in the app within 24 hours, with a photo, and we'll replace or refund it.
+- **Are small appliances under warranty?** Yes, the manufacturer's warranty shown on each product page applies.
+
+**Closing:** *Weekly shop? Leave it to us.* [Download the app] · [Chat on WhatsApp]
+
+## Checks run
+
+- Slop pass: no «يتم», «بشكل», «الخاص بك» or «قم بـ»; no "leading/innovative" filler; four benefits from four facts; every number either real or `[fill]`.
+- Register: H1 and benefit headings Saudi spoken («اللي يناسبك», «خلّها علينا»); proof lines, returns and FAQ in MSA; one register per line.
+- «اللي» in two benefit headings is spoken Saudi; switch to «الذي» if the brand voice is MSA throughout [verify].
+- Free delivery over a threshold is a standing price rule here; if it runs as a time-limited offer, it needs an MoC promotion licence (**verify**).
+- Pixels fire only after the Arabic/English consent banner choice.

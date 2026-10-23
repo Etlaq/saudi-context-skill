@@ -82,7 +82,7 @@ Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُ�
 | Others (formal) | «الأستاذ/ة»، «الدكتور/ة»، «المهندس/ة» | «المحترم/ة» |
 | Organisations | «السادة/ شركة … المحترمين» | — |
 
-Royal titles follow genealogy, not office; «معالي» vs «سعادة» follows rank. When unsure, copy the title exactly as the recipient's own office or official media uses it, or ask. Use one suffix only («حفظه الله» for royals and very senior figures, «المحترم» otherwise).
+Royal titles follow genealogy, not office; «معالي» vs «سعادة» follows rank. When unsure, copy the title exactly as the recipient's own office or official media uses it, or ask. Use one suffix only: «حفظه الله» for the King, the Crown Prince and other royals; «المحترم» for ministers and officials («معالي وزير … المحترم»), unless the office's own correspondence uses «حفظه الله».
 
 ### Neutral Saudi spoken Arabic (educated Najdi base)
 
