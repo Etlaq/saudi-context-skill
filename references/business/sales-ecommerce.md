@@ -8,7 +8,7 @@ Online stores, payments, logistics, retail and F&B, B2B and government (B2G) sal
 2. **Show VAT-inclusive prices and the full total before payment,** including shipping and any cash-on-delivery fee, above the pay button.
 3. **Offer the local payment stack:** mada, Apple Pay, cards, and buy-now-pay-later (e.g. Tabby, Tamara). Cash on delivery is optional and secondary.
 4. **Write a clear return/exchange policy** that meets the statutory consumer right. Publish delivery times by region and honour them.
-5. **Assume registration is needed:** a Commercial Registration (or freelance licence), e-store registration on the Ministry of Commerce (MoC)/Saudi Business Center platform, and a VAT number over the threshold. Ask the user's entity type before writing compliance text.
+5. **Assume registration is needed:** a Commercial Registration (or freelance licence), e-store registration on the Saudi Business Center's Business Platform (business.sa, MoC), and a VAT number over the threshold. Ask the user's entity type before writing compliance text.
 6. **Relationship before transaction in B2B and B2G:** several meetings, a senior sponsor, a longer cycle than in Western markets.
 7. **Government bids need Saudi presence:** a Saudi entity, Etimad registration and local content documents. For foreign groups, assess RHQ status or an approved exception for the entity, tender and date. Flag it early.
 8. **Support customers on WhatsApp**, with a fast human option. Send order updates in Arabic by SMS or WhatsApp.
@@ -65,6 +65,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - **Ramadan and Eid commerce:** the calendar rules — unchanged billing and subscriptions, purchase and delivery windows stated separately in Riyadh time, accepted orders unaffected by a moon-date correction, overnight slots dated by their start — are in `../core/calendar-time.md`.
 - Reviews matter (Google Maps, marketplace ratings, X). Fake reviews and undisclosed paid endorsements carry legal risk.
 - State warranty terms on the product page; customers expect a locally honoured warranty.
+- **B2B price lists and SaaS pricing pages** for business buyers may show prices before VAT if each one is clearly labelled «غير شامل ضريبة القيمة المضافة» and the VAT is added before payment; consumer-facing prices always include VAT (**product default**; **verify** with MoC for mixed audiences).
 - Charm prices (99, 149, 199) and round premium prices are both common. Shoppers wait for White Friday, National Day, Ramadan/Eid and official sales seasons; discount rules in `marketing.md`.
 - **Policies where they apply:** show refund windows as live dates, renewal and cancellation terms at the point of purchase, and what each tier excludes; enforce the same rules in the backend.
 - **Consumer terms (drafting checklist; legal review required):** Arabic as the governing text («حُررت هذه الشروط باللغة العربية، وهي النص المعتمد»); Saudi law and a named competent court; a pre-payment summary the buyer confirms; withdrawal rights consistent with the E-Commerce Law; stated refund and complaint timelines with the right to approach the regulator kept; suspension only on listed grounds with written reasons; advance notice of changes, with reductions in rights not applied to packages already bought.
@@ -130,7 +131,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 ## Check before delivering
 - [ ] The return policy states the statutory 7-day window; no "all sales final" wording.
 - [ ] Shipping and COD fees show before the pay button; checkout offers mada, Apple Pay and BNPL, COD secondary.
-- [ ] E-store registration is named as the MoC/Saudi Business Center platform, not "Maroof".
+- [ ] E-store registration is named as the Business Platform (business.sa), not "Maroof".
 - [ ] Exact fees, penalties, guarantee percentages and commissions carry "verify".
 - [ ] The procurement law applied is the one in force on the tender date.
 - [ ] Foreign bidders get an assessment of entity, tender, current RHQ rule and any approved exception, not a blanket RHQ requirement.

@@ -97,7 +97,7 @@ Fields adapt as the user types (plates already do: `license-plates.md`):
 - **Format on blur only** where live grouping fights the caret or the user: amounts, email, names.
 - The live value of a complete input equals the plain normalizer's output, so the server-side schema stays the source of truth.
 - **Prefixes stay editable:** a prefilled `SA` (IBAN) or `+966` must be deletable and retypable; a locked prefix blocks pasting the full value.
-- **Ask late:** request an ID or Iqama only at the step that needs it (for example the first payout) and verify through the issuer's channel; verify a phone when it starts to matter rather than with OTPs at sign-up.
+- **Ask late:** request an ID or Iqama only at the step that needs it (for example the first payout) and verify through the issuer's channel; verify a phone when it starts to matter. Where the phone is the login (the consumer default, `digital-product-launch.md`), the login OTP is that verification; don't add a second one.
 - **Dedupe on the canonical form:** store phones as E.164 from day one. Data that already mixes `+966`, `966` and `05` forms can be matched on the last nine digits during clean-up.
 - **Place names:** store the official Arabic and English names from the source list as separate fields; a single mixed string («… · Irqah») breaks direction.
 - **User-created content** (a group, a programme, a listing): require a name in either language and make the other optional.

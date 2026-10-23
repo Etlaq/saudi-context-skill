@@ -98,7 +98,7 @@ Production (scripts, creator briefs, captions, community replies): `content-prod
 - Sales cycle, proposals and B2G rules: `sales-ecommerce.md`.
 
 ### Landing pages
-Page structure for Saudi consumer pages; lines and copy order follow `../language/copywriting.md` (Format notes), layout and RTL `../localization/arabic-ui.md`. Arabic is the default URL, English one tap away.
+This file owns the page structure for Saudi consumer pages; the lines follow `../language/copywriting.md`, layout and RTL `../localization/arabic-ui.md`. Arabic is the default URL, English one tap away.
 1. **Hero:** headline in neutral Saudi spoken Arabic with the concrete benefit, the VAT-inclusive price where a price is shown, one CTA.
 2. **Benefits:** as many as the product really has, each with proof.
 3. **Trust strip:** legal name, CR or Unified Number, VAT number, the e-store verification from the Business Platform (business.sa; it replaced Maroof for e-store registration in 2023, **verify** current display), payment logos (mada, Apple Pay, BNPL), Saudi reviews with first name and city. Required disclosures: the store checklist in `sales-ecommerce.md`.

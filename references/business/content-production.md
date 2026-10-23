@@ -68,7 +68,7 @@ Include, in Arabic and English:
 The annual calendar and its moments are in `marketing.md`; dates in `../core/calendar-time.md`.
 
 - **Ramadan:** brief creators and shoot 6–8 weeks before (creators are booked early; filming in Ramadan days is slower). Ramadan dates are provisional until announced, so plan copy that survives a one-day shift.
-- **Posting windows in Ramadan:** after iftar and after taraweeh into late night; avoid food content before iftar.
+- **Posting windows in Ramadan:** after iftar and after taraweeh into late night. Before iftar, ordering prompts are fine («سفرتك جاهزة قبل الأذان»), but show no one eating or drinking during fasting hours (`marketing.md`).
 - **National Day (23 Sep) and Founding Day (22 Feb):** wait for the year's official identity and slogan, then adapt; lead time 4–6 weeks.
 - **Salary week:** commerce pushes around the government payday (`marketing.md`).
 - **Cadence default:** Snapchat Stories and TikTok several times a week; feed posts fewer, higher quality; a monthly plan with one tentpole and weekly series (**product default**).
@@ -101,6 +101,6 @@ The annual calendar and its moments are in `marketing.md`; dates in `../core/cal
 
 Influencer licensing and ad labelling: General Authority of Media Regulation (GAMR, formerly GCAM). Synthetic media: SDAIA. Platform specs change often: check each platform's ad-spec page before final export.
 
-- GAMR: https://gamr.gov.sa
+- GAMR: https://gmedia.gov.sa
 - SDAIA Deepfakes Guidelines coverage: https://www.arabnews.com/node/2642878 ; https://www.biometricupdate.com/202608/saudi-arabia-issues-deepfake-guidelines-as-ai-driven-identity-threats-rise
 - Mawthooq licence background: https://www.arabnews.com/node/2176661/media ; https://www.clydeco.com/en/insights/2022/09/new-social-media-requirements-for-saudi-arabia

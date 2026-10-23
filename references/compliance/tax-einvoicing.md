@@ -23,7 +23,7 @@ VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields.
 - **Is the business in a Phase 2 wave?** ZATCA notifies each wave at least 6 months ahead, by revenue in reference years, and the thresholds keep falling. Ask whether they've been notified. If not, Phase 1 rules still apply, but design for Phase 2.
 - **Build or buy?** Steer toward a qualified provider or ERP module unless the team will maintain the full integration (onboarding, signing, hash chain, API errors, spec updates).
 - **Is VAT 15% for this supply?** Some supplies are zero-rated (exports, international transport, certain medicines and medical equipment, qualifying precious metals) and some are exempt (certain financial services, residential rent). If the supply might fall into one of these, ask.
-- **Is the business VAT-registered?** Registration is mandatory above a turnover threshold (commonly cited as SAR 375,000 a year, voluntary above SAR 187,500; **unverified**, no official text fetched). If unsure, flag it.
+- **Is the business VAT-registered?** Registration is mandatory above a turnover threshold (SAR 375,000 a year; voluntary above SAR 187,500, per ZATCA's registration service page; **verify**). If unsure, flag it.
 
 ## Core knowledge
 
@@ -89,4 +89,5 @@ Check rates, wave thresholds and technical specs every time against ZATCA's e-in
 - Developer portal and SDK: https://sandbox.zatca.gov.sa
 - Zakat: ZATCA FAQ archive (day-count rule): https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx ; ZATCA rules and regulations: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
 - Second sources: PwC tax summaries (rate history); EY and KPMG (Wave 25).
-- Unverified or secondary-only: registration thresholds of SAR 375,000 and 187,500 (repeated across 2026 secondary sources; no official text fetched); VAT rate history (secondary-only); waves 1–23 thresholds and dates (secondary-only or unverified); penalty amounts, reportedly SAR 5,000–50,000 per violation (secondary-only); the article number for record retention (unverified); QR tag 9's official wording is garbled in ZATCA's text.
+- VAT registration thresholds: https://zatca.gov.sa/en/eServices/Pages/eServices-002.aspx
+- Unverified or secondary-only: VAT rate history (secondary-only); waves 1–23 thresholds and dates (secondary-only or unverified); penalty amounts, reportedly SAR 5,000–50,000 per violation (secondary-only); the article number for record retention (unverified); QR tag 9's official wording is garbled in ZATCA's text.

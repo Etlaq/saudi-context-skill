@@ -5,7 +5,7 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 ## Defaults
 
 1. **Write in Arabic first and transcreate.** Start from the insight and the offer and write the Arabic line from them. Translate literally only specs, legal text and UI strings that must match.
-2. **Register** (`dialects.md`): consumer copy (ads, social, apps, push) in neutral Saudi spoken Arabic; corporate, B2B, B2G, finance disclosures, legal and press releases in MSA. A Najdi headline over an MSA body is fine; each line stays in one register.
+2. **Register** (`dialects.md`): consumer copy (ads, social, apps, push) in neutral Saudi spoken Arabic; corporate, B2B, B2G, finance disclosures, legal and press releases in MSA. A Saudi spoken headline over an MSA body is fine; each line stays in one register.
 3. **Lead with the concrete benefit** in consumer copy (a number, a time, a price). B2B and B2G copy is measured: context first, then evidence, no hard sell.
 4. **Keep it short and rhythmic.** Headlines and slogans of 2–6 words, ideally two balanced clauses (light saj').
 5. **Use generic masculine-singular imperatives** (اطلب، سجّل). Switch to feminine for women-targeted brands, to plural for family or social posts, or use gender-neutral nouns («التسجيل مجاني»).
@@ -103,7 +103,7 @@ Formats below are optional starting points; the facts set the number of benefits
 - **App stores:** name and subtitle carry the core benefit in Arabic. Keywords include both Saudi spoken and MSA synonyms (مقاضي، بقالة). Screenshots are RTL-mirrored with Arabic captions.
 - **Email subjects:** put the key words in the first ~35 characters; RTL truncation hides the end of the line.
 - **SMS:** Arabic uses UCS-2, so a single message is 70 characters (67 per concatenated segment). Put the brand name first. Sender ID and opt-out rules: `communication-defaults.md`.
-- **Landing pages:** benefit H1, then a CTA, then the real benefits, Saudi social proof (first name + city), how it works, an FAQ, and a footer with the commercial registration and VAT numbers.
+- **Landing pages:** section order and trust strip in `../business/marketing.md` (Landing pages); this file sets the lines: a benefit H1 in Saudi spoken Arabic, verb-first CTAs, an FAQ in MSA.
 - **OOH:** headline at top-right (where the RTL eye starts), logo and CTA at bottom-left. Arabic dominant on bilingual boards.
 - **Radio/VO:** roughly 2–2.5 Arabic words per second, so a 30-second spot is about 60–70 words. Cast the voice dialect to match the audience; read the legal line in MSA.
 - **B2B one-pager (MSA):** challenge → solution → quantified outcomes (as many as you can evidence) → why us (local team, local data hosting, ZATCA-ready, Saudization) → CTA.
