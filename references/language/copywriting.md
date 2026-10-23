@@ -26,6 +26,7 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 | B2B one-pager, LinkedIn | MSA | Professional, evidence-led | Local team, data hosting and compliance as proof points |
 | B2G, ministries, press releases | Formal MSA | Respectful, exact titles | Honorifics per `dialects.md` |
 | Customer service | Per `communication-defaults.md` | Courteous, solution-first | |
+| Video scripts, social content, creator briefs | Per this file for the lines | Per channel above | Production, creator briefs and formats: `../business/content-production.md` |
 | Religious season (Ramadan, Eid, Hajj) | Saudi spoken or MSA | Calmer, generous, sincere | Greetings first, offer second |
 
 **Ask the user when:**
@@ -53,7 +54,7 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 | ما شاء الله | Admiring a customer or person (a graduation, a new baby) | Praising your own product; edgy or frivolous content |
 | رمضان كريم / عيدكم مبارك / تقبّل الله | Seasonal greetings | Fused into a discount-code headline |
 
-- Keep Quranic verses and hadith out of ads.
+- Keep Quranic verses and hadith out of ads (quoting rules: `religious-text.md`).
 - Print «الله» and the Basmala only on durable items; keep them off bags, flyers and packaging.
 - Sell with everyday scenes, keeping the Kaaba, mosques and prayer scenes out of sales material.
 - Keep prayer, fasting and religious figures out of jokes.
@@ -63,14 +64,17 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 | Formula | Saudi spoken | MSA | Gloss |
 |---|---|---|---|
 | Benefit + time | مقاضيك عند بابك في 30 دقيقة | مشترياتك تصلك خلال 30 دقيقة | Groceries at your door in 30 min |
-| Question → answer | تبي توفّر؟ قسّمها على 4 | هل ترغب في التوفير؟ قسّط على 4 دفعات | Want to save? Split it in 4 |
+| Question → answer | تبي تدفع على راحتك؟ قسّمها على 4 | هل تفضّل الدفع على مراحل؟ قسّط على 4 دفعات | Pay at your pace? Split it in 4 **[verify]** |
 | Problem → relief | زحمة؟ خلّها علينا | لا داعي لعناء الزحام | Traffic? Leave it to us |
 | Pride | شغل سعودي، بجودة عالمية | صناعة سعودية بمعايير عالمية | Saudi-made, world-class |
 | Family | لأن لمّتكم تستاهل | لأن اجتماع العائلة يستحق الأفضل | Your get-together deserves it |
 
+Instalment copy describes payment timing; claim a saving only when a real discount or lower cost is substantiated.
+
 **Microcopy patterns:** say what happened, then what to do, and keep the user blameless.
 - Error: «صار خطأ بسيط، جرّب مرة ثانية» / «حدث خطأ، يُرجى المحاولة مرة أخرى»
-- Payment failed: «ما تمّت عملية الدفع ولم يُخصم أي مبلغ» (*Payment didn't go through; nothing was charged*)
+- Payment failed, provider confirms no charge: «لم تكتمل عملية الدفع ولم يُخصم أي مبلغ» (*Payment didn't go through; nothing was charged*)
+- Payment pending or outcome unknown (timeout, no provider answer): «نتحقق من حالة الدفع، وسنُعلمك بالنتيجة. لا تُعِد المحاولة الآن» (*We're checking your payment and will let you know; don't retry yet*) **[verify]**. Promise no refund timing; states: `../business/sales-ecommerce.md`.
 - Empty cart: «سلتك فاضية… يلا نعبّيها؟» / «سلة التسوق فارغة»
 - Push, abandoned cart: «سلتك تنتظرك 🛒 كمّل طلبك قبل لا يخلص»
 - Onboarding: «يا هلا فيك 👋 خلّنا نجهّز حسابك بخطوتين»
@@ -94,14 +98,15 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 Buttons: a verb in 1–3 words with no full stop. Keep one register per screen.
 
 ### Format notes
-- **Product description:** a hook line (Saudi spoken), then 3–5 benefit bullets, an MSA specs line, a trust line (delivery, returns) and a CTA.
+Formats below are optional starting points; the facts set the number of benefits, bullets and outcomes.
+- **Product description:** a hook line (Saudi spoken), then benefit bullets (as many as the product has), an MSA specs line, a trust line (delivery, returns) and a CTA.
 - **App stores:** name and subtitle carry the core benefit in Arabic. Keywords include both Saudi spoken and MSA synonyms (مقاضي، بقالة). Screenshots are RTL-mirrored with Arabic captions.
 - **Email subjects:** put the key words in the first ~35 characters; RTL truncation hides the end of the line.
 - **SMS:** Arabic uses UCS-2, so a single message is 70 characters (67 per concatenated segment). Put the brand name first. Sender ID and opt-out rules: `communication-defaults.md`.
-- **Landing pages:** benefit H1, then a CTA, then 3 benefits, Saudi social proof (first name + city), how it works, an FAQ, and a footer with the commercial registration and VAT numbers.
+- **Landing pages:** benefit H1, then a CTA, then the real benefits, Saudi social proof (first name + city), how it works, an FAQ, and a footer with the commercial registration and VAT numbers.
 - **OOH:** headline at top-right (where the RTL eye starts), logo and CTA at bottom-left. Arabic dominant on bilingual boards.
 - **Radio/VO:** roughly 2–2.5 Arabic words per second, so a 30-second spot is about 60–70 words. Cast the voice dialect to match the audience; read the legal line in MSA.
-- **B2B one-pager (MSA):** challenge → solution → three quantified outcomes → why us (local team, local data hosting, ZATCA-ready, Saudization) → CTA.
+- **B2B one-pager (MSA):** challenge → solution → quantified outcomes (as many as you can evidence) → why us (local team, local data hosting, ZATCA-ready, Saudization) → CTA.
 - **Press release (MSA):**
   1. Headline.
   2. Dateline «الرياض، 19 أكتوبر 2026م –».

@@ -8,7 +8,7 @@ Time zone, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan and Eid, prayer ti
 - The week starts on **Sunday** and the work week runs Sunday to Thursday. The weekend is **Friday–Saturday**, since 29 June 2013 (before that it was Thursday–Friday).
 - For Hijri dates use the **Umm al-Qura** calendar and name it explicitly: `ar-SA-u-ca-islamic-umalqura`. Convert with a library or ICU's `islamic-umalqura`; `islamic-civil`, `islamic-tbla` and plain `islamic` are different calendars.
 - **Ramadan, Eid and Hajj dates come from official announcements.** Keep them in an admin-maintained record per Hijri year, labelled **provisional** until announced (moon sighting can move them by a day). Read Eid holiday lengths from configuration too; fixed holidays are in the table below.
-- Business dates are **Gregorian**: salaries, budgets, fiscal years, contracts, ZATCA invoices, permit deadlines and calendar exports. Hijri is for display, religious use and some official documents.
+- **Store** business dates as **Gregorian** keys: salaries, budgets, fiscal years, contracts, ZATCA invoices, permit deadlines and calendar exports. **Compute** periods and deadlines in the calendar that governs them: the contract's stated calendar, or the statute's (Civil Transactions Law Art. 2 counts its own periods and deadlines in Hijri; the Hijri majority age is one example). Hijri is otherwise for display, religious use and some official documents.
 - Where users expect both calendars, show both, with `هـ` after the Hijri year and `م` after the Gregorian. Example: `8 جمادى الأولى 1448 هـ · 19 أكتوبر 2026 م`.
 - Prayer times: compute them per city with the **Umm al-Qura** method from a pinned library version. Keep Friday midday (Jumu'ah) free of meetings, sessions and notifications.
 - **Whether a person fasts or prays is sensitive religious data** (**inferred** from PDPL's sensitive class for religious belief; see `../compliance/data-protection.md`). Keep fasting mode and personal iftar/suhoor times on the device, out of analytics, notification payloads, exports and staff views. The user switches personal Ramadan features on; date, locale and language say nothing about an individual's fasting. Date-driven Ramadan banners and store-hour overrides are fine.
@@ -42,8 +42,8 @@ Keeping the typed Hijri parts lets the app show the date exactly as the document
 
 - JS: `Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-latn', …)` or `en-SA-u-ca-islamic-umalqura`. Gregorian Arabic: `ar-SA-u-ca-gregory-nu-latn` (months `يناير … ديسمبر`).
 - Gregorian → Hijri: format a date fixed at 12:00 UTC with an ICU/CLDR `islamic-umalqura` calendar in the UTC zone, to avoid off-by-one errors at midnight. Hijri → Gregorian: most formatters can't parse Hijri, so estimate the day count from 19 July 622 (12:00 UTC) as (year − 1) × 354.36667 + (month − 1) × 29.530588 + (day − 1), then test dates outward from the estimate, up to ±20 days, until the formatted Hijri parts match; if none match, the day doesn't exist (the 30th of a 29-day month) and the input is invalid.
-- ICU's Umm al-Qura table covers **1300–1600 AH**. Outside that range ICU silently falls back to the arithmetic calendar, so reject those years. (Older ICU builds covered 1318–1480.)
-- Java: `HijrahDate`. Python: `hijridate` (the successor to `hijri-converter`). ICU: `islamic-umalqura`.
+- **Converter bounds differ; pin one and share its bounds** between frontend and backend validation. ICU's Umm al-Qura table covers **1300–1600 AH**; outside it ICU silently falls back to the arithmetic calendar (older ICU builds covered 1318–1480). Python `hijridate` covers **1343-01-01 to 1500-12-30 AH** (1924-08-01 to 2077-11-16). Reject years outside the narrowest converter in the pipeline.
+- Java: `HijrahDate` (check its bundled range). Python: `hijridate` (the successor to `hijri-converter`). ICU: `islamic-umalqura`.
 - Umm al-Qura is the civil calendar prepared by KACST. **Ramadan, Eid and Hajj dates are set by the Supreme Court from moon sighting** and can differ from it by a day.
 - A Hijri year has about 354–355 days, so Hijri and Gregorian ages drift apart by about a year every 33 years. A person reaches 18 Hijri years about 6–7 months before 18 Gregorian years (Civil Transactions Law, Art. 12(2)).
 - Month grids start on Sunday (CLDR `ar-SA` first day), matching the work week.
@@ -148,7 +148,8 @@ Treat each prayer as a soft block: meetings, calls and sessions leave room for i
 
 ## Check before delivering
 
-- [ ] Hijri uses `islamic-umalqura`, named explicitly, within 1300–1600 AH.
+- [ ] Hijri uses `islamic-umalqura`, named explicitly, within the pinned converter's bounds, the same on frontend and backend (ICU 1300–1600 AH; `hijridate` 1343–1500 AH).
+- [ ] Periods and deadlines use the governing contract or statutory calendar; Gregorian is only the storage key.
 - [ ] Ramadan and Eid dates and Eid holiday lengths come from configuration and are labelled provisional until announced; corrections leave bookings and orders unchanged.
 - [ ] Legal majority is counted in Hijri years.
 - [ ] Isha includes the Ramadan +30 minutes.
@@ -156,7 +157,7 @@ Treat each prayer as a soft block: meetings, calls and sessions leave room for i
 - [ ] Friday midday and Eid are clear of meetings, launches, sessions and notifications; Ramadan quiet hours apply.
 - [ ] After-midnight Ramadan times carry the weekday and Gregorian date.
 - [ ] Fasting and prayer preferences stay on the device or behind their own consent, and nothing infers them.
-- [ ] Payroll, fiscal years, invoices and permit deadlines are Gregorian.
+- [ ] Payroll, fiscal years, invoices and permit deadlines are stored as Gregorian keys.
 
 ## Sources
 
@@ -166,6 +167,6 @@ Holiday dates and lengths, Ramadan hours and work-hour rules are set every year:
 - Saudi Press Agency (holiday announcements): https://www.spa.gov.sa/
 - Umm al-Qura calendar: https://www.ummulqura.org.sa/
 - Civil Transactions Law, Arts. 2 and 12(2): https://www.uqn.gov.sa/details?p=23125
-- ICU `islamcal.cpp` (Umm al-Qura range): https://github.com/unicode-org/icu ; IANA tz database: https://www.iana.org/time-zones
+- ICU `islamcal.cpp` (Umm al-Qura range): https://github.com/unicode-org/icu ; `hijridate` API (range): https://hijridate.readthedocs.io/en/stable/api.html ; IANA tz database: https://www.iana.org/time-zones
 - Product defaults (quiet hours, Friday closure window, iqama waits, session breaks, Ramadan session timing, religious-date records): a Saudi fitness app's nutrition and scheduling specification (2026), not an official source.
 - Secondary-only: the 2013 Royal Order as reported; Gregorian adoption for civil-service pay (2016) and official dealings (2023); the Umm al-Qura prayer angles (praytimes.org, adhan-js); civil-service Ramadan hours and Eid leave (Arts. 11–12, 127) as cited in that specification. Disagreements are recorded in `research/sources-and-research.md`.

@@ -10,7 +10,7 @@ Online stores, payments, logistics, retail and F&B, B2B and government (B2G) sal
 4. **Write a clear return/exchange policy** that meets the statutory consumer right. Publish delivery times by region and honour them.
 5. **Assume registration is needed:** a Commercial Registration (or freelance licence), e-store registration on the Ministry of Commerce (MoC)/Saudi Business Center platform, and a VAT number over the threshold. Ask the user's entity type before writing compliance text.
 6. **Relationship before transaction in B2B and B2G:** several meetings, a senior sponsor, a longer cycle than in Western markets.
-7. **Government bids need Saudi presence:** a Saudi entity, Etimad registration, local content documents and, for foreign groups, regional-HQ status. Flag it early.
+7. **Government bids need Saudi presence:** a Saudi entity, Etimad registration and local content documents. For foreign groups, assess RHQ status or an approved exception for the entity, tender and date. Flag it early.
 8. **Support customers on WhatsApp**, with a fast human option. Send order updates in Arabic by SMS or WhatsApp.
 
 ## Decision guide
@@ -76,11 +76,11 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - Proposals: Arabic and English with a prevailing-language clause; an executive summary first; concrete Vision 2030, local content and Saudization sections (programs, KPIs, local jobs); answer RFPs in the buyer's template.
 
 ### Government (B2G) sales
-- Public tenders run on **Etimad** (Ministry of Finance). Registration needs a CR plus valid Zakat/tax, GOSI and Chamber certificates; foreign-owned firms need a MISA licence.
+- Public tenders run on **Etimad** (Ministry of Finance). Registration needs a CR plus valid Zakat/tax, GOSI and Chamber certificates; foreign-owned firms need MISA registration (and any activity-specific approval; `operations.md`).
 - **Procurement law is in transition:** a new Government Tenders and Procurement Law was approved by Cabinet on 4 Aug 2026 and takes effect 120 days after Gazette publication (reported 4 Sep 2026, so about early January 2027; **verify**), replacing the 2019 law. Check which rules and implementing regulations apply on the tender date.
 - Expect a bid guarantee with the offer and a performance guarantee after award, as unconditional bank guarantees.
 - **Local content** rules give price preference to national products and SMEs, enforce a mandatory list of national products, and may score the bidder's local content.
-- Government entities generally can't contract foreign companies without a Saudi regional HQ (`operations.md`).
+- Government entities generally can't contract foreign companies without a Saudi regional HQ, unless the entity obtains an exception through Etimad before tendering (Etimad manual, Nov 2025; **verify** current rules). Platform access, tender participation and award eligibility are separate questions (`operations.md`).
 - PIF and giga-project companies buy through their own supplier portals and prequalification, not Etimad.
 - Conduct: formal Arabic correspondence, no gifts to officials (anti-bribery law), questions only through the official inquiry channel. Model cash flow conservatively; government payments can be slow.
 
@@ -102,10 +102,10 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - [ ] Phone + OTP login; National Address with map pin.
 - [ ] Carrier or aggregator, returns pickup, fast refunds.
 - [ ] Import conformity and SFDA where relevant.
-- [ ] Discount licence before any sale; licensed influencers only.
+- [ ] MoC discount permit before announcing any price reduction or promotional offer; licensed influencers only.
 
 **Preparing a government bid**
-- [ ] Eligibility: Saudi entity, current Etimad registration, regional-HQ status for foreign groups, classification for construction.
+- [ ] Eligibility: Saudi entity, current Etimad registration, classification for construction; for foreign groups, RHQ status or the entity's approved exception for this tender.
 - [ ] Confirm which procurement law and regulations apply.
 - [ ] Note deadlines in Hijri and Gregorian: inquiries, site visit, submission.
 - [ ] Local content: mandatory list, certificates, preference eligibility.
@@ -133,9 +133,9 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - [ ] E-store registration is named as the MoC/Saudi Business Center platform, not "Maroof".
 - [ ] Exact fees, penalties, guarantee percentages and commissions carry "verify".
 - [ ] The procurement law applied is the one in force on the tender date.
-- [ ] Foreign bidders are told they need a Saudi entity and regional HQ.
+- [ ] Foreign bidders get an assessment of entity, tender, current RHQ rule and any approved exception, not a blanket RHQ requirement.
 - [ ] Proposals and contracts are bilingual with a prevailing-language clause; Vision 2030 alignment names programmes and KPIs.
-- [ ] Every sale has a discount licence and a genuine "before" price.
+- [ ] Every price reduction or promotional offer has an MoC permit before it is announced, shows original and sale price and the exact %, and uses a genuine "before" price.
 - [ ] Imports are checked against SASO/SABER and SFDA.
 - [ ] Delivery promises are per region.
 - [ ] Sales calendars, staffing and logistics cover Ramadan and Eid.
@@ -150,5 +150,7 @@ E-commerce, consumer and franchise rules: MoC. Procurement: Ministry of Finance 
 - SABER product conformity: https://saber.sa
 - SFDA: https://sfda.gov.sa
 - SAMA: https://sama.gov.sa
+- MoC, nine rules for discounts and promotional offers (2022): https://mc.gov.sa/en/mediacenter/News/Pages/26-09-22-01.aspx
+- Etimad, RHQ exception service manual (Nov 2025): https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment
 - E-Commerce Law (English): https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf
 - New procurement law approval: https://www.mof.gov.sa/en/mediacenter/News/Pages/News_05082026.aspx

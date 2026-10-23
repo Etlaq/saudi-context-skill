@@ -129,28 +129,19 @@ ISO 3166-1 alpha-2 as the ID, with GASTAT's country code. Country names follow G
 
 ### NPHIES patient identifier types
 
-From the NPHIES `patient-identifier-type` ValueSet. Member ID and policy number limits: `sector-records.md`.
+The NPHIES ValueSet `http://nphies.sa/terminology/ValueSet/patient-identifier-type` version 1.0.0 (Healthcare Financial Services IG, Edition 1, v1.0.0 STU) has exactly these seven codes. Send the `system` with the `code`; check the IG version the payer's NPHIES environment runs before upgrading. Member ID and policy number limits: `sector-records.md`.
 
-| Code | Arabic | English |
-|---|---|---|
-| `NI` | هوية وطنية | National ID |
-| `PRC` | إقامة | Iqama (resident card) |
-| `PPN` | جواز سفر | Passport |
-| `VP` | تصريح زيارة | Visitor permit |
-| `BN` | رقم الحدود | Border number |
-| `DP` | نازح | Displaced person |
-| `MR` | رقم الملف الطبي | Medical record number |
-| `TIN` | الرقم المميز (TIN) | Tax Identification Number |
-| `CRN` | رقم السجل التجاري | Commercial Registration number |
-| `MOM` | ترخيص وزارة الشؤون البلدية | MOMRA licence |
-| `MLS` | ترخيص وزارة الموارد البشرية | MHRSD licence |
-| `700` | الرقم الموحد (700) | 700 number |
-| `SAG` | ترخيص وزارة الاستثمار | MISA licence |
-| `NAT` | الهوية الوطنية | National ID |
-| `GCC` | هوية خليجية | GCC ID |
-| `IQA` | الإقامة | Iqama |
-| `PAS` | جواز السفر | Passport |
-| `OTH` | أخرى | Other |
+| Code | System | Arabic | English (ValueSet display) |
+|---|---|---|---|
+| `NI` | `http://terminology.hl7.org/CodeSystem/v2-0203` | هوية وطنية | National unique individual identifier |
+| `PRC` | `http://terminology.hl7.org/CodeSystem/v2-0203` | إقامة | Permanent Resident Card Number (Iqama) |
+| `PPN` | `http://terminology.hl7.org/CodeSystem/v2-0203` | جواز سفر | Passport number |
+| `VP` | `http://terminology.hl7.org/CodeSystem/v2-0203` | تصريح زيارة | Visitor Permit |
+| `MR` | `http://terminology.hl7.org/CodeSystem/v2-0203` | رقم الملف الطبي | Medical record number |
+| `BN` | `http://nphies.sa/terminology/CodeSystem/patient-identifier-type` | رقم الحدود | Border Number |
+| `DP` | `http://nphies.sa/terminology/CodeSystem/patient-identifier-type` | نازح | Displaced person |
+
+The Arabic labels are translations made here, not ValueSet displays. ZATCA buyer and seller ID schemes (`TIN`, `CRN`, `NAT`, `IQA`, `PAS`, `OTH`…) are a different list for invoices, not patient identifiers: `../../compliance/tax-einvoicing.md`.
 
 ### University grades
 
@@ -187,6 +178,6 @@ Graduation classification (Art. 37), lower bounds inclusive:
 Extend these lists from the issuing source: SPL (cities, districts), GASTAT (countries), the NPHIES ValueSet.
 
 - ISO 3166-2:SA; GASTAT National Code of Countries and Nationalities (2017).
-- NPHIES ValueSet `patient-identifier-type`.
+- NPHIES ValueSet `patient-identifier-type` 1.0.0: https://portal.nphies.sa/ig/ValueSet-patient-identifier-type.html
 - Unified Undergraduate Study and Examinations Regulation (1444), Art. 37–38 and Annex 1.
 - Full record: `research/sources-and-research.md`.

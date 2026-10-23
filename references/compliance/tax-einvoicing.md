@@ -6,15 +6,17 @@ VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields.
 - The authority is **ZATCA**, the Zakat, Tax and Customs Authority (هيئة الزكاة والضريبة والجمارك). The e-invoicing program is **Fatoora** (الفوترة الإلكترونية).
 - The standard VAT rate is **15%** since 1 July 2020 (5% from 1 January 2018 to 30 June 2020). Read the rate from configuration with an effective date; components hold no hard-coded `0.15`.
 - **Prices shown to consumers include VAT.** Invoices break out the VAT amount.
+- **Check applicability first.** E-invoicing binds taxable persons resident in the Kingdom, and a customer or third party issuing tax invoices on their behalf; non-resident taxable persons need not issue e-invoices or e-notes (E-Invoicing Detailed Guideline, 3.1). A seller below the VAT threshold and unregistered issues no tax invoice at all. Everything below assumes a resident, VAT-registered seller.
 - Invoices are **generated electronically by a compliant system** (Phase 1). Word, Excel, editable PDF and handwritten invoices fail this.
 - **Arabic is mandatory** on tax invoices; bilingual Arabic/English is fine. The invoice may use Western or Arabic-Indic digits; the XML takes Western digits.
 - For Phase 2 integration, **recommend a ZATCA-qualified e-invoicing provider**, or, if the user is building it, the official ZATCA SDK and sandbox for the crypto and XML.
 - Validate VAT numbers by their published shape only (`../localization/fields/business-and-money.md`); use real numbers and no invented check digit.
 - Keep invoices for **at least 6 years** (longer for capital assets; **verify**).
-- Treat money as decimal or integer halalas and round to 2 places as ZATCA specifies (per line and per document); mismatches are rejected.
+- **Money precision per type** (XML Standard v1.2, 7.3 and 10): amounts take at most 2 decimals; unit prices and quantities may carry more. Round half-up on final results, document totals to 2 places, VAT per category at document level (BT-110), not as a sum of rounded line VAT. Storage rule: `../localization/fields/business-and-money.md`.
 - Signing, submission and the compliant Phase 2 QR belong to a backend or provider. The frontend collects data and displays the invoice a backend or provider returns; any total it computes is a display estimate.
 
 ## Decision guide
+- **Resident and VAT-registered?** Ask before specifying invoices for freelancers, foreign or cross-border sellers. A non-resident registered for Saudi VAT has no e-invoicing duty (Guideline 3.1); its invoicing duties are a separate question (**verify** with ZATCA).
 - **B2B/B2G or B2C?** This decides the invoice type, so ask if it's unclear:
   - B2B/B2G → **standard tax invoice** (فاتورة ضريبية). It needs the buyer's VAT number (when registered), and in Phase 2 it must be **cleared** by ZATCA before it goes to the buyer.
   - B2C → **simplified tax invoice** (فاتورة ضريبية مبسطة). In Phase 2 it is **reported** to ZATCA within 24 hours. A seller may also use it for B2B supplies under SAR 1,000 (**verify**).
@@ -59,22 +61,23 @@ VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields.
 The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commercial Register Law. BR-KSA-14's inline list omits `PAS` while its bullets include it.
 
 **Other taxes.**
-- **Zakat** (2.5% of the zakat base; **verify**) for Saudi/GCC-owned businesses.
+- **Zakat** for Saudi/GCC-owned businesses: 2.5% of the zakat base for a **Hijri** year. A zakat year of another length is pro-rated by days (2.5% ÷ Hijri-year days × actual days; about 2.5777% for a 365-day Gregorian year). Take the period rule from the current Zakat Implementing Regulation (**verify** article and wording).
 - **Corporate income tax** (20%, **verify**) on the non-Saudi ownership share.
 - Withholding tax on payments to non-residents.
 - Excise tax on tobacco, sugary drinks and energy drinks.
 - **RETT** (Real Estate Transaction Tax), 5% (**verify**), on property disposals (not VAT).
 
 ## Check before delivering
+- [ ] The seller's residency and VAT registration were settled before e-invoice requirements were applied.
 - [ ] VAT is 15%.
 - [ ] "ZATCA-compliant" is said only of invoices from a compliant system.
 - [ ] Every tax invoice has Arabic and the correct title (فاتورة ضريبية / فاتورة ضريبية مبسطة).
 - [ ] Standard (B2B) invoices are cleared, with the buyer's VAT number where applicable; simplified (B2C) invoices are reported.
 - [ ] The QR is TLV + Base64; QR and signing come from the SDK, a qualified provider or the backend.
 - [ ] The XML uses Gregorian dates and Western digits.
-- [ ] Amounts are decimal or integer halalas and round like the XML totals.
+- [ ] Amounts are 2-decimal (integer halalas fit); unit prices and quantities keep their precision; rounding is half-up at ZATCA's boundaries (document totals, BT-110 per category).
 - [ ] Phase 2 wave deadlines and thresholds were checked against ZATCA.
-- [ ] Zakat, VAT and RETT are kept distinct.
+- [ ] Zakat, VAT and RETT are kept distinct; zakat for a non-Hijri year is pro-rated by days.
 
 ## Sources
 Check rates, wave thresholds and technical specs every time against ZATCA's e-invoicing regulations, the XML and security standards, the roll-out page, the developer portal, the SDK and the sandbox.
@@ -84,5 +87,6 @@ Check rates, wave thresholds and technical specs every time against ZATCA's e-in
 - XML Implementation Standard v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf ; Security Features Standards v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_Security_Features_Implementation_Standards_vF.pdf
 - VAT Implementing Regulations (English, unofficial translation): https://zatca.gov.sa/en/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law_EN.pdf ; ZATCA VAT: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
 - Developer portal and SDK: https://sandbox.zatca.gov.sa
+- Zakat: ZATCA FAQ archive (day-count rule): https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx ; ZATCA rules and regulations: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
 - Second sources: PwC tax summaries (rate history); EY and KPMG (Wave 25).
 - Unverified or secondary-only: registration thresholds of SAR 375,000 and 187,500 (repeated across 2026 secondary sources; no official text fetched); VAT rate history (secondary-only); waves 1–23 thresholds and dates (secondary-only or unverified); penalty amounts, reportedly SAR 5,000–50,000 per violation (secondary-only); the article number for record retention (unverified); QR tag 9's official wording is garbled in ZATCA's text.

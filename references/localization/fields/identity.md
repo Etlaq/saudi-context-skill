@@ -8,7 +8,8 @@ National ID, Iqama, visitor, border, passport, GCC numbers; names, gender, natio
 - **Derive the holder kind from the first digit** and show it ("مواطن" / "مقيم"); the user picks nothing.
 - **Luhn over the 10 digits is de facto, not official.** Use it to catch typos with a calm message and keep an operator override.
 - Visitors take a separate path (passport, optionally border number) that skips the citizen or resident check.
-- **Identity-grade records take the legal name in both scripts, four parts each, exactly as on the document.** Everything else takes one name in the script the user prefers.
+- **Identity-grade records take the legal name exactly as the document or issuer holds it.** Four parts in both scripts only where the issuer or its API requires them (Saudi ID data; the four-part convention is secondary-only). A foreign passport keeps its own structure: primary and secondary identifiers, or a primary identifier only (mononym), and possibly no Arabic name. Everything else takes one name in the script the user prefers.
+- **Don't photograph or copy ID documents by default:** collect the number and verify it with the issuer. A copy needs a law or a competent authority's request (PDPL Art. 28; `../../compliance/data-protection.md`).
 - Ask for gender and nationality only when the service needs them.
 
 ## Decision guide
@@ -41,7 +42,7 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 
 - Upper case, no spaces, `^[A-Z0-9]{1,9}$` (the ICAO MRZ document-number field). **No Saudi-specific pattern is published.** Store the issuing country and the Gregorian expiry with it.
 - When parsing an MRZ, check every check digit (weights 7-3-1; A=10…Z=35; `<`=0).
-- A passport image is personal data, and sensitive (biometric) once processed to identify someone, such as face matching: `../../compliance/data-protection.md`. Handle it with the stricter controls either way.
+- **Copying gate first:** collect a passport or ID image only where a law or a competent public entity requires it (PDPL Art. 28, Implementing Regulation Art. 31), and destroy it when the purpose ends unless a law requires keeping it. Where permitted, the image is personal data, and sensitive (biometric) once processed to identify someone, such as face matching: `../../compliance/data-protection.md`. Handle it with the stricter controls either way.
 
 ### GCC IDs (shape only; warn and still accept)
 
@@ -56,7 +57,7 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 ### Names
 
 - The legal Arabic and English names are **independent official values**: the English one is what the civil register holds and the passport prints, not a transliteration. ICAO lists 16 Latin spellings of محمد; no official Saudi transliteration standard was found.
-- **Four parts** in Saudi ID data, first → family in both languages:
+- **Four parts** in Saudi ID data, first → family in both languages (other documents: keep their own parts):
 
 | Part | Arabic | English |
 |---|---|---|
@@ -69,7 +70,7 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 - `عبدالله` and `عبد الله` both occur; the convention is **not publicly documented**.
 - Honorifics and titles (الأمير، الشيخ، د.، م.) are not name parts; use a separate optional title field.
 - **Search and dedupe:** fold `أ إ آ ٱ` → `ا`, `ة` → `ه`, `ى ئ ی` → `ي`, `ؤ` → `و`, `ک` → `ك`, strip spaces, tatweel and diacritics. (Plates use their own fold onto ى: `../license-plates.md`.) Store the folded key separately; the name stays as typed.
-- When the English field is empty, an app may offer a transliterated Latin name labelled as a suggestion to match against the passport, submitted only once the user confirms it. On identity-grade forms the user types it.
+- When the English field is empty, an app may offer a transliterated Latin name labelled as a suggestion to match against the passport, submitted only once the user confirms it. On identity-grade forms the user types it. Store a user-supplied transliteration with its source (`user`), separate from an official name (`document` or `issuer`); never present it as the official name.
 
 ### Gender and nationality
 
@@ -83,7 +84,9 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 - [ ] Luhn is called de facto, and a Luhn failure leaves an override.
 - [ ] Visitors and GCC citizens have a path past the 1/2-prefix check.
 - [ ] Passports are checked only against `^[A-Z0-9]{1,9}$`.
-- [ ] Legal names are user-entered, with `بن` only where the document has it and `آل` kept.
+- [ ] Legal names follow the document's structure (four bilingual parts only where the issuer requires them; mononyms accepted), with `بن` only where the document has it and `آل` kept.
+- [ ] Transliterations are stored as user-supplied, not official.
+- [ ] No ID or passport copy is collected without a law or authority request.
 - [ ] IDs are strings, masked in lists.
 
 ## Sources
@@ -92,5 +95,5 @@ Re-check the SAMA appendix and any new NIC guidance before tightening validation
 
 - SAMA Account Opening Rules, Appendix C: https://rulebook.sama.gov.sa/en/node/2420
 - Community Luhn validator (unofficial): https://github.com/alhazmy13/Saudi-ID-Validator
-- ICAO Doc 9303 Parts 3 and 4 (names, MRZ); GASTAT National Code of Countries and Nationalities (2017).
+- ICAO Doc 9303 Parts 3 and 4 (names, MRZ; Part 4 4.2.3.1(f), no secondary identifier): https://www.icao.int/sites/default/files/publications/DocSeries/9303_p4_cons_en.pdf ; PDPL Art. 28 and Implementing Regulation Art. 31: `../../compliance/data-protection.md`; GASTAT National Code of Countries and Nationalities (2017).
 - Secondary-only: the border number's 3/4 first digit; the four-part name convention as a general rule. Full record: `research/sources-and-research.md`.

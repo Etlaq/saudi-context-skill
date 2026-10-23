@@ -57,7 +57,7 @@ Saudi audiences, channels, calendar, regulation, positioning, campaign workflows
 - **Status plus value.** Premium and gifting culture coexist with widespread deal-seeking. Loyalty is strong for heritage local brands and promo-driven in mid-tier categories.
 - **Influencers face scepticism** after licensing changes and past scandals: genuine use beats follower count.
 - **Ramadan reorganises life around iftar and suhoor.** Early in the month, spending goes to groceries and home; in the last 10 days, to fashion, gifts, perfume and electronics for Eid. Malls are busy at night (in-store remains strong). Viewers report ad fatigue, so run fewer, better, story-led spots.
-- **Regions differ.** Najd is conservative-modern and status-oriented. Hijaz is cosmopolitan and trade-minded. Eastern Province uses Gulf dialect and has Bahrain links. The South has a strong local identity and summer tourism (`../language/dialects.md`).
+- **Regions differ in dialect, media and events,** not in a known personality. Eastern Province speech is Gulf-leaning and has Bahrain links; the South has summer tourism; dialect choice per region: `../language/dialects.md`. Regional temperament labels ("status-oriented Najd", "trade-minded Hijaz") are practitioner observations, not research: use no regional psychographic default without the user's own research, and test regional creative instead.
 
 ### Annual calendar (pattern, not dates)
 | Period | Moments | Implication |
@@ -69,11 +69,12 @@ Saudi audiences, channels, calendar, regulation, positioning, campaign workflows
 | 23 Sep | **National Day** | Biggest patriotic retail moment. Respect flag rules |
 | Oct–Dec/Jan | **Riyadh Season** and other city seasons, concerts, combat sports, tennis | Events, F&B, hospitality, sponsorships |
 | Nov | **11.11** and **White Friday** (KSA's Black Friday, usually a multi-day event) | Biggest e-commerce peak outside Ramadan/Eid. Book media early |
-| Monthly | **Government salary on the 27th** (moved earlier for weekends/holidays) | Salary-week pushes (~25th–1st) |
+| Monthly | **Government salary on the 27th** (Friday → Thursday, Saturday → Sunday; holidays can move it; MoF schedule, **verify**). Private-sector paydays follow each employer | Salary-week pushes (~25th–1st) |
 
 Major events can move venues or dates (the 2026 Esports World Cup moved from Riyadh to Paris); confirm the current year.
 
 ### Channel principles
+Production (scripts, creator briefs, captions, community replies): `content-production.md`.
 - **Snapchat:** full-screen, sound-on, creator-style footage, AR lenses, Snap Map for venues.
 - **TikTok:** creator-native, trend-aware. Spark-style boosting of creator posts. Heavy late-night use.
 - **Meta:** Reels plus performance. Click-to-WhatsApp ads convert well. Facebook is key for expats.
@@ -84,10 +85,31 @@ Major events can move venues or dates (the 2026 Esports World Cup moved from Riy
 - **SMS/WhatsApp:** low frequency and promotional labelling; sender IDs, consent, opt-out and sending hours per `../language/communication-defaults.md`.
 - **Marketplaces and delivery apps:** Noon, Amazon.sa and others for retail, delivery apps for F&B. In-app ads and co-funded promos are major levers.
 
+### Performance marketing
+- **Tracking stack** (**product default**): Snap Pixel + Conversions API, TikTok Pixel + Events API, Meta Pixel + Conversions API, Google tag with enhanced conversions. Send purchases server-side with a shared event ID for deduplication; split Arabic and English campaigns.
+- **PDPL:** a pixel or server event that sends personal data (hashed email or phone, IP, device IDs) to a platform abroad is processing plus a cross-border transfer. It needs a lawful basis per purpose, a transfer route, the platform on the sub-processor list and a mention in the privacy notice (`../compliance/data-protection.md`). Hashed identifiers are still personal data (**inferred**). Where consent is the basis, fire tags only after the choice.
+- **Click-to-WhatsApp:** capture the ad referral that arrives with the first inbound message, store it on the lead, and send closed orders back as conversions; otherwise WhatsApp sales show as zero return (**product default**). Opt-in and messaging rules: `../language/communication-defaults.md`.
+- **Salary week:** raise budgets and bids around the 25th–1st for audiences paid on the government schedule; take other audiences' paydays from the user's data.
+- **Ramadan:** launch and exit learning phases before Ramadan; shift budget to after iftar through suhoor; expect higher auction prices and peak demand in the last ten days, then a drop over Eid. Use account history for bids, labelled indicative.
+
+### B2B and LinkedIn
+- **LinkedIn** reaches decision-makers; run account lists (target companies, government entities, giga-project and PIF portfolio companies) and lead-gen forms in Arabic and English. Lead forms collect personal data: privacy notice and lawful basis apply.
+- **Named executives** posting in Arabic and English outperform company pages for trust (**unverified**; test it). Pair with flagship events (e.g. LEAP, FII; confirm the year's dates) and follow up by email, then WhatsApp once a relationship exists.
+- Sales cycle, proposals and B2G rules: `sales-ecommerce.md`.
+
+### Landing pages
+Page structure for Saudi consumer pages; lines and copy order follow `../language/copywriting.md` (Format notes), layout and RTL `../localization/arabic-ui.md`. Arabic is the default URL, English one tap away.
+1. **Hero:** headline in neutral Saudi spoken Arabic with the concrete benefit, the VAT-inclusive price where a price is shown, one CTA.
+2. **Benefits:** as many as the product really has, each with proof.
+3. **Trust strip:** legal name, CR or Unified Number, VAT number, the e-store verification from the Business Platform (business.sa; it replaced Maroof for e-store registration in 2023, **verify** current display), payment logos (mada, Apple Pay, BNPL), Saudi reviews with first name and city. Required disclosures: the store checklist in `sales-ecommerce.md`.
+4. **Delivery and returns:** times by region, the statutory return window, WhatsApp support hours in Riyadh time.
+5. **FAQ in MSA:** payment, delivery, returns, warranty.
+6. **Closing CTA,** plus click-to-WhatsApp where sales close there.
+
 ### Regulatory map (orientation only; verify every item)
 | Topic | What to know | Regulator |
 |---|---|---|
-| Advertising content and influencers | Paid advertisers need a **Mawthooq** licence. Ads must be labelled. No offence to religion, State or public morals. No misuse of the flag or official emblems. Protect children | General Authority for Media Regulation (GAMR, formerly GCAM) |
+| Advertising content and influencers | Paid advertisers need a **Mawthooq** licence. Ads must be labelled. No offence to religion, State or public morals. No misuse of the flag or official emblems. Protect children | General Authority for Media Regulation (GAMR, formerly GCAM; renamed 2023, **verify**) |
 | Discounts and promotions | **Licence before advertising discounts.** Show original and sale price, exact %, and dates. Competitions and draws are licensed | Ministry of Commerce (MoC) |
 | Pricing and language | Displayed prices **include VAT**. Consumer info and terms in Arabic | MoC, ZATCA |
 | E-commerce | Show seller identity and registration, full price, delivery and return terms. No misleading e-ads | MoC (E-Commerce Law 2019) |
@@ -107,7 +129,7 @@ Major events can move venues or dates (the 2026 Esports World Cup moved from Riy
 - **Sponsorship:** football (club rivalries run deep, so choose fit or neutrality), entertainment seasons, combat sports, esports, motorsport, culture and film.
 
 ### Measurement principles
-- Use server-side conversion APIs and respect PDPL consent for tracking.
+- Tracking setup and its PDPL duties: Performance marketing, above.
 - Split reporting by language, region, and Ramadan vs non-Ramadan. Compare against Hijri-aligned baselines, not the same Gregorian month.
 - Use unique codes or links per influencer, plus brand-lift for awareness.
 - Media costs spike around Ramadan, White Friday and National Day. Give CPM/CPC figures only from the user's account data or a cited, current benchmark, and label them indicative.
@@ -128,7 +150,7 @@ Major events can move venues or dates (the 2026 Esports World Cup moved from Riy
 - [ ] Theme: generosity, family or togetherness, with a real CSR element.
 - [ ] Phase it: pre-Ramadan stock-up → early-month brand story → last-10-days gifting/Eid push → Eid celebration.
 - [ ] Daypart toward after iftar through late night, and shift customer-service hours to match.
-- [ ] Creative shows eating and drinking only after iftar, modest styling, seasonal greetings in place of Quranic verses, and respectful symbols.
+- [ ] Creative shows eating and drinking only after iftar, modest styling, seasonal greetings in place of Quranic verses (quoting rules: `../language/religious-text.md`), and respectful symbols.
 - [ ] Cap frequency and rotate creatives. Measure against last Ramadan.
 
 **Influencer campaign**
@@ -156,4 +178,7 @@ Re-check regulator names and licence rules with MoC and GAMR, PDPL marketing pro
 - CST, *Saudi Internet 2025*: https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-25
 - SAMA, e-payments share 2025: https://sama.gov.sa/en-US/MediaCenter/News/Pages/news-1139.aspx
 - MoC (discounts, e-commerce, pricing): https://mc.gov.sa
-- GAMR (Mawthooq, advertising content): https://gmedia.gov.sa
+- GAMR (Mawthooq, advertising content): https://gmedia.gov.sa ; GCAM-to-GAMR rename: https://saudipedia.com/en/article/307/government-and-politics/commissions/the-general-authority-of-media-regulation (secondary-only)
+- MoF government salary schedule 2026: https://www.mof.gov.sa/mediacenter/Payroll/Pages/2026.aspx
+- MoC, e-stores register on the Business Platform instead of Maroof (2023): https://mc.gov.sa/en/mediacenter/News/Pages/29-03-23-02.aspx
+- Ad-platform conversion APIs (provider docs; check current setup): Meta https://developers.facebook.com/docs/marketing-api/conversions-api ; TikTok https://business-api.tiktok.com/portal/docs?id=1771100865818625 ; Snap https://developers.snap.com/api/marketing-api/Conversions-API ; Google https://support.google.com/google-ads/answer/9888656

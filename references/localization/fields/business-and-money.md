@@ -7,7 +7,7 @@ CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage.
 - **New forms ask for the Unified National Number** (الرقم الوطني الموحد): 10 digits starting with `7`. Forms that must accept pre-2025 documents also accept a legacy CR number.
 - **VAT number:** 15 digits, first and last `3`, displayed ungrouped.
 - **IBAN:** store 24 characters, upper case, no spaces; display in groups of four, LTR; derive and show the bank name; mask it outside the owner's own payout screen.
-- **Money:** store integer halalas (1 SAR = 100 halalas; `bigint` above 2^53). ISO 4217 `SAR`, minor unit 2.
+- **Money: precision per type.** Amounts (line and document totals, VAT, payments, salaries) are 2-decimal: store integer halalas (1 SAR = 100 halalas; `bigint` above 2^53) or a 2-scale decimal. Unit prices and quantities may need more decimals (ZATCA XML v1.2, 7.3: unit price `10000.1234`): store them as decimals with their own scale, never floats. Round half-up on final results only, at ZATCA's boundaries (`../../compliance/tax-einvoicing.md`). ISO 4217 `SAR`, minor unit 2.
 - **Validate CR, UNN and VAT numbers by shape only:** no check digit is published for them.
 
 ## Decision guide
@@ -47,8 +47,8 @@ CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage.
 | `95` | بنك الإمارات دبي الوطني | Emirates NBD |
 
 - An "official example" IBAN on one bank's FAQ fails mod-97: check every example before using it in tests.
-- **Amount input:** accept `1234.5`, `1,234.50` and `١٬٢٣٤٫٥` (U+066C thousands, U+066B decimal); grouping only in valid positions (reject `1,5`); at most two decimals. The Arabic comma `،` is punctuation, not a number separator.
-- **Display:** format halalas as `1,234.50` (comma thousands, exactly two decimals unless the contract says otherwise) in both languages, with the riyal sign per `../arabic-ui.md`. Label refunds and discounts with words (`خصم`, `مسترد`) as well as any minus sign.
+- **Amount input:** accept `1234.5`, `1,234.50` and `١٬٢٣٤٫٥` (U+066C thousands, U+066B decimal); grouping only in valid positions (reject `1,5`); at most two decimals for amounts, the configured scale for unit prices and quantities. The Arabic comma `،` is punctuation, not a number separator.
+- **Display:** format amounts as `1,234.50` (comma thousands, exactly two decimals unless the contract says otherwise) in both languages, with the riyal sign per `../arabic-ui.md`. Label refunds and discounts with words (`خصم`, `مسترد`) as well as any minus sign.
 - **IBAN entry:** keep the `SA` prefix editable; error copy can point to the bank app: «رقم الآيبان غير صحيح. قارنه بتطبيق بنكك.» (example wording).
 
 ## Check before delivering
@@ -56,7 +56,7 @@ CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage.
 - [ ] CR, UNN and VAT numbers are checked by shape only; CR prefixes stay undecoded.
 - [ ] The 10-digit UNN length is labelled inferred.
 - [ ] The bank name is derived from the IBAN.
-- [ ] Money is stored as integer halalas; `1,5` is rejected.
+- [ ] Amounts are 2-decimal (integer halalas or 2-scale decimal); unit prices and quantities keep their own scale; no floats; `1,5` is rejected.
 - [ ] VAT numbers are shown ungrouped; IBANs stay out of URLs and logs.
 
 ## Sources
@@ -64,6 +64,6 @@ CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage.
 Re-check the Ministry of Commerce (MoC) and SAMA for UNN details and any published bank-code list; confirm payment and KYC rules with SAMA and the payment provider.
 
 - SAMA circular on the Commercial Register Law: https://rulebook.sama.gov.sa/en/node/10428 ; MoC: https://mc.gov.sa/en/mediacenter/News/Pages/06-07-25-03.aspx
-- ZATCA XML Implementation Standard v1.2 (BR-KSA-40, BR-KSA-44): https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf
+- ZATCA XML Implementation Standard v1.2 (BR-KSA-40, BR-KSA-44; data types 7.3; rounding 10): https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf
 - SAMA IBAN checker and licensed-banks page; SWIFT IBAN registry mirror: https://raw.githubusercontent.com/globalcitizen/php-iban/master/registry.txt
 - Inferred: the 10-digit UNN length. Secondary-only: the IBAN layout, the bank-code mapping. Full record: `research/sources-and-research.md`.

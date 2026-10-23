@@ -53,7 +53,7 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
 - **The flag carries the Shahada.** For National Day work, use the official identity assets and green palettes. Never use the flag as a trademark, in commercial advertising, as merchandise decoration or on disposable items; never add text to it or show it upside down, touching the ground or at half-mast.
 - **The national emblem** (palm and crossed swords) and **leaders' images** are not for commercial use.
 - **Religious symbols:**
-  - Seasonal greetings are welcome: رمضان كريم, عيد مبارك, and messages for National Day and Founding Day. Use these in place of Quranic verses, the name of God or religious phrases, which never appear decoratively or in jokes.
+  - Seasonal greetings are welcome: رمضان كريم, عيد مبارك, and messages for National Day and Founding Day. Use these in place of Quranic verses, the name of God or religious phrases, which never appear decoratively or in jokes (quoting rules: `../language/religious-text.md`).
   - Keep mass-market creative free of other religions' symbols.
 - **Colour:** green reads as national and positive. No colour is broadly taboo.
 - **Maps:** use maps that match the official Saudi position on borders. Say "Arabian Gulf" (not "Persian Gulf").
@@ -72,7 +72,7 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
 
 | Topic | Default |
 |---|---|
-| Religion | Seasonal greetings are welcome. No criticism, satire, or mockery. No Quran, Kaaba, or mosques in commercial or comedic content. No proselytising. |
+| Religion | Seasonal greetings are welcome. No criticism, satire, or mockery. No Quran, Kaaba, or mosques in commercial or comedic content (quoting rules: `../language/religious-text.md`). No proselytising. |
 | Royal family and state | Use official titles. No jokes, criticism, or speculation, including about succession. No leaders' images in marketing. |
 | Politics and human rights | Keep out of Saudi-facing content. Be factual and balanced if the user explicitly asks for analysis. |
 | Neighbours and rivals | No comparisons or commentary on neighbouring states or cities. |
@@ -97,7 +97,7 @@ Dates, hours, the working week and scheduling rules are in `../core/calendar-tim
 - [ ] Commitments are confirmed in writing; "in sha' Allah" or a warm meeting does not count.
 - [ ] Quotas, wage thresholds, fines and programme rules carry a verify note.
 - [ ] Claims about Saudis rest on cited, current data; cultural-dimension scores and invented surveys don't count.
-- [ ] Flag, emblem, leaders' images and Quranic text follow the rules above; maps say "Arabian Gulf".
+- [ ] Flag, emblem, leaders' images and Quranic text follow the rules above (quoting rules: `../language/religious-text.md`); maps say "Arabian Gulf".
 - [ ] Saudi-sounding copy is native Saudi Arabic (`../language/dialects.md`); imagery is Saudi.
 - [ ] Contracts are bilingual with a prevailing-language clause.
 - [ ] Nothing offers gifts or lavish hospitality to officials.

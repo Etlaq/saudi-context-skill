@@ -7,7 +7,7 @@ Setup, HR, Saudization, expat workflows, admin, finance. Names the platform and 
 1. **Treat labour, GOSI, fee, levy, quota and fine figures as changing.** Explain the concept, then say "check the current figure on [platform]". Label any number you give approximate and dated.
 2. **Name the government platform for every HR process** (Qiwa, GOSI, Mudad, Muqeem and so on).
 3. **Document employment contracts on Qiwa; the Arabic text prevails.** HR letters and policies are bilingual, with Arabic as the legal text.
-4. **Plan on the Saudi working week** (`../core/calendar-time.md`). When payday falls on the weekend, common practice is to pay on Thursday (**verify** against the Mudad/WPS due date). Plan around Ramadan hours and Eid leave.
+4. **Plan on the Saudi working week** (`../core/calendar-time.md`). Private-sector payday follows the contract and the Mudad/WPS due date; decide weekend and holiday handling there. The government schedule (the 27th, Friday moved back to Thursday, Saturday forward to Sunday, holidays can move it) is a separate rule (**verify** on MoF). Plan around Ramadan hours and Eid leave.
 5. **Put both dates, Hijri and Gregorian, on official letters.** Use company letterhead showing the Unified National Number (starting with 7), the VAT number and the National Address. Banks and embassies still expect a stamp.
 6. **Model the Nitaqat band before planning headcount.** Saudization constrains hiring.
 7. **For terminations, disputes, visas and licensing,** recommend a licensed Saudi adviser or the official platform.
@@ -18,28 +18,36 @@ Setup, HR, Saudization, expat workflows, admin, finance. Names the platform and 
 - **HR question** (leave, notice, probation, overtime, termination)? Explain the principle and cite the Labor Law concept (amended, with changes in force from 2025); point to the Ministry of Human Resources and Social Development (HRSD) or Qiwa for the current entitlement; recommend counsel for terminations.
 - **Payroll question?** Mudad (wage protection), GOSI (contributions) and Qiwa (contracts) must agree; a mismatch between them is the usual root cause.
 - **Hiring an expat?** The steps run Qiwa (visa), then the MOFA visa, entry, Muqeem or Absher Business (Iqama), then Qiwa contract and GOSI registration. The company's Nitaqat band and its compliance status decide whether visas are available.
+- **Startup or SME?** Check Monsha'at programmes, Kafalah-guaranteed finance, the Estrdad fee refund (registration closes end-2026) and the audit exemption before budgeting (Small business and startups, below).
 - **Company setup?** Foreign (non-GCC) investors register with MISA (the Investment Law, Royal Decree م/19, replaced the MISA licence with registration from February 2025; **verify**); activity-specific licences may still apply. The CR (Commercial Registration) is issued through the Saudi Business Center. Then come municipal and safety licences, and registration with ZATCA, GOSI, Qiwa and Mudad. Sector regulators add their own licences (SAMA, SFDA, CST and others).
 - **Building software** (HRMS, payroll, ERP)? Model the Unified National Number, Iqama and National ID, Hijri dates, and allowances (basic, housing, transport) as separate fields (employment record fields: `../localization/fields/sector-records.md`). Keep EOSB accruals as a liability. Treat integrations with official platforms as available only where documented APIs exist, such as Wathq for verified CR data.
-- **Ask the user:** Saudi or expat employee? Fixed-term or indefinite contract? Which sector and company size (this drives Nitaqat)? Is the company foreign-owned? Is a government entity the client?
+- **Ask the user:** Saudi or expat employee? Fixed-term or indefinite contract? Which sector and company size (this drives Nitaqat)? Is the company foreign-owned? Is a government entity the client? For a new company: expected revenue, assets and headcount (these decide the audit exemption and SME programmes).
 
 ## Core knowledge
 
 ### Company setup
 - **Entity types:** the LLC is the common default; the Simplified Joint Stock Company suits startups and VC; JSCs are used for listing; foreign companies can open a branch after MISA registration; sole establishments are for Saudi and GCC nationals only.
 - **Commercial Register Law (2025):** CRs no longer expire; each merchant files an **annual confirmation** instead. The **Unified National Number**, starting with 7, is the primary identifier: update vendor, bank and ERP master data to use it. Branch CRs are being phased out.
-- **The Regional Headquarters (RHQ) programme** (MISA) affects eligibility for government contracts. Exceptions exist; verify the current rules before advising.
+- **The Regional Headquarters (RHQ) programme** (MISA) affects eligibility for government contracts. Government entities can request an exception on Etimad before tendering (Etimad manual, Nov 2025); verify the current rules before advising.
+
+### Small business and startups
+- **Monsha'at** (SME General Authority) is the front door: size certificate (micro/small/medium), support programmes, and the Estrdad initiative. Get the company's size class first; most programmes key on it.
+- **Estrdad (استرداد):** refunds listed government fees to new SMEs: CR issuance and renewal, articles publication, chamber membership, municipal and activity licences, Saudi Post, one trademark and one patent, and up to 80% of the expat levy (cap 30 workers, dependants excluded). Eligible: activity started on or after 1 Jan 2024 and within three years (first employee's registration counts), valid CR and size certificate, Nitaqat compliance, Saudi ownership rules by activity. Registration closes end of 2026; payouts run to 2028; eligibility is rechecked before payment (Monsha'at; **verify**).
+- **Kafalah:** a government guarantee programme on SME financing from banks and finance companies; the business applies through the lender, not to Kafalah. Coverage caps differ by product (one product page states up to 80% of the financing); quote the current product terms (**verify**).
+- **Saudi Venture Capital (SVC):** government-backed, mainly a fund-of-funds that commits to VC managers, plus co-investment. Startups usually raise from those funds, angels and corporate VCs, not from SVC directly. Fund counts and capital figures move quickly; quote a dated source (**secondary-only** unless SVC publishes it).
+- **Entity for VC:** the Simplified Joint Stock Company (above) suits share classes and investor rounds. Micro and small companies may skip the auditor (exemption under Finance basics).
 
 ### HR and labour
-- **Contracts:** written and documented on Qiwa. Expat contracts are fixed-term; if no term is stated, the contract runs for the Iqama's term (2025 amendment, **verify**); Saudi contracts can be fixed-term or indefinite. The probation period must be stated in the contract.
+- **Contracts:** written and documented on Qiwa. Expat contracts are written and fixed-term; if no term is stated, the contract runs one year from the worker's actual start, and continued work renews it for a like period (Labor Law Art. 37 as amended, HRSD; **verify**); Saudi contracts can be fixed-term or indefinite. The probation period must be stated in the contract.
 - **Hours:** the standard is an 8-hour day or 48-hour week. Ramadan limits for Muslim employees (private sector 6 a day / 36 a week) and who they cover: `../core/calendar-time.md`. Overtime is paid at a premium; work on official holidays counts as overtime.
 - **Leave:** statutory annual, sick, maternity, paternity, marriage, bereavement and Hajj leave all exist. Entitlements depend on service length and changed with the 2025 amendments; quote them from HRSD.
 - **Notice and termination:** notice must be written and give a lawful reason. The law lists serious causes that allow dismissal without notice, and the employee must first be given a chance to respond. Termination without a valid reason triggers compensation on top of EOSB.
-- **End-of-service benefit (EOSB, مكافأة نهاية الخدمة):** about half a month's wage per year for the first five years, then a full month per year, calculated on the last wage. It is reduced when the employee resigns with short service and paid in full on termination or contract expiry.
-  - Whether "wage" means basic pay only or the actual wage with allowances is disputed. Define it in the contract and verify.
+- **End-of-service benefit (EOSB, مكافأة نهاية الخدمة):** about half a month's wage per year for the first five years, then a full month per year, calculated on the last wage (Art. 84). On resignation: nothing under 2 years' service, one-third for 2–5 years, two-thirds for 5–10, full from 10 (Art. 85). Due in full on termination or contract expiry, except dismissals under the Art. 80 cases (**verify** on HRSD).
+  - The wage basis is statutory, not a contract choice. The parties may agree only to exclude commissions and sales percentages, which rise and fall by nature (Art. 86); basic pay alone is not a permitted substitute.
   - For expats, accrue it monthly as a liability, because expats have no GOSI pension.
 - **Wage protection (WPS/Mudad):** salaries are paid by bank transfer to a Saudi account, and payroll files are uploaded monthly. Non-compliance blocks Qiwa services such as visas, renewals and transfers.
 - **GOSI:** Saudis pay pension and unemployment contributions, which are rising in steps for new entrants under the 2024 law. Expats are covered only for occupational hazards. Get rates from GOSI.
-- **Pay structure:** a package is usually basic pay plus housing and transport allowances. Basic pay is often a minority of the package, which affects GOSI and EOSB calculations. Medical insurance is mandatory for expats, and employers commonly cover Saudi staff too.
+- **Pay structure:** a package is usually basic pay plus housing and transport allowances. Basic pay is often a minority of the package, which affects GOSI and EOSB calculations. Health insurance is mandatory for all private-sector employees, Saudi and expat, and their covered family members (spouses, sons to 25, unmarried non-working daughters, fostered orphans); the employer pays the premium (Insurance Authority, which took over CHI's health-insurance mandate in 2024; **verify** scope and exceptions).
 
 ### Saudization (Nitaqat)
 - **Bands:** employers are banded Platinum, High Green, Medium Green, Low Green or Red, based on their Saudi ratio for their activity and size.
@@ -92,11 +100,12 @@ Follow the company's approved templates where they exist, and the conventions in
 - **Payment rails:** SARIE handles transfers, with instant payments available; SADAD is the bill-pay rail for most government fees. IBANs start with `SA` (see `../localization/fields/business-and-money.md`).
 - **B2B terms** are commonly 30 to 60 days, and longer with large corporates and government. Budget working capital for slow government receivables. Submit government claims on Etimad, with invoices cleared on Fatoora.
 - **Books and audit:** companies generally need a SOCPA-licensed auditor and IFRS as endorsed in KSA, and file financial statements on Qawaem. Keep books in Arabic or bilingual. Zakat and tax filings: `../compliance/tax-einvoicing.md`.
+  - **Audit exemption:** a micro or small company needs no auditor when it meets two of three: annual revenue ≤ SAR 10M, assets ≤ SAR 10M, ≤ 49 employees. The manager files a statement with the financial statements, and partners holding the share set in Companies Law Art. 19(3) can still demand an auditor (MoC, 2023; **verify**).
 
 ## Check before delivering
 
 - [ ] GOSI rates, levies, Iqama and visa fees, leave day-counts and Nitaqat thresholds are labelled approximate and dated, with the platform to check.
-- [ ] A weekend payday moves to Thursday.
+- [ ] Private-sector payday follows the contract and Mudad/WPS; the government schedule (Friday → Thursday, Saturday → Sunday) is not applied to it by default.
 - [ ] Transfers and exits follow the Labour Reform Initiative (2021); kafala-era consent rules appear only as history.
 - [ ] CRs are non-expiring with an annual confirmation; records key on the Unified National Number.
 - [ ] Expats get GOSI occupational-hazard cover only, and their EOSB is accrued monthly.
@@ -106,11 +115,18 @@ Follow the company's approved templates where they exist, and the conventions in
 
 ## Sources
 
-Check figures on HRSD, Qiwa, GOSI, Mudad, Muqeem, the Ministry of Commerce (MoC), MISA or Balady, or ask a licensed Saudi adviser.
+Check figures on HRSD, Qiwa, GOSI, Mudad, Muqeem, the Ministry of Commerce (MoC), MISA, Monsha'at, the Insurance Authority or Balady, or ask a licensed Saudi adviser.
 
 - HRSD, working hours and the Labor Law: https://hrsd.gov.sa/en/knowledge-centre/articles/312
 - Al Tamimi, key amendments to the Labor Law: https://www.tamimi.com/news/key-amendments-to-saudi-arabias-labour-law/
 - Al Tamimi, Saudisation overview, 2026–2027: https://www.tamimi.com/news/saudi-arabias-2026-2027-saudisation-overview/
 - SAMA Rulebook, circular on the Commercial Register Law: https://rulebook.sama.gov.sa/en/node/10428
 - Arab News, Labour Reform Initiative (2021): https://arabnews.com/node/1825046
+- HRSD, employing non-Saudis (Art. 37 contract term): https://www.hrsd.gov.sa/en/توظيف-غير-السعوديين ; labour relations (Arts. 80, 84–86): https://www.hrsd.gov.sa/علاقات-العمل ; EOSB explainer: https://www.hrsd.gov.sa/en/knowledge-centre/articles/317
+- Insurance Authority FAQ (regulator since 2023; CHI health-insurance mandate transferred 2024; who must be covered): https://www.ia.gov.sa/en/help-and-supports/faqs
+- MoF government salary schedule 2026 (Friday → Thursday, Saturday → Sunday): https://www.mof.gov.sa/mediacenter/Payroll/Pages/2026.aspx (TLS/redirect errors on direct fetch Oct 2026; rule read from the search index)
+- MoC, Companies Law relief for micro and small companies (audit exemption, 2023): https://mc.gov.sa/ar/mediacenter/News/Pages/29-01-23-01.aspx
+- Etimad, RHQ exception service manual (Nov 2025): https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment
+- Monsha'at, Estrdad initiative: https://monshaat.gov.sa/en/node/360739 ; progress update (Aug 2026): https://www.monshaat.gov.sa/en/node/507371
+- Kafalah: https://www.kafalah.gov.sa/en/Pages/default.aspx ; SVC: https://svc.com.sa (secondary coverage of fund counts: https://sharikatmubasher.com/media-hub/news/21539897/report-svcs-total-committed-capital-records-sar-45-bn?lang=en)
 - Official portals: https://qiwa.sa · https://www.gosi.gov.sa · https://mudad.com.sa · https://muqeem.sa · https://balady.gov.sa · https://business.sa · https://etimad.sa · https://zatca.gov.sa · https://misa.gov.sa · https://mc.gov.sa

@@ -23,7 +23,7 @@ The best-documented calques are these: «لعب دورًا» (rejected by majori
 
 - **P1. «تم/يتم + مصدر» (calque of the English passive "is done / was done")** [A][D]
   - Slop: «تم القبض على المتهم» / «تم حصولي على الدكتوراه» / «يتم تحديث التطبيق تلقائيًا».
-  - Rewrite: «قُبض على المتهم» / «نلتُ الدكتوراه» / «يُحدَّث التطبيق تلقائيًا» or «يتحدّث التطبيق تلقائيًا».
+  - Rewrite: «قُبض على المتهم» / «نلتُ الدكتوراه» / «يُحدَّث التطبيق تلقائيًا» or «يتحدّث التطبيق تلقائيًا». (Superseded (Oct 2026): «يتحدّث» dropped as ambiguous, since it ordinarily means speaks.)
   - Why: Arabic has a true internal passive. The «تم + verbal noun» periphrasis is wordy and imitates "is being done".
   - Sources: الأطرش, MoC — [link](https://engage.moc.gov.sa/saudi-criticism-lab/library-page/article-44/); a translation critique cites «لم يتم، بالطبع، اكتشاف الجرافيتي» as an example of ركاكة — [sudaneseonline](https://sudaneseonline.com/board/490/msg/تأملات-في-ترجمات-1460634596.html).
   - Data: «يتم» and «تم» are in Jais's top-10 content words for Arabic abstracts (يتم 1,242 to 1,204 occurrences). Human abstracts also use «تم» (516), so the tell is frequency, not presence — [Al-Shaibani & Ahmed 2025](https://arxiv.org/abs/2505.23276).

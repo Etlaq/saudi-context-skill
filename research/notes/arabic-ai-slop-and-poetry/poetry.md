@@ -121,7 +121,7 @@ No peer-reviewed study I found measures meter-break rates in GPT-4-class models 
 
 ### Inferences
 - Use the Ashaar figure carefully. It shows that even a model trained only on Arabic poetry misses the requested meter about a third of the time. A general chat model writing without scansion is unlikely to do better, but that is inference, not measured.
-- Meter classifiers are reliable at about 95% on diacritized فصيح. Detecting meter is much easier than generating it, which supports the draft's "generate, then scan with a tool" workflow.
+- (Superseded (Oct 2026): this is meter-classification accuracy on Ashaar's test corpus, not broken-verse detection; Ashaar's analysis also diacritizes input itself, and a developer Nabati scanner exists at https://elyoxe.com/en/tools/heritage/nabati-meter/, unvalidated.) Meter classifiers are reliable at about 95% on diacritized فصيح. Detecting meter is much easier than generating it, which supports the draft's "generate, then scan with a tool" workflow.
 - Nabati is effectively unbenchmarked. I found no published evaluation of LLM Nabati meter or rhyme.
 
 ### Gaps
@@ -202,6 +202,8 @@ Million's Poet is from Abu Dhabi (UAE), not Saudi. Souq Okaz in Taif has run «�
 - I found no current 2026 data on Ministry of Culture poetry programmes.
 
 ## 6. Copyright, attribution and misattribution
+
+> Superseded (Oct 2026): the م/41 law below was replaced by the 2026 Copyright Law (published in Umm Al-Qura 25/8/1447H (13 Feb 2026); Royal Decree م/169 per secondary sources; Art. 59), in force 180 days after gazette publication (Art. 61). Term life + 50 (Art. 22); quotation of short passages Art. 27; penalties up to one year and/or SAR 1 million (Art. 47), doubled for repeats within three years (Art. 48). Text: [Umm Al-Qura](https://www.uqn.gov.sa/details?p=28845). The Article 15 gap below is closed by Art. 27 of the new law.
 
 ### Takeaway
 Saudi Copyright Law (Royal Decree م/41, 2 Rajab 1424H / 2003, amended 2018) protects literary works for the author's life plus 50 years. Moral rights include attribution and objecting to alteration, and heirs cannot modify the work. Penalties reach a SAR 250,000 fine and 6 months in prison, doubled for repeat offences. Classical poets are public domain, but poets who died after about 1976 may still be protected. Misattribution of verse to الشافعي is documented.

@@ -4,9 +4,9 @@ Cross-field rules for Saudi form fields: modelling, normalizing, validating, sto
 
 ## Defaults
 
-1. **Ask for each value once, in one script**, whichever the user prefers, unless it has two independent official values: mainly a person's legal Arabic and English names (`fields/identity.md`).
+1. **Ask for each value once, in one script**, whichever the user prefers, unless it has two independent official values: mainly a person's legal Arabic and English names where the document or issuer holds both (`fields/identity.md`).
 2. **Derive the other language** wherever an official list or mapping exists: a city id gives both `الرياض` and `Riyadh`; an IBAN's bank code gives the bank name; a Hijri date gives its Gregorian equivalent; a plate's Arabic letters give its Latin row.
-3. **One canonical stored form per field:** Western digits, no separators, upper case, E.164 phones, ISO codes, integer halalas, Gregorian `YYYY-MM-DD` date keys. Store ids and derive labels at render time.
+3. **One canonical stored form per field:** Western digits, no separators, upper case, E.164 phones, ISO codes, amounts in integer halalas (unit prices at their own scale: `fields/business-and-money.md`), Gregorian `YYYY-MM-DD` date keys. Store ids and derive labels at render time.
 4. **Free text stays as typed.** Street names, job titles and display names are stored with their script and shown as typed in both UIs, untranslated and untransliterated.
 5. **Validation proves shape only.** Identity, account ownership and registration are confirmed by the issuer (Absher, Yakeen/Nafath, SPL, the bank, ZATCA) through a backend; a check-digit-valid ID or mod-97-valid IBAN is still unconfirmed.
 6. **Where no public format exists, accept a trimmed string and say so.** The "not publicly documented" list below is part of the contract; add no invented format to it.
@@ -16,7 +16,7 @@ Cross-field rules for Saudi form fields: modelling, normalizing, validating, sto
 ## Decision guide
 
 **Ask the user when:**
-- the flow is identity-grade (KYC, contracts, HR, insurance, travel): ask for names in both scripts and the right ID kind;
+- the flow is identity-grade (KYC, contracts, HR, insurance, travel): ask for the right ID kind, and the name in the structure and scripts the document or the issuer's API holds;
 - the audience includes visitors, pilgrims or GCC citizens: they need a passport or border-number path, not a citizen/resident ID check;
 - a field has no public format (GOSI, Qiwa, Ejar, MRN, policy numbers): confirm what the users' documents actually show;
 - the app could call an issuer (SPL, Yakeen, a bank) from a backend: then a short address or an ID can fill the rest server-side;
@@ -27,7 +27,7 @@ Cross-field rules for Saudi form fields: modelling, normalizing, validating, sto
 **Three kinds of field:**
 - **Single-language:** one value, the same in both UIs (digits, Latin codes, or free text in its typed script).
 - **Derived:** one stored id or value; the other language is computed.
-- **Truly bilingual:** two independent official values, both entered. Only legal names.
+- **Truly bilingual:** two independent official values, both entered. Only legal names, and only where the document or issuer has both.
 
 ## Core knowledge
 
@@ -40,7 +40,7 @@ Every pattern here and in `fields/` runs after digits, bidi marks and spaces are
 | National ID / Iqama | Single | 10 digits, `1…` / `2…` | `^[12]\d{9}$` + Luhn (**de facto**) | `fields/identity.md` |
 | Visitor / border number | Single | 10 digits | `^\d{10}$`; first digit is a hint only | `fields/identity.md` |
 | Passport | Single | `A-Z0-9`, up to 9 | ICAO MRZ check digits if parsing an MRZ | `fields/identity.md` |
-| Legal name (4 parts) | **Truly bilingual** | `{ar:{…}, en:{…}}` | letters per script, up to 50 per part | `fields/identity.md` |
+| Legal name | **Truly bilingual** where the document has both scripts; otherwise single | Saudi ID data: `{ar:{4 parts}, en:{4 parts}}`; other documents: their own parts (a mononym is valid) | letters per script, up to 50 per part | `fields/identity.md` |
 | Display name | Single | `{text, script}` | up to 100 | `fields/identity.md` |
 | Gender, nationality | Derived | `male`/`female`; ISO alpha-2 | enum | `fields/identity.md` |
 | Mobile | Single | E.164 `+9665XXXXXXXX` | `5` + 8 digits | `fields/contact-and-address.md` |
@@ -50,7 +50,8 @@ Every pattern here and in `fields/` runs after digits, bidi marks and spaces are
 | VAT number | Single | 15 digits | `^3\d{13}3$` | `fields/business-and-money.md` |
 | IBAN | Single, bank name derived | `SA` + 2 check digits + 20 (2 bank + 18 account) | ISO 13616 mod-97 | `fields/business-and-money.md` |
 | Amount, salary | Single | integer halalas | at most 2 decimals | `fields/business-and-money.md` |
-| Calendar date | Derived | Gregorian key (+ Hijri parts if the document is Hijri) | real date, Umm al-Qura 1300–1600 AH | `../core/calendar-time.md` |
+| Unit price, quantity | Single | decimal at its own scale | more than 2 decimals allowed (ZATCA) | `fields/business-and-money.md` |
+| Calendar date | Derived | Gregorian key (+ Hijri parts if the document is Hijri) | real date, within the bounds of the pinned converter shared by frontend and backend | `../core/calendar-time.md` |
 | Vehicle plate | Derived | type + Latin letters + number | 17-letter set, reversed order | `license-plates.md` |
 | VIN, Istimara, licence, insurance | Single | upper-case string | VIN shape; check digit warns only | `fields/sector-records.md` |
 | Health, education, real estate, employment ids | Single | trimmed string | mostly length only | `fields/sector-records.md` |
@@ -62,7 +63,7 @@ Every pattern here and in `fields/` runs after digits, bidi marks and spaces are
 | Luhn mod 10 | National ID / Iqama | **De facto, not official.** SAMA confirms a verification digit exists; the National Information Center does not publish the formula. A failure shows a calm "check the digits" message and keeps an operator override. |
 | ICAO 9303 7-3-1 | Passport MRZ | Official |
 | ISO 13616 mod 97 | IBAN | Official |
-| 49 CFR 565 mod 11 | VIN position 9 | Official for North America only; warn and still accept |
+| 49 CFR 565 / EU 2021/535 mod 11 | VIN position 9 | Official for North America and for EU new M, N, O types from 6 July 2022; not for every market or older vehicle. Warn and still accept |
 | mod 11 / Luhn | Kuwait Civil ID / Emirates ID | Unofficial; warn and still accept |
 
 ### Not publicly documented: accept as free text
@@ -105,13 +106,15 @@ Fields adapt as the user types (plates already do: `license-plates.md`):
 
 - **Validators return message keys** (`"id.checksum"`); the UI looks up the text for the current language, so one validator serves both languages and a language switch doesn't re-validate. Write the messages in the brand voice; a validation library's generic Arabic locale names programming types.
 - **Validate on blur and on submit.** `z.input` is what inputs hold; `z.output` is what you store.
-- **Lists** (`fields/lists.md`): store the `id`; derive the label for the current UI language. In a combobox, set `value = id` and index both labels plus known spelling variants (Jazan/Jizan, Asir/Aseer, Makkah/Mecca, Madinah/Medina, Al-Jawf/Al-Jouf, Qassim/Qaseem). Sort by `Intl.Collator(lang)`. Starter lists to maintain in your own code: regions (ISO 3166-2:SA), cities (curated, not exhaustive), banks (unofficial codes), nationalities (GASTAT names, curated adjectives), genders, ZATCA buyer ID schemes, NPHIES patient ID types, university grades.
+- **Lists** (`fields/lists.md`): store the `id`; derive the label for the current UI language. In a combobox, set `value = id` and index both labels plus known spelling variants (Jazan/Jizan, Asir/Aseer, Makkah/Mecca, Madinah/Medina, Al-Jawf/Al-Jouf, Qassim/Qaseem). Sort by `Intl.Collator(lang)`. Starter lists to maintain in your own code: regions (ISO 3166-2:SA), cities (curated, not exhaustive), banks (unofficial codes), nationalities (GASTAT names, curated adjectives), genders, ZATCA buyer ID schemes (`../compliance/tax-einvoicing.md`), NPHIES patient ID types, university grades.
 - **Identifiers are strings**: no grouping, no arithmetic. Only IBANs (groups of four) and phones have a display grouping.
 - **Masking:** show the last four characters, preserving spacing; per-class rules and worked examples in `../compliance/data-protection.md`.
 
 ## Check before delivering
 
-- [ ] Legal names are typed by the user in both scripts; nothing is auto-transliterated or machine-translated.
+- [ ] Legal names follow the document's structure; a second script is required only where the document or issuer API has it; a user-confirmed transliteration is stored as such, not as the official name.
+- [ ] Amounts are 2-decimal; unit prices and quantities keep ZATCA's precision.
+- [ ] Hijri input bounds match the converter actually pinned on both frontend and backend.
 - [ ] List fields store ids, not labels.
 - [ ] Digits, bidi marks and spaces are normalized before validating.
 - [ ] Luhn on an ID is presented as de facto, and a failure leaves an override path.
@@ -127,7 +130,7 @@ Fields adapt as the user types (plates already do: `license-plates.md`):
 Before relying on a newly published format, confirm it with the issuer; until then the "not publicly documented" list stands.
 
 - SAMA Account Opening Rules (ID structure; check-digit formula not public): https://rulebook.sama.gov.sa/en/node/2420
-- ICAO Doc 9303 (MRZ); ISO 13616 (IBAN); 49 CFR 565 (VIN).
+- ICAO Doc 9303 (MRZ; Part 4 4.2.3.1 names, including a primary identifier only); ISO 13616 (IBAN); 49 CFR 565 and EU Regulation 2021/535 (VIN).
 - ZATCA XML Implementation Standard (BR-KSA-40 VAT number shape).
 - De facto Luhn: alhazmy13/Saudi-ID-Validator, commit 069fb64 (MIT).
 - Full record: `research/sources-and-research.md`.

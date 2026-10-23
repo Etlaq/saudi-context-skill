@@ -45,7 +45,8 @@ Starting points, not exhaustive; verify each one's current mandate and scope:
 | Area | Authority |
 |---|---|
 | Personal data | SDAIA (National Data Governance Platform) |
-| Banking, payments, insurance, the riyal sign | SAMA (and its Rulebook) |
+| Banking, payments, the riyal sign | SAMA (and its Rulebook) |
+| Insurance, including health insurance | Insurance Authority (regulator since Nov 2023; took over CHI's health-insurance mandate in Mar 2024). Older SAMA and CHI instruments may still apply |
 | Tax, customs, e-invoicing | ZATCA |
 | Telecom, numbering, cloud licensing | CST |
 | Government digital channels, accessibility | DGA |
@@ -73,4 +74,5 @@ Re-fetch laws, circulars, fees, thresholds, holiday dates, officeholders, provid
 - Bureau of Experts: https://laws.boe.gov.sa/ ; Umm al-Qura gazette: https://uqn.gov.sa/
 - SDAIA data-protection platform: https://dgp.sdaia.gov.sa/wps/portal/pdp/home/
 - SAMA Rulebook: https://rulebook.sama.gov.sa/en ; ZATCA: https://zatca.gov.sa/en/ ; CST: https://www.cst.gov.sa/en ; DGA: https://dga.gov.sa/en
+- Insurance Authority: https://www.ia.gov.sa/en (FAQ: https://www.ia.gov.sa/en/help-and-supports/faqs)
 - GASTAT: https://www.stats.gov.sa/en ; GAMR: https://gmedia.gov.sa/en ; Ministry of Hajj and Umrah: https://haj.gov.sa/en

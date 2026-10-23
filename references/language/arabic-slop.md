@@ -2,16 +2,16 @@
 
 Tells that mark Arabic page content, UI and copy as generated or translated, and the pass that removes them. Register: `dialects.md`; formulas: `copywriting.md`; UI mechanics: `../localization/arabic-ui.md`.
 
-Saudi readers rarely object to grammar in AI Arabic. They object to tone: correct but cold, «ركيك», translated in feel. Two problems cause most of it: English structures carried into Arabic, and register drift.
+Practitioner observation (a Saudi agency and a press columnist, not reader research): AI Arabic draws complaints less for grammar than for tone: correct but cold, «ركيك», translated in feel. Two likely causes are English structures carried into Arabic and register drift.
 
-Evidence tags: **[A]** Arabic language authority, error manual or the Microsoft Saudi Arabic style guide; **[D]** measured in AI-text detection research; **[P]** practitioner or press; **[W]** practice only, no Arabic source found.
+Evidence tags: **[A]** Arabic language authority, error manual or the Microsoft Saudi Arabic style guide; **[D]** measured in AI-text detection research; **[P]** practitioner or press; **[W]** practice only, no Arabic source found. [P] and [W] are practitioner observations, and [D] measures model output; none measures what Saudi readers prefer.
 
 ## Defaults
 
 - **Draft in Arabic from the facts:** what the product does, for whom, with which numbers. Then write the Arabic sentence. Never invent numbers, features, customers or reviews to fill a template; models do this readily.
 - **Lead with the verb.** Arabic prose prefers the verbal sentence: «أعلنت الشركة اليوم إطلاق…», not the English-order «الشركة أعلنت اليوم عن إطلاق…» [A].
 - **Concrete over grand.** A number, a place, a time or a named feature beats abstract praise.
-- **Hold the register.** Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English, and frontier models score about half marks on expert Saudi-dialect rubrics [D]. Name the region, then re-read every line for register (`dialects.md`).
+- **Hold the register.** Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English, and frontier models scored about half marks on an expert Saudi-dialect rubric in one 31-prompt benchmark [D]; that measures models, not readers. Name the region, then re-read every line for register (`dialects.md`).
 - **Judge clusters, not single words.** «تم»، «خلال»، «تواجد»، «اعتبر» and «يمكن» are normal in human Gulf prose. A text is slop when the tells pile up, not when one appears.
 - **Run the slop pass** below on every Arabic page, screen or post, then have a native Saudi writer read anything published.
 
@@ -19,11 +19,11 @@ Evidence tags: **[A]** Arabic language authority, error manual or the Microsoft 
 
 ### Structural calques (best evidenced)
 
-English grammar in Arabic words. These are the tells Arabic editors and the Saudi Ministry of Culture's critique of «العربية الأعجمية» name first.
+English grammar in Arabic words. These are the tells Arabic editors and a criticism essay on «العربية الأعجمية» hosted by the Ministry of Culture name first (an essay, not a ministry language standard).
 
 | Tell | Slop | Rewrite | Tag |
 |---|---|---|---|
-| «تم/يتم + مصدر» chains in prose | «يتم تحديث التطبيق تلقائيًا» | «يُحدَّث التطبيق تلقائيًا» / «يتحدّث التطبيق تلقائيًا» | [A][D] |
+| «تم/يتم + مصدر» chains in prose | «يتم تحديث التطبيق تلقائيًا» | «يُحدَّث التطبيق تلقائيًا» | [A][D] |
 | «قام بـ / قم بـ + مصدر» | «قم بتحميل التطبيق»؛ «قامت الشركة بإطلاق…» | «حمّل التطبيق»؛ «أطلقت الشركة…» | [A] |
 | «الخاص بك / الخاص بي» for "your/my" | «أدخل كلمة المرور الخاصة بك»؛ «الملفات الخاصة بي» | «أدخل كلمة مرورك»؛ «ملفاتي» | [A] |
 | «بشكل / بصورة + صفة» (the strongest single-word tell) | «يعمل التطبيق بشكل سلس»؛ «أعلن وبشكل رسمي» | «يعمل التطبيق بسلاسة»؛ «أعلن رسميًا» | [A][D] |
@@ -120,7 +120,7 @@ Run this on every Arabic deliverable:
 3. Check sentence openings: mostly verbs or the subject the reader cares about, not a fronted adverbial or «إنّ» repeated.
 4. Count list items, cards and adjectives: the count matches the facts.
 5. Check register line by line against the requested register and region (`dialects.md`).
-6. Delete every sentence that would fit a competitor unchanged, and every number you cannot source.
+6. In differentiating marketing claims, rewrite or cut any sentence that would fit a competitor unchanged; delete every number you cannot source. Functional UI text, required disclosures, legal and safety wording, factual specs and exact quotations are exempt.
 7. Read it aloud: it should sound like a Saudi professional speaking.
 
 ## Check before delivering
@@ -136,12 +136,12 @@ Run this on every Arabic deliverable:
 
 The [A] calques rest on published Arabic usage guidance and the Microsoft Saudi guide; the [D] words on 2025 detection papers whose lists vary by model. Re-check the [W] items as Arabic sources appear. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
 
-- Saudi Ministry of Culture, «العربية الأعجمية.. خطيئة لغة الترجمة» (2023): https://engage.moc.gov.sa/saudi-criticism-lab/library-page/article-44/
+- «العربية الأعجمية.. خطيئة لغة الترجمة» (2023), criticism essay hosted on the Ministry of Culture's Saudi Criticism Lab: https://engage.moc.gov.sa/saudi-criticism-lab/library-page/article-44/
 - Microsoft Arabic (Saudi Arabia) Style Guide: https://download.microsoft.com/download/5/6/d/56d1774f-ac3f-4ad9-80af-a6dfd5df419d/ara-sau-StyleGuide.pdf
 - Common-error manuals: https://saaid.org/Minute/89.htm ; https://www.diwanalarab.com/%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-%D9%84%D8%BA%D9%88%D9%8A%D8%A9-%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9-10350.html
 - «لعب دورًا» dispute: https://www.aleqt.com/2009/11/10/article_299441.html
 - Al-Shaibani & Ahmed, Arabic AI-text detection (2025): https://arxiv.org/abs/2505.23276 ; Khairallah & Zubiaga, ALHD (2025): https://www.arxiv.org/pdf/2510.03502
 - Saudi dialect evaluation: "Beyond Fluency" https://arxiv.org/abs/2608.29990v1 ; Absher benchmark https://arxiv.org/html/2507.10216v2
 - Arabic press on AI writing tells: https://www.albayan.ae/technology/science-technology/artificial-intelligence/30879
-- AI Arabic marketing tone: https://origami.sa/blog/generative-ai-arabic-marketing-content/
+- AI Arabic marketing tone (agency practitioner view): https://origami.sa/blog/generative-ai-arabic-marketing-content/ ; Okaz column: https://www.okaz.com.sa/articles/authors/2176377
 - DGA 404 template: https://design.dga.gov.sa/guidelines/templates/page-not-found
