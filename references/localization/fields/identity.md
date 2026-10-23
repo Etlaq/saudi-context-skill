@@ -41,7 +41,7 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 
 - Upper case, no spaces, `^[A-Z0-9]{1,9}$` (the ICAO MRZ document-number field). **No Saudi-specific pattern is published.** Store the issuing country and the Gregorian expiry with it.
 - When parsing an MRZ, check every check digit (weights 7-3-1; A=10…Z=35; `<`=0).
-- A passport image is sensitive (biometric) data: `../../compliance/data-protection.md`.
+- A passport image is personal data, and sensitive (biometric) once processed to identify someone, such as face matching: `../../compliance/data-protection.md`. Handle it with the stricter controls either way.
 
 ### GCC IDs (shape only; warn and still accept)
 

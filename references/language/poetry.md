@@ -15,7 +15,7 @@ Saudi verse forms, quoting and display, and the limits of generated verse. Poetr
 | Task | Do |
 |---|---|
 | National Day, Founding Day, heritage campaign | One or two real Nabati lines with permission, or a commissioned poet; a شيلة for video |
-| Formal speech, institutional report, award | A classical or modern فصيح line, attributed |
+| Formal speech, institutional report, award | A classical or modern فصيح line, attributed; find and check it in Qafiyah (below) |
 | Brand slogan that should "sound poetic" | Rhymed prose (سجع), see `copywriting.md`, rather than a claimed poem |
 | User asks AI for a فصيح poem | Draft it with full tashkeel, scan it with a tool (below), and label it a draft with **[verify meter]** |
 | User asks AI for a Nabati poem or شيلة | Draft it as «كلمات» for a poet; no tool scans Nabati |
@@ -26,7 +26,7 @@ Saudi verse forms, quoting and display, and the limits of generated verse. Poetr
 
 ### Forms
 
-- **الشعر الفصيح (classical/standard):** MSA grammar, one of the sixteen Khalili meters (بحور الخليل) such as الطويل، الكامل، البسيط، الوافر، الرجز، and one rhyme letter (الروي) through the whole poem in the عمودي form. Modern variants: شعر التفعيلة (a repeated foot, free line length) and قصيدة النثر (no meter).
+- **الشعر الفصيح (classical/standard):** MSA grammar, one of the sixteen classical meters (بحور الخليل: 15 by al-Khalil, plus al-Akhfash's المتدارك) such as الطويل، الكامل، البسيط، الوافر، الرجز، and one rhyme letter (الروي) through the whole poem in the عمودي form. Modern variants: شعر التفعيلة (a repeated foot, free line length) and قصيدة النثر (no meter).
 - **الشعر النبطي (Nabati):** vernacular poetry in Najdi/Bedouin Arabic, the most popular form in Saudi Arabia and the Gulf. It scans by spoken syllables, not classical case endings. Its meters have their own names; mappings to Khalili meters differ between sources, so confirm per poem (**verify**):
   - المسحوب: «مستفعلن مستفعلن فاعلاتن» (one source gives «…فعلن»).
   - الهلالي: close to الطويل (the best-attested pairing).
@@ -43,7 +43,7 @@ Terms: البيت (line), الصدر (first half), العجز (second half), ا�
 
 - Poets hold high status, and senior figures publish Nabati (often-named examples such as Prince Khalid Al-Faisal and Prince Badr bin Abdulmohsen are **unverified** here; cite a source before naming anyone).
 - The Council of Ministers named 2023 «عام الشعر العربي»; the Ministry of Culture ran it, closing in Diriyah in December 2023.
-- Competitions: «معلقة 45» (Literature, Publishing and Translation Commission; فصيح، نبطي and free verse; broadcast on MBC1), the Ministry of Culture's «المعلقة», and «شاعر عكاظ» at the Souq Okaz festival in Taif (relaunched 2007). Million's Poet is Emirati (Abu Dhabi), not Saudi.
+- Competitions: «معلقة 45» (Literature, Publishing and Translation Commission; فصيح، نبطي and free verse; broadcast on القناة الثقافية; check whether it is the same programme as the next entry), the Ministry of Culture's «المعلقة», and «شاعر عكاظ» at the Souq Okaz festival in Taif (relaunched 2007). Million's Poet is Emirati (Abu Dhabi), not Saudi.
 - Citable historic Nabati poets: حميدان الشويعر، محسن الهزاني، محمد بن لعبون.
 - Religious and national themes are serious ground: keep verse on religion, the King, the state or tribes out of humour, parody and commercial puns.
 - Tribal and regional pride is a common Nabati theme; in brand content, praise the nation and its people rather than one tribe or region.
@@ -65,6 +65,14 @@ When drafting anyway: pick one form and one meter, state them, keep the same ر�
 - adabworld tools: https://adabworld.com/tools
 
 Both handle فصيح only and need tashkeel. Nabati drafts need a human poet.
+
+### Finding and checking فصيح verse: Qafiyah
+
+Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic poetry: poems with poet, era, meter, rhyme and theme, from جاهلي to معاصر. Code is MIT, data is CC0. It covers فصيح, not Nabati.
+
+- **MCP server:** https://mcp.qafiyah.com/mcp. If it is connected, use it to search the catalog, pull a poem's exact text and link the poem. Its tools are read-only: `search`, `get_poem`, `get_poet`, `list_poems`, `list_poets`, `list_terms`, `random_poem`, `list_feelings`, `feeling_verses` (verses by feeling). Quote verses exactly as it returns them. If it is not connected, tell the user it exists rather than quoting from memory.
+- **API:** a read-only JSON API (https://api.qafiyah.com/v1/docs) with free keys (https://qafiyah.com/developers), for products that show verse.
+- It is one collection, not a critical edition: for a published attribution, still confirm against a diwan when the line matters, and check copyright for modern and contemporary poets.
 
 ### Displaying verse
 
@@ -98,6 +106,7 @@ Nabati meter names and mappings vary by source and region; confirm them with the
 - شيلة definition: https://www.su.edu.sa/ar/colleges/college-science-and-humanities-shaqra/%D8%A7%D9%84%D8%B4%D9%8A%D9%84%D8%A9
 - العرضة النجدية, UNESCO decision 10.COM: https://ich.unesco.org/en/Decisions/10.COM/10.b.26
 - Competitions: https://sabq.org/article/nVFtZ9N ; https://aawsat.com/node/4894851 ; https://www.almowaten.net/?p=1817818
+- Qafiyah (فصيح poetry reference, API and MCP server): https://qafiyah.com ; https://qafiyah.com/llms.txt ; https://mcp.qafiyah.com/mcp
 - Ashaar paper (meter-conditioned generation, 64.4%): https://arxiv.org/abs/2307.06218 ; Fann or Flop (EMNLP 2025): https://aclanthology.org/2025.emnlp-main.1023/
 - Copyright law summary: https://saudipedia.com/en/copyright-law-in-saudi-arabia
 - Misattribution: https://doaj.org/article/bb28dadfddc443acaf27a42c9695b7bd ; https://www.aljazeera.net/news/2023/3/28/%d8%b4%d8%a7%d8%b9%d8%b1-%d8%b3%d9%88%d8%b1%d9%8a-%d9%8a%d8%aa%d9%87%d9%85-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%a8%d8%b9%d8%b1%d8%b6

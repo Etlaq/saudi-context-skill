@@ -18,7 +18,7 @@ Tone and conventions per channel: government, B2B, consumer, social, service, tr
 |---|---|---|---|---|
 | Government portal / notice | Arabic default, English toggle | Administrative MSA | Formal, reassuring | Hijri + Gregorian on official notices; Gregorian in service UI |
 | Corporate / B2B | Bilingual; English-first acceptable for B2B tech/finance | MSA or plain professional English | Confident, measured | Gregorian |
-| Consumer marketing | Arabic first | White Najdi; local dialect when targeting a region | Warm, playful | Gregorian; occasions by name |
+| Consumer marketing | Arabic first | Neutral Saudi spoken; local dialect when targeting a region | Warm, playful | Gregorian; occasions by name |
 | Customer service | Customer's language | Polite neutral Saudi spoken Arabic with MSA anchors | Hospitable | As the customer writes them |
 | SMS / OTP / push | Arabic or bilingual | Short MSA | Neutral, explicit | Gregorian |
 
@@ -57,7 +57,7 @@ By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialec
 
 ### Customer service
 - WhatsApp Business is the expected channel; IVR is Arabic-first. Bots must offer a route to a human («التحدث مع موظف»).
-- Phrases: open «حيّاك الله في [العلامة]، معك [الاسم]، كيف أقدر أخدمك؟»; acknowledge «أبشر»; wait «لحظات من وقتك لو سمحت»; apologise «نعتذر لك عن الإزعاج، وحقك علينا»; close «هل فيه شي ثاني أقدر أخدمك فيه؟» / «في أمان الله».
+- Phrases: open «حيّاك الله في [العلامة]، معك [الاسم]، كيف أقدر أخدمك؟»; acknowledge «أبشر»; wait «لحظات من وقتك لو سمحت»; apologise «نعتذر لك عن الإزعاج، وحقك علينا»; close «فيه شي ثاني أقدر أخدمك فيه؟» / «في أمان الله».
 - Address by name and title («أستاذ خالد» / «أستاذة نورة») in place of Egyptian «حضرتك» (`dialects.md`); use neutral phrasing when gender is unknown.
 - Resolve first, keep any disagreement out of public view, compensate discreetly, and leave customers free to use regulator complaint channels.
 

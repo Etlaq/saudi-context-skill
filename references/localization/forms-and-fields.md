@@ -31,7 +31,7 @@ Cross-field rules for Saudi form fields: modelling, normalizing, validating, sto
 
 ## Core knowledge
 
-Every pattern here and in `fields/` runs after digits, bidi marks and spaces are normalized. `\d` means ASCII 0-9: use `[0-9]` where the engine's `\d` is Unicode-aware (Python, .NET).
+Every pattern here and in `fields/` runs after digits, bidi marks and spaces are normalized. `\d` means ASCII 0-9: use `[0-9]` where the engine's `\d` is Unicode-aware (Python, .NET). In Python, `$` also matches before a trailing newline: use `re.fullmatch` or `\Z`.
 
 ### Decision table
 
@@ -48,7 +48,7 @@ Every pattern here and in `fields/` runs after digits, bidi marks and spaces are
 | National Address | Mixed | components; city and district ids | per component | `fields/contact-and-address.md` |
 | CR / Unified National Number | Single | 10 digits (`7…` for UNN) | shape only, no checksum | `fields/business-and-money.md` |
 | VAT number | Single | 15 digits | `^3\d{13}3$` | `fields/business-and-money.md` |
-| IBAN | Single, bank name derived | `SA` + 22 digits | ISO 13616 mod-97 | `fields/business-and-money.md` |
+| IBAN | Single, bank name derived | `SA` + 2 check digits + 20 (2 bank + 18 account) | ISO 13616 mod-97 | `fields/business-and-money.md` |
 | Amount, salary | Single | integer halalas | at most 2 decimals | `fields/business-and-money.md` |
 | Calendar date | Derived | Gregorian key (+ Hijri parts if the document is Hijri) | real date, Umm al-Qura 1300–1600 AH | `../core/calendar-time.md` |
 | Vehicle plate | Derived | type + Latin letters + number | 17-letter set, reversed order | `license-plates.md` |

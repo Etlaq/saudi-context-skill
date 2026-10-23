@@ -72,7 +72,7 @@ From the Traffic Law Executive Regulations, art. 7/1 (primary): private; private
 Test in a browser under `<html lang="ar" dir="rtl">` and `<html lang="en" dir="ltr">`, at 390 px and desktop.
 
 - [ ] Conversion reverses the sequence (ا ب ح → `JBA`, not "ABJ"): `ابح` derives `JBA`; `jba` derives ا ب ح with ا rightmost; toggling converts both ways.
-- [ ] Latin letters come from the table, not a phonetic transliteration (M for م, Q for ق).
+- [ ] Latin letters come from the table, not a phonetic transliteration: م is Z and ق is G, never M or Q.
 - [ ] Unused letters get a suggestion (ج→ح, ز→ر); variants store as the base letter. `أبة` → `HBA` and `إبي` → `VBA` are accepted; `ابج` suggests ح (J); `ABM` suggests Z (م); `اB` is a mixed-script error.
 - [ ] Digits `٣٦٩٠`, `۳۶۹۰` and `3690` are accepted; `12345` and `0000` are rejected.
 - [ ] The form has one letters field in one script and never asks for both scripts. Pasting `0528 LUX` or `ص و ل ٠٥٢٨` fills both fields with the same plate.

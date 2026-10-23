@@ -43,7 +43,7 @@ CLDR/ICU behaviour, shown through JavaScript `Intl` and measured with Bun 1.4.2 
 | `…('ar-SA-u-nu-latn').format(-1234.5)` | LRM `-1,234.5` | Negative numbers carry an LRM. |
 | `new Intl.Locale('ar-SA').getWeekInfo()` | `{ firstDay: 7, weekend: [5, 6] }` | Sunday first; Friday–Saturday weekend. |
 
-Tests that compare formatted strings strip U+200E, U+200F and U+061C first.
+Tests that compare formatted strings strip U+200E, U+200F and U+061C and turn U+00A0 into a space first.
 
 ### Bidi
 
@@ -52,8 +52,8 @@ Tests that compare formatted strings strip U+200E, U+200F and U+061C first.
 - LTR-valued inputs (phone, email, URL, IBAN, OTP, card) get `dir="ltr"` so the caret and selection behave; the label and error stay in the page direction. Wrap an OTP group in `dir="ltr"` so digit 1 is on the left in both languages.
 - Isolate each item in a mixed list (`iPhone 16، Galaxy S25`), or the Arabic comma jumps.
 - **Ranges reverse in RTL:** `16:00–20:00` can display as `20:00–16:00` inside Arabic. Write ranges in words («من 16:00 إلى 20:00»، «من الأحد 20 إلى الخميس 24 سبتمبر») or isolate the whole range as one LTR run. Collapse three or more consecutive days to «الأحد إلى الخميس», and compute weekday labels from the date rather than copying them from a design.
-- **Signed numbers:** write the minus as U+2212 inside an LTR isolate and keep the Arabic unit outside it: «⁦−0.7⁩ كغ». A hyphen with an LRM still drifts next to Arabic.
-- **Latin names inside Arabic** (store names, brands): isolate them with LRI…PDI and join with a no-break space: «⁦App Store⁩».
+- **Signed numbers:** write the minus as U+2212 inside an LTR isolate and keep the Arabic unit outside it: «⁦−0.7⁩ كجم». A hyphen with an LRM still drifts next to Arabic.
+- **Latin names inside Arabic** (store names, brands): isolate them with LRI…PDI and join with a no-break space: «⁦App Store⁩».
 - **Compound values** such as "P 44 · C 68 · F 18" go in separate labelled cells in logical order, not one string. A stepper (`− value +`) stays one LTR group in both languages, with accessible names «زيادة» / «إنقاص».
 
 ### Saudi Riyal sign
@@ -62,7 +62,7 @@ Tests that compare formatted strings strip U+200E, U+200F and U+061C first.
 - SAMA's usage rules as widely reported: the sign sits **to the left of the number in every language, with a space**; keep its proportions, clear space and contrast, and use the artwork as published, without redrawing, distorting or mirroring it. SAMA's guidelines also say to align the sign with the text direction; read that as placement of the glyph, not as mirroring or repositioning it relative to the number.
 - U+FDFC `﷼` is a generic "rial" ligature, not the Saudi sign.
 - Font support is thin: common Arabic web-font subsets end their `unicode-range` before U+20C1, while some current full system fonts include it. A developer machine may show the glyph while users see tofu, so confirm support on the fonts users actually get.
-- The bundled artwork is [assets/saudi-riyal-symbol.svg](assets/saudi-riyal-symbol.svg), a copy of SAMA's download.
+- The bundled artwork is [saudi-riyal-symbol.svg](../assets/saudi-riyal-symbol.svg), a copy of SAMA's download.
 
 | Context | Render |
 |---|---|

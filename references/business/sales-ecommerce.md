@@ -32,12 +32,12 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 ### Online store rules (verify current text)
 - The **E-Commerce Law** applies to stores serving consumers in KSA, including foreign sellers.
 - **Required disclosures:** identity and contact details, CR, product details, full price with taxes and fees, payment and delivery terms, warranty.
-- **Consumer rights:** a short withdrawal window after receipt for unused goods (with standard exclusions such as custom-made items, opened media and perishables). Defective goods stay returnable. The customer can cancel and get a refund for significantly late delivery.
+- **Consumer rights:** a 7-day withdrawal window from receipt for unused goods (**verify**) (with standard exclusions such as custom-made items, opened media and perishables). Defective goods stay returnable. The customer can cancel and get a refund when delivery is more than 15 days late (**verify**).
 - **Complaints** reach MoC publicly and quickly; resolve issues first.
 - Publish terms, returns and privacy policy in Arabic. The Arabic text is what counts in a dispute.
 
 ### Payments and checkout
-- Card and wallet payments dominate. mada (debit) is essential, usually through Apple Pay. BNPL is mainstream for mid- and high-ticket items; show installments on the product page.
+- Card and wallet payments dominate. mada (debit) is essential, usually through Apple Pay. stc pay is now STC Bank, a bank rather than a wallet: check PSP support (**verify**). BNPL is mainstream for mid- and high-ticket items; show installments on the product page.
 - Cash on delivery has declined but still helps first-time and lower-trust buyers. If offered, show any fee up front and confirm COD orders on WhatsApp.
 - Checkout norms: phone number + SMS OTP login, National Address or short address with a map pin (`../localization/forms-and-fields.md`), Arabic RTL, mobile layout.
 - **Gateways:** local PSPs such as Moyasar, Tap, HyperPay, PayTabs and Checkout.com support mada and Apple Pay on mada; check merchant-of-record options and whether a seller without a CR can onboard. Confirm that a foreign PSP serves Saudi-registered businesses before designing around it (**verify**).
@@ -77,7 +77,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 
 ### Government (B2G) sales
 - Public tenders run on **Etimad** (Ministry of Finance). Registration needs a CR plus valid Zakat/tax, GOSI and Chamber certificates; foreign-owned firms need a MISA licence.
-- **Procurement law is in transition:** a new Government Tenders and Procurement Law was approved in 2026 and takes effect around early 2027, replacing the 2019 law. Check which rules and implementing regulations apply on the tender date.
+- **Procurement law is in transition:** a new Government Tenders and Procurement Law was approved by Cabinet on 4 Aug 2026 and takes effect 120 days after Gazette publication (reported 4 Sep 2026, so about early January 2027; **verify**), replacing the 2019 law. Check which rules and implementing regulations apply on the tender date.
 - Expect a bid guarantee with the offer and a performance guarantee after award, as unconditional bank guarantees.
 - **Local content** rules give price preference to national products and SMEs, enforce a mandatory list of national products, and may score the bidder's local content.
 - Government entities generally can't contract foreign companies without a Saudi regional HQ (`operations.md`).
@@ -128,7 +128,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 12. الملاحق — Appendices (CR, VAT and other certificates, compliance matrix)
 
 ## Check before delivering
-- [ ] The return policy states the statutory window; no "all sales final" wording.
+- [ ] The return policy states the statutory 7-day window; no "all sales final" wording.
 - [ ] Shipping and COD fees show before the pay button; checkout offers mada, Apple Pay and BNPL, COD secondary.
 - [ ] E-store registration is named as the MoC/Saudi Business Center platform, not "Maroof".
 - [ ] Exact fees, penalties, guarantee percentages and commissions carry "verify".
@@ -150,3 +150,5 @@ E-commerce, consumer and franchise rules: MoC. Procurement: Ministry of Finance 
 - SABER product conformity: https://saber.sa
 - SFDA: https://sfda.gov.sa
 - SAMA: https://sama.gov.sa
+- E-Commerce Law (English): https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf
+- New procurement law approval: https://www.mof.gov.sa/en/mediacenter/News/Pages/News_05082026.aspx

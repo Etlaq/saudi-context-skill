@@ -16,7 +16,7 @@ Time zone, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan and Eid, prayer ti
 ## Decision guide
 
 - **Gregorian, Hijri, or both?** Ask, or infer from the audience: government and formal Arabic content usually shows both; consumer apps use Gregorian with Hijri optional. State the choice in the spec.
-- **Date-of-birth input:** offer a هجري / ميلادي switch, default it from the ID's first digit (1 → Hijri, 2 → Gregorian), let the user change it, and show the converted date under the field; the user types the date once. (That citizens' documents carry Hijri dates and residents' Gregorian is widespread practice, not stated in an official source found.)
+- **Date-of-birth input:** offer a هجري / ميلادي switch that matches the calendar on the user's document; the ID's first digit (1 → Hijri, 2 → Gregorian) can pre-select it as a guess only. Let the user change it, and show the converted date under the field; the user types the date once. (That citizens' documents carry Hijri dates and residents' Gregorian is widespread practice, not stated in an official source found.)
 - **Which age rule?** Legal majority is 18 **Hijri** years. Sector rules (driving licence, employment, insurance, banking) may set their own, and Absher-specific age rules were not found; ask which applies and make the calendar explicit in code.
 - **Holiday schedule:** the public and private sectors differ in Ramadan hours and Eid length. Ask which sector applies, or make it configurable.
 - **Ramadan behaviour:** features touching scheduling, working hours, food, notifications or marketing account for Ramadan. Ask whether the business changes its hours; operators set them as a date-ranged override they save explicitly.
@@ -44,7 +44,7 @@ Keeping the typed Hijri parts lets the app show the date exactly as the document
 - Gregorian → Hijri: format a date fixed at 12:00 UTC with an ICU/CLDR `islamic-umalqura` calendar in the UTC zone, to avoid off-by-one errors at midnight. Hijri → Gregorian: most formatters can't parse Hijri, so estimate the day count from 19 July 622 (12:00 UTC) as (year − 1) × 354.36667 + (month − 1) × 29.530588 + (day − 1), then test dates outward from the estimate, up to ±20 days, until the formatted Hijri parts match; if none match, the day doesn't exist (the 30th of a 29-day month) and the input is invalid.
 - ICU's Umm al-Qura table covers **1300–1600 AH**. Outside that range ICU silently falls back to the arithmetic calendar, so reject those years. (Older ICU builds covered 1318–1480.)
 - Java: `HijrahDate`. Python: `hijridate` (the successor to `hijri-converter`). ICU: `islamic-umalqura`.
-- Umm al-Qura is the civil calendar prepared by KACST. **Ramadan, Eid and Hajj dates are set by the Supreme Court from moon sighting** and can differ from it by a day, as Eid al-Fitr did in 2022.
+- Umm al-Qura is the civil calendar prepared by KACST. **Ramadan, Eid and Hajj dates are set by the Supreme Court from moon sighting** and can differ from it by a day.
 - A Hijri year has about 354–355 days, so Hijri and Gregorian ages drift apart by about a year every 33 years. A person reaches 18 Hijri years about 6–7 months before 18 Gregorian years (Civil Transactions Law, Art. 12(2)).
 - Month grids start on Sunday (CLDR `ar-SA` first day), matching the work week.
 
@@ -121,7 +121,7 @@ Points marked **general knowledge** have no source in this skill; treat them as 
 | Isha | العشاء | About 90 minutes after Maghrib | Evening classes, events and late shopping |
 
 - **At work:** Dhuhr, and often Asr, fall within working hours. People step away for a short prayer, and offices, malls, airports and petrol stations commonly have a prayer room (مصلى) (**general knowledge**). Book meetings around Dhuhr, or leave a gap for it.
-- **In shops and services:** since 2021 shops are no longer required to close for prayer, though some still close briefly; service apps keep running and expect short dips in staff responsiveness.
+- **In shops and services:** since 2021 shops are no longer required to close for prayer (a Federation of Saudi Chambers circular, not a law; **secondary-only**), though some still close briefly; service apps keep running and expect short dips in staff responsiveness.
 - **In the UI:** a prayer-times view shows the five prayers plus sunrise, in Arabic and English names, for the user's chosen city and date, with the next prayer highlighted. Label the calculation method (Umm al-Qura) and the city.
 - **In copy:** refer to prayer neutrally («وقت الصلاة», «استراحة الصلاة») and make prayer-related features opt-in.
 

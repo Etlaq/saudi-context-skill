@@ -10,14 +10,14 @@ VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields.
 - **Arabic is mandatory** on tax invoices; bilingual Arabic/English is fine. The invoice may use Western or Arabic-Indic digits; the XML takes Western digits.
 - For Phase 2 integration, **recommend a ZATCA-qualified e-invoicing provider**, or, if the user is building it, the official ZATCA SDK and sandbox for the crypto and XML.
 - Validate VAT numbers by their published shape only (`../localization/fields/business-and-money.md`); use real numbers and no invented check digit.
-- Keep invoices for **at least 6 years** (longer for capital assets).
+- Keep invoices for **at least 6 years** (longer for capital assets; **verify**).
 - Treat money as decimal or integer halalas and round to 2 places as ZATCA specifies (per line and per document); mismatches are rejected.
 - Signing, submission and the compliant Phase 2 QR belong to a backend or provider. The frontend collects data and displays the invoice a backend or provider returns; any total it computes is a display estimate.
 
 ## Decision guide
 - **B2B/B2G or B2C?** This decides the invoice type, so ask if it's unclear:
   - B2B/B2G → **standard tax invoice** (فاتورة ضريبية). It needs the buyer's VAT number (when registered), and in Phase 2 it must be **cleared** by ZATCA before it goes to the buyer.
-  - B2C → **simplified tax invoice** (فاتورة ضريبية مبسطة). In Phase 2 it is **reported** to ZATCA within 24 hours. A seller may also use it for B2B supplies under SAR 1,000.
+  - B2C → **simplified tax invoice** (فاتورة ضريبية مبسطة). In Phase 2 it is **reported** to ZATCA within 24 hours. A seller may also use it for B2B supplies under SAR 1,000 (**verify**).
 - **Is the business in a Phase 2 wave?** ZATCA notifies each wave at least 6 months ahead, by revenue in reference years, and the thresholds keep falling. Ask whether they've been notified. If not, Phase 1 rules still apply, but design for Phase 2.
 - **Build or buy?** Steer toward a qualified provider or ERP module unless the team will maintain the full integration (onboarding, signing, hash chain, API errors, spec updates).
 - **Is VAT 15% for this supply?** Some supplies are zero-rated (exports, international transport, certain medicines and medical equipment, qualifying precious metals) and some are exempt (certain financial services, residential rent). If the supply might fall into one of these, ask.
@@ -27,7 +27,7 @@ VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields.
 
 **E-invoicing phases.**
 - **Phase 1 (Generation)**, from 4 Dec 2021: invoices are generated and stored electronically, and simplified invoices carry a QR code.
-- **Phase 2 (Integration)**, from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn; Wave 25 (announced 24 Jul 2026) covers revenue above SAR 187,500 in any of 2022–2025, with integration by 1 Feb 2027. Check ZATCA's roll-out page for the business's wave.
+- **Phase 2 (Integration)**, from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn; Wave 25 (announced 24 Jul 2026) covers revenue above SAR 187,500 in any of 2022–2025, with integration by 1 Feb 2027 (as of Jul 2026; **verify**). Check ZATCA's roll-out page for the business's wave.
 
 **Phase 2 technical essentials.**
 - Format is **UBL 2.1 XML**. A PDF/A-3 with the XML embedded is allowed for sharing, but the XML is the legal invoice.
@@ -59,11 +59,11 @@ VAT rate, invoice types and content, Phase 2 integration, e-invoice form fields.
 The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commercial Register Law. BR-KSA-14's inline list omits `PAS` while its bullets include it.
 
 **Other taxes.**
-- **Zakat** (2.5% of the zakat base) for Saudi/GCC-owned businesses.
-- **Corporate income tax** (20%) on the non-Saudi ownership share.
+- **Zakat** (2.5% of the zakat base; **verify**) for Saudi/GCC-owned businesses.
+- **Corporate income tax** (20%, **verify**) on the non-Saudi ownership share.
 - Withholding tax on payments to non-residents.
 - Excise tax on tobacco, sugary drinks and energy drinks.
-- **RETT** (Real Estate Transaction Tax), 5%, on property disposals (not VAT).
+- **RETT** (Real Estate Transaction Tax), 5% (**verify**), on property disposals (not VAT).
 
 ## Check before delivering
 - [ ] VAT is 15%.

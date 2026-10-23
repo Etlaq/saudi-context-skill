@@ -35,14 +35,14 @@ PDPL, field classification, masking, cross-border transfers, hosting residency.
 | Scope | Processing in KSA, and processing abroad of data about people in KSA |
 | Lawful bases | Consent (default); explicit consent for sensitive data, credit data and automated decisions; data subject's actual interest when unreachable; law or agreement; public-entity security/judicial needs; legitimate interest (excluded for sensitive data; documented assessment first) |
 | Sensitive data (Art. 1) | Racial/ethnic origin; religious, intellectual or political belief; security and criminal data; biometric; genetic; health; data indicating unknown parentage. Credit and location data were **removed** in 2023, but credit data still needs explicit consent. |
-| Rights | Be informed, access, copy in a readable format, correction, destruction. Respond within 30 days (extendable by 30 with advance notice and reasons). |
+| Rights | Be informed, access, copy in a readable format, correction, destruction. Respond within 30 days (extendable by 30 with advance notice and reasons; **verify**). |
 | Records / DPIA | Records of processing are mandatory; impact assessment for public-facing products, sensitive data and combined datasets. |
-| Penalties | Administrative: warning or fine up to SAR 5M (can double for repeats). Criminal: up to 2 years and/or SAR 3M for disclosing sensitive data with intent to harm or for benefit. |
+| Penalties | Administrative: warning or fine up to SAR 5M (can double for repeats). Criminal: up to 2 years and/or SAR 3M for disclosing sensitive data with intent to harm or for benefit (**verify**). |
 - **Citation trap:** health data is sensitive through the Art. 1 definitions and Art. 23; Art. 5 has no paragraph 3, though "Art. 5(3)" is often cited. Quote the gazetted Arabic text.
 - SDAIA's DPO rules give "health and fitness data through wearables" as an example of processing that needs a DPO (**verify** the current rule).
 
 ### Breach notification
-- Notify **SDAIA within 72 hours** of becoming aware, where the breach may harm data subjects or their rights.
+- Notify **SDAIA within 72 hours** (**verify**) of becoming aware, where the breach may harm data subjects or their rights.
 - Notify affected data subjects **without undue delay** if harm is likely, with guidance on protecting themselves.
 - Keep a breach record for every breach, notified or not.
 
@@ -53,14 +53,14 @@ PDPL, field classification, masking, cross-border transfers, hosting residency.
   2. **Appropriate safeguards:** SDAIA Standard Contractual Clauses (four modules, governed by Saudi law, used unmodified), binding common rules for groups, or accreditation certificates.
   3. **Narrow exemptions:** e.g. one-off limited transfers, a service the data subject requested, central processing within a group. Most exclude sensitive data.
 - Keep a **risk assessment** for safeguard and exemption transfers, and for continuous or large-scale sensitive-data transfers.
-- **Tooling counts:** logs, backups, analytics, error tracking, AI/LLM APIs and support tooling that copy personal data abroad are transfers. A CDN that terminates TLS outside the Kingdom sees the data in clear; use DNS-only routing or a Saudi-pinned region where residency matters (PDPL Art. 29).
+- **Tooling counts:** logs, backups, analytics, error tracking, AI/LLM APIs and support tooling that copy personal data abroad are transfers. A CDN that terminates TLS outside the Kingdom sees the data in clear; use DNS-only routing or a Saudi-pinned region where residency matters (**inferred** from PDPL Art. 29).
 
 ### Classifying form fields
 
 | Field | PDPL class | Mask in UI | Keep out of |
 |---|---|---|---|
 | National ID, Iqama, border number, passport number | Personal (identifier) | `••••••7890` outside the owner's own entry and review | URLs, query strings, analytics, logs, error reports, browser storage |
-| Passport or ID **image** | Sensitive (biometric photo) | no thumbnails in lists | browser storage |
+| Passport or ID **image** | Personal; sensitive (biometric) once processed to identify someone, such as face matching | no thumbnails in lists | browser storage |
 | Names, date of birth | Personal | show age or year where enough | — |
 | Gender | Personal; ask only if needed | — | — |
 | Nationality | Personal; **sensitive if it reveals ethnic origin** | — | ethnicity inference |

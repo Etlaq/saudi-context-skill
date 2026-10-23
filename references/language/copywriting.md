@@ -18,18 +18,18 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 
 | If the audience / channel / purpose is… | Write in | Tone | Notes |
 |---|---|---|---|
-| Mass consumer: Snap, TikTok, Instagram, push | White Najdi | Warm, playful, direct | Emojis OK in body text; humour OK |
+| Mass consumer: Snap, TikTok, Instagram, push | Neutral Saudi spoken | Warm, playful, direct | Emojis OK in body text; humour OK |
 | Search ads, app-store metadata | MSA-leaning, plus colloquial keywords | Clear, functional | People search in MSA-ish terms |
-| X / Twitter | Najdi or light MSA | Witty, conversational | Replies are part of the copy |
-| Email / SMS promos | Najdi headline, MSA terms | Brief, brand first | SMS length under "Format notes" |
-| OOH / radio | White Najdi (or Hijazi for Jeddah/Makkah-only) | Punchy | ≤ ~7 words on billboards |
+| X / Twitter | Saudi spoken or light MSA | Witty, conversational | Replies are part of the copy |
+| Email / SMS promos | Saudi spoken headline, MSA terms | Brief, brand first | SMS length under "Format notes" |
+| OOH / radio | Neutral Saudi spoken (or Hijazi for Jeddah/Makkah-only) | Punchy | ≤ ~7 words on billboards |
 | B2B one-pager, LinkedIn | MSA | Professional, evidence-led | Local team, data hosting and compliance as proof points |
 | B2G, ministries, press releases | Formal MSA | Respectful, exact titles | Honorifics per `dialects.md` |
 | Customer service | Per `communication-defaults.md` | Courteous, solution-first | |
-| Religious season (Ramadan, Eid, Hajj) | Najdi or MSA | Calmer, generous, sincere | Greetings first, offer second |
+| Religious season (Ramadan, Eid, Hajj) | Saudi spoken or MSA | Calmer, generous, sincere | Greetings first, offer second |
 
 **Ask the user when:**
-- the target region is unclear (national vs Hijaz-only vs Eastern Province), which changes vocabulary (تبي vs تبغى);
+- the target region is unclear (national vs Hijaz-only vs Eastern Province), which changes vocabulary and dialect forms (`dialects.md`);
 - the audience gender or age skews strongly, which affects gendered imperatives, slang and Arabizi;
 - the brand has an existing voice, an official Arabic name, or a set numeral style;
 - the copy uses an official occasion's slogan or identity (confirm the current year's guidelines);
@@ -60,7 +60,7 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 
 ### Reusable formulas
 
-| Formula | Najdi | MSA | Gloss |
+| Formula | Saudi spoken | MSA | Gloss |
 |---|---|---|---|
 | Benefit + time | مقاضيك عند بابك في 30 دقيقة | مشترياتك تصلك خلال 30 دقيقة | Groceries at your door in 30 min |
 | Question → answer | تبي توفّر؟ قسّمها على 4 | هل ترغب في التوفير؟ قسّط على 4 دفعات | Want to save? Split it in 4 |
@@ -77,7 +77,7 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 
 ### CTA starter set
 
-| Najdi | MSA | Gloss |
+| Saudi spoken | MSA | Gloss |
 |---|---|---|
 | اطلب الحين | اطلب الآن | Order now |
 | تسوّق الحين | تسوّق الآن | Shop now |
@@ -94,8 +94,8 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 Buttons: a verb in 1–3 words with no full stop. Keep one register per screen.
 
 ### Format notes
-- **Product description:** a hook line (Najdi), then 3–5 benefit bullets, an MSA specs line, a trust line (delivery, returns) and a CTA.
-- **App stores:** name and subtitle carry the core benefit in Arabic. Keywords include both Najdi and MSA synonyms (مقاضي، بقالة). Screenshots are RTL-mirrored with Arabic captions.
+- **Product description:** a hook line (Saudi spoken), then 3–5 benefit bullets, an MSA specs line, a trust line (delivery, returns) and a CTA.
+- **App stores:** name and subtitle carry the core benefit in Arabic. Keywords include both Saudi spoken and MSA synonyms (مقاضي، بقالة). Screenshots are RTL-mirrored with Arabic captions.
 - **Email subjects:** put the key words in the first ~35 characters; RTL truncation hides the end of the line.
 - **SMS:** Arabic uses UCS-2, so a single message is 70 characters (67 per concatenated segment). Put the brand name first. Sender ID and opt-out rules: `communication-defaults.md`.
 - **Landing pages:** benefit H1, then a CTA, then 3 benefits, Saudi social proof (first name + city), how it works, an FAQ, and a footer with the commercial registration and VAT numbers.
@@ -139,7 +139,7 @@ Dates are in `../core/calendar-time.md`. **Discount advertising needs a MoC lice
 
 **Founding Day and National Day are separate occasions** with separate identities: the edition number, the "unification" framing and the National Day slogan belong to National Day only. Check the current year's official identity before using either; GEA publishes National Day guidelines for private-sector use, usually in August.
 
-**Ramadan product copy.** Describe the plan, schedule or offer, never the person's observance: «هذه وجبات الخطة، وليست سجلًا لصيام المتدرب.» Use إفطار only for the fast-breaking meal; breakfast is فطور. Label provisional dates plainly («من المتوقع أن يبدأ رمضان في [التاريخ]. قد تتغير التواريخ بعد الإعلان الرسمي.») and give after-midnight times with the weekday and date («بعد منتصف الليل، في بداية يوم الثلاثاء.»). (Lines from one Saudi app's specification.)
+**Ramadan product copy.** Describe the plan, schedule or offer, never the person's observance: «هذه وجبات الخطة، وليست سجلًا لصيام المتدرب.» Product default for apps that track fasting: use إفطار for the fast-breaking meal and فطور for breakfast (in general MSA, «وجبة الإفطار» is also breakfast). Label provisional dates plainly («من المتوقع أن يبدأ رمضان في [التاريخ]. قد تتغير التواريخ بعد الإعلان الرسمي.») and give after-midnight times with the weekday and date («بعد منتصف الليل، في بداية يوم الثلاثاء.»). (Lines from one Saudi app's specification.)
 
 ### Typography and formatting
 - **Punctuation:** ، ؛ ؟ (code points: `../localization/arabic-ui.md`); ٪ and ٫ only with Arabic-Indic digits. Pick « » or " " per brand. No space before punctuation. One «!» at most; «…» is fine for a pause.
@@ -159,7 +159,7 @@ Dates are in `../core/calendar-time.md`. **Discount advertising needs a MoC lice
 ## Check before delivering
 
 - [ ] **Transcreated:** English ideas recreated in Arabic ("Hungry for more?" → «باقي لك مكان للحلا؟», not «جائع للمزيد؟»).
-- [ ] **Register by audience:** consumer lines conversational («وصلكم الجديد!», not «يسرّنا أن نعلن عن توفّر…»); B2G and formal copy MSA without slang or emojis; one register per line (no «سوف» in a Najdi sentence).
+- [ ] **Register by audience:** consumer lines conversational («وصلكم الجديد!», not «يسرّنا أن نعلن عن توفّر…»); B2G and formal copy MSA without slang or emojis; one register per line (no «سوف» in a Saudi spoken sentence).
 - [ ] **Saudi vocabulary:** conversational lines pass the `dialects.md` checks.
 - [ ] **Agreement:** women-targeted copy uses feminine forms; non-human plurals take feminine singular («العروض متاحة»); MSA number-gender agreement checked.
 - [ ] **Religious phrases and symbols** follow "Religious and cultural phrases" and Default 7: no verses, sacred names, flag, emblem, Shahada or leader imagery used to sell.

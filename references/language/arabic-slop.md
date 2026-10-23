@@ -28,14 +28,14 @@ English grammar in Arabic words. These are the tells Arabic editors and the Saud
 | «الخاص بك / الخاص بي» for "your/my" | «أدخل كلمة المرور الخاصة بك»؛ «الملفات الخاصة بي» | «أدخل كلمة مرورك»؛ «ملفاتي» | [A] |
 | «بشكل / بصورة + صفة» (the strongest single-word tell) | «يعمل التطبيق بشكل سلس»؛ «أعلن وبشكل رسمي» | «يعمل التطبيق بسلاسة»؛ «أعلن رسميًا» | [A][D] |
 | «من قِبَل» as the passive agent | «دُوّنت الملاحظات من قِبَل اللجنة» | «دوّنت اللجنة الملاحظات» | [A] |
-| «أكثر + صفة» for the elative | «تجربة أكثر سلاسة وأكثر أمانًا» | «تجربة أسلس وأأمن» | [A] |
+| «أكثر + صفة» for the elative | «تجربة أكثر سلاسة وأكثر أمانًا» | «تجربة أسلس وأكثر أمانًا» | [A] |
 | «كـ» for "as" | «أنا كمصمم…»؛ «نحن كفريق نؤمن…» | «بصفتي مصممًا…»؛ «نؤمن…» | [A] |
 | Two nouns sharing one genitive (common on service pages) | «تصميم وتطوير التطبيقات» | «تصميم التطبيقات وتطويرها» | [A] |
-| Comma list or serial comma before «و» | «سريع، آمن، وموثوق» | «سريع وآمن وموثوق» (repeat «و») | [A] |
+| Serial comma before the last «و» in a list of words | «سريع، آمن، وموثوق» | «سريع وآمن وموثوق» (repeat «و») | [A] |
 | «سوف لن» | «سوف لن نتوقف» | «لن نتوقف» | [A] |
 | «كلما… كلما» | «كلما قرأت، كلما زادت حصيلتك» | «كلما قرأت زادت حصيلتك» | [A] |
 | «ضد» for protection | «حماية ضد الفيروسات» | «حماية من الفيروسات» | [A] |
-| «عبر» for "via" | «تواصل معنا عبر البريد» | «راسلنا بالبريد» | [A] |
+| «عبر» for "via" in conversational copy (fine in formal text) | «تواصل معنا عبر البريد» | «راسلنا بالبريد» | [A] |
 | «بالنسبة لـ» as a topic opener | «بالنسبة للأسعار، فقد انخفضت» | «أما الأسعار فقد انخفضت» | [A] |
 | «وبالتالي» | «وبالتالي توفّر الوقت» | «لذا / ومن ثَمّ / وبذلك توفّر وقتك» | [A] |
 | «على الرغم من… إلا أن» | «على الرغم من صعوبة السوق، إلا أن الشركة ربحت» | «ربحت الشركة رغم صعوبة السوق» / «مع أن السوق صعبة فقد ربحت الشركة» | [A], contested: Microsoft's Saudi guide accepts the form |
@@ -115,7 +115,7 @@ Rewritten (MSA):
 
 Run this on every Arabic deliverable:
 
-1. Search for «الخاص ب»، «قم ب»، «قام ب»، «يتم»، «بشكل»، «من قبل»، «أكثر» + adjective, «سوف لن»، «بالتالي»، «، و» and the phrases in the tables. Rewrite each hit in prose or justify it; short UI status lines («تم الحفظ») stay.
+1. Search for «الخاص ب»، «قم ب»، «قام ب»، «يتم»، «بشكل»، «من قبل»، «أكثر» + adjective, «سوف لن»، «بالتالي»، a comma before the last «و» in a list of single words («سريع، آمن، وموثوق»; a comma between clauses is fine) and the phrases in the tables. Rewrite each hit in prose or justify it; short UI status lines («تم الحفظ») stay.
 2. Count the density words: several in one paragraph means rewrite the paragraph around concrete verbs.
 3. Check sentence openings: mostly verbs or the subject the reader cares about, not a fronted adverbial or «إنّ» repeated.
 4. Count list items, cards and adjectives: the count matches the facts.

@@ -51,7 +51,7 @@ The skill is guidance only — no code or tests.
 
 ## Maintenance
 
-Review this skill at least monthly. If a month has passed since the last update, update the whole skill fully, and refresh any "as of" notes before relying on them.
+Review this skill at least monthly. If a month has passed since the last update (the date in `SKILL.md`), update the whole skill fully: re-verify every file, refresh the "as of" notes, and bump the date.
 
 ## License
 

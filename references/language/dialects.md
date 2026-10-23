@@ -73,10 +73,11 @@ Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُ�
 | Recipient | Title | Pronoun / suffix |
 |---|---|---|
 | The King | «خادم الحرمين الشريفين الملك …» | «حفظه الله» |
-| Sons and patrilineal grandsons of kings | «صاحب السمو الملكي الأمير/الأميرة» | «سموّكم» |
-| Other members of the royal family | «صاحب السمو» | «سموّكم» |
+| Sons and patrilineal grandsons of kings | «صاحب السمو الملكي الأمير» / «صاحبة السمو الملكي الأميرة» | «سموّكم» |
+| Other members of the royal family | «صاحب السمو الأمير» / «صاحبة السمو الأميرة» | «سموّكم» |
 | Ministers, officials of minister rank, and deputy ministers at the top civil-service grade (المرتبة الممتازة) | «معالي» | «معاليكم» |
 | Senior officials below minister rank (directors general, many ambassadors) | «سعادة» | «سعادتكم» |
+| The Grand Mufti, some senior scholars | «سماحة المفتي العام …»، «سماحة الشيخ …» | «سماحتكم» |
 | Religious scholars, judges | «فضيلة الشيخ …» | «فضيلتكم» |
 | Others (formal) | «الأستاذ/ة»، «الدكتور/ة»، «المهندس/ة» | «المحترم/ة» |
 | Organisations | «السادة/ شركة … المحترمين» | — |
@@ -125,7 +126,7 @@ Rows are common, well-attested usage; regional forms outside the table vary by s
 The same message in three registers ("Your request has been approved"):
 - Official MSA: «نفيدكم بأنه تمّت الموافقة على طلبكم رقم (…).»
 - Plain MSA (app/SMS): «تمّت الموافقة على طلبك.»
-- White Najdi (service): «أبشر، طلبك انقبل.» (not Egyptian-style «اتقبل»)
+- Neutral Saudi spoken (service): «أبشر، طلبك انقبل.» (not Egyptian-style «اتقبل»)
 
 ## Check before delivering
 
