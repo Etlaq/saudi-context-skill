@@ -1,4 +1,4 @@
-# Cultural Differences
+# Differences within Saudi audiences
 
 Differences inside KSA (region, settlement, generation, Saudis and expats), adaptation from other markets, and what has relaxed or held since 2017. The rules themselves (etiquette, taboos, symbols, fines) live in `business-culture.md`.
 
@@ -10,7 +10,7 @@ Differences inside KSA (region, settlement, generation, Saudis and expats), adap
 4. Present the 2017–2019 reforms as ordinary, not new: cinema, concerts, women driving and mixed venues are the whole adult life of a 25-year-old Saudi (**inferred**). Baseline: `business-culture.md` Default 1.
 5. Reframe imported occasions by tier (tiers: `business-culture.md` taboo table, "Imported occasions"); never import them as-is.
 6. Re-cast rather than re-dub creative made for another Arabic market (**inferred**).
-7. Ask "stated or measured?" of every behavioural claim. Survey shares are direction, not size (**inferred**).
+7. Ask "stated or measured?" of every behavioural claim. Survey responses describe the sampled population; check sampling and weighting before using them for market sizing (**inferred**).
 
 ## Decision guide
 
@@ -47,22 +47,22 @@ Census 2022: 32,175,224 residents, 41.6% non-Saudi (GASTAT via GLMM, **verify**;
 - Regional dishes (Culinary Arts Commission, 2024; secondary-only): one dish per province, among them marqooq (Riyadh), saleeg (Makkah), Hasawi rice (Eastern Province), klija (Qassim), haneeth (Aseer) and maghsh (Jazan). Jareesh is the national dish and maqshush the national dessert. Take the full list from Saudipedia. Kabsa is on neither list; regional attributions for kabsa, mandi, masoob and areeka are **unverified**.
 - UNESCO intangible heritage (secondary-only): Saudi elements include the Najdi Ardah (2015), Al-Qatt Al-Asiri (2017), Khawlani coffee from Jazan (2022) and Taif roses (2024). Name elements, never a total. Sources conflict: 16 as of Nov 2025 per Saudipedia and Arab News; Wikipedia adds the bisht and Arabic kohl from 2025; Sadu's co-nominating states differ. "Arabic coffee, a symbol of generosity" is a multinational entry; commercial naming: `business-culture.md` Etiquette (Coffee).
 - Saudi Architecture Characters Map (launched 16 Mar 2025; secondary-only): 19 styles defined by geography and climate, not administrative region, e.g. Central Najdi, Hejazi Coast, Asir Escarpment, Farasan Islands, Al-Ahsa Oasis, Al-Qatif Oasis (spellings vary by outlet). With the King Salman Urban Charter (2021, "Salmani style") it makes regional heritage an official design vocabulary: name the style, and don't present Najdi as all of Saudi Arabia (**inferred**).
-- Digital use by region: the one usable split is AI-tool use (CST *Saudi Internet 2025*, secondary-only): Tabuk 58.5%, Jazan 30.7%, national 45.2%. Adoption does not follow a simple city-versus-periphery line (**inferred**). No public source gives Snapchat, TikTok or X shares by region.
+- Digital use by region: the one usable split is AI-tool use (CST *Saudi Internet 2025*, secondary-only): Tabuk 58.5%, Jazan 30.7%, national 45.2%. Adoption does not follow a simple city-versus-periphery line (**inferred**). This research did not establish Snapchat, TikTok or X use shares by region.
 - Regional customs (weddings, hospitality) appear only in single-informant journalism, so they are not rules.
 
-### Urban and rural: access gap closed, attitude gap unmeasured
+### Urban and rural audiences: access and evidence gaps
 
 - About 85% urban (World Bank via Statista; varies by definition). Internet use is ~99% (figures and sources: `marketing.md` Market snapshot). Penetration among 60–74-year-olds is 92.8% (CST 2025); the rise from 88.9% a year earlier is secondary-only.
-- No GASTAT or CST cross-tab of behaviour, values or digital use by settlement type exists. "Rural means more conservative" is an assumption, not a finding. The only adjacent evidence is a 2009 study (n=60 men) in which rural speakers used more indirect refusals.
+- This research did not identify a GASTAT or CST cross-tab of behaviour, values or digital use by settlement type. "Rural means more conservative" is an assumption, not a finding. The only adjacent evidence is a 2009 study (n=60 men) in which rural speakers used more indirect refusals.
 - Real differences more likely sit in delivery coverage, retail density and logistics than in device access or taste (**inferred**). Delivery promises per region: `sales-ecommerce.md`.
 
-### Generations: a decade of reform is a young adult's whole life
+### Generations and recent reforms
 
 - Census 2022: median age 29; Saudi-only average age 25; 63% of Saudis under 30 (outlets disagree whether the share is of Saudis or all residents; secondary-only).
 - Reform dates (all secondary-only): cinema ban lifted Dec 2017 (first screenings Apr–May 2018); women's driving in force Jun 2018 (decree Sept 2017); guardianship eased Aug 2019 (passport and travel without permission over 21; weakened, not abolished); separate "singles" and "families" restaurant entrances dropped 8 Dec 2019.
-- Women's labour-force participation (GASTAT LFS): 20.5% in Q1 2019 (pre-revision series, not directly comparable), a peak of 36.3% in Q1 2025, 33.9% in Q1 2026 and 33.7% in Q2 2026 (**verify** on stats.gov.sa; Q2 2026 secondary-only). Describe it as a plateau since 2022, now slipping, **not a surge**. Women are ~41% of Saudis employed in the private sector (Q1 2025, secondary-only).
+- Women's labour-force participation (GASTAT LFS): 20.5% in Q1 2019 (pre-revision series, not directly comparable), 36.3% in Q1 2025, 33.9% in Q1 2026 and 33.7% in Q2 2026 (**verify** on stats.gov.sa; Q2 2026 secondary-only). Describe it as a plateau since 2022, now slipping, **not a surge**. Women are ~41% of Saudis employed in the private sector (Q1 2025, secondary-only).
 - Media by age: 18–35s spend 2–6 hours a day on social media against 30 minutes–2 hours for 36–55s (YouGov 2024). AI-tool use falls from 55.7% at 20–29 to 14.8% at 60–74, and women use AI more than men, 52.8% vs 39.4% (CST via press, secondary-only). TV stays cross-generational (BCG, undated, secondary-only).
-- No independent, nationally representative survey of values by age exists. The Arab Youth Survey is PR-agency-commissioned and asks about leadership in a constrained speech environment, so treat it as indicative at most.
+- This research did not identify an independent, nationally representative survey of values by age. The Arab Youth Survey is PR-agency-commissioned and asks about leadership in a constrained speech environment, so treat it as indicative at most.
 - Gen Z at work (stability, flexibility): `operations.md`.
 
 ### Saudis and expats: segment by language and household
@@ -85,7 +85,7 @@ All figures in this section: **verify**.
 | United States | 20,485 | |
 | United Kingdom | 17,865 | |
 
-- Consequences (**inferred**): "expat family" creative fits household segments with families in-country. The Bangladeshi (92% male) and Nepali (98% male) groups point to single-worker households, so check the household type before using family creative. Sizing a "Western expat" market from the 44% non-Saudi share is a large error: US + UK residents number ~38,000.
+- Consequences (**inferred**): "expat family" creative fits household segments with families in-country. The Bangladeshi (92% male) and Nepali (98% male) groups point to single-worker households, so check the household type before using family creative. Sizing a "Western expat" market from the 44% non-Saudi share is a large error: US + UK residents number ~38,000; those two nationalities do not represent all Western residents.
 - Premium Residency: a record 8,074 permits in 2024, with a professional tier (secondary-only).
 - Expat-language media is real but thin: SRMG's *Urdu News* and *Malayalam News* (digital-only from 19 Jan 2024; secondary-only). Channel rows per nationality: `marketing.md` (labelled **unverified**).
 - Community moderation must cover expat languages, because the cybercrime law reaches posts in any language (`business-culture.md`).

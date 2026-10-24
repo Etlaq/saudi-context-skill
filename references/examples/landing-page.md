@@ -1,6 +1,6 @@
 # Example: Arabic-first landing page for a grocery app
 
-Purpose: a complete Arabic landing page for a consumer grocery-delivery app, in the section order `../business/marketing.md` sets, with its English counterpart and meta tags.
+This grocery-delivery example includes Arabic and English page copy and metadata. Its section order follows `../business/marketing.md`.
 
 > **Pattern: adapt, don't copy.** «رفّ» (Raff) and every identifier below are invented placeholders. Each `[fill]` is a real figure from the business or the line is cut; reviews are real, attributed customers or nothing. Legal text needs a lawyer's review.
 
@@ -43,7 +43,7 @@ Purpose: a complete Arabic landing page for a consumer grocery-delivery app, in 
 | اختر موعد التوصيل اللي يناسبك | مواعيد كل ساعة، ويمكنك تغيير الموعد قبل تجهيز الطلب. |
 | ادفع بالطريقة اللي تريحك | مدى، وApple Pay، والبطاقات الائتمانية، والتقسيط مع تابي. |
 
-Four benefits because the product has four; a fifth needs its own proof.
+Add another benefit only when it describes a real capability and has supporting evidence.
 
 **3. Trust strip**
 
@@ -113,7 +113,7 @@ Transcreated for English readers, not a word-for-word copy; same facts, same `[f
 
 ## Checks run
 
-- Slop pass: no «يتم», «بشكل», «الخاص بك» or «قم بـ»; no "leading/innovative" filler; four benefits from four facts; every number either real or `[fill]`.
+- Slop pass: no «يتم», «بشكل», «الخاص بك» or «قم بـ»; no "leading/innovative" filler. All figures are illustrative and must be replaced with business evidence or removed before publication.
 - Register: H1 and benefit headings Saudi spoken («اللي يناسبك», «خلّها علينا»); proof lines, returns and FAQ in MSA; one register per line.
 - «اللي» in two benefit headings is spoken Saudi; switch to «الذي» if the brand voice is MSA throughout [verify].
 - Free delivery over a threshold is a standing price rule here; if it runs as a time-limited offer, it needs an MoC promotion licence (**verify**).

@@ -1,0 +1,3256 @@
+[
+  {
+    "url": "http://nphies.sa/terminology/CodeSystem/patient-identifier-type",
+    "error": "<urlopen error timed out>",
+    "files": [
+      "references/localization/fields/lists.md",
+      "references/localization/fields/lists.md"
+    ],
+    "get_error": "<urlopen error timed out>"
+  },
+  {
+    "url": "http://nphies.sa/terminology/ValueSet/patient-identifier-type",
+    "error": "<urlopen error timed out>",
+    "files": [
+      "references/localization/fields/lists.md"
+    ],
+    "get_error": "<urlopen error timed out>"
+  },
+  {
+    "url": "http://terminology.hl7.org/CodeSystem/v2-0203",
+    "status": 200,
+    "final": "https://terminology.hl7.org/7.4.0/CodeSystem-v2-0203.xml",
+    "files": [
+      "references/localization/fields/lists.md",
+      "references/localization/fields/lists.md",
+      "references/localization/fields/lists.md",
+      "references/localization/fields/lists.md",
+      "references/localization/fields/lists.md"
+    ]
+  },
+  {
+    "url": "https://aawsat.com/node/3456066",
+    "status": 200,
+    "final": "https://aawsat.com/home/article/3456066/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%80%C2%AB%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%C2%BB-%D8%AA%D8%AD%D8%AA-%D8%B4%D8%B9%D8%A7%D8%B1-%C2%AB%D9%8A%D9%88%D9%85-%D8%A8%D8%AF%D9%8A%D9%86%D8%A7%C2%BB",
+    "files": [
+      "references/language/copywriting.md"
+    ]
+  },
+  {
+    "url": "https://aawsat.com/node/4761411",
+    "status": 200,
+    "final": "https://aawsat.com/%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D9%82/4761411-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B7%D9%88%D9%8A-%C2%AB%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%C2%BB-%D9%85%D8%AA%D9%88%D9%91%D9%8E%D8%AC%D8%A9-%D8%A8%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%B9%D9%86-%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%AF%D9%88%D8%B1%D9%87-%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D9%8A",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://aawsat.com/node/4894851",
+    "status": 200,
+    "final": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/4894851-%D8%A7%D9%84%D9%85%D9%8F%D8%B9%D9%84%D9%91%D9%82%D9%88%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://aclanthology.org/2025.emnlp-main.1023/",
+    "status": 200,
+    "final": "https://aclanthology.org/2025.emnlp-main.1023/",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://adabworld.com/tools",
+    "status": 429,
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_status": 429
+  },
+  {
+    "url": "https://aladhan.com/prayer-times-api",
+    "status": 200,
+    "final": "https://aladhan.com/prayer-times-api",
+    "files": [
+      "references/core/tools.md"
+    ]
+  },
+  {
+    "url": "https://alriyadhdaily.com/article/35e50f1a28004b5488e03db18d018f9c",
+    "status": 200,
+    "final": "https://alriyadhdaily.com/article/35e50f1a28004b5488e03db18d018f9c",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://amlak.net.sa/en/104447/",
+    "status": 200,
+    "final": "https://amlak.net.sa/en/104447/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://api.qafiyah.com/v1/docs",
+    "status": 200,
+    "final": "https://api.qafiyah.com/v1/docs",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://api.qafiyah.com/v1/poem-types",
+    "status": 200,
+    "final": "https://api.qafiyah.com/v1/poem-types",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://ar.wikipedia.org/wiki/شعر_نبطي",
+    "error": "'ascii' codec can't encode characters in position 11-13: ordinal not in range(128)",
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_error": "'ascii' codec can't encode characters in position 10-12: ordinal not in range(128)"
+  },
+  {
+    "url": "https://arab.news/g6t8a",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/crown-prince-launches-saudi-architecture-characters-map-to-celebrate-architectural-heritage-2593817",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://arabnews.com/node/1825046",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/expat-workers-rejoice-as-saudi-arabias-labor-reforms-usher-in-new-era-1825046",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://arabnews.pk/node/2189941",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/halloween-revelers-experience-glory-and-gore-on-riyadh-boulevard-2189941",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://argaam.com/en/article/articledetail/id/1393187",
+    "status": 200,
+    "final": "https://www.argaam.com/en/article/articledetail/id/1393187",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2505.23276",
+    "status": 200,
+    "final": "https://arxiv.org/abs/2505.23276",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2604.27766",
+    "status": 200,
+    "final": "https://arxiv.org/abs/2604.27766",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2608.29990v1",
+    "status": 200,
+    "final": "https://arxiv.org/abs/2608.29990v1",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2307.06218v1",
+    "status": 200,
+    "final": "https://arxiv.org/html/2307.06218v1",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2507.10216v2",
+    "status": 200,
+    "final": "https://arxiv.org/html/2507.10216v2",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/pdf/1604.03626",
+    "status": 200,
+    "final": "https://arxiv.org/pdf/1604.03626",
+    "files": [
+      "references/business/business-culture.md",
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://asianethnology.org/article/1016/download",
+    "status": 404,
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_status": 404
+  },
+  {
+    "url": "https://balady.gov.sa",
+    "status": 200,
+    "final": "https://balady.gov.sa/ar",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://balady.gov.sa/en/about-balady/news/ministry-municipalities-and-housing-emphasizes-importance-health-certificates",
+    "error": "<urlopen error [Errno 104] Connection reset by peer>",
+    "files": [
+      "references/sectors/food-and-beverage.md"
+    ],
+    "get_error": "<urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://balady.gov.sa/en/services/issuance-health-certificate",
+    "status": 200,
+    "final": "https://balady.gov.sa/en/services/issuance-health-certificate",
+    "files": [
+      "references/sectors/food-and-beverage.md"
+    ]
+  },
+  {
+    "url": "https://blog.unicode.org/2025/03/support-for-new-saudi-riyal-currency.html",
+    "status": 200,
+    "final": "https://blog.unicode.org/2025/03/support-for-new-saudi-riyal-currency.html",
+    "files": [
+      "references/localization/arabic-ui.md"
+    ]
+  },
+  {
+    "url": "https://bura.brunel.ac.uk/bitstream/2438/21344/2/FullText.pdf",
+    "status": 200,
+    "final": "https://bura.brunel.ac.uk/bitstream/2438/21344/2/FullText.pdf",
+    "files": [
+      "references/business/cultural-differences.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://business-api.tiktok.com/portal/docs?id=1771100865818625",
+    "status": 200,
+    "final": "https://business-api.tiktok.com/portal/docs?id=1771100865818625",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://business.sa",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://business.whatsapp.com/policy",
+    "status": 200,
+    "final": "https://whatsappbusiness.com/policy/",
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://business.yougov.com/content/49902-ksa-social-media-report-2024",
+    "status": 200,
+    "final": "https://yougov.com/reports/49902-ksa-social-media-report-2024",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://campaignme.com/how-transcreation-fixes-what-translation-breaks-in-global-campaigns/",
+    "status": 200,
+    "final": "https://campaignme.com/how-transcreation-fixes-what-translation-breaks-in-global-campaigns/",
+    "files": [
+      "references/language/transcreation.md",
+      "references/language/copywriting.md"
+    ]
+  },
+  {
+    "url": "https://campaignme.com/uae-62-and-ksa-59-consumers-unhappy-with-online-shopping-vml-study-reveals/",
+    "status": 200,
+    "final": "https://campaignme.com/uae-62-and-ksa-59-consumers-unhappy-with-online-shopping-vml-study-reveals/",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://cdn-visa.visitsaudi.com/downloads/VIOLATIONSTOPUBLICDECENCYANDPENALTIES.pdf",
+    "status": 200,
+    "final": "https://cdn-visa.visitsaudi.com/downloads/VIOLATIONSTOPUBLICDECENCYANDPENALTIES.pdf",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/services-directory/Hospitality-Facilities-Regulations-service-directory-En-V015.pdf",
+    "status": 200,
+    "final": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/services-directory/Hospitality-Facilities-Regulations-service-directory-En-V015.pdf",
+    "files": [
+      "references/sectors/tourism-hospitality.md"
+    ]
+  },
+  {
+    "url": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/services-directory/Travel-and-Tourism-Services-Regulations-service-directory-En-V015.pdf",
+    "status": 200,
+    "final": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/services-directory/Travel-and-Tourism-Services-Regulations-service-directory-En-V015.pdf",
+    "files": [
+      "references/sectors/tourism-hospitality.md"
+    ]
+  },
+  {
+    "url": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Private-Hospitality-Facility-Regulations-En-V012.pdf",
+    "status": 200,
+    "final": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Private-Hospitality-Facility-Regulations-En-V012.pdf",
+    "files": [
+      "references/sectors/tourism-hospitality.md"
+    ]
+  },
+  {
+    "url": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Tour-Guide-Regulations-En-V013.pdf",
+    "status": 200,
+    "final": "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Tour-Guide-Regulations-En-V013.pdf",
+    "files": [
+      "references/sectors/tourism-hospitality.md"
+    ]
+  },
+  {
+    "url": "https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf",
+    "status": 200,
+    "final": "https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://classdat.appstate.edu/COB/MGT/ShinnarRS/ANGERS/Readings/Reading%20%234%20Cross%20cultural%20negotiations.pdf",
+    "status": 200,
+    "final": "https://classdat.appstate.edu/COB/MGT/ShinnarRS/ANGERS/Readings/Reading%20%234%20Cross%20cultural%20negotiations.pdf",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://cldr.unicode.org/",
+    "status": 200,
+    "final": "https://cldr.unicode.org/",
+    "files": [
+      "references/localization/arabic-ui.md"
+    ]
+  },
+  {
+    "url": "https://cma.gov.sa/en/MediaCenter/NEWS/pages/CMA_N_3732.aspx",
+    "status": 200,
+    "final": "https://cma.gov.sa/en/MediaCenter/NEWS/pages/CMA_N_3732.aspx",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf",
+    "status": 200,
+    "final": "https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/Category:License_plates_of_Saudi_Arabia",
+    "status": 200,
+    "final": "https://commons.wikimedia.org/wiki/Category:License_plates_of_Saudi_Arabia",
+    "files": [
+      "references/localization/license-plates.md"
+    ]
+  },
+  {
+    "url": "https://communicateonline.me/news/saudi-reveals-national-day-2026-brand-identity-built-around-our-pride-is-our-nature/",
+    "status": 200,
+    "final": "https://communicateonline.me/news/saudi-reveals-national-day-2026-brand-identity-built-around-our-pride-is-our-nature/",
+    "files": [
+      "references/language/copywriting.md"
+    ]
+  },
+  {
+    "url": "https://datareportal.com/reports/digital-2026-saudi-arabia",
+    "status": 200,
+    "final": "https://datareportal.com/reports/digital-2026-saudi-arabia",
+    "files": [
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://de.statista.com/statistik/daten/studie/253982/umfrage/urbanisierung-in-saudi-arabien",
+    "status": 200,
+    "final": "https://de.statista.com/statistik/daten/studie/253982/umfrage/urbanisierung-in-saudi-arabien/",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://deadline.com/2025/09/atsuko-okatsuka-reveals-riyadh-comedy-fest-censorship-rules-1236557912/",
+    "status": 200,
+    "final": "https://deadline.com/2025/09/atsuko-okatsuka-reveals-riyadh-comedy-fest-censorship-rules-1236557912/",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://design.dga.gov.sa",
+    "status": 200,
+    "final": "https://design.dga.gov.sa",
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://design.dga.gov.sa/guidelines/templates/page-not-found",
+    "status": 200,
+    "final": "https://design.dga.gov.sa/guidelines/templates/page-not-found",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://developer.apple.com/app-store/review/guidelines/",
+    "status": 200,
+    "final": "https://developer.apple.com/app-store/review/guidelines/",
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://developer.wathq.sa",
+    "status": 200,
+    "final": "https://developer.wathq.sa",
+    "files": [
+      "references/core/tools.md"
+    ]
+  },
+  {
+    "url": "https://developers.facebook.com/docs/marketing-api/conversions-api",
+    "status": 200,
+    "final": "https://developers.facebook.com/documentation/ads-commerce/conversions-api",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+    "status": 200,
+    "final": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+    "files": [
+      "references/localization/search-and-discovery.md"
+    ]
+  },
+  {
+    "url": "https://developers.snap.com/api/marketing-api/Conversions-API",
+    "status": 200,
+    "final": "https://developers.snap.com/marketing-api/Conversions-API",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://dga.gov.sa",
+    "status": 403,
+    "files": [
+      "references/language/communication-defaults.md",
+      "references/localization/digital-product-launch.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://dga.gov.sa/ar"
+  },
+  {
+    "url": "https://dga.gov.sa/en",
+    "status": 403,
+    "files": [
+      "references/core/sources.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://dga.gov.sa/en"
+  },
+  {
+    "url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/home/",
+    "status": 200,
+    "final": "https://dgp.sdaia.gov.sa/wps/portal/pdp/home/",
+    "files": [
+      "references/core/sources.md"
+    ]
+  },
+  {
+    "url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL",
+    "status": 200,
+    "final": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2",
+    "status": 200,
+    "final": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/RegulationonPersonalDataTransferOutsidetheKingdom",
+    "status": 200,
+    "final": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/RegulationonPersonalDataTransferOutsidetheKingdom",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/Rulesandguidelinesp2",
+    "status": 200,
+    "final": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/Rulesandguidelinesp2",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/StandardContractualClauses",
+    "status": 200,
+    "final": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/StandardContractualClauses",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://doaj.org/article/bb28dadfddc443acaf27a42c9695b7bd",
+    "status": 403,
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://docs.cloud.google.com/docs/dammam-region-access",
+    "status": 200,
+    "final": "https://docs.cloud.google.com/docs/dammam-region-access",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm",
+    "status": 200,
+    "final": "https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.17507/jltr.1603.15",
+    "status": 200,
+    "final": "https://jltr.academypublication.com/index.php/jltr/article/view/10051",
+    "files": [
+      "references/language/communication-defaults.md"
+    ]
+  },
+  {
+    "url": "https://dorar.net/hadith",
+    "status": 403,
+    "files": [
+      "references/language/religious-text.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://download.microsoft.com/download/5/6/d/56d1774f-ac3f-4ad9-80af-a6dfd5df419d/ara-sau-StyleGuide.pdf",
+    "status": 200,
+    "final": "https://download.microsoft.com/download/5/6/d/56d1774f-ac3f-4ad9-80af-a6dfd5df419d/ara-sau-StyleGuide.pdf",
+    "files": [
+      "references/language/arabic-slop.md",
+      "references/language/transcreation.md"
+    ]
+  },
+  {
+    "url": "https://drepo.sdl.edu.sa/items/04927760-d891-4d85-a4a9-c9c75c3d6a27",
+    "error": "<urlopen error _ssl.c:1064: The handshake operation timed out>",
+    "files": [
+      "references/business/marketing.md"
+    ],
+    "get_error": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
+  },
+  {
+    "url": "https://eajournals.org/ijellr/vol13-issue-2-2025/pragmatic-functions-of-inshaallah-and-mashaallah-in-saudi-arabian-dialects-a-comparative-study-of-hijazi-and-ghamdi-varieties/",
+    "status": 200,
+    "final": "https://eajournals.org/ijellr/vol13-issue-2-2025/pragmatic-functions-of-inshaallah-and-mashaallah-in-saudi-arabian-dialects-a-comparative-study-of-hijazi-and-ghamdi-varieties/",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://elyoxe.com/en/tools/heritage/nabati-meter/",
+    "status": 200,
+    "final": "https://elyoxe.com/en/tools/heritage/nabati-meter/",
+    "files": [
+      "references/language/poetry.md",
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Gulf_Arabic",
+    "status": 200,
+    "final": "https://en.wikipedia.org/wiki/Gulf_Arabic",
+    "files": [
+      "references/language/dialects.md"
+    ]
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Hejazi_Arabic",
+    "status": 200,
+    "final": "https://en.wikipedia.org/wiki/Hejazi_Arabic",
+    "files": [
+      "references/language/dialects.md"
+    ]
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/House_of_Saud",
+    "status": 200,
+    "final": "https://en.wikipedia.org/wiki/House_of_Saud",
+    "files": [
+      "references/language/dialects.md"
+    ]
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Saudi_Arabia",
+    "status": 200,
+    "final": "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Saudi_Arabia",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Najdi_Arabic",
+    "status": 200,
+    "final": "https://en.wikipedia.org/wiki/Najdi_Arabic",
+    "files": [
+      "references/language/dialects.md"
+    ]
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Saudi_Arabia",
+    "status": 200,
+    "final": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Saudi_Arabia",
+    "files": [
+      "references/localization/license-plates.md"
+    ]
+  },
+  {
+    "url": "https://engage.moc.gov.sa/saudi-criticism-lab/library-page/article-44/",
+    "status": 200,
+    "final": "https://engage.moc.gov.sa/saudi-criticism-lab/library-page/article-44/",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://english.aawsat.com/node/5305043",
+    "status": 200,
+    "final": "https://english.aawsat.com/technology/5305043-saudi-arabia%E2%80%99s-use-ai-tools-surges-452-more-doubling-year",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://enterpriseam.com/ksa/2026/10/01/first-wartime-labor-data-womens-employment-stalls-as-participation-slips/",
+    "status": 200,
+    "final": "https://enterpriseam.com/ksa/2026/10/01/first-wartime-labor-data-womens-employment-stalls-as-participation-slips/",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://eres.library.adelaide.edu.au/dspace/handle/2440/98458",
+    "error": "<urlopen error [Errno -2] Name or service not known>",
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "url": "https://etimad.sa",
+    "status": 405,
+    "files": [
+      "references/business/sales-ecommerce.md",
+      "references/business/operations.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://login.etimad.sa/connect/authorize?client_id=3d0e0866a0ac4c568f1856d1d4673fb9&redirect_uri=https%3A%2F%2Fportal.etimad.sa&response_mode=form_post&response_type=code%20id_token%20token&scope=openid%20profile%20roles&state=OpenIdConnect.AuthenticationProperties%3Dl-s6B3LhTnJNvlzId5zVRowHGMQP5v2PrBMxz8CW_6YAOeEcn3UrBEPKKdVdFa1qYFo3bm5hBPTC--1nqh_GB1Yn3Yl1HhPqIzS1gUKiXYOsEOCz4HvUGATqJcQE5_2S6NFuCxArnEoKVkPf4RDFj4bKmJO9D2yDe5LE7D-l6YijrFVvOLvIadjjKg4IcKbbbNYXqeTLzyZhMheWIBN3CQ&nonce=639284366795566730.NThkYjNmYWEtMzE1Zi00ZGYwLTljYzUtZDJjZjI2MjgxYjNmMzBjZTRmMGUtYjllNi00MjIxLWE5NmQtMGJhZjg4ODI2NjM4&prompt=none&x-client-SKU=ID_NET472&x-client-ver=6.24.0.0"
+  },
+  {
+    "url": "https://eur-lex.europa.eu/eli/reg_impl/2021/535/2025-01-01/eng",
+    "status": 202,
+    "final": "https://eur-lex.europa.eu/eli/reg_impl/2021/535/2025-01-01/eng",
+    "files": [
+      "references/localization/fields/sector-records.md"
+    ],
+    "get_status": 202,
+    "get_final": "https://eur-lex.europa.eu/eli/reg_impl/2021/535/2025-01-01/eng"
+  },
+  {
+    "url": "https://formatjs.github.io/docs/core-concepts/icu-syntax/",
+    "status": 200,
+    "final": "https://formatjs.github.io/docs/core-concepts/icu-syntax/",
+    "files": [
+      "references/language/transcreation.md"
+    ]
+  },
+  {
+    "url": "https://github.com/ARBML/Ashaar",
+    "status": 200,
+    "final": "https://github.com/ARBML/Ashaar",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://github.com/Etlaq/saudi-context-skill",
+    "status": 404,
+    "files": [
+      "README.md"
+    ],
+    "get_status": 404
+  },
+  {
+    "url": "https://github.com/alhazmy13/Saudi-ID-Validator",
+    "status": 200,
+    "final": "https://github.com/alhazmy13/Saudi-ID-Validator",
+    "files": [
+      "references/localization/fields/identity.md"
+    ]
+  },
+  {
+    "url": "https://github.com/ovehbe/hadith-mcp",
+    "status": 200,
+    "final": "https://github.com/ovehbe/hadith-mcp",
+    "files": [
+      "references/language/religious-text.md",
+      "references/core/tools.md"
+    ]
+  },
+  {
+    "url": "https://github.com/quran/quran-mcp",
+    "status": 200,
+    "final": "https://github.com/quran/quran-mcp",
+    "files": [
+      "references/language/religious-text.md",
+      "references/core/tools.md"
+    ]
+  },
+  {
+    "url": "https://github.com/unicode-org/icu",
+    "status": 200,
+    "final": "https://github.com/unicode-org/icu",
+    "files": [
+      "references/core/calendar-time.md"
+    ]
+  },
+  {
+    "url": "https://gmedia.gov.sa",
+    "status": 405,
+    "files": [
+      "references/business/marketing.md",
+      "references/business/content-production.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://gmedia.gov.sa/ar"
+  },
+  {
+    "url": "https://gmedia.gov.sa/en",
+    "status": 405,
+    "files": [
+      "references/core/sources.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://gmedia.gov.sa/en"
+  },
+  {
+    "url": "https://gmedia.gov.sa/en/services/licensing-for-providing-advertising-content-through-social-media-platforms-trusted",
+    "status": 405,
+    "files": [
+      "references/business/business-culture.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://gmedia.gov.sa/en/services/licensing-for-providing-advertising-content-through-social-media-platforms-trusted"
+  },
+  {
+    "url": "https://gs.statcounter.com/os-market-share/mobile/saudi-arabia",
+    "status": 200,
+    "final": "https://gs.statcounter.com/os-market-share/mobile/saudi-arabia",
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://gulfbusiness.com/?p=85169",
+    "status": 403,
+    "files": [
+      "references/business/business-culture.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://gulfbusiness.com/en/2024/insights/gen-z-at-the-workplace-linkedin-survey-results",
+    "status": 403,
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://gulfmigration.grc.net/?p=10629",
+    "status": 406,
+    "files": [
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md",
+      "references/business/business-culture.md"
+    ],
+    "get_status": 406
+  },
+  {
+    "url": "https://gulfmigration.grc.net/?p=11164",
+    "status": 406,
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 406
+  },
+  {
+    "url": "https://gulfmigration.grc.net/?p=11741",
+    "status": 406,
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 406
+  },
+  {
+    "url": "https://gulfmigration.grc.net/?p=9655",
+    "status": 406,
+    "files": [
+      "references/language/dialects.md",
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 406
+  },
+  {
+    "url": "https://gulfmigration.grc.net/?p=9681",
+    "status": 406,
+    "files": [
+      "references/language/dialects.md",
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md",
+      "references/business/business-culture.md"
+    ],
+    "get_status": 406
+  },
+  {
+    "url": "https://gulfmigration.grc.net/saudi-arabia-population-by-nationality-saudi-non-saudi-sex-and-age-group-2024/",
+    "status": 406,
+    "files": [
+      "references/business/marketing.md"
+    ],
+    "get_status": 406
+  },
+  {
+    "url": "https://gulfnews.com/business/retail/why-saudi-shoppers-love-buying-from-homegrown-retail-brands-1.500301242",
+    "status": 200,
+    "final": "https://gulfnews.com/business/retail/why-saudi-shoppers-love-buying-from-homegrown-retail-brands-1.500301242",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/business/tourism/no-alcohol-ban-lift-in-saudi-arabia-before-2034-world-cup-official-1.500140843",
+    "status": 200,
+    "final": "https://gulfnews.com/business/tourism/no-alcohol-ban-lift-in-saudi-arabia-before-2034-world-cup-official-1.500140843",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-arabic-coffee-renamed-saudi-coffee-1.1643662973387",
+    "status": 200,
+    "final": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-arabic-coffee-renamed-saudi-coffee-1.1643662973387",
+    "files": [
+      "references/language/copywriting.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-bans-commercial-use-of-national-religious-and-sectarian-symbols-1.1731838256178",
+    "status": 200,
+    "final": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-bans-commercial-use-of-national-religious-and-sectarian-symbols-1.1731838256178",
+    "files": [
+      "references/language/copywriting.md",
+      "references/business/content-production.md",
+      "references/business/cultural-differences.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-enforces-strict-social-media-rules-to-curb-bullying-and-misinformation-1.500278245",
+    "status": 200,
+    "final": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-enforces-strict-social-media-rules-to-curb-bullying-and-misinformation-1.500278245",
+    "files": [
+      "references/language/copywriting.md",
+      "references/business/content-production.md",
+      "references/business/cultural-differences.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-issues-record-8074-premium-residency-permits-in-2024-to-attract-global-talent-1.500106694",
+    "status": 200,
+    "final": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-issues-record-8074-premium-residency-permits-in-2024-to-attract-global-talent-1.500106694",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-jail-time-sr500000-fine-for-filming-people-1.78618999",
+    "status": 200,
+    "final": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-jail-time-sr500000-fine-for-filming-people-1.78618999",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-mandates-renaming-arabic-coffee-to-saudi-coffee-1.1719565107674",
+    "status": 200,
+    "final": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-mandates-renaming-arabic-coffee-to-saudi-coffee-1.1719565107674",
+    "files": [
+      "references/language/copywriting.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-social-media-influencers-fined-and-suspended-for-offensive-content-including-nudity-1.1713607153271",
+    "status": 200,
+    "final": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-social-media-influencers-fined-and-suspended-for-offensive-content-including-nudity-1.1713607153271",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-to-see-more-momentous-changes-in-2018-1.2149371",
+    "status": 200,
+    "final": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-to-see-more-momentous-changes-in-2018-1.2149371",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://gulfnews.com/world/mena/citroen-pulls-egypt-ad-over-harassment-of-women-1.84669868",
+    "status": 200,
+    "final": "https://gulfnews.com/world/mena/citroen-pulls-egypt-ad-over-harassment-of-women-1.84669868",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://haj.gov.sa/en",
+    "status": 200,
+    "final": "https://haj.gov.sa/en",
+    "files": [
+      "references/core/sources.md"
+    ]
+  },
+  {
+    "url": "https://haj.gov.sa/en/E-Services/Permit-to-Visit-Al-Rawdah-Al-Sharifiyah-for-Men-Women",
+    "status": 200,
+    "final": "https://haj.gov.sa/en/E-Services/Permit-to-Visit-Al-Rawdah-Al-Sharifiyah-for-Men-Women",
+    "files": [
+      "references/sectors/tourism-hospitality.md"
+    ]
+  },
+  {
+    "url": "https://haj.gov.sa/en/Media-Center/Ministry-News/2026/Ministry-of-Hajj-and-Umrah-Announces-the-Umrah-Season-Calendar-for-1448-AH",
+    "status": 200,
+    "final": "https://haj.gov.sa/en/Media-Center/Ministry-News/2026/Ministry-of-Hajj-and-Umrah-Announces-the-Umrah-Season-Calendar-for-1448-AH",
+    "files": [
+      "references/sectors/tourism-hospitality.md"
+    ]
+  },
+  {
+    "url": "https://hijridate.readthedocs.io/en/stable/api.html",
+    "status": 200,
+    "final": "https://hijridate.readthedocs.io/en/stable/api.html",
+    "files": [
+      "references/core/calendar-time.md"
+    ]
+  },
+  {
+    "url": "https://hrsd.gov.sa/en/knowledge-centre/articles/312",
+    "status": 403,
+    "files": [
+      "references/business/operations.md",
+      "references/business/business-culture.md",
+      "references/core/calendar-time.md",
+      "references/localization/fields/sector-records.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://www.hrsd.gov.sa/en/knowledge-centre/articles/312"
+  },
+  {
+    "url": "https://huggingface.co/spaces/arbml/Ashaar",
+    "status": 200,
+    "final": "https://huggingface.co/spaces/arbml/Ashaar",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://ich.unesco.org/en/Decisions/10.COM/10.b.26",
+    "error": "[Errno 104] Connection reset by peer",
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://ich.unesco.org/en/Decisions/10.COM/10.b.26"
+  },
+  {
+    "url": "https://ich.unesco.org/en/RL/arabic-coffee-a-symbol-of-generosity-01074",
+    "error": "[Errno 104] Connection reset by peer",
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://ich.unesco.org/en/RL/arabic-coffee-a-symbol-of-generosity-01074"
+  },
+  {
+    "url": "https://ideas.repec.org/a/eee/worbus/v47y2012i4p519-529.html",
+    "status": 200,
+    "final": "https://ideas.repec.org/a/eee/worbus/v47y2012i4p519-529.html",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://islamqa.org/?p=112084",
+    "status": 200,
+    "final": "https://islamqa.org/hanafi/muftionline/112084/the-sunnat-of-taziyah/",
+    "files": [
+      "references/language/copywriting.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://journals.nauss.edu.sa/index.php/JISCR/article/view/3687",
+    "status": 403,
+    "files": [
+      "references/localization/license-plates.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://journals.nauss.edu.sa/index.php/JISCR/article/view/3687"
+  },
+  {
+    "url": "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/flexible-working-hours-initiative-launched-to-ease-traffic",
+    "status": 200,
+    "final": "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/flexible-working-hours-initiative-launched-to-ease-traffic",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://laws.boe.gov.sa/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/core/sources.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/360de590-0286-4fa5-a243-aa9100c31979/1",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://lcgpa.gov.sa",
+    "status": 200,
+    "final": "https://lcgpa.gov.sa",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ]
+  },
+  {
+    "url": "https://link.springer.com/content/pdf/10.1007/s10551-018-4056-2.pdf",
+    "status": 200,
+    "final": "https://link.springer.com/article/10.1007/s10551-018-4056-2?error=cookies_not_supported&code=0b4aaa65-e291-443c-ab7c-9c824d835a54",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://mc.gov.sa",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/language/communication-defaults.md",
+      "references/business/sales-ecommerce.md",
+      "references/business/operations.md",
+      "references/business/marketing.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://mc.gov.sa/ar/mediacenter/News/Pages/29-01-23-01.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://mc.gov.sa/en/mediacenter/News/Pages/06-07-25-03.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/localization/fields/business-and-money.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://mc.gov.sa/en/mediacenter/News/Pages/16-04-18-01.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://mc.gov.sa/en/mediacenter/News/Pages/16-09-22-01.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://mc.gov.sa/en/mediacenter/News/Pages/26-09-22-01.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://mc.gov.sa/en/mediacenter/News/Pages/29-03-23-02.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/marketing.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://mcp.qafiyah.com/mcp",
+    "status": 405,
+    "files": [
+      "references/language/poetry.md",
+      "references/language/poetry.md",
+      "references/core/tools.md",
+      "references/core/tools.md"
+    ],
+    "get_status": 405
+  },
+  {
+    "url": "https://mcp.quran.ai",
+    "status": 200,
+    "final": "https://mcp.quran.ai",
+    "files": [
+      "references/language/religious-text.md",
+      "references/language/religious-text.md",
+      "references/core/tools.md",
+      "references/core/tools.md",
+      "references/core/tools.md"
+    ]
+  },
+  {
+    "url": "https://meatechwatch.com/?p=25062",
+    "status": 403,
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://misa.gov.sa",
+    "status": 200,
+    "final": "https://misa.gov.sa",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf",
+    "status": 200,
+    "final": "https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ]
+  },
+  {
+    "url": "https://misa.gov.sa/app/uploads/2025/07/Law-of-Evidence.pdf",
+    "status": 200,
+    "final": "https://misa.gov.sa/app/uploads/2025/07/Law-of-Evidence.pdf",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://mof.gov.sa/about/Ministryleaders",
+    "status": 404,
+    "files": [
+      "references/language/dialects.md"
+    ],
+    "get_status": 404
+  },
+  {
+    "url": "https://momah.gov.sa/en/initiatives/sakani",
+    "error": "<urlopen error [Errno 104] Connection reset by peer>",
+    "files": [
+      "references/sectors/real-estate.md"
+    ],
+    "get_error": "<urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://momah.gov.sa/sites/default/files/2025-04/ashtratat%20almta%60m.pdf",
+    "status": 200,
+    "final": "https://momah.gov.sa/sites/default/files/2025-04/ashtratat%20almta%60m.pdf",
+    "files": [
+      "references/sectors/food-and-beverage.md"
+    ]
+  },
+  {
+    "url": "https://monshaat.gov.sa/en/guide/6520/6780/6824",
+    "status": 200,
+    "final": "https://monshaat.gov.sa/en/guide/6520/6780/6824",
+    "files": [
+      "references/sectors/food-and-beverage.md"
+    ]
+  },
+  {
+    "url": "https://monshaat.gov.sa/en/node/360739",
+    "status": 200,
+    "final": "https://monshaat.gov.sa/en/node/360739",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://mudad.com.sa",
+    "status": 200,
+    "final": "https://mudad.com.sa",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://muqeem.sa",
+    "status": 200,
+    "final": "https://muqeem.sa",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://nafath.sa",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ],
+    "get_error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+    "url": "https://nca.gov.sa",
+    "status": 200,
+    "final": "https://nca.gov.sa/ar/",
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/",
+    "status": 200,
+    "final": "https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://news.microsoft.com/source/emea/2026/02/microsoft-confirms-saudi-arabia-datacenter-region-available-for-customers-to-run-cloud-workloads-from-q4-2026/",
+    "status": 403,
+    "files": [
+      "references/compliance/data-protection.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://nezams.com/?p=5921",
+    "status": 406,
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_status": 406
+  },
+  {
+    "url": "https://nic.sa",
+    "status": 200,
+    "final": "https://nic.sa",
+    "files": [
+      "references/localization/search-and-discovery.md"
+    ]
+  },
+  {
+    "url": "https://oldsfda.sfda.gov.sa/en/news/4714987",
+    "status": 200,
+    "final": "https://oldsfda.sfda.gov.sa/en/news/4714987",
+    "files": [
+      "references/sectors/food-and-beverage.md"
+    ]
+  },
+  {
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/isd2.12070",
+    "status": 403,
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://open.data.gov.sa",
+    "status": 200,
+    "final": "https://open.data.gov.sa",
+    "files": [
+      "references/core/tools.md"
+    ]
+  },
+  {
+    "url": "https://orientxxi.info/lu-vu-entendu/egypt-at-ramadan-time-there-are-ads-in-my-pop,6396",
+    "status": 403,
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://origami.sa/blog/generative-ai-arabic-marketing-content/",
+    "status": 200,
+    "final": "https://origami.sa/blog/generative-ai-arabic-marketing-content/",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://our.utah.edu/urs/employee-voice-in-saudi-arabia/",
+    "status": 200,
+    "final": "https://our.utah.edu/urs/employee-voice-in-saudi-arabia/",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment",
+    "status": 200,
+    "final": "https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment",
+    "files": [
+      "references/business/sales-ecommerce.md",
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://portal.nphies.sa/ig/ValueSet-patient-identifier-type.html",
+    "status": 200,
+    "final": "https://portal.nphies.sa/ig/ValueSet-patient-identifier-type.html",
+    "files": [
+      "references/localization/fields/sector-records.md",
+      "references/localization/fields/lists.md"
+    ]
+  },
+  {
+    "url": "https://qafiyah.com",
+    "status": 200,
+    "final": "https://qafiyah.com",
+    "files": [
+      "references/language/poetry.md",
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://qafiyah.com/developers",
+    "status": 200,
+    "final": "https://qafiyah.com/developers",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://qafiyah.com/llms.txt",
+    "status": 200,
+    "final": "https://qafiyah.com/llms.txt",
+    "files": [
+      "references/language/poetry.md",
+      "references/core/tools.md"
+    ]
+  },
+  {
+    "url": "https://qanoniah.com/en/File/GR3BwpVm2vnpNQmL1AgM0bXra-The-Executive-Regulations-of-the-Traffic-Law",
+    "status": 200,
+    "final": "https://qanoniah.com/en/File/GR3BwpVm2vnpNQmL1AgM0bXra-The-Executive-Regulations-of-the-Traffic-Law",
+    "files": [
+      "references/localization/license-plates.md"
+    ]
+  },
+  {
+    "url": "https://qiwa.sa",
+    "status": 200,
+    "final": "https://qiwa.sa",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://qurancomplex.gov.sa",
+    "status": 200,
+    "final": "https://qurancomplex.gov.sa",
+    "files": [
+      "references/language/religious-text.md"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/globalcitizen/php-iban/master/registry.txt",
+    "status": 200,
+    "final": "https://raw.githubusercontent.com/globalcitizen/php-iban/master/registry.txt",
+    "files": [
+      "references/localization/fields/business-and-money.md"
+    ]
+  },
+  {
+    "url": "https://redseer.com/articles/keeta-has-gained-10-market-share-in-ksa-whats-next/",
+    "status": 200,
+    "final": "https://redseer.com/articles/keeta-has-gained-10-market-share-in-ksa-whats-next/",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ]
+  },
+  {
+    "url": "https://reference-global.com/article/10.5334/pb.1519",
+    "status": 200,
+    "final": "https://reference-global.com/article/10.5334/pb.1519",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/laws-and-decisions/regulations-and-by-laws/rules/real-estate-brokerage-law/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/laws-and-decisions/regulations-and-by-laws/rules/real-estate-brokerage-law/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/media-center/news-announcements/in-line-with-hrh-crown-prince-s-directive-to-take-several-measures-to-achieve-balance-in-the-real-estate-sector-in-riyadh-approval-has-been-issued-for-regulatory-provisions-aimed-at-regulating-the-relationship-between-landlords-and-tenants/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/media-center/news-announcements/in-line-with-hrh-crown-prince-s-directive-to-take-several-measures-to-achieve-balance-in-the-real-estate-sector-in-riyadh-approval-has-been-issued-for-regulatory-provisions-aimed-at-regulating-the-relationship-between-landlords-and-tenants/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/media-center/news-announcements/rega-non-saudi-property-ownership-system-enters-into-force-as-of-today/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/media-center/news-announcements/rega-non-saudi-property-ownership-system-enters-into-force-as-of-today/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/media-center/news/rega-launches-real-estate-advertisement-license-inquiry-service/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/media-center/news-announcements/rega-launches-real-estate-advertisement-license-inquiry-service/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/media-center/news/restricting-rent-payment-for-residential-contracts-through-digital-channels-starting-15-january/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/media-center/news-announcements/restricting-rent-payment-for-residential-contracts-through-digital-channels-starting-15-january/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/rega-services/platforms/ejar/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/rega-services/platforms/ejar/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/rega-services/platforms/fal-real-estate-brokerage/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/rega-services/platforms/fal-real-estate-brokerage/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/rega-services/platforms/non-saudi-real-estate-ownership-in-saudi-arabia/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/rega-services/platforms/non-saudi-real-estate-ownership-in-saudi-arabia/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/rega-services/platforms/wafi-off-plan-sales-and-lease/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/rega-services/platforms/wafi-off-plan-sales-and-lease/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rega.gov.sa/en/rules-regulations-and-guidelines/regulations/implementing-regulations-of-real-estate-brokerage-law/",
+    "status": 200,
+    "final": "https://rega.gov.sa/en/laws-and-decisions/regulations-and-by-laws/regulations/implementing-regulations-of-real-estate-brokerage-law/",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en",
+    "files": [
+      "references/core/sources.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/343-cloud-computing-0",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/343-cloud-computing-0",
+    "files": [
+      "references/compliance/data-protection.md",
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/article-10-responsibilities-shariah-committee",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/article-10-responsibilities-shariah-committee",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/article-17-advertising-consumer-financing-products",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/article-17-advertising-consumer-financing-products",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/biometric-authentication-remote-customer-relationship-initiationestablishment",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/biometric-authentication-remote-customer-relationship-initiationestablishment",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/node/10428",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/emphasizing-implementation-provisions-commercial-register-law-and-law-tradenames",
+    "files": [
+      "references/business/operations.md",
+      "references/localization/fields/business-and-money.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/node/1430",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/implementing-regulations-payments-and-payment-services-law",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/node/2420",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/appendix-c-0",
+    "files": [
+      "references/localization/forms-and-fields.md",
+      "references/localization/fields/identity.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/node/6439",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/yaqeen-id-verification",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/rules-advertising-products-and-services-provided-financial-institutions",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/rules-advertising-products-and-services-provided-financial-institutions",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/rules-engaging-debt-based-crowdfunding",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/rules-engaging-debt-based-crowdfunding",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/rules-regulating-buy-now-pay-later-bnpl-companies-0",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/rules-regulating-buy-now-pay-later-bnpl-companies-0",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://rulebook.sama.gov.sa/en/shariah-governance-instructions-finance-companies",
+    "status": 200,
+    "final": "https://rulebook.sama.gov.sa/en/shariah-governance-instructions-finance-companies",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://saaid.org/Minute/89.htm",
+    "status": 200,
+    "final": "https://saaid.org/Minute/89.htm",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://saber.sa",
+    "status": 404,
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://saber.sa"
+  },
+  {
+    "url": "https://sabq.org/article/7omswt4",
+    "status": 403,
+    "files": [
+      "references/language/communication-defaults.md",
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://sabq.org/article/nVFtZ9N",
+    "status": 403,
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://sabq.org/article/u7gw74w",
+    "status": 403,
+    "files": [
+      "references/language/copywriting.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://sama.gov.sa",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://sama.gov.sa/en-US/MediaCenter/News/Pages/news-1139.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/sales-ecommerce.md",
+      "references/business/marketing.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://sandbox.zatca.gov.sa",
+    "status": 200,
+    "final": "https://sandbox.zatca.gov.sa",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://saudigazette.com.sa/article/661351/saudi-arabia/ministry-of-interiors-absher-records-over-448-million-digital-transactions-in-2025",
+    "status": 200,
+    "final": "https://saudigazette.com.sa/article/661351/saudi-arabia/ministry-of-interiors-absher-records-over-448-million-digital-transactions-in-2025",
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://saudipedia.com/en/article/2423/society/food-and-drinks/list-of-regional-dishes-in-the-kingdom",
+    "status": 200,
+    "final": "https://saudipedia.com/en/list-of-regional-dishes-in-the-kingdom",
+    "files": [
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://saudipedia.com/en/article/307/government-and-politics/commissions/the-general-authority-of-media-regulation",
+    "status": 200,
+    "final": "https://saudipedia.com/en/the-general-authority-of-media-regulation",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://saudipedia.com/en/salmani-architecture",
+    "status": 200,
+    "final": "https://saudipedia.com/en/salmani-architecture",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://saudipedia.com/en/saudi-architecture-characters-map",
+    "status": 200,
+    "final": "https://saudipedia.com/en/saudi-architecture-characters-map",
+    "files": [
+      "references/business/marketing.md",
+      "references/business/content-production.md",
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://saudipedia.com/en/the-saudi-cultural-years-list",
+    "status": 200,
+    "final": "https://saudipedia.com/en/the-saudi-cultural-years-list",
+    "files": [
+      "references/language/copywriting.md",
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://saudipedia.com/en/unesco%22s-list-of-saudi-intangible-cultural-heritage",
+    "status": 200,
+    "final": "https://saudipedia.com/en/unesco%22s-list-of-saudi-intangible-cultural-heritage",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://saudipedia.com/en/what-is-the-mawthooq-license",
+    "status": 200,
+    "final": "https://saudipedia.com/en/what-is-the-mawthooq-license",
+    "files": [
+      "references/language/copywriting.md",
+      "references/language/communication-defaults.md"
+    ]
+  },
+  {
+    "url": "https://saudipedia.com/بدر-بن-عبدالمحسن",
+    "error": "'ascii' codec can't encode characters in position 6-8: ordinal not in range(128)",
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_error": "'ascii' codec can't encode characters in position 5-7: ordinal not in range(128)"
+  },
+  {
+    "url": "https://saudipedia.com/خالد-الفيصل",
+    "error": "'ascii' codec can't encode characters in position 6-9: ordinal not in range(128)",
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_error": "'ascii' codec can't encode characters in position 5-8: ordinal not in range(128)"
+  },
+  {
+    "url": "https://saudiproperties.rega.gov.sa/zones?lang=en",
+    "status": 404,
+    "files": [
+      "references/sectors/real-estate.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://saudiproperties.rega.gov.sa/zones?lang=en"
+  },
+  {
+    "url": "https://scop.sa/wp-content/uploads/2026/01/eGaming-english-1-1.pdf",
+    "status": 200,
+    "final": "https://scop.sa/wp-content/uploads/2026/01/eGaming-english-1-1.pdf",
+    "files": [
+      "references/business/content-production.md",
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://sdaia.gov.sa/Documents/RegulationonPersonalDataEN.pdf",
+    "status": 200,
+    "final": "https://sdaia.gov.sa/Documents/RegulationonPersonalDataEN.pdf",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://search.hadith-mcp.org",
+    "status": 200,
+    "final": "https://search.hadith-mcp.org",
+    "files": [
+      "references/language/religious-text.md"
+    ]
+  },
+  {
+    "url": "https://sfda.gov.sa",
+    "status": 200,
+    "final": "https://sfda.gov.sa",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ]
+  },
+  {
+    "url": "https://sharikatmubasher.com/media-hub/news/21539897/report-svcs-total-committed-capital-records-sar-45-bn?lang=en",
+    "status": 200,
+    "final": "https://sharikatmubasher.com/media-hub/news/21539897/report-svcs-total-committed-capital-records-sar-45-bn?lang=en",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://sharikatmubasher.com/news/article/21528275/saudi-delivery-sector-tops-124-mn-orders-in-q4-2025?lang=en",
+    "status": 200,
+    "final": "https://sharikatmubasher.com/news/article/21528275/saudi-delivery-sector-tops-124-mn-orders-in-q4-2025?lang=en",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ]
+  },
+  {
+    "url": "https://skerg.ksu.edu.sa/ar/node/469",
+    "status": 200,
+    "final": "https://skerg.ksu.edu.sa/ar/node/469",
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://slaati.com/2026/10/20/p2874618.html",
+    "status": 200,
+    "final": "https://slaati.com/2026/10/20/p2874618.html",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ]
+  },
+  {
+    "url": "https://sotor.com/بحور-الشعر-النبطي/",
+    "error": "'ascii' codec can't encode characters in position 6-9: ordinal not in range(128)",
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_error": "'ascii' codec can't encode characters in position 5-8: ordinal not in range(128)"
+  },
+  {
+    "url": "https://spa.gov.sa/en/w2163905",
+    "status": 200,
+    "final": "https://spa.gov.sa/en/w2163905",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://splonline.com.sa/en/national-address-1/",
+    "status": 200,
+    "final": "https://splonline.com.sa/en/national-address-1/",
+    "files": [
+      "references/core/tools.md",
+      "references/localization/fields/contact-and-address.md"
+    ]
+  },
+  {
+    "url": "https://splonline.com.sa/en/national-address-api/",
+    "status": 200,
+    "final": "https://splonline.com.sa/en/national-address-api/",
+    "files": [
+      "references/localization/fields/contact-and-address.md"
+    ]
+  },
+  {
+    "url": "https://support.google.com/google-ads/answer/9888656",
+    "status": 404,
+    "files": [
+      "references/business/marketing.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://support.google.com/google-ads/answer/9888656"
+  },
+  {
+    "url": "https://svc.com.sa",
+    "status": 406,
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_status": 406
+  },
+  {
+    "url": "https://taqnyat.sa/assets/download/compliance-en.pdf",
+    "status": 200,
+    "final": "https://taqnyat.sa/assets/download/compliance-en.pdf",
+    "files": [
+      "references/language/communication-defaults.md"
+    ]
+  },
+  {
+    "url": "https://thearabianpost.com/the-widening-generation-gap-demographic-differences-dictate-saudi-arabias-starkly-diverse-media-consumption-habits/",
+    "status": 200,
+    "final": "https://thearabianpost.com/the-widening-generation-gap-demographic-differences-dictate-saudi-arabias-starkly-diverse-media-consumption-habits/",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://thenational-the-national-prod.cdn.arcpublishing.com/gulf-news/2023/02/14/how-saudi-arabia-is-celebrating-valentines-day",
+    "status": 200,
+    "final": "https://www.thenationalnews.com/gulf-news/2023/02/14/how-saudi-arabia-is-celebrating-valentines-day/",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://theweek.com/business/western-brands-under-pressure-from-middle-east-boycotts",
+    "status": 200,
+    "final": "https://theweek.com/business/western-brands-under-pressure-from-middle-east-boycotts",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://tryadel.sa/blog/دليل-صياغة-الخطابات-والمكاتبات-الادارية-الاحترافية",
+    "error": "'ascii' codec can't encode characters in position 11-14: ordinal not in range(128)",
+    "files": [
+      "references/language/dialects.md"
+    ],
+    "get_error": "'ascii' codec can't encode characters in position 10-13: ordinal not in range(128)"
+  },
+  {
+    "url": "https://unicode-org.github.io/icu/userguide/format_parse/messages/",
+    "status": 200,
+    "final": "https://unicode-org.github.io/icu/userguide/format_parse/messages/",
+    "files": [
+      "references/language/transcreation.md"
+    ]
+  },
+  {
+    "url": "https://uqn.gov.sa/",
+    "status": 200,
+    "final": "https://www.uqn.gov.sa/",
+    "files": [
+      "references/core/sources.md"
+    ]
+  },
+  {
+    "url": "https://worldpanelbynumerator.com/insights/saudi-arabia-brand-footprint-2026-local-fmcg-brands-kinza-growth",
+    "status": 200,
+    "final": "https://worldpanelbynumerator.com/insights/saudi-arabia-brand-footprint-2026-local-fmcg-brands-kinza-growth",
+    "files": [
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia",
+    "status": 200,
+    "final": "https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://www.agbi.com/banking-finance/2026/02/saudi-arabia-to-lead-surge-in-islamic-finance/",
+    "status": 405,
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_status": 405
+  },
+  {
+    "url": "https://www.agbi.com/economy/2023/06/average-age-in-saudi-is-29-as-2022-population-hits-32-2m/",
+    "status": 405,
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 405
+  },
+  {
+    "url": "https://www.agbi.com/retail/2024/06/saudi-brands-cash-in-on-gaza-boycott-as-food-market-grows",
+    "status": 405,
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 405
+  },
+  {
+    "url": "https://www.al-jazirah.com/2026/20260311/ln13.htm",
+    "status": 200,
+    "final": "https://www.al-jazirah.com/2026/20260311/ln13.htm",
+    "files": [
+      "references/language/copywriting.md",
+      "references/business/marketing.md",
+      "references/business/content-production.md"
+    ]
+  },
+  {
+    "url": "https://www.albayan.ae/technology/science-technology/artificial-intelligence/30879",
+    "status": 200,
+    "final": "https://www.albayan.ae/technology/science-technology/artificial-intelligence/30879",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://www.aleqt.com/2009/11/10/article_299441.html",
+    "status": 200,
+    "final": "https://www.aleqt.com/2009/11/10/article_299441.html",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://www.alifta.gov.sa",
+    "status": 200,
+    "final": "https://alifta.gov.sa/ar/home",
+    "files": [
+      "references/language/religious-text.md"
+    ]
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2022/9/7/gulf-nation-demand-netflix-to-remove-offensive-content",
+    "status": 200,
+    "final": "https://www.aljazeera.com/news/2022/9/7/gulf-nation-demand-netflix-to-remove-offensive-content",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.aljazeera.net/culture/2023/2/9/احتفاء-بقيمته-المحورية-في-الثقافة",
+    "error": "'ascii' codec can't encode characters in position 23-28: ordinal not in range(128)",
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_error": "'ascii' codec can't encode characters in position 22-27: ordinal not in range(128)"
+  },
+  {
+    "url": "https://www.aljazeera.net/lifestyle/2026/5/27/بأكثر-من-لغة-العيدية-رسالة-حب-تكتب",
+    "error": "'ascii' codec can't encode characters in position 26-30: ordinal not in range(128)",
+    "files": [
+      "references/language/copywriting.md"
+    ],
+    "get_error": "'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)"
+  },
+  {
+    "url": "https://www.aljazeera.net/news/2023/3/28/%d8%b4%d8%a7%d8%b9%d8%b1-%d8%b3%d9%88%d8%b1%d9%8a-%d9%8a%d8%aa%d9%87%d9%85-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%a8%d8%b9%d8%b1%d8%b6",
+    "status": 200,
+    "final": "https://www.aljazeera.net/news/2023/3/28/%d8%b4%d8%a7%d8%b9%d8%b1-%d8%b3%d9%88%d8%b1%d9%8a-%d9%8a%d8%aa%d9%87%d9%85-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%a8%d8%b9%d8%b1%d8%b6",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://www.almowaten.net/?p=1817818",
+    "status": 200,
+    "final": "https://www.almowaten.net/?p=1817818",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://www.amnesty.org/en/latest/news/2026/10/saudi-arabia-overturn-death-sentence-against-sri-lankan-migrant-worker-over-social-media-post/",
+    "status": 403,
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.arabianbusiness.com/politics-economics/saudi-arabia-bans-commercial-use-of-national-religious-symbols-in-new-decision",
+    "status": 403,
+    "files": [
+      "references/language/copywriting.md",
+      "references/business/content-production.md",
+      "references/business/business-culture.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.arabnews.com/media/saudi-podcast-episode-becomes-most-watched-on-youtube-globally-2569904",
+    "status": 200,
+    "final": "https://www.arabnews.com/media/saudi-podcast-episode-becomes-most-watched-on-youtube-globally-2569904",
+    "files": [
+      "references/business/content-production.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/1103531/media",
+    "status": 200,
+    "final": "https://www.arabnews.com/media/top-5-advertising-flops-of-the-past-year-1103531",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/1326986/saudi-arabia",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/end-of-women-driving-ban-caps-dramatic-year-of-achievements-since-saudi-crown-princes-appointment-1326986",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/1561206",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/all-you-need-to-know-about-the-new-saudi-public-decency-code-1561206",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/2164486",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/one-year-prison-sentence-sr3000-fine-for-violators-of-saudi-flag-law-2164486",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/2164486/",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/one-year-prison-sentence-sr3000-fine-for-violators-of-saudi-flag-law-2164486",
+    "files": [
+      "references/language/copywriting.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/2176661/media",
+    "status": 200,
+    "final": "https://www.arabnews.com/media/saudi-gcam-lists-new-mawthooq-advertising-license-rules-2176661",
+    "files": [
+      "references/business/content-production.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/2592495/amp",
+    "status": 200,
+    "final": "https://www.arabnews.com/finance/saudi-consumer-spending-surges-35-to-46bn-ahead-of-ramadan-2592495",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/2623652",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/al-ahsa-workshop-highlights-saudi-cultural-heritage-2623652",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/2633251/amp",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/sr-45bn-raised-from-135m-donations-through-the-saudi-ehsan-charity-platform-in-2025-2633251",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/2634925/amp",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/how-saudi-arabias-night-time-economy-takes-over-during-holy-month-2634925",
+    "files": [
+      "references/business/content-production.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/2639432",
+    "status": 200,
+    "final": "https://www.arabnews.com/finance/saudi-pos-climbs-134-to-39bn-as-education-spending-spikes-2639432",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.com/node/2642878",
+    "status": 200,
+    "final": "https://www.arabnews.com/saudi-arabia/sdaia-issues-deepfakes-guidelines-to-regulate-responsible-ai-use-2642878",
+    "files": [
+      "references/business/content-production.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.pk/node/2327021",
+    "status": 200,
+    "final": "https://www.arabnews.pk/middle-east/saudi-arabia-ranks-among-top-5-model-nations-for-arab-youth-in-15th-asdaa-bcw-arab-youth-survey-2327021",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.pk/node/2618305",
+    "status": 200,
+    "final": "https://www.arabnews.pk/business/saudia-alrajhi-bank-albaik-lead-saudi-arabias-most-persuasive-brands-yougov-2618305",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.arabnews.pk/node/2634669",
+    "status": 200,
+    "final": "https://www.arabnews.pk/saudi-arabia/between-deadlines-and-devotion-how-saudi-professionals-balance-work-worship-during-ramadan-2634669",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://www.argaam.com/en/article/articledetail/id/1454424",
+    "status": 200,
+    "final": "https://www.argaam.com/en/article/articledetail/id/1454424",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://www.argaam.com/en/article/articledetail/id/1831391",
+    "status": 200,
+    "final": "https://www.argaam.com/en/article/articledetail/id/1831391",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://www.argaam.com/en/article/articledetail/id/1874675",
+    "status": 200,
+    "final": "https://www.argaam.com/en/article/articledetail/id/1874675",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://www.argaam.com/en/article/articledetail/id/1913838",
+    "status": 200,
+    "final": "https://www.argaam.com/en/article/articledetail/id/1913838",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://www.arrajol.com/content/407416/",
+    "status": 404,
+    "files": [
+      "references/language/communication-defaults.md",
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 404
+  },
+  {
+    "url": "https://www.arxiv.org/pdf/2510.03502",
+    "status": 200,
+    "final": "https://arxiv.org/pdf/2510.03502",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://www.axios.com/2024/06/13/foreign-brand-politics-edelman-survey",
+    "status": 403,
+    "files": [
+      "references/business/marketing.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.biometricupdate.com/202608/saudi-arabia-issues-deepfake-guidelines-as-ai-driven-identity-threats-rise",
+    "status": 200,
+    "final": "https://www.biometricupdate.com/202608/saudi-arabia-issues-deepfake-guidelines-as-ai-driven-identity-threats-rise",
+    "files": [
+      "references/business/content-production.md"
+    ]
+  },
+  {
+    "url": "https://www.buzzfeednews.com/article/ikrd/shein-apologized-for-selling-muslim-prayer-mats",
+    "status": 200,
+    "final": "https://www.buzzfeednews.com/article/ikrd/shein-apologized-for-selling-muslim-prayer-mats",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.circlemena.org/media/ezun2llp/wgr-2025-saudi-arabia-giving-report-final-checked2.pdf",
+    "status": 200,
+    "final": "https://www.circlemena.org/media/ezun2llp/wgr-2025-saudi-arabia-giving-report-final-checked2.pdf",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://www.clydeco.com/en/insights/2022/09/new-social-media-requirements-for-saudi-arabia",
+    "status": 200,
+    "final": "https://www.clydeco.com/en/insights/2022/09/new-social-media-requirements-for-saudi-arabia",
+    "files": [
+      "references/business/content-production.md"
+    ]
+  },
+  {
+    "url": "https://www.cst.gov.sa",
+    "status": 200,
+    "final": "https://www.cst.gov.sa",
+    "files": [
+      "references/language/communication-defaults.md",
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://www.cst.gov.sa/en",
+    "status": 200,
+    "final": "https://www.cst.gov.sa/en",
+    "files": [
+      "references/core/sources.md",
+      "references/localization/fields/contact-and-address.md"
+    ]
+  },
+  {
+    "url": "https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-25",
+    "status": 200,
+    "final": "https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-25",
+    "files": [
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1550",
+    "status": 200,
+    "final": "https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1550",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/implementing-regulations-to-the-non-saudi-real-estate-ownership-law.html",
+    "status": 200,
+    "final": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/implementing-regulations-to-the-non-saudi-real-estate-ownership-law.html",
+    "files": [
+      "references/sectors/real-estate.md"
+    ]
+  },
+  {
+    "url": "https://www.diwanalarab.com/%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-%D9%84%D8%BA%D9%88%D9%8A%D8%A9-%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9-10350.html",
+    "status": 200,
+    "final": "https://www.diwanalarab.com/%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-%D9%84%D8%BA%D9%88%D9%8A%D8%A9-%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9-10350.html",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://www.dlapiperdataprotection.com/index.html?c=SA&t=law",
+    "status": 200,
+    "final": "https://www.dlapiperdataprotection.com/index.html?c=SA&t=law",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-lang-analyzer.html#arabic-analyzer",
+    "status": 200,
+    "final": "https://www.elastic.co/docs/reference/text-analysis/analysis-lang-analyzer",
+    "files": [
+      "references/localization/search-and-discovery.md"
+    ]
+  },
+  {
+    "url": "https://www.foodics.com/calorie-counts-on-menus-new-sfda-regulations-for-restaurants/",
+    "status": 200,
+    "final": "https://www.foodics.com/calorie-counts-on-menus-new-sfda-regulations-for-restaurants/",
+    "files": [
+      "references/sectors/food-and-beverage.md"
+    ]
+  },
+  {
+    "url": "https://www.foodingredientsfirst.com/news/saudi-arabia-alcohol-policy-hospitality.html",
+    "status": 200,
+    "final": "https://www.foodingredientsfirst.com/news/saudi-arabia-alcohol-policy-hospitality.html",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.foxnews.com/world/saudi-arabia-apologizes-for-showing-images-of-scantily-clad-women-wrestlers",
+    "status": 200,
+    "final": "https://www.foxnews.com/world/saudi-arabia-apologizes-for-showing-images-of-scantily-clad-women-wrestlers",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.foxnews.com/world/swords-incense-and-jewelry-draw-bargain-hunters-and-auction-bidders-to-outdoor-saudi-market",
+    "status": 200,
+    "final": "https://www.foxnews.com/world/swords-incense-and-jewelry-draw-bargain-hunters-and-auction-bidders-to-outdoor-saudi-market",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ]
+  },
+  {
+    "url": "https://www.gdnonline.com/Details/1243165/Saudi-population-at-322-mln,-63-of-Saudis-under-30-years-old--census",
+    "status": 200,
+    "final": "https://www.gdnonline.com/Details/1243165/Saudi-population-at-322-mln,-63-of-Saudis-under-30-years-old--census",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.globalcompliancenews.com/2020/03/16/saudi-arabia-regulates-e-commerce/",
+    "status": 403,
+    "files": [
+      "references/language/communication-defaults.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.gosi.gov.sa",
+    "status": 200,
+    "final": "https://www.gosi.gov.sa",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://www.gosi.gov.sa/GOSIOnline/Emirati_Workers",
+    "status": 200,
+    "final": "https://www.gosi.gov.sa/GOSIOnline/Emirati_Workers",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://www.gosi.gov.sa/GOSIOnline/Omani_Workers",
+    "status": 200,
+    "final": "https://www.gosi.gov.sa/GOSIOnline/Omani_Workers",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://www.haj.gov.sa/en",
+    "status": 200,
+    "final": "https://haj.gov.sa/en",
+    "files": [
+      "references/sectors/tourism-hospitality.md"
+    ]
+  },
+  {
+    "url": "https://www.hrdf.org.sa/media/iy2ixjvn/labor-law-ar.pdf",
+    "status": 200,
+    "final": "https://www.hrdf.org.sa/media/iy2ixjvn/labor-law-ar.pdf",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://www.hrsd.gov.sa/en/knowledge-centre/articles/317",
+    "status": 403,
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://www.hrsd.gov.sa/en/knowledge-centre/articles/317"
+  },
+  {
+    "url": "https://www.hrsd.gov.sa/en/توظيف-غير-السعوديين",
+    "error": "'ascii' codec can't encode characters in position 9-13: ordinal not in range(128)",
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_error": "'ascii' codec can't encode characters in position 8-12: ordinal not in range(128)"
+  },
+  {
+    "url": "https://www.hrsd.gov.sa/sites/default/files/2022-10/23102022.pdf",
+    "status": 403,
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://www.hrsd.gov.sa/sites/default/files/2022-10/23102022.pdf"
+  },
+  {
+    "url": "https://www.hrsd.gov.sa/sites/default/files/2023-03/Procedural%20Guide%20on%20the%20Decision%20to%20Localize%20Medina%20Province.pdf",
+    "status": 403,
+    "files": [
+      "references/sectors/food-and-beverage.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://www.hrsd.gov.sa/sites/default/files/2023-03/Procedural%20Guide%20on%20the%20Decision%20to%20Localize%20Medina%20Province.pdf"
+  },
+  {
+    "url": "https://www.hrsd.gov.sa/sites/default/files/2023-06/E20210523.pdf",
+    "status": 403,
+    "files": [
+      "references/business/business-culture.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://www.hrsd.gov.sa/sites/default/files/2023-06/E20210523.pdf"
+  },
+  {
+    "url": "https://www.hrsd.gov.sa/علاقات-العمل",
+    "error": "'ascii' codec can't encode characters in position 6-11: ordinal not in range(128)",
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_error": "'ascii' codec can't encode characters in position 5-10: ordinal not in range(128)"
+  },
+  {
+    "url": "https://www.hrw.org/news/2024/07/09/saudi-arabia-20-year-sentence-tweets",
+    "status": 200,
+    "final": "https://www.hrw.org/news/2024/07/09/saudi-arabia-20-year-sentence-tweets",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.hrw.org/news/2026/10/13/saudi-arabia-death-penalty-for-facebook-comment",
+    "status": 200,
+    "final": "https://www.hrw.org/news/2026/10/13/saudi-arabia-death-penalty-for-facebook-comment",
+    "files": [
+      "references/business/content-production.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.ia.gov.sa/en",
+    "status": 200,
+    "final": "https://www.ia.gov.sa/en/home",
+    "files": [
+      "references/core/sources.md"
+    ]
+  },
+  {
+    "url": "https://www.ia.gov.sa/en/help-and-supports/faqs",
+    "status": 200,
+    "final": "https://www.ia.gov.sa/en/help-and-supports/faqs",
+    "files": [
+      "references/business/operations.md",
+      "references/core/sources.md"
+    ]
+  },
+  {
+    "url": "https://www.iana.org/time-zones",
+    "status": 200,
+    "final": "https://www.iana.org/time-zones",
+    "files": [
+      "references/core/calendar-time.md"
+    ]
+  },
+  {
+    "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9303_p4_cons_en.pdf",
+    "status": 200,
+    "final": "https://www.icao.int/sites/default/files/publications/DocSeries/9303_p4_cons_en.pdf",
+    "files": [
+      "references/localization/fields/identity.md"
+    ]
+  },
+  {
+    "url": "https://www.iso.org/standard/59149.html",
+    "status": 403,
+    "files": [
+      "references/language/transcreation.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000B70006PDFE.pdf",
+    "status": 200,
+    "final": "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000B70006PDFE.pdf",
+    "files": [
+      "references/localization/fields/contact-and-address.md"
+    ]
+  },
+  {
+    "url": "https://www.itv.com/news/2019-12-08/saudi-restaurants-no-longer-need-to-segregate-women-and-men/",
+    "error": "The read operation timed out",
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_error": "The read operation timed out"
+  },
+  {
+    "url": "https://www.kafalah.gov.sa/en/Pages/default.aspx",
+    "status": 200,
+    "final": "https://www.kafalah.gov.sa/en/Pages/default.aspx",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://www.khaleejtimes.com/lifestyle/adidas-apology-amputee-campaign-israeli-soldier-backlash",
+    "status": 200,
+    "final": "https://www.khaleejtimes.com/lifestyle/adidas-apology-amputee-campaign-israeli-soldier-backlash",
+    "files": [
+      "references/business/content-production.md",
+      "references/business/cultural-differences.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.khaleejtimes.com/world/gulf/no-bullying-misleading-content-saudi-authority-issues-new-media-regulations?amp=1",
+    "status": 200,
+    "final": "https://www.khaleejtimes.com/world/gulf/no-bullying-misleading-content-saudi-authority-issues-new-media-regulations?amp=1",
+    "files": [
+      "references/business/content-production.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-legal-action-for-inciting-public-opinion-online?amp=1",
+    "status": 200,
+    "final": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-legal-action-for-inciting-public-opinion-online?amp=1",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.mcit.gov.sa/sites/default/files/cloud_policy_en.pdf",
+    "status": 200,
+    "final": "https://mcit.gov.sa/sites/default/files/cloud_policy_en.pdf",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://www.mcit.gov.sa/sites/default/files/ksa_cloud_first_policy_en.pdf",
+    "status": 200,
+    "final": "https://mcit.gov.sa/sites/default/files/ksa_cloud_first_policy_en.pdf",
+    "files": [
+      "references/compliance/data-protection.md"
+    ]
+  },
+  {
+    "url": "https://www.middleeastainews.com/p/45-of-saudi-internet-users-now-use",
+    "status": 200,
+    "final": "https://www.middleeastainews.com/p/45-of-saudi-internet-users-now-use",
+    "files": [
+      "references/localization/digital-product-launch.md"
+    ]
+  },
+  {
+    "url": "https://www.middleeasteye.net/news/fashion-designer-apologises-saudi-flag-miniskirt-backlash",
+    "error": "<urlopen error [Errno 104] Connection reset by peer>",
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_error": "<urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.mof.gov.sa/en/mediacenter/News/Pages/News_05082026.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://www.mof.gov.sa/mediacenter/Payroll/Pages/2026.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/operations.md",
+      "references/business/marketing.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://www.moj.gov.sa/Documents/Regulations/pdf/ProofSystem.pdf",
+    "status": 200,
+    "final": "https://www.moj.gov.sa/Documents/Regulations/pdf/ProofSystem.pdf",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.monshaat.gov.sa/en/node/507371",
+    "status": 200,
+    "final": "https://www.monshaat.gov.sa/en/node/507371",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://www.nbcmiami.com/news/business/money-report/saudi-arabia-and-gulf-neighbors-threaten-netflix-over-content-that-violates-islamic-values/2852517/",
+    "status": 200,
+    "final": "https://www.nbcmiami.com/news/business/money-report/saudi-arabia-and-gulf-neighbors-threaten-netflix-over-content-that-violates-islamic-values/2852517/",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.newarab.com/news/kfc-pizza-huts-mideast-franchisee-reports-sharp-losses",
+    "status": 403,
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.newarab.com/news/rare-christmas-sales-saudi-arabia",
+    "status": 403,
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.npr.org/2019/08/02/747494114/change-in-saudi-law-to-permit-women-to-travel-without-male-guardian",
+    "status": 200,
+    "final": "https://www.npr.org/2019/08/02/747494114/change-in-saudi-law-to-permit-women-to-travel-without-male-guardian",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.okaz.com.sa/articles/authors/2176377",
+    "status": 200,
+    "final": "https://www.okaz.com.sa/articles/authors/2176377",
+    "files": [
+      "references/language/arabic-slop.md"
+    ]
+  },
+  {
+    "url": "https://www.okaz.com.sa/economy/na/2228181",
+    "status": 200,
+    "final": "https://www.okaz.com.sa/economy/na/2228181",
+    "files": [
+      "references/business/sales-ecommerce.md",
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.okaz.com.sa/news/local/2218174",
+    "status": 200,
+    "final": "https://www.okaz.com.sa/news/local/2218174",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.okaz.com.sa/sport/saudi/2087211",
+    "status": 200,
+    "final": "https://www.okaz.com.sa/sport/saudi/2087211",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.oliverwyman.com/middle-east/our-expertise/insights/2025/may/successfully-adapt-to-saudi-evolving-retail-consumer-trends.html",
+    "status": 200,
+    "final": "https://www.oliverwyman.com/middle-east/our-expertise/insights/2025/may/successfully-adapt-to-saudi-evolving-retail-consumer-trends.html",
+    "files": [
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.openbanking.sama.gov.sa/index-en.html",
+    "status": 200,
+    "final": "https://www.openbanking.sama.gov.sa/index-en.html",
+    "files": [
+      "references/sectors/fintech.md"
+    ]
+  },
+  {
+    "url": "https://www.petfoodindustry.com/regions/central-western-southern-asia/article/15746497/saudi-arabian-pet-food-market-shifts-as-pet-dogs-rise",
+    "status": 403,
+    "files": [
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.proskauer.com/newsletter/international-hr-best-practices-tip-of-month-december-2008",
+    "status": 200,
+    "final": "https://www.proskauer.com/newsletter/international-hr-best-practices-tip-of-month-december-2008",
+    "files": [
+      "references/business/cultural-differences.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.pwc.com/m1/en/media-centre/2025/cost-technology-and-local-food-trends-reshape-consumer-choices-in-saudi-arabia.html",
+    "status": 403,
+    "files": [
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.qoyod.com/en/blog/business-knowledge/founding-day-vs-national-day-in-saudi-arabia/",
+    "status": 403,
+    "files": [
+      "references/language/copywriting.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.rcu.gov.sa/en/",
+    "status": 200,
+    "final": "https://www.rcu.gov.sa/en",
+    "files": [
+      "references/sectors/tourism-hospitality.md"
+    ]
+  },
+  {
+    "url": "https://www.revolt.tv/article/cardi-b-young-thug-and-more-headline-soundstorm-2025",
+    "status": 200,
+    "final": "https://www.revolt.tv/article/cardi-b-young-thug-and-more-headline-soundstorm-2025",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.saip.gov.sa",
+    "status": 200,
+    "final": "https://www.saip.gov.sa/ar",
+    "files": [
+      "references/localization/search-and-discovery.md"
+    ]
+  },
+  {
+    "url": "https://www.sama.gov.sa/ar-sa/Currency/Documents/Saudi_Riyal_Symbol-2.svg",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/localization/arabic-ui.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://www.sama.gov.sa/ar-sa/Currency/SRS/Documents/Guidelines.pdf",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/localization/arabic-ui.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://www.sama.gov.sa/en-US/Currency/SRS/Pages/default.aspx",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/localization/arabic-ui.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://www.sama.gov.sa/en-US/RulesInstructions/FinanceRules/BNPL_rules_en.pdf",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://www.saudiexchange.sa/Resources/fsPdf/30893_1381_2026-05-03_07-01-17_en.pdf",
+    "status": 403,
+    "files": [
+      "references/business/sales-ecommerce.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.spa.gov.sa/",
+    "status": 200,
+    "final": "https://www.spa.gov.sa/",
+    "files": [
+      "references/core/calendar-time.md"
+    ]
+  },
+  {
+    "url": "https://www.stats.gov.sa",
+    "status": 200,
+    "final": "https://www.stats.gov.sa/en/",
+    "files": [
+      "references/core/tools.md"
+    ]
+  },
+  {
+    "url": "https://www.stats.gov.sa/en",
+    "status": 200,
+    "final": "https://www.stats.gov.sa/en",
+    "files": [
+      "references/core/sources.md"
+    ]
+  },
+  {
+    "url": "https://www.stc.com.sa/content/stc/sa/en/personal/loyalty/qitaf/buy-qitaf-points.html",
+    "status": 200,
+    "final": "https://www.stc.com.sa/en/personal/loyalty/qitaf/buy-qitaf-points.html",
+    "files": [
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://www.su.edu.sa/ar/colleges/college-science-and-humanities-shaqra/%D8%A7%D9%84%D8%B4%D9%8A%D9%84%D8%A9",
+    "status": 404,
+    "files": [
+      "references/language/poetry.md"
+    ],
+    "get_status": 404
+  },
+  {
+    "url": "https://www.tamimi.com/news/key-amendments-to-saudi-arabias-labour-law/",
+    "status": 307,
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_status": 307
+  },
+  {
+    "url": "https://www.tamimi.com/news/saudi-arabias-2026-2027-saudisation-overview/",
+    "status": 307,
+    "files": [
+      "references/business/operations.md"
+    ],
+    "get_status": 307
+  },
+  {
+    "url": "https://www.theculturefactor.com/country-comparison-tool?countries=saudi+arabia",
+    "status": 200,
+    "final": "https://www.theculturefactor.com/country-comparison-tool?countries=saudi+arabia",
+    "files": [
+      "references/business/cultural-differences.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.thinkwithgoogle.com/intl/en-145/consumer-insights/consumer-trends/mothers-day-2022-mena",
+    "status": 200,
+    "final": "https://business.google.com/en-all/think/",
+    "files": [
+      "references/language/copywriting.md",
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.trade.gov/country-commercial-guides/saudi-arabia-business-travel",
+    "status": 200,
+    "final": "https://www.trade.gov/country-commercial-guides/saudi-arabia-business-travel",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.ummulqura.org.sa/",
+    "status": 404,
+    "files": [
+      "references/core/calendar-time.md"
+    ],
+    "get_status": 200,
+    "get_final": "https://www.ummulqura.org.sa/"
+  },
+  {
+    "url": "https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt",
+    "status": 200,
+    "final": "https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt",
+    "files": [
+      "references/localization/arabic-ui.md"
+    ]
+  },
+  {
+    "url": "https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html",
+    "status": 200,
+    "final": "https://www.unicode.org/cldr/charts/49/supplemental/language_plural_rules.html",
+    "files": [
+      "references/language/transcreation.md"
+    ]
+  },
+  {
+    "url": "https://www.unicode.org/reports/tr9/",
+    "status": 200,
+    "final": "https://www.unicode.org/reports/tr9/",
+    "files": [
+      "references/localization/arabic-ui.md"
+    ]
+  },
+  {
+    "url": "https://www.uqn.gov.sa/details?p=20767",
+    "status": 200,
+    "final": "https://www.uqn.gov.sa/details?p=20767",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.uqn.gov.sa/details?p=23125",
+    "status": 200,
+    "final": "https://www.uqn.gov.sa/details?p=23125",
+    "files": [
+      "references/core/calendar-time.md"
+    ]
+  },
+  {
+    "url": "https://www.uqn.gov.sa/details?p=26763",
+    "status": 200,
+    "final": "https://www.uqn.gov.sa/details?p=26763",
+    "files": [
+      "references/business/content-production.md",
+      "references/business/cultural-differences.md",
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.uqn.gov.sa/details?p=28844",
+    "status": 200,
+    "final": "https://www.uqn.gov.sa/details?p=28844",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://www.uqn.gov.sa/details?p=28845",
+    "status": 200,
+    "final": "https://www.uqn.gov.sa/details?p=28845",
+    "files": [
+      "references/language/poetry.md"
+    ]
+  },
+  {
+    "url": "https://www.vision2030.gov.sa",
+    "status": 403,
+    "files": [
+      "references/business/business-culture.md"
+    ],
+    "get_status": 403
+  },
+  {
+    "url": "https://www.vision2030.gov.sa/media/abxn3fxe/saudi_vision2030_en_2017.pdf",
+    "status": 200,
+    "final": "https://www.vision2030.gov.sa/media/abxn3fxe/saudi_vision2030_en_2017.pdf",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.w3.org/International/techniques/authoring-html#direction",
+    "status": 200,
+    "final": "https://www.w3.org/International/techniques/authoring-html#direction",
+    "files": [
+      "references/localization/arabic-ui.md"
+    ]
+  },
+  {
+    "url": "https://www.w3.org/TR/2021/WD-alreq-20211026/",
+    "status": 200,
+    "final": "https://www.w3.org/TR/2021/WD-alreq-20211026/",
+    "files": [
+      "references/language/copywriting.md"
+    ]
+  },
+  {
+    "url": "https://www.w3.org/TR/alreq/",
+    "status": 200,
+    "final": "https://www.w3.org/TR/alreq/",
+    "files": [
+      "references/localization/arabic-ui.md"
+    ]
+  },
+  {
+    "url": "https://www.wamc.org/2017-12-11/saudi-arabia-announces-opening-of-cinemas-for-first-time-in-35-years",
+    "status": 200,
+    "final": "https://www.wamc.org/2017-12-11/saudi-arabia-announces-opening-of-cinemas-for-first-time-in-35-years",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.wipo.int/wipolex/en/legislation/details/8517",
+    "status": 200,
+    "final": "https://www.wipo.int/wipolex/en/legislation/details/8517",
+    "files": [
+      "references/business/business-culture.md"
+    ]
+  },
+  {
+    "url": "https://www.zatca.gov.sa/ar/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx",
+    "status": 200,
+    "final": "https://www.zatca.gov.sa/ar/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://www.zawya.com/en/business/ai-shaping-digital-future/ai-adoption-more-than-doubles-in-saudi-arabia-reaching-45.2-of-internet-users-426198",
+    "status": 200,
+    "final": "https://www.zawya.com/en/business/ai-shaping-digital-future/ai-adoption-more-than-doubles-in-saudi-arabia-reaching-45.2-of-internet-users-426198",
+    "files": [
+      "references/business/marketing.md",
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://www.zawya.com/en/business/local-retailers-account-for-95.3-of-online-purchases-in-saudi-arabia-419409",
+    "status": 200,
+    "final": "https://www.zawya.com/en/business/local-retailers-account-for-95.3-of-online-purchases-in-saudi-arabia-419409",
+    "files": [
+      "references/business/sales-ecommerce.md",
+      "references/business/marketing.md"
+    ]
+  },
+  {
+    "url": "https://www.zawya.com/en/press-release/companies-news/srmg-accelerates-its-growth-and-transformation-strategy-f7ypuhp4",
+    "status": 200,
+    "final": "https://www.zawya.com/en/press-release/companies-news/srmg-accelerates-its-growth-and-transformation-strategy-533646",
+    "files": [
+      "references/business/cultural-differences.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa",
+    "status": 200,
+    "final": "https://zatca.gov.sa/ar/Pages/default.aspx",
+    "files": [
+      "references/business/operations.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_Security_Features_Implementation_Standards_vF.pdf",
+    "status": 200,
+    "final": "https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_Security_Features_Implementation_Standards_vF.pdf",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf",
+    "status": 200,
+    "final": "https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf",
+    "files": [
+      "references/compliance/tax-einvoicing.md",
+      "references/localization/fields/business-and-money.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/Pages/default.aspx",
+    "files": [
+      "references/core/sources.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?cat=4",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?cat=4",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law_EN.pdf",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law_EN.pdf",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx",
+    "files": [
+      "references/compliance/tax-einvoicing.md",
+      "references/compliance/tax-einvoicing.md"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/eServices/Pages/eServices-002.aspx",
+    "status": 200,
+    "final": "https://zatca.gov.sa/en/eServices/Pages/eServices-002.aspx",
+    "files": [
+      "references/compliance/tax-einvoicing.md"
+    ]
+  }
+]

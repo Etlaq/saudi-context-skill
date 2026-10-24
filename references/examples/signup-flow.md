@@ -1,6 +1,6 @@
 # Example: sign-up flow (mobile + OTP first)
 
-Purpose: a consumer sign-up for a home-services app, from phone and OTP to late-step National ID and National Address, with every label, error, the OTP SMS, PDPL consent text and an Arabic privacy-notice summary.
+This home-services sign-up example asks for a phone number first, an address when a visit is booked and an ID when a provider needs verification. It includes labels, errors, OTP text, consent choices and an Arabic privacy-notice summary.
 
 > **Pattern: adapt, don't copy.** «دبّرها» (Dabbirha), the domain `dabbirha.example` and every identifier are invented. Basis, retention and transfer rows are product decisions to confirm with counsel. Nafath, Yakeen and SPL are written as "designed against"; claim an integration only when it is live.
 

@@ -4,7 +4,7 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 
 ## Defaults
 
-- **Name the regulator before designing.** SAMA covers payments, banking, finance companies (consumer, BNPL, SME, debt crowdfunding) and open banking. The CMA covers securities: investment, robo-advice and equity crowdfunding. A product can touch both.
+- **Name the regulator before designing.** SAMA covers payments, banking, finance companies (consumer, BNPL, SME, debt crowdfunding through lending platforms) and open banking. The CMA covers securities: investment, robo-advice and equity crowdfunding. A product can touch both.
 - **Confirm licensing before launch.** Holding funds, lending, issuing a wallet, initiating payments and providing account-information services can require distinct SAMA permissions. Accessing bank data with user consent does not itself establish permission to offer a regulated service. Integrating a licensed PSP is not the same thing (`../business/sales-ecommerce.md`). Say "licensed by SAMA" only when the entity appears on SAMA's licensed-entities list.
 - **Finance ads show the APR** (معدل النسبة السنوي) and finance term where required; do not substitute a term-cost rate. Arabic is the default ad language, with the non-Arabic-audience exception described below. The ad states that the firm is supervised by SAMA (rules below, **verify**).
 - **Remote onboarding uses Nafath biometric verification** at high assurance or above, for any SAMA-supervised institution. SMS OTP alone is not enough (SAMA circular 44037856, **verify**).
@@ -19,8 +19,8 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 | Account information (AIS) or payment initiation (PIS) | SAMA licence for open banking, usually after the sandbox | Read data or move money? |
 | BNPL with no cost to the consumer | SAMA BNPL licence under the Finance Companies Control Law | Is any fee or markup charged to the consumer? If so, it is consumer finance, not BNPL (**inferred**) |
 | Consumer or SME lending with a cost | SAMA finance-company licence; APR rules; Shariah governance | Which activity type is it? Is there a Shariah committee? |
-| Debt crowdfunding (lenders fund businesses) | SAMA licence | Borrowers must be Saudi-registered businesses, not consumers |
-| Equity crowdfunding, robo-advice, investment app | CMA authorisation, or a CMA FinTech Experimental Permit to start | Arranging, advising or managing? |
+| Debt crowdfunding (lenders fund businesses) | SAMA licence (lending platforms; crowdfunding of CMA debt instruments and sukuk is a CMA arranging activity) | Borrowers must be Saudi-registered businesses, not consumers |
+| Equity crowdfunding, robo-advice, investment app | CMA authorisation: arranging (crowdfunding, including debt instruments and sukuk since Sep 2025, CMA_N_3862, **verify**); Managing Investments (robo-advice, framework of 5 Mar 2026); dealing (brokerage). FinTech Lab permit for models outside these. Stock trading and investing abroad: `capital-markets.md` | Arranging, advising or managing? |
 | Unproven model | SAMA Regulatory Sandbox (on-tap) or CMA FinTech Lab | Which regulator owns the activity? |
 
 **Ask the user when** the client's licence status is unclear (it changes the copy, onboarding and hosting) or the product is Islamic finance (the Shariah committee approves its terms and, for banks, its ads).
@@ -61,7 +61,9 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 ### Crowdfunding and investment
 - **Debt crowdfunding (SAMA):** rules of 1 Dec 2021. Capital SAR 5m; lending up to 40× capital and reserves; SAR 7.5m per MSME; no consumer lending; investor money in a segregated collection account; no cash (**verify**).
 - **Equity crowdfunding (CMA):** a 2022 amendment to the Capital Market Institutions Regulations lets authorised "arranging" firms run platforms (**secondary-only**; the CMA announcement URL returned 404).
-- **CMA FinTech Experimental Permit:** the route for robo-advice and similar models. A permit holder must complete "commencement of business" requirements before going live (CMA announcements, 2025).
+- **Robo-advice (CMA, 5 Mar 2026):** only Managing Investments licence holders may offer it; strategies are notified to the CMA, algorithms tested before client access, performance shown net of fees (**secondary-only**).
+- **CMA debt crowdfunding:** crowdfunding of debt instruments and sukuk moved from the FinTech Lab into the arranging licence in Sep 2025 (CMA_N_3862, **verify**).
+- **CMA FinTech Experimental Permit:** the route for models outside the licences above. A permit holder must complete "commencement of business" requirements before going live (CMA announcements, 2025).
 
 ### Identity, AML and KYC
 - **Nafath biometric** check for remote relationships: SAMA circular 44037856 (26 Nov 2022, in force). Its deadline was 31 Jan 2023, and a 2023 notice repeats the ban (**verify**). Integration claims follow `../core/sources.md`.
@@ -97,4 +99,5 @@ Verify on the SAMA Rulebook (rulebook.sama.gov.sa; it loads where sama.gov.sa fa
 - Shariah: https://rulebook.sama.gov.sa/en/article-10-responsibilities-shariah-committee ; https://rulebook.sama.gov.sa/en/shariah-governance-instructions-finance-companies
 - Open Banking: https://www.openbanking.sama.gov.sa/index-en.html
 - CMA robo-advisory permit (2025): https://cma.gov.sa/en/MediaCenter/NEWS/pages/CMA_N_3732.aspx
+- CMA debt crowdfunding (Sep 2025): https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3862.aspx ; robo framework (secondary-only): https://www.argaam.com/en/article/articledetail/id/1885560
 - Secondary-only: open-banking release 2 and 2026 licences (Zawya, Argaam, Sharikat Mubasher); Tabby and Tamara licence dates; the equity-crowdfunding framework (Lexis Middle East, 2022). Unreachable: sama.gov.sa news pages and the BNPL PDF (TLS), fintechsaudi.sa (TLS), CMA_N_3164 (404).

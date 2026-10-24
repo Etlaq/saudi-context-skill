@@ -1,6 +1,6 @@
 # Example: proposal letter from a company to a minister
 
-Purpose: a formal Arabic letter submitting an unsolicited proposal to a minister, with a copy to the relevant deputy minister, plus the bilingual cover email that carries it.
+This example submits an unsolicited proposal to a minister, copies the relevant deputy minister and includes a bilingual cover email.
 
 > **Pattern: adapt, don't copy.** «شركة مرقاة للحلول الرقمية» (Mirqat), its identifiers and the domain `mirqat.example` are invented; the ministry, programme and deputy ministry are placeholders, because entity names and titles change. Confirm each against the ministry's own site or the Saudi Press Agency before sending, and follow the ministry's own template or correspondence portal where it has one.
 
@@ -102,7 +102,7 @@ Please find attached a letter from Mirqat Digital Solutions to His Excellency
 the Minister, submitting a proposal to pilot a beneficiary appointment-booking
 service, with its three attachments.
 
-We would be grateful if you could kindly present it to His Excellency. We are
+Please present it to His Excellency. We are
 ready to provide any clarification the Ministry's team may need.
 
 With best regards,

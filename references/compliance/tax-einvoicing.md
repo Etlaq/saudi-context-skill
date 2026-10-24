@@ -72,8 +72,10 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
 ### Other taxes
 
 - **Zakat** for Saudi/GCC-owned businesses: 2.5% of the zakat base for a **Hijri** year. A zakat year of another length is pro-rated by days (2.5% ÷ Hijri-year days × actual days; about 2.5777% for a 365-day Gregorian year). Take the period rule from the current Zakat Implementing Regulation (**verify** article and wording).
+  - Individuals' zakat is voluntary; ZATCA's Zakaty app covers stocks and funds (ZATCA, Mar 2024, **verify**). Companies' foreign investments follow Zakat Bylaws Arts. 44–47 (2024, **secondary-only**). Trading vs investment methods for shares: `../sectors/capital-markets.md`.
 - **Corporate income tax** (20%, **verify**) on the non-Saudi ownership share.
-- Withholding tax on payments to non-residents.
+- Withholding tax on payments to non-residents: 5% on dividends, reducible by treaty with a DTT form and residence certificate (PwC, reviewed Jul 2026; **secondary-only**).
+- Capital gains (non-residents): 20% on gains from Saudi shares, notified and paid within 60 days; gains on Exchange-traded shares are exempt subject to conditions that conflict across sources (**secondary-only**; **verify** with ZATCA). Investor-facing detail: `../sectors/capital-markets.md`.
 - Excise tax applies to tobacco, sweetened drinks and energy drinks. ZATCA confirms sugar-content tiers for sweetened drinks from the beginning of 2026. Check its current product classification and per-litre rates before calculating tax (**verify**).
 - **RETT** (Real Estate Transaction Tax), 5% (**verify**), on property disposals (not VAT).
 

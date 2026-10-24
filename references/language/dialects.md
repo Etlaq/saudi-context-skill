@@ -104,7 +104,7 @@ Examples:
 ### Regional dialects (orientation only)
 
 - Najdi (Riyadh, Qassim, Ha'il and several Bedouin varieties): one influence on the national conversational default used here; avoid assigning social status to a speaker from their dialect.
-- Hijazi (Jeddah, Makkah, Madinah, Taif): «إيش»، «فين»، «دحين»، future «حـ» («حنرسلك»), «كدا»، «برضو». These are genuinely Hijazi, not Egyptian; keep them in Hijazi copy. Hijazi ق is /g/ or [q], commonly rather than a glottal stop, and «مو» is a useful default for negation. Speakers and situations vary.
+- Hijazi (Jeddah, Makkah, Madinah, Taif): «إيش»، «فين»، «دحين»، future «حـ» («حنرسلك»), «كدا»، «برضو». These are genuinely Hijazi, not Egyptian; keep them in Hijazi copy. In Hijazi copy, ق is /g/ or [q], not a glottal stop, and negation is «مو», not Egyptian «مش».
 - Eastern Province / Gulf: urban speech is close to Najdi with Gulf items («وايد»). Community-specific features (e.g. Qatifi) are not general Eastern Province markers.
 - South and North: highly diverse. Use neutral Saudi spoken Arabic or MSA unless a local writer is involved; imitated regional dialect reads as mockery.
 

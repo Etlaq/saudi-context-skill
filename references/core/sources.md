@@ -53,7 +53,7 @@ Starting points, not exhaustive; verify each one's current mandate and scope:
 | National Address | SPL |
 | Commerce, consumer protection, CR | Ministry of Commerce (MoC), Saudi Business Center |
 | Employment, social insurance | Ministry of Human Resources and Social Development (HRSD), Qiwa, GOSI |
-| Capital markets | CMA |
+| Capital markets, listed companies, investment licences | CMA (consultations on Istitlaa), Saudi Exchange (market notices, foreign ownership report), Edaa |
 | Food, drugs, cosmetics, medical devices | SFDA |
 | Media, advertising, influencers | General Authority for Media Regulation (GAMR) |
 | Hajj and Umrah | Ministry of Hajj and Umrah, Nusuk |

@@ -21,12 +21,14 @@ Audience planning, channels, campaign timing, advertising rules and measurement.
 | Saudi youth (≈15–34) | Snapchat, TikTok, YouTube, gaming/esports | Humour in Saudi dialect, creators, events, football |
 | Saudi women | Snapchat, TikTok, women creators, Instagram | Beauty, fashion, autos, finance, fitness. Women buy online more than men (CST: 85.6% vs 70.2%); Snapchat use 88% vs 80% (secondary-only). Workforce participation has plateaued (~34%, slipping in 2026); don't pair the spend claim with a labour-growth story (**inferred**) |
 | Families | Snapchat, Instagram, YouTube, WhatsApp, malls | Shared decisions. Bundles, delivery, entertainment, travel |
-| Arab expats | Facebook, YouTube, WhatsApp, Arabic in their own dialect | Value, remittance, telecom, groceries |
-| South/Southeast Asian expats | Facebook, YouTube, WhatsApp in Urdu/Hindi/Bengali/Tagalog/Malayalam/English | Price-led. Data bundles, remittances, value food |
-| Western expats | Instagram, LinkedIn, English | Premium and lifestyle. Small headcount, high spend; don't size it from the 44% non-Saudi share |
+| Arab residents | Test Facebook, YouTube and WhatsApp; choose Arabic register from the audience | Validate purchase needs and budget with the segment; nationality alone does not establish them |
+| South and Southeast Asian residents | Test Facebook, YouTube and WhatsApp in the audience's preferred language | Confirm language, household and purchasing needs instead of assuming a price-led segment |
+| Western residents | Test Instagram, LinkedIn and English against the actual audience | Establish the nationality coverage, income and purchase need; do not size this segment from the total non-Saudi share |
 | B2B / government | LinkedIn, X, events, direct relationships | Long cycles. Arabic proposals, in-Kingdom presence, local-content and Saudization credentials |
 
-Expat sizes (census 2022, **verify**): Arab ~4.75M; South Asian ~6.2M (90%+ male in Bangladeshi and Nepali groups); Filipino 0.73M (62% female); US + UK ~38k. Expat channel rows are practitioner observation with no Saudi source (**unverified**). Facebook and Messenger ad audiences are ~76–78% male (DataReportal 2026, **verify**), consistent with an expat-heavy audience (**inferred**). Segmenting expats and differences inside KSA: `cultural-differences.md`.
+CST platform figures below describe the report's sampled internet users. Citizenship coverage and weighting must be checked in the original report before applying those percentages specifically to Saudi citizens or a campaign segment. Ad-audience sex ratios do not establish nationality.
+
+Expat sizes (census 2022, **verify**): Arab ~4.75M; South Asian ~6.2M (90%+ male in Bangladeshi and Nepali groups); Filipino 0.73M (62% female); US + UK ~38k. Expat channel rows are practitioner observation with no Saudi source (**unverified**). Facebook and Messenger ad audiences are ~76–78% male (DataReportal 2026, **verify**); the data quoted here does not establish their nationality mix. Segmenting expats and differences inside KSA: `cultural-differences.md`.
 
 ### By purpose
 | Purpose | Channel mix |

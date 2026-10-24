@@ -7,7 +7,7 @@ Use this reference to write Arabic ads, app copy, social posts, email, SMS, outd
 1. Write in Arabic first and transcreate (workflow, brand voice and termbase: `transcreation.md`; worked examples: `../examples/`). Start from the insight and the offer and write the Arabic line from them. Translate literally only specs, legal text and UI strings that must match.
 2. Register (`dialects.md`): consumer copy (ads, social, apps, push) in neutral Saudi spoken Arabic; corporate, B2B, B2G, finance disclosures, legal and press releases in MSA. A Saudi spoken headline over an MSA body is fine; each line stays in one register.
 3. Lead with the concrete benefit in consumer copy (a number, a time, a price). B2B and B2G copy is measured: context first, then evidence, no hard sell.
-4. Keep it short and rhythmic. Headlines and slogans of 2–6 words, ideally two balanced clauses (light saj').
+4. Keep headlines short enough for their placement. Two to six words is a useful starting point, not a quota. Use rhyme or parallel clauses only when they fit the meaning.
 5. Use generic masculine-singular imperatives (اطلب، سجّل). Switch to feminine for women-targeted brands, to plural for family or social posts, or use gender-neutral nouns («التسجيل مجاني»).
 6. Use Arabic punctuation and one numeral system per asset. The digit rule (Western by default in digital, Arabic-Indic as a deliberate choice, often in formal print) is in `../localization/arabic-ui.md`.
 7. **Build national feeling from green, heritage patterns and everyday cultural cues.** The flag, the state emblem, leaders' images or names, and religious or sectarian symbols stay out of commercial use (MoC decisions of 2022 and Nov 2024, **secondary-only**, **verify**; `../business/business-culture.md`).

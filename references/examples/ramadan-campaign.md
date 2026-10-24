@@ -1,6 +1,6 @@
 # Example: Ramadan campaign for a food-delivery app
 
-Purpose: a worked Ramadan 1448 (2027) campaign for a consumer food-delivery app: brief, a 20 s Snap/TikTok script, captions, creator brief, posting calendar, push and SMS.
+This Ramadan 1448 (2027) food-delivery campaign includes a brief, a 20-second social video, captions, a creator brief, posting dates, push notifications and SMS.
 
 > **Pattern: adapt, don't copy.** The brand «زادنا» (Zadna) is invented; check any real name for trademarks. Lines show register and structure, not finished copy. Every number marked `[fill]` comes from the brand's own data or is deleted; dates are **provisional** until the official announcement.
 
@@ -31,7 +31,7 @@ Beats follow the template in `../business/content-production.md`, compressed fro
 | CTA · 17–20 s | Wide: family seated at the full mat, hands in laps, waiting; logo; label | VO: «سفرتك جاهزة قبل الأذان. اطلب الحين.» · Text: «اطلب الحين» + «إعلان» | "Your table's ready before the adhan. Order now." |
 
 - No adhan audio, mosque, Quran or prayer scene; the clock carries the time (`../language/copywriting.md`, religious phrases).
-- «قبل الأذان» is a timing promise: show the order cut-off per city in Riyadh time on the offer page, separately from the delivery window (`../core/calendar-time.md`).
+- The 17:20 clock and half-hour countdown are illustrative. Check the city and date's actual iftar time before filming or scheduling. «قبل الأذان» is a timing promise: show the order cut-off per city in Riyadh time on the offer page, separately from the delivery window (`../core/calendar-time.md`).
 - Music: deliver a voice-and-ambient cut (no track) as the Ramadan default, plus a licensed-library version for paid placements.
 
 ### Burned-in captions (native-reviewed before export)
@@ -53,7 +53,7 @@ Keep captions inside the safe zone (above the bottom UI, away from the right-han
 |---|---|---|
 | Objective | طلبات الإفطار والسحور من العائلات في الأسبوع الأول من رمضان | Iftar and suhoor orders from families in Ramadan week 1 |
 | One message | سفرتك جاهزة قبل الأذان، بدون مشوار | Your table is ready before the adhan, no drive needed |
-| Must-say | اسم «زادنا» والعرض كما هو: «توصيل مجاني لطلبات الإفطار فوق 60 ر.س» | The brand name and the offer, word for word |
+| Must-say | اسم «زادنا» والعرض كما هو: «توصيل مجاني لطلبات الإفطار والسحور فوق 60 ر.س من 1 إلى 7 رمضان» | The brand name and the offer, word for word |
 | Your words | الباقي بأسلوبك، بلهجة سعودية مفهومة للجميع | Everything else in your own words, neutral Saudi spoken |
 | Do | سفرة حقيقية في بيتك، ملابس محتشمة، تسليم الطلب باليد اليمنى | Real home table, modest wardrobe, right-hand handover |
 | Don't | لا أحد يأكل أو يشرب قبل المغرب؛ لا أذان ولا مسجد ولا آيات؛ لا مقارنة بمنافسين؛ لا «الأسرع في المملكة» | No eating or drinking before Maghrib; no adhan, mosque or verses; no competitor jabs; no unverifiable "fastest in KSA" |
@@ -83,7 +83,7 @@ If the start moves by a day, shift every Hijri-anchored row with it; accepted or
 | # | Send (Riyadh) | Arabic | English gloss |
 |---|---|---|---|
 | 1 | 15:30, days 1–7 | باقي ساعتين على الإفطار… وش ودّك تطلب؟ 🍲 [verify] | Two hours to iftar… what are you in the mood for? |
-| 2 | 23:00, days 1–7 | سحورك يوصلك والتوصيل علينا 🌙 للطلبات فوق 60 ر.س [verify] | Suhoor at your door, delivery on us, orders over SAR 60 |
+| 2 | 23:00, days 1–7 | سحورك يوصلك والتوصيل علينا، للطلبات فوق 60 ر.س [verify] | Suhoor at your door, delivery on us, orders over SAR 60 |
 | 3 | 11:00, Eid day 1 | عيدكم مبارك، وعساكم من عوّاده 🎉 | Eid Mubarak, and many happy returns |
 
 Pushes 1–2 avoid the 15 minutes either side of iftar and the morning quiet hours; none catches up after a quiet window (`../core/calendar-time.md`). Push 3 is a greeting with no offer.

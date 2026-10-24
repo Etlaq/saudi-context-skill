@@ -88,7 +88,7 @@ Keep the Arabic message within one UCS-2 segment (70 characters; `copywriting.md
 ### Same message, three contexts
 Scheduled maintenance, Sunday 01:00–03:00:
 - Official: «#تنويه | تُجرى أعمال صيانة مجدولة على منصة [الاسم] يوم الأحد [التاريخ الهجري] الموافق [التاريخ الميلادي]، من الساعة 1:00 حتى 3:00 صباحًا. شاكرين تفهمكم.»
-- Marketing banner: «نحدّث التطبيق عشانك 🛠️ الليلة من 1 إلى 3 بيكون متوقف شوي، ونرجع لك بتجربة أحلى!»
+- Consumer banner: «الليلة من 1 إلى 3 صباحًا بنوقف التطبيق للصيانة. نرجع الساعة 3.» **[verify]** Use the full date on the screen, and promise the restart time only when operations can confirm it.
 - Customer service: «حيّاك الله أستاذ محمد، حبينا نبلغك إن التطبيق بيكون تحت الصيانة الليلة من 1 إلى 3. لو احتجت أي شي، أبشر، إحنا موجودين.»
 
 ## Check before delivering

@@ -4,8 +4,8 @@ Use this reference when quoting the Quran, tafsir or hadith. Verify the text and
 
 ## Defaults
 
-- **Never quote from memory.** Retrieve each quotation from a named edition through an available connector or the publisher's primary source, and copy it unchanged. Record the source, edition and passage identifier. A connector helps retrieve text; its output still needs attribution and verification.
-- No connector available? Use a verified primary publisher, such as the King Fahd Complex for Quran text or the cited hadith collection. If the text cannot be verified, leave a marked placeholder («[آية: سورة …، الآية … — تُجلب من المصدر]») and explain what remains unverified.
+- **Never quote from memory. Use the MCP servers:** quran.ai for Quran text, translations and tafsir; the hadith MCP for hadith text (below). Copy the text exactly as returned and record the edition and passage identifier.
+- **No MCP connected?** Tell the user which server to connect (`claude mcp add --transport http quran https://mcp.quran.ai`). Only if they can't, use a named primary publisher (the King Fahd Complex for Quran text, the cited hadith collection) and say so. If the text still can't be verified, leave a marked placeholder («[آية: سورة …، الآية … — تُجلب من المصدر]»).
 - Cite every quote: a verse as «سورة البقرة، الآية 255» (or «[البقرة: 255]»); tafsir with the mufassir and work («تفسير ابن كثير»); hadith with collection, number and grade («رواه البخاري (1)، صحيح»).
 - Full Uthmani text with tashkeel for verses, unaltered and untrimmed mid-verse. Quote a partial verse only at a meaningful stop and mark it («…»).
 - Translations are "translation of the meanings" («ترجمة معاني»), never "the Quran in English". Name the translation.
@@ -17,9 +17,9 @@ Use this reference when quoting the Quran, tafsir or hadith. Verify the text and
 | Task | Do |
 |---|---|
 | Ramadan, Eid or National Day ad asks for "a verse" | Decline the verse; offer a seasonal greeting (`copywriting.md`) |
-| Formal speech, condolence, institutional report wants a verse | Retrieve from quran.ai or a verified primary publisher; cite surah, ayah and edition; full tashkeel |
-| Explaining a verse's meaning | Retrieve a named tafsir (ابن كثير، الطبري، السعدي…) through `fetch_tafsir` or its publisher; attribute it and do not present a paraphrase as your own ruling |
-| A hadith for a speech, article or app | Retrieve through the hadith connector or a verified edition of the collection; check the grade on Dorar; cite collection, number and grade |
+| Formal speech, condolence, institutional report wants a verse | Fetch it via the quran.ai MCP; cite surah, ayah and edition; full tashkeel |
+| Explaining a verse's meaning | `fetch_tafsir` with a named tafsir: التفسير الميسر (`ar-muyassar`, King Fahd Complex) by default for short explanations, ابن كثير or السعدي for longer ones; attribute it and do not present a paraphrase as your own ruling |
+| A hadith for a speech, article or app | Fetch the text via the hadith MCP; check the grade on Dorar; cite collection, number and grade |
 | A quote "everyone knows" is a hadith | Check it; if it is not found or is ضعيف/موضوع, say so and drop it |
 | An Islamic app (Quran reader, adhkar, prayer) | Use a verified publisher corpus with a named edition and checked reuse terms; quran.ai and the Quran Foundation API are retrieval options. Prayer times: `../core/calendar-time.md` |
 | A fatwa or ruling question | Don't issue one; point to the General Presidency of Scholarly Research and Ifta (alifta.gov.sa) |
