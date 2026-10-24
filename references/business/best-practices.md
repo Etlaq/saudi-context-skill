@@ -6,11 +6,11 @@ Labels: practices stated without a source are this file's synthesis and are **in
 
 ## Defaults
 
-1. Plan Saudization, Arabic capability and a local presence from day one, in the business plan and the budget, not after launch (**inferred**).
+1. Plan Saudization, Arabic capability and a local presence from day one, in the business plan and the budget, not after launch.
 2. Decide the entity and route before anything else: who owns it, whether MISA registration applies, and whether government revenue is in the plan, since that drives RHQ and Etimad questions (`operations.md`, `sales-ecommerce.md`).
 3. Build relationships before transactions, find the senior sponsor, and confirm agreements in writing as courteous documentation (`business-culture.md` Business practice).
 4. Deal with government only through official channels. No gifts or benefits to officials, and treat staff of joint-stock companies and banks the same way (Anti-Bribery Law Art. 8; reading **inferred**).
-5. Write contracts bilingual with the prevailing language named. Arabic prevailing is the safer default with Saudi counterparties (**inferred**). Courts work in Arabic, so plan a certified Arabic translation whichever version prevails (Sharia Procedure Law Art. 23, **verify**).
+5. Write contracts bilingual with the prevailing language named. Arabic prevailing is the safer default with Saudi counterparties. Courts work in Arabic, so plan a certified Arabic translation whichever version prevails (`official-documents.md` Certified translation).
 6. Serve customers in Arabic first, on WhatsApp, with a named human, and resolve complaints rather than acknowledge them (`sales-ecommerce.md` Customer experience and pricing).
 7. Run compliance on a calendar with named owners, and re-check every figure on the official platform before relying on it (`../core/sources.md`).
 8. Give legal information with citations, and refer advice on a user's specific facts to a licensed Saudi lawyer (Law Practice Code Arts. 1 and 37, **verify**; the boundary is **inferred**).
@@ -22,8 +22,8 @@ Labels: practices stated without a source are this file's synthesis and are **in
 | Foreign company deciding how to enter | Compare a Saudi LLC or branch after MISA registration, a Saudi distributor or agent, and a master franchise; check activity licences | `operations.md` Company setup; `sales-ecommerce.md` B2B sales |
 | Raising venture money or granting staff equity | Use the SJSC; put protections in the articles | `company-ownership.md` |
 | Government revenue in the plan | Assess the Saudi entity, Etimad registration, local content, RHQ status or the entity's exception, tender by tender | `sales-ecommerce.md` Government (B2G) sales |
-| Buying or merging with a Saudi business | Check GAC notification (Competition Law Arts. 7, 11, **verify**) and UBO filings | this file (Market entry); `company-ownership.md` |
-| Offshore digital platform serving Saudi users | Check whether CST authorisation is needed (Telecom and IT Act, **verify**) and the data-transfer route | this file (Market entry); `../compliance/data-protection.md` |
+| Buying or merging with a Saudi business | Check GAC notification and UBO filings | this file (Market entry); `company-ownership.md` |
+| Offshore digital platform serving Saudi users | Check whether CST authorisation is needed and the data-transfer route | this file (Market entry); `../compliance/data-protection.md` |
 | Choosing cities and regions | Size the audience by region and nationality; set delivery promises per region | `cultural-differences.md` Regions; `sales-ecommerce.md` Logistics |
 | First hires | Model the Nitaqat band and profession quotas before the headcount plan | `operations.md` Saudization (Nitaqat) |
 | B2B deal with a large buyer | Senior sponsor, references, pilot, bilingual proposal with Saudization and local-content sections | `sales-ecommerce.md` B2B sales |
@@ -40,10 +40,10 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 ## Core knowledge
 
 ### Market entry
-- Route. Non-GCC investors register with MISA; registration replaced the MISA licence from February 2025 (**verify**); sole establishments are for Saudi and GCC nationals only. Whether a foreign owner can hold 100% depends on the activity: check MISA and the sector regulator before promising it (**verify**). Entity types, the CR, the Unified National Number and the post-registration sequence: `operations.md` Company setup.
-- Local partner. A commercial agent or distributor must be Saudi under the 1962 Commercial Agencies Law, and the agreement is registered with MoC; courts read exclusivity broadly and termination narrowly against the principal (**secondary-only**). Reported amendments are a draft until the gazette shows them. Get Saudi counsel on exclusivity and exit before signing.
+- Route. MISA registration for non-GCC investors, entity types, the CR, the Unified National Number and the post-registration sequence: `operations.md` Company setup and Decision guide. Whether a foreign owner can hold 100% depends on the activity: check MISA and the sector regulator before promising it (**verify**).
+- Local partner. Commercial agents and distributors (Saudi agent, MoC registration, how courts read exclusivity and termination): `sales-ecommerce.md` B2B sales. Get Saudi counsel before signing.
 - Ownership has tax effects. Zakat and corporate income tax split by ownership (`../compliance/tax-einvoicing.md` Other taxes). Keep the shareholders' and UBO registers in KSA (`company-ownership.md`).
-- RHQ. It matters for government contracts. Assess it per entity, tender and date; don't assume a blanket requirement (`operations.md`, `sales-ecommerce.md`).
+- RHQ. It matters for government contracts. Assess it per entity, tender and date; don't assume a blanket requirement (`sales-ecommerce.md` Government (B2G) sales).
 - Acquisitions. Notify GAC at least 90 days before a concentration (Competition Law Arts. 7, 11, **verify**); merger thresholds were not found (**unverified**).
 - Offshore digital platforms. Offshore digital content platforms need a CST authorisation (تصريح), with fines up to SAR 25m and suspension or blocking (Telecom and IT Act, **verify**); which platforms are in scope is **unverified**.
 - Presence and Arabic. Put Arabic-capable people in sales, support and government relations, and use a Government Relations Officer (معقّب) or a provider for platform work (`operations.md` Admin norms). Letterhead, proposals and invoices go out in Arabic, with English alongside where useful.
@@ -53,69 +53,70 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 ### Relationships and government
 - Sponsors and patience. A working-level yes is not final; route approvals to a named senior owner and expect several meetings (`business-culture.md` Business practice). Relationship-first selling and the senior sponsor deciding are **de facto**.
 - Official channels only. Tender questions go through the official inquiry channel; never contact an evaluation committee directly (`sales-ecommerce.md` Government (B2G) sales).
-- Anti-bribery exposure. The law covers private-sector bribery in both directions, with company fines, a bar from government contracts and mandatory publication; articles and penalties: `../compliance/legal-system.md`. Practice: a written gifts and hospitality policy, and the same rule for staff of banks and joint-stock companies (**inferred**).
-- Gifts policy. Keep a written policy and a register: nothing to officials, nothing to staff of joint-stock companies or banks, and modest, customary gifts elsewhere (dates, sweets, oud; `business-culture.md` Etiquette). The policy and register are **inferred**.
+- Anti-bribery and gifts. The law covers private-sector bribery in both directions, with company fines, a bar from government contracts and mandatory publication; articles and penalties: `../compliance/legal-system.md`. Keep a written gifts and hospitality policy and a register: nothing to officials, nothing to staff of joint-stock companies or banks, and modest, customary gifts elsewhere (dates, sweets, oud; `business-culture.md` Etiquette). The policy and register are **inferred**.
 - Wasta. A warm introduction is legitimate; influence that bypasses rules can be bribery and carries public stigma. Call referrals «تعريف» or «توصية» (`business-culture.md` Values).
 - B2G discipline. Formal MSA correspondence with both dates (`../examples/b2g-letter.md`), the procurement law in force on the tender date, guarantees and cash flow planned (`sales-ecommerce.md` checklists). PIF and giga-project companies use their own supplier portals.
 
 ### Contracting and collection
 - Meetings. Send a courteous written summary after each meeting («ملخص ما اتفقنا عليه»); a detailed "who agreed to what" recap can read as distrust. Obligations above SAR 100,000 or of undetermined value must be proved in writing (Evidence Law Art. 66, **verify**). Owner: `business-culture.md` Meetings and Contracts.
-- Contract drafting. Under the Civil Transactions Law: no interest or late-payment penalty on money, agreed damages for non-money obligations only, no cap for fraud or gross error, no hardship waiver, no change to limitation periods. Articles and labels: `../compliance/legal-system.md`. Protect cash flow with milestones, advances, suspension of performance, bank guarantees or promissory notes (**inferred**).
+- Contract drafting. Under the Civil Transactions Law: no interest or late-payment penalty on money, agreed damages for non-money obligations only, no cap for fraud or gross error, no hardship waiver, no change to limitation periods. Articles and labels: `../compliance/legal-system.md`. Protect cash flow with milestones, advances, suspension of performance, bank guarantees or promissory notes.
 - Disputes. Choose courts or SCCA arbitration deliberately and name the seat; thresholds and rules: `../compliance/legal-system.md`.
-- Payment terms. B2B terms run 30–60 days and longer with large corporates and government; take advances or milestone billing on projects (`operations.md` Finance basics, `sales-ecommerce.md` B2B sales). Government payment timing varies by contract and entity, so model it conservatively and claim on Etimad.
+- Payment terms. B2B terms, slow government payers and Etimad claims: `operations.md` Finance basics; `sales-ecommerce.md` B2B sales and Government (B2G) sales. Take advances or milestone billing on projects.
 - Collection instruments. Register promissory notes on the national e-platforms: unregistered notes lose enforceability after the new Enforcement Law's one-year transition (dates: `../compliance/legal-system.md`).
 - E-invoicing. Confirm the ZATCA Phase 2 wave before quoting delivery dates to enterprise buyers; B2B invoices are cleared before they reach the buyer (`../compliance/tax-einvoicing.md`).
 
 ### Operations and people
-- Saudization as strategy. Treat Saudi hiring as capability building: training, clear progression and knowledge transfer, rather than headcount bought to reach a band (**inferred**). Research found Nitaqat raised Saudi employment but cut productivity (BU GDP Center, **secondary-only**). Show the plan in B2B and B2G proposals (`sales-ecommerce.md` proposal outline).
-- Platform hygiene. Qiwa contracts, Mudad payroll files and GOSI records must agree; reconcile them monthly before diagnosing a payroll or visa block (`operations.md` Decision guide). Wage-protection gaps block Qiwa services.
-- Ramadan and Eid. Shorter hours for Muslim staff, meetings in the morning, and no deadlines, audits or launches in the last ten days or over Eid (`../core/calendar-time.md`; `operations.md`). Pay before Eid when it falls late in the month.
-- Flexible and remote work. Offer remote or hybrid roles to everyone; women candidates weigh it heavily (`operations.md` HR and labour).
+- Saudization as strategy. Treat Saudi hiring as capability building (training, clear progression and knowledge transfer) rather than headcount bought to reach a band. Research found Nitaqat raised Saudi employment but cut productivity (BU GDP Center, secondary-only). Show the plan in B2B and B2G proposals (`sales-ecommerce.md` proposal outline).
+- Platform hygiene. Qiwa contracts, Mudad payroll files and GOSI records must agree; reconcile them monthly before diagnosing a payroll or visa block (`operations.md` Decision guide).
+- Ramadan and Eid. Shorter hours for Muslim staff, meetings in the morning, and no deadlines, audits or launches in the last ten days or over Eid (`../core/calendar-time.md`; `operations.md` Admin norms).
+- Flexible and remote work. Offer remote or hybrid roles to everyone (`operations.md` HR and labour).
 - Saudi–expat teams. Publish pay and promotion criteria and reward knowledge sharing; never characterise any group's work ethic (`business-culture.md` Business practice).
 - Feedback. Praise in public; keep corrections, warnings, rankings and attendance lists private (`business-culture.md` Defaults; `operations.md` HR letter outlines).
-- Women in the workforce. Mixed workplaces are lawful and normal. Provide separate restrooms and prayer areas, an anti-harassment policy and a complaint channel, and show women as full participants in personas and materials (`operations.md` Admin norms; `business-culture.md`). Current participation figures: `cultural-differences.md` Generations.
+- Women in the workforce. Workplace provisions: `operations.md` Admin norms. Show women as full participants in personas and materials (`business-culture.md`). Current participation figures: `cultural-differences.md` Generations.
 
 ### Customers and brand
 - Arabic first, natively written, with English alongside for bilingual audiences (`../language/transcreation.md`; `../language/arabic-slop.md`).
 - WhatsApp service with a named human, published Ramadan hours and proactive delay notices (`sales-ecommerce.md`; `../language/communication-defaults.md` Customer service).
-- Complaints move fast. MoC's channels averaged about 36 hours per report in Q3 2026, online stores being the largest category (**secondary-only**). Aim to resolve within a day (`sales-ecommerce.md` Online store rules).
+- Complaints move fast; aim to resolve within a day (MoC complaint figures: `sales-ecommerce.md` Online store rules).
 - Reviews within the law. Answer without legal threats and never name a customer publicly. Factual negative reviews are lawful; false claims and insults are not (`business-culture.md` online content; `content-production.md` Community management).
 - Honest offers. Licence every discount before announcing it, with genuine before prices, the exact percentage and dates. No fake countdowns or scarcity (`marketing.md` Regulatory map; `cultural-differences.md` Adaptation pitfalls).
 - Privacy by default. Private or pseudonymous profiles, opt-in leaderboards, consent before tracking tags (`../localization/digital-product-launch.md` Privacy and social features; `../compliance/data-protection.md`).
 
 ### Compliance hygiene
-Keep one calendar with an owner per line. Re-check every figure on the named platform.
+Keep one calendar with an owner per line, and re-check every figure on the named platform. Day counts in the CR, shareholders' register and PDPL rows: **verify**.
 
 | Item | Rhythm | Owner |
 |---|---|---|
-| CR annual confirmation | Yearly; a CR 90 days late is suspended (**verify**) | `operations.md` Company setup |
-| UBO register | Confirm in the 30 days before the registration anniversary; report changes within 15 days (**secondary-only**) | `company-ownership.md` |
-| Shareholders' register changes | File within 15 days (**verify**) | `company-ownership.md` |
+| CR annual confirmation | Yearly; a CR 90 days late is suspended | `operations.md` Company setup |
+| UBO register | Confirm in the 30 days before the registration anniversary; report changes within 15 days (secondary-only) | `company-ownership.md` |
+| Shareholders' register changes | File within 15 days | `company-ownership.md` |
 | VAT returns | Per the business's ZATCA filing period | `../compliance/tax-einvoicing.md` |
 | Zakat | On the Hijri year, pro-rated for other periods | `../compliance/tax-einvoicing.md` |
 | E-invoicing wave | Watch ZATCA wave notices (at least 6 months' notice) | `../compliance/tax-einvoicing.md` |
 | Nitaqat band and profession quotas | Check on Qiwa as rules change in phases | `operations.md` |
 | Mudad payroll, GOSI, Iqamas | Monthly payroll; Iqama renewals before expiry | `operations.md` |
 | Municipal, sector and advertising licences | Renew on Balady and with each sector regulator; Mawthooq per creator | `operations.md`; `../sectors/*.md`; `marketing.md` |
-| PDPL records | Records of processing, DPIAs, breach log; 30-day request responses; 72-hour breach notice (**verify**) | `../compliance/data-protection.md` |
+| PDPL records | Records of processing, DPIAs, breach log; 30-day request responses; 72-hour breach notice | `../compliance/data-protection.md` |
 
-- Naming and shaming. Most business-facing penal laws let the authority or court publish a violator's name at the violator's cost, and the Anti-Bribery Law requires it (legal report, **verify** each law). Treat reputational exposure as part of every compliance gap (**inferred**).
-- Watch drafts. Draft laws and rules appear on Istitlaa (istitlaa.ncc.gov.sa). A draft is not law; confirm the final text on BOE or Umm al-Qura, and note that BOE can lag (`../sectors/capital-markets.md` shows a live example).
+- Naming and shaming. Most business-facing penal laws let the authority or court publish a violator's name at the violator's cost, and the Anti-Bribery Law requires it (legal report, **verify** each law). Treat reputational exposure as part of every compliance gap.
+- Watch drafts. Draft laws and rules appear on Istitlaa (istitlaa.ncc.gov.sa). A draft is not law. Confirm the final text on BOE or Umm al-Qura; BOE can lag (`../sectors/capital-markets.md` shows a live example).
 - Keep the verify discipline. Date every regulated figure, name its platform, and never present a portal link or mock as an integration (`../../SKILL.md` default 7; `../core/sources.md`).
 
 ### Common mistakes foreign companies make
-Each comes from the research reports; the label is the evidence behind it.
-- Importing creative from another market: religious symbols in Ramadan art, flag merchandise, Gulf voice-overs passed off as Saudi, revealing wardrobe (`cultural-differences.md` Adaptation pitfalls; **secondary-only**).
-- Fake strike-through prices, resetting countdowns and unlicensed discounts (MoC licensing, **verify**; applying it to timers **inferred**).
-- Sizing a "Western expat" market from the ~44% non-Saudi share; Western residents are a small headcount (census, **verify**; reading **inferred**).
-- Presenting women driving, cinema or mixed venues as novel, or citing a "surging" participation rate the latest series does not support (**inferred**).
-- Arguing from Hofstede or GLOBE scores; only "hierarchical and relationship-based" holds, as a direction (**inferred**; `cultural-differences.md`).
-- Quoting stated survey answers (boycott shares, "prefer Saudi-made") as sales impact (**secondary-only**; reading **inferred**).
-- Treating «إن شاء الله» or a warm meeting as a commitment, or sending a recap that reads as distrust (**secondary-only**; framing **inferred**).
-- Interest or late-payment penalty clauses and "no hardship" waivers copied from home-market templates (CTL Art. 97 **verify**; Art. 178 **secondary-only**).
-- Treating gifts to bank or listed-company staff as private-sector hospitality (Anti-Bribery Law Art. 8, **verify**; reading **inferred**).
+Each comes from the research reports; inline labels give the evidence behind it.
+- Importing creative from another market: religious symbols in Ramadan art, flag merchandise, Gulf voice-overs passed off as Saudi, revealing wardrobe (`cultural-differences.md` Adaptation pitfalls; secondary-only).
+- Interest or late-payment penalty clauses and "no hardship" waivers copied from home-market templates (CTL Art. 97 **verify**; Art. 178 secondary-only).
 - Assuming a blanket RHQ rule, or ignoring it until a tender (`sales-ecommerce.md`).
-- Casting talent without vetting bios for Israeli military service (Adidas Arabia, Sept 2026; **secondary-only**).
+- Casting talent without vetting bios for Israeli military service (Adidas Arabia, Sept 2026; secondary-only).
+
+In these seven, applying the evidence to the mistake is **inferred**:
+- Fake strike-through prices, resetting countdowns and unlicensed discounts (MoC licensing, **verify**).
+- Sizing a "Western expat" market from the ~44% non-Saudi share; Western residents are a small headcount (census, **verify**).
+- Presenting women driving, cinema or mixed venues as novel, or citing a "surging" participation rate the latest series does not support.
+- Arguing from Hofstede or GLOBE scores; only "hierarchical and relationship-based" holds, as a direction (`cultural-differences.md`).
+- Quoting stated survey answers (boycott shares, "prefer Saudi-made") as sales impact (secondary-only).
+- Treating «إن شاء الله» or a warm meeting as a commitment, or sending a recap that reads as distrust (secondary-only).
+- Treating gifts to bank or listed-company staff as private-sector hospitality (Anti-Bribery Law Art. 8, **verify**).
 
 ## Check before delivering
 

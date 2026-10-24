@@ -13,10 +13,10 @@ Names, domains, platforms and renames of Saudi ministries and authorities, as of
 
 ## Decision guide
 
-- **Is this site official?** It should sit on a `.gov.sa` domain or a platform domain listed below. A visible DGA registration number that links to raqmi.dga.gov.sa is a good sign (**inferred**); check the number on Raqmi.
-- **Is this the current name?** Fetch the body's own site title. A redirect or a dead domain is the fastest evidence of a rename (citc → cst, gazt and customs → zatca, momrah → momah) (**inferred**).
-- **Two bodies, similar names or domains?** Check "Easy to confuse" before writing.
-- **Officeholder or new ministry?** Check SPA or Umm al-Qura. No source fetched here shows a ministry created or merged in 2025–26 (**inferred** from absence; search was unavailable).
+- Is this site official? It should sit on a `.gov.sa` domain or a platform domain listed below. A visible DGA registration number that links to raqmi.dga.gov.sa is a good sign (**inferred**); check the number on Raqmi.
+- Is this the current name? Fetch the body's own site title. A redirect or a dead domain is the fastest evidence of a rename (citc → cst, gazt and customs → zatca, momrah → momah) (**inferred**).
+- Two bodies, similar names or domains? Check "Easy to confuse" before writing.
+- Officeholder or new ministry? Check SPA or Umm al-Qura. No source fetched here shows a ministry created or merged in 2025–26 (**inferred** from absence; search was unavailable).
 
 ## Core knowledge
 

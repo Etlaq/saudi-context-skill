@@ -4,6 +4,8 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 
 ## 2026-10-24
 
+- **Final de-slop pass:** bold cut to hard rules and labels across business, sectors, compliance, core, localization and examples; shared labels consolidated per block; em dashes removed from prose; one-owner fixes (RHQ exception and commercial agency in sales-ecommerce; best-practices points to owners).
+
 - **Audit, de-slop and new references (afternoon):** Codex audit A01–A16 (`research/reports/content-audit-2026-10-24.md`) and a parallel de-slop pass; new `references/sectors/capital-markets.md`, `references/business/company-ownership.md`, `references/compliance/legal-system.md`, `references/core/government-directory.md`, `references/business/official-documents.md` and `references/business/best-practices.md`, from the stocks, legal and culture research reports; Quran, tafsir and hadith remain MCP-first with التفسير الميسر as the default tafsir; Nafath link updated (portal inferred at iam.gov.sa).
 
 - Audit and editorial review: [report](research/reports/content-audit-2026-10-24.md) records 16 findings and their corrections, supporting-research issues, source-access results and qualification limits. Simplified active prose, narrowed cultural and legal generalizations, aligned religious-text fallback and invoice/transfer examples, and corrected IBAN check digits and Python date validation. Documented ICU/hijridate disagreement and added reproducible evidence under `research/reports/audit-2026-10-24/`. Concurrent expansion beyond checkpoint `82435c4` remains separately identified in the report.

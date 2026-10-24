@@ -1,11 +1,11 @@
 # Official documents
 
-Use this reference to check a Saudi document's status, pick the attestation route, plan translation and draft documents that will pass the official chain. Facts as of 24 Oct 2026. Field formats: `../localization/fields/identity.md`, `../localization/fields/business-and-money.md`, `../localization/fields/sector-records.md`. Entity names and domains: `../core/government-directory.md`. Court language and contract law: `../compliance/legal-system.md`.
+Use this reference to check a Saudi document's status, pick the attestation route, plan translation and draft documents that will pass the official chain. UNN: Unified National Number. Facts as of 24 Oct 2026. Field formats: `../localization/fields/identity.md`, `../localization/fields/business-and-money.md`, `../localization/fields/sector-records.md`. Entity names and domains: `../core/government-directory.md`. Court language and contract law: `../compliance/legal-system.md`.
 
 ## Defaults
 
-- **Check a document against its issuer's live record, not the PDF.** Saudi records now live in registries: CRs no longer expire, POAs can be deactivated, deeds move to the Real Estate Registry. Name the check you used (table below).
-- **Verify a QR code by its issuer's scheme.** A CR certificate QR opens a lookup; a ZATCA invoice QR is TLV data in Base64, not a URL (`../compliance/tax-einvoicing.md`). Where a QR code does encode a URL, it should open a `.gov.sa` domain or a platform domain listed in the directory; a forged code can point anywhere (**inferred**).
+- **Check a document against its issuer's live record, not the PDF.** Saudi records now live in registries: CRs no longer expire, POAs can be deactivated, deeds move to the Real Estate Registry. Name the check (table below).
+- Verify a QR code by its issuer's scheme. A CR certificate QR opens a lookup; a ZATCA invoice QR is TLV data in Base64, not a URL (`../compliance/tax-einvoicing.md`). A QR code that encodes a URL should open a `.gov.sa` domain or a platform domain listed in the directory; a forged code can point anywhere (**inferred**).
 - Treat a POA as valid only if it is active on Najiz at the time of use (**inferred**).
 - A document headed for MOFA attestation carries the stamp and signature of the issuing body's authorised official, with no erasures or additions.
 - Plan a certified Arabic translation for any foreign-language document used in court (Sharia Procedure Law Art. 23, **verify**).
@@ -30,23 +30,23 @@ Which record decides status:
 | Tax invoice | ZATCA QR and e-invoice rules (`../compliance/tax-einvoicing.md`) |
 | National ID or Iqama | The issuer, via Absher or a licensed Yakeen or Nafath integration (`../localization/fields/identity.md`) |
 
-Apostille or legalisation:
+Apostille or legalisation (rows 1, 2 and 4 **inferred**, row 1 from the Convention; fees **verify**):
 
 | Situation | Route |
 |---|---|
-| Foreign document from a Convention party, for use in KSA | Apostille from the issuing state (**inferred** from the Convention) |
-| Foreign document from a non-party, including the UAE, Qatar and Kuwait | Issuing authority, that state's foreign ministry, the Saudi embassy or consulate, then often MOFA in KSA (**inferred**) |
-| Saudi document for a Convention state, including Bahrain and Oman | MOFA Apostille, SAR 30 (**verify**) |
-| Saudi document for a non-party | MOFA attestation, SAR 30 (**verify**), then the destination's embassy (**inferred**) |
+| Foreign document from a Convention party, for use in KSA | Apostille from the issuing state |
+| Foreign document from a non-party, including the UAE, Qatar and Kuwait | Issuing authority, that state's foreign ministry, the Saudi embassy or consulate, then often MOFA in KSA |
+| Saudi document for a Convention state, including Bahrain and Oman | MOFA Apostille, SAR 30 |
+| Saudi document for a non-party | MOFA attestation, SAR 30, then the destination's embassy |
 
-Ask whether the receiving Saudi body also wants a certified Arabic translation; that is **unverified** outside court use.
+Ask whether the receiving Saudi body also wants a certified Arabic translation; outside court use: open questions under Certified translation.
 
 Common requests (routes **inferred** from the rules above):
-- **A counterparty sends a CR PDF.** Check status by the QR code, an MoC inquiry or Wathq, and match the UNN; the PDF's date proves nothing.
-- **A foreign parent signs a POA or board resolution for use in KSA.** Apostille in its home state if that state is a party, otherwise the legalisation chain; then a certified Arabic translation if it goes to court.
-- **A Saudi company document goes to a GCC client.** Bahrain or Oman: MOFA Apostille. UAE, Qatar or Kuwait: MOFA attestation, then that state's embassy.
-- **A Saudi agent acts under a Najiz POA.** Confirm the POA is active on Najiz on the day, and that its scope covers the act.
-- **A buyer shows a title deed.** Ask whether the area is announced on rer.sa; verify there or on Najiz, never from a photo.
+- A counterparty sends a CR PDF. Check status by the QR code, an MoC inquiry or Wathq, and match the UNN; the PDF's date proves nothing.
+- A foreign parent signs a POA or board resolution for use in KSA: Apostille in its home state if that state is a party, otherwise the legalisation chain; then a certified Arabic translation if it goes to court.
+- A Saudi company document goes to a GCC client. Bahrain or Oman: MOFA Apostille. UAE, Qatar or Kuwait: MOFA attestation, then that state's embassy.
+- A Saudi agent acts under a Najiz POA. Confirm the POA is active on Najiz on the day, and that its scope covers the act.
+- A buyer shows a title deed. Ask whether the area is announced on rer.sa; verify there or on Najiz, never from a photo.
 
 What MOFA's Apostille search returns: certificate number, issue date, ratification type, signer's capacity, document type, signer, place of issue and issuer. Compare each field with the paper.
 
@@ -55,28 +55,28 @@ What MOFA's Apostille search returns: certificate number, issue date, ratificati
 ### Identity and civil documents
 
 - National ID and Iqama numbers match `^[12]\d{9}$`; shapes and checks live in `../localization/fields/identity.md`. Only the issuer verifies an identity.
-- Issuers, **general knowledge** and unsourced: the National ID, family record and civil events come from the Civil Status Agency (الأحوال المدنية, MOI); the Iqama and passports from Jawazat (MOI).
-- Absher Individuals has offered a digital ID since Mar 2021, plus birth and death registration and marital-status updates (**secondary-only**). Whether an Absher or Tawakkalna digital ID is legally equivalent to the card was not confirmed (**unverified**).
+- Issuers, general knowledge and unsourced: the National ID, family record and civil events come from the Civil Status Agency (الأحوال المدنية, MOI); the Iqama and passports from Jawazat (MOI).
+- Absher Individuals has offered a digital ID since Mar 2021, plus birth and death registration and marital-status updates (secondary-only). Whether an Absher or Tawakkalna digital ID is legally equivalent to the card was not confirmed (**unverified**).
 - Marriage contracts are issued by licensed officiants (مأذون) listed in the Najiz directory. The Personal Status Law requires marriages to be documented (Art. 8, **verify**).
 - MOFA attests civil documents, including birth certificates, marriage contracts and criminal records. Saudis are exempt from the SAR 30 fee only for birth, academic and death certificates.
 
 ### Company documents
 
 - The CR rules (no expiry, annual confirmation, the UNN starting with 7) are owned by `operations.md`. Because the certificate carries no expiry, a PDF says nothing about current status; use the QR code, an MoC inquiry or Wathq.
-- **Wathq** (developer.wathq.sa) sells self-serve API packages, 24 APIs in all: Commercial Register and Company Contracts (MoC), Judicial Powers of Attorney and Real Estate Deeds (MoJ), National Address (SPL), employee data (GOSI), foreign-investing entities (MISA). Prices are not on the landing page.
-- Other company certificates, **general knowledge** and unsourced: VAT and zakat certificates from ZATCA, the GOSI certificate from GOSI, the Nitaqat certificate from Qiwa, chamber membership from the regional chamber, the municipal licence from Balady. Which of these Etimad bids and bank KYC require is **unverified**.
+- Wathq (developer.wathq.sa) sells self-serve API packages, 24 APIs in all: Commercial Register and Company Contracts (MoC), Judicial Powers of Attorney and Real Estate Deeds (MoJ), National Address (SPL), employee data (GOSI), foreign-investing entities (MISA). Prices are not on the landing page.
+- Other company certificates, general knowledge and unsourced: VAT and zakat certificates from ZATCA, the GOSI certificate from GOSI, the Nitaqat certificate from Qiwa, chamber membership from the regional chamber, the municipal licence from Balady. Which of these Etimad bids and bank KYC require is **unverified**.
 - MOFA attests commercial documents, including MoC registrations. Chamber attestation before MOFA is reported as common practice (**unverified**; the Federation of Saudi Chambers' site was unreachable).
 
 ### Powers of attorney and notarisation
 
-- Najiz issues, verifies, registers, and activates or deactivates («تعطيل») POAs (**secondary-only**). Najiz's wording is deactivation, not revocation (فسخ).
+- Najiz issues, verifies, registers, and activates or deactivates («تعطيل») POAs (secondary-only). Najiz says deactivation, not revocation (فسخ).
 - A POA for use abroad has its own MOFA request type: «طلب تصديق وكالة إلكترونية».
-- Notarisation (التوثيق) runs through MoJ; the Najiz developer portal lists 49 notarisation API products. MoJ appointed 100 women notaries in Oct 2020 (**secondary-only**). The private licensed-notary programme is **unverified**, as are e-notarisation fees and steps.
+- Notarisation (التوثيق) runs through MoJ; the Najiz developer portal lists 49 notarisation API products. MoJ appointed 100 women notaries in Oct 2020 (secondary-only). The private licensed-notary programme is **unverified**, as are e-notarisation fees and steps.
 - POA and deed number formats: **not publicly documented**; store them as trimmed strings (`../localization/fields/sector-records.md`).
 
 ### Title deeds
 
-In announced real-estate areas, the Real Estate Registry (rer.sa, السجل العقاري) issues a «صك تسجيل الملكية» and a property sheet («الصحيفة العقارية»), both downloadable, with its own verification service. Its registrars are licensed by REGA (الهيئة العامة للعقار). Elsewhere, Najiz handles deed inquiry, transfer (إفراغ), updates, replacements and verification (**secondary-only**). Ask which system the property sits in before asking for a document.
+In announced real-estate areas, the Real Estate Registry (rer.sa, السجل العقاري) issues a «صك تسجيل الملكية» and a property sheet («الصحيفة العقارية»), both downloadable, with its own verification service. Its registrars are licensed by REGA (الهيئة العامة للعقار). Elsewhere, Najiz handles deed inquiry, transfer (إفراغ), updates, replacements and verification (secondary-only). Ask which system holds the property before requesting a document.
 
 ### Contracts on government platforms
 
@@ -88,36 +88,33 @@ The Electronic Transactions Law (Royal Decree M/18 of 8/3/1428H, 27 Mar 2007) gi
 
 ### Apostille and attestation
 
-- Saudi Arabia acceded to the Hague Apostille Convention on 8 Apr 2022; it entered into force for Saudi Arabia on **7 Dec 2022** (HCCH status table, **verify**).
-- The competent authority is the Minister of Foreign Affairs. Requests and verification run through ratification.mofa.gov.sa, and the fee is SAR 30 (HCCH authority page, updated 4 Jun 2026; **verify**). HCCH lists no e-Apostille.
+First two points and the attestation fee: **verify**.
+
+- Saudi Arabia acceded to the Hague Apostille Convention on 8 Apr 2022; it entered into force for Saudi Arabia on 7 Dec 2022 (HCCH status table).
+- The competent authority is the Minister of Foreign Affairs. Requests and verification run through ratification.mofa.gov.sa, and the fee is SAR 30 (HCCH authority page, updated 4 Jun 2026). HCCH lists no e-Apostille.
 - Bahrain and Oman are parties. The UAE, Qatar and Kuwait were not on the HCCH table on 24 Oct 2026, so documents moving between them and Saudi Arabia still need legalisation.
-- MOFA attestation (تصديق) is separate from the Apostille. The portal's rules:
-  - The issuing body's authorised official must stamp and sign the document first; it then passes the chain ending at MOFA.
-  - Documents with erasures or additions may be rejected.
-  - The fee is SAR 30 per attestation, paid electronically (**verify**).
-  - Requests go to MOFA HQ, a branch or a mission abroad, by Saudi Post or a visit.
+- MOFA attestation (تصديق) is separate from the Apostille. Per the portal, the issuing body's authorised official must stamp and sign first, then the document passes the chain ending at MOFA; erasures or additions may cause rejection. The fee is SAR 30 per attestation, paid electronically, and requests go to MOFA HQ, a branch or a mission abroad, by Saudi Post or a visit.
 
 ### Certified translation
 
 - Court: foreign-language documents need a certified Arabic translation (Sharia Procedure Law Art. 23). The legal-foundations research read Art. 23 as requiring a translation "from a licensed office" (**verify**); the documents research could not confirm a licensing rule. Treat the licensed-office requirement as unresolved.
-- Commercial agency registration needs a certified Arabic translation, and the Arabic controls there (**secondary-only**).
+- Commercial agency registration needs a certified Arabic translation, and the Arabic controls there (secondary-only).
 - Open questions, all **unverified**: which body licenses translation offices; whether government bodies outside the courts require a licensed office's stamp; sworn-translator status.
 
 ### Drafting conventions
 
 - Letter skeleton, formulae and honorifics: `../language/dialects.md`. Dates, Hijri and Gregorian: `../core/calendar-time.md`. Letterhead (UNN, VAT number, National Address) and the stamp check: `operations.md` default 5.
-- MOFA's stamp-and-signature rule gives the stamp an official basis for any document that enters the attestation chain. Sign and stamp such documents from the start and keep them free of handwritten changes (**inferred**). Whether a stamp is needed for a contract to be valid is **unverified**.
-- Bilingual documents state which language prevails. Court language and controlling language are separate questions: `../compliance/legal-system.md`.
-- Contract layout seen in practice, **unverified**: Arabic first or in the right-hand column, «صفحة (x) من (y)», each page initialled, clause numbers in both scripts.
+- MOFA's stamp-and-signature rule gives the stamp an official basis for any document that enters the attestation chain. Sign and stamp such documents from the start and keep them free of handwritten changes (**inferred**).- Bilingual documents state which language prevails. Court language and controlling language are separate questions: `../compliance/legal-system.md`.
+- Both **unverified**: whether a contract needs a stamp to be valid, and the layout seen in practice (Arabic first or in the right-hand column, «صفحة (x) من (y)», each page initialled, clause numbers in both scripts).
 
 ## Check before delivering
 
 - [ ] Each document's status was checked against its issuer's live record, and the check is named.
 - [ ] QR codes are verified by the issuer's scheme; URL codes open an official domain; the ZATCA QR is decoded, not opened.
 - [ ] POAs are confirmed active at the time of use.
-- [ ] The cross-border route is named, with the UAE, Qatar and Kuwait on the legalisation chain; fees carry **verify**.
+- [ ] The cross-border route is named, with the UAE, Qatar and Kuwait on the legalisation chain; fees carry "verify".
 - [ ] Documents bound for attestation have the authorised signature and stamp and no alterations.
-- [ ] A certified Arabic translation is planned for court use; the translation-licensing body stays **unverified**.
+- [ ] A certified Arabic translation is planned for court use; the translation-licensing body stays "unverified".
 - [ ] No portal lookup is described as an integration.
 
 ## Sources

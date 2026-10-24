@@ -2,7 +2,7 @@
 
 This grocery-delivery example includes Arabic and English page copy and metadata. Its section order follows `../business/marketing.md`.
 
-> **Pattern: adapt, don't copy.** «رفّ» (Raff) and every identifier below are invented placeholders. Each `[fill]` is a real figure from the business or the line is cut; reviews are real, attributed customers or nothing. Legal text needs a lawyer's review.
+> Pattern: adapt, don't copy. «رفّ» (Raff) and every identifier below are invented placeholders. Each `[fill]` is a real figure from the business or the line is cut; reviews are real, attributed customers or nothing. Legal text needs a lawyer's review.
 
 **Rules applied**
 - Section order, trust strip, delivery and returns: [../business/marketing.md](../business/marketing.md) (Landing pages)
@@ -13,7 +13,7 @@ This grocery-delivery example includes Arabic and English page copy and metadata
 - Tracking consent before pixels: [../localization/digital-product-launch.md](../localization/digital-product-launch.md)
 - Slop pass and page-content patterns: [../language/arabic-slop.md](../language/arabic-slop.md)
 
-**Rendering notes.** Prices below are shown in plain text (`9 ر.س`); on the page, one component renders the SAMA riyal SVG to the left of the number with a space, accessible name «ريال سعودي». Phone, CR, VAT number and URLs sit in `<bdi dir="ltr">`. Page: `lang="ar-SA" dir="rtl"` at `/`, English at `/en/`.
+Rendering notes: prices below are shown in plain text (`9 ر.س`); on the page, one component renders the SAMA riyal SVG to the left of the number with a space, accessible name «ريال سعودي». Phone, CR, VAT number and URLs sit in `<bdi dir="ltr">`. Page: `lang="ar-SA" dir="rtl"` at `/`, English at `/en/`.
 
 ## Meta (Arabic page)
 
@@ -61,7 +61,7 @@ Logos stay unmirrored. Real reviews only, with the customer's permission; no sto
 |---|---|---|
 | الرياض، الأحياء المشمولة | خلال 45 دقيقة، أو في الموعد الذي تختاره | 9 ر.س، ومجانًا فوق 150 ر.س |
 | الرياض، باقي الأحياء | في اليوم التالي | 15 ر.س |
-| خارج الرياض | لا نوصّل حاليًا | — |
+| خارج الرياض | لا نوصّل حاليًا | |
 
 > **الاسترجاع:** يحق لك إرجاع المنتجات غير القابلة للتلف خلال 7 أيام من الاستلام، بحالتها الأصلية ودون استخدام. تُستثنى الأطعمة الطازجة والمبرّدة من العدول، ويبقى حقك في استبدال التالف أو المعيب منها أو استرداد قيمته. [سياسة الاسترجاع كاملة]
 > **الدعم:** واتساب +966 5X XXX XXXX يوميًا من 8:00 صباحًا إلى 12:00 منتصف الليل بتوقيت الرياض.
@@ -95,21 +95,21 @@ Transcreated for English readers, not a word-for-word copy; same facts, same `[f
 > Covered Riyadh districts, 7 am to 1 am. Delivery SAR 9 incl. VAT; free over SAR 150.
 > **[Download the app]**
 
-**Benefits:** *Delivery in 45 minutes* (covered districts, last 90 days: [fill]% delivered within 45 minutes) · *Fresh, or we replace it* (we replace or refund a damaged item; photo it in the app, ideally within 24 hours, so we can act fast) · *Pick your slot* (hourly slots, changeable until packing starts) · *Pay your way* (mada, Apple Pay, credit cards, Tabby instalments).
+Benefits: *Delivery in 45 minutes* (covered districts, last 90 days: [fill]% delivered within 45 minutes) · *Fresh, or we replace it* (we replace or refund a damaged item; photo it in the app, ideally within 24 hours, so we can act fast) · *Pick your slot* (hourly slots, changeable until packing starts) · *Pay your way* (mada, Apple Pay, credit cards, Tabby instalments).
 
-**Trust strip:** Raff Trading Company · CR / Unified No. 7000000000 (placeholder) · VAT No. 300000000000003 (placeholder) · Business Platform verified store · payment logos · real reviews with first name and city.
+Trust strip: Raff Trading Company · CR / Unified No. 7000000000 (placeholder) · VAT No. 300000000000003 (placeholder) · Business Platform verified store · payment logos · real reviews with first name and city.
 
-**Delivery and returns:** covered Riyadh districts within 45 minutes or your slot (SAR 9, free over SAR 150); other Riyadh districts next day (SAR 15); outside Riyadh not yet served. Return non-perishable items unused within 7 days of delivery; fresh and chilled food is excluded from withdrawal, but damaged or defective items are still replaced or refunded. WhatsApp support daily 8 am–midnight, Riyadh time.
+Delivery and returns: covered Riyadh districts within 45 minutes or your slot (SAR 9, free over SAR 150); other Riyadh districts next day (SAR 15); outside Riyadh not yet served. Return non-perishable items unused within 7 days of delivery; fresh and chilled food is excluded from withdrawal, but damaged or defective items are still replaced or refunded. WhatsApp support daily 8 am–midnight, Riyadh time.
 
 **FAQ**
-- **How can I pay?** mada, Apple Pay, credit cards, or Tabby instalments. We don't take cash on delivery yet.
-- **Do prices include VAT?** Yes. Every price shown includes VAT, and each order comes with an electronic tax invoice.
-- **Where do you deliver?** Riyadh only for now. Enter your address in the app to see the delivery time to your district.
-- **How do I return an item?** Open the order in "My orders" and choose "Return an item". We collect it from your door and refund the original payment method within [fill] business days of receiving it.
-- **What if an item arrives damaged or missing?** Tell us in the app with a photo, and we'll replace or refund it. Please report within 24 hours so we can act fast; that window is a request and doesn't limit your statutory rights for defective items.
-- **Are small appliances under warranty?** Yes, the manufacturer's warranty shown on each product page applies.
+- How can I pay? mada, Apple Pay, credit cards, or Tabby instalments. We don't take cash on delivery yet.
+- Do prices include VAT? Yes. Every price shown includes VAT, and each order comes with an electronic tax invoice.
+- Where do you deliver? Riyadh only for now. Enter your address in the app to see the delivery time to your district.
+- How do I return an item? Open the order in "My orders" and choose "Return an item". We collect it from your door and refund the original payment method within [fill] business days of receiving it.
+- What if an item arrives damaged or missing? Tell us in the app with a photo, and we'll replace or refund it. Please report within 24 hours so we can act fast; that window is a request and doesn't limit your statutory rights for defective items.
+- Are small appliances under warranty? Yes, the manufacturer's warranty shown on each product page applies.
 
-**Closing:** *Weekly shop? Leave it to us.* [Download the app] · [Chat on WhatsApp]
+Closing: *Weekly shop? Leave it to us.* [Download the app] · [Chat on WhatsApp]
 
 ## Checks run
 

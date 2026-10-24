@@ -1,21 +1,21 @@
 # Fields: sector records
 
-Vehicle (plates: `../license-plates.md`), health, education, real-estate, employment records. Most have **no public format**.
+Vehicle (plates: `../license-plates.md`), health, education, real-estate, employment records. Most have no public format.
 
 ## Defaults
 
 - Use an internal record ID as the primary key. Collect an MOI or sector identifier only when the workflow requires it, and preserve its issuer and type. Visitor and other document paths are in `identity.md`.
 - **Store sector ids as trimmed strings**, digits normalized, leading zeros kept, no checksum unless one is published. Where no format is public, say so.
 - **Health data is sensitive data** under the PDPL (`../../compliance/data-protection.md`): collect it only for the health service itself and keep it out of browser storage, analytics and third-party scripts.
-- **Dates on Hijri documents** (deeds, licences): store the Gregorian key plus the Hijri parts (see `../../core/calendar-time.md`).
-- **A frontend only collects** a sick-leave code, deed number or licence; a human or a backend verifies it against the issuing platform.
+- Dates on Hijri documents (deeds, licences): store the Gregorian key plus the Hijri parts (see `../../core/calendar-time.md`).
+- A frontend only collects a sick-leave code, deed number or licence; a human or a backend verifies it against the issuing platform.
 
 ## Decision guide
 
-- **Driving licence:** ask for the holder's ID/Iqama, plus a free-text licence number only if the product needs it. Whether the licence number equals the ID is not documented.
-- **Job title:** free text in the user's script by default. For an official bilingual record, use a GASTAT SSCO 6-digit code and derive both labels; no downloadable bilingual occupation list was found, so obtain GASTAT's list and freeze it.
-- **Property or unit type:** no official enumeration was retrieved; define your own list and label it as yours.
-- **Grades:** store the GPA with its scale (`{ gpa, scale: 4 | 5 }`).
+- Driving licence: ask for the holder's ID/Iqama, plus a free-text licence number only if the product needs it. Whether the licence number equals the ID is not documented.
+- Job title: free text in the user's script by default. For an official bilingual record, use a GASTAT SSCO 6-digit code and derive both labels; no downloadable bilingual occupation list was found, so obtain GASTAT's list and freeze it.
+- Property or unit type: no official enumeration was retrieved; define your own list and label it as yours.
+- Grades: store the GPA with its scale (`{ gpa, scale: 4 | 5 }`).
 
 ## Core knowledge
 
@@ -37,8 +37,9 @@ Vehicle (plates: `../license-plates.md`), health, education, real-estate, employ
 | Ejar contract, REGA property number, FAL licence, real-estate ad licence | trimmed string | **Formats not published** |
 | GOSI, Qiwa establishment numbers | digit or printed string | **Formats not found**: accept any length |
 | Working hours | normally up to 8/day, 48/week; up to 6/day, 36/week for Muslims in Ramadan | Labor Law Art. 98 (HRSD) |
-- **Fitness and coaching licences:** store the issuer with the licence number (e.g. وزارة الرياضة for fitness coaches, الهيئة السعودية للتخصصات الصحية for health practitioners, or other); the mapping of profession to issuer is **inferred**.
-- **Food data:** SFDA publishes Saudi Food Composition Tables (about 130 dishes); bulk reuse had no published licence as of 2026, so check terms. Saudi dish names need dialect aliases and household portions.
+
+- Fitness and coaching licences: store the issuer with the licence number (e.g. وزارة الرياضة for fitness coaches, الهيئة السعودية للتخصصات الصحية for health practitioners, or other); the mapping of profession to issuer is **inferred**.
+- Food data: SFDA publishes Saudi Food Composition Tables (about 130 dishes); bulk reuse had no published licence as of 2026, so check terms. Saudi dish names need dialect aliases and household portions.
 
 ## Check before delivering
 

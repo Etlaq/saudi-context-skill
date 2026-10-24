@@ -33,12 +33,12 @@ Welcome line on step 1 (warm microcopy, neutral Saudi spoken): «حيّاك ال
 | Name | الاسم / Name | «الاسم كما تحب أن نناديك» / "What should we call you?" | `type="text"` `dir="auto"`; up to 100 chars; stored as typed with its script |
 | Short address | العنوان المختصر / Short address | `ABCD1234` | `dir="ltr"` `autoCapitalize="characters"` `spellCheck={false}` |
 | Building no. | رقم المبنى / Building number | `1234` | `type="text"` `dir="ltr"` `inputMode="numeric"` |
-| Street | اسم الشارع / Street | — | `dir="auto"`, as typed |
+| Street | اسم الشارع / Street | none | `dir="auto"`, as typed |
 | Additional no. | الرقم الإضافي / Additional number | `1234` | as building number; its own field, never "address line 2" |
-| District | الحي / District | — | SPL id from a list, or text as typed |
+| District | الحي / District | none | SPL id from a list, or text as typed |
 | City | المدينة / City | «اختر المدينة» / "Select city" | combobox storing a city id |
 | Postal code | الرمز البريدي / Postal code | `12345` | `type="text"` `dir="ltr"` `inputMode="numeric"` |
-| ID / Iqama | رقم الهوية / الإقامة / National ID / Iqama number | — | `type="text"` `dir="ltr"` `inputMode="numeric"` `autoComplete="off"`; shows «مواطن / Citizen» or «مقيم / Resident» from the first digit |
+| ID / Iqama | رقم الهوية / الإقامة / National ID / Iqama number | none | `type="text"` `dir="ltr"` `inputMode="numeric"` `autoComplete="off"`; shows «مواطن / Citizen» or «مقيم / Resident» from the first digit |
 
 Buttons: «متابعة» / Continue, «إعادة إرسال الرمز» / Resend code, «تغيير الرقم» / Change number, «حفظ العنوان» / Save address, «تحقق» / Verify. Forms use `novalidate`; validators return keys; errors show on blur and submit, never for a valid partial value.
 
@@ -86,7 +86,7 @@ Buttons: «متابعة» / Continue, «إعادة إرسال الرمز» / Res
 ## Consent text
 
 Under the step 1 button (terms acceptance; privacy notice acknowledged, not "consented to"):
-> بالمتابعة، أنت توافق على [الشروط والأحكام]، وتقرّ بأنك اطّلعت على [إشعار الخصوصية].
+> بالمتابعة توافق على [الشروط والأحكام]، وتقرّ بأنك اطّلعت على [إشعار الخصوصية]. [verify]
 > By continuing, you agree to the [Terms] and confirm you've read the [Privacy notice].
 
 Step 3, separate checkbox, unticked by default:

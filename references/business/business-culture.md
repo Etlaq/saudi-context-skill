@@ -112,7 +112,7 @@ Dates, hours, the working week and scheduling rules are in `../core/calendar-tim
 - [ ] Claims about Saudis rest on cited, current, measured data; survey figures are labelled "stated"; no Hofstede or GLOBE scores; hierarchy is described as a direction, with the decision-maker named.
 - [ ] Flag, emblem, leaders' images and Quranic text follow the rules above (quoting rules: `../language/religious-text.md`); maps say "Arabian Gulf".
 - [ ] No state, religious or sectarian symbols in products or promotion (MoC 2022; MoC Decision 136, Nov 2024, **verify**); Ramadan art uses lanterns, pattern, food and family, not mosque silhouettes, and leaves out crescents as a conservative creative default (**inferred**).
-- [ ] Wardrobe in published content meets GAMR's Sept 2025 standard (shoulders to legs covered, nothing tight or sheer), not just street norms.
+- [ ] Wardrobe in published content meets GAMR's Sept 2025 standard (shoulders to legs covered, nothing tight or sheer), not street norms alone.
 - [ ] No tribal, regional or sectarian superiority framing and no club-rivalry provocation.
 - [ ] Bereavement: no marketing; private condolence with the standard formula only.
 - [ ] Saudi-sounding copy is native Saudi Arabic (`../language/dialects.md`); imagery is Saudi.

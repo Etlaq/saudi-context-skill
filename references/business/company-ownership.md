@@ -1,31 +1,30 @@
 # Company ownership and equity in Saudi Arabia
 
-Equity in unlisted LLCs, joint stock companies (JSCs) and simplified joint stock companies (SJSCs): cap tables, share classes, transfers, registers, beneficial ownership, startup instruments and family firms. Facts as of 24 Oct 2026. This is orientation, not legal or tax advice. Company setup, MISA registration, the Commercial Register (CR) Law and SVC: `operations.md`. Zakat and corporate income tax by ownership: `../compliance/tax-einvoicing.md`. Listed shares and foreign caps: `../sectors/capital-markets.md`. SAMA and CMA licensing: `../sectors/fintech.md`.
+Equity in unlisted LLCs, joint stock companies (JSCs) and simplified joint stock companies (SJSCs): cap tables, share classes, transfers, registers, beneficial ownership, startup instruments and family firms. Facts as of 24 Oct 2026; orientation, not legal or tax advice. Company setup, MISA registration, the Commercial Register (CR) Law and SVC: `operations.md`. Zakat and corporate income tax by ownership: `../compliance/tax-einvoicing.md`. Listed shares and foreign caps: `../sectors/capital-markets.md`. SAMA and CMA licensing: `../sectors/fintech.md`.
 
 Article numbers come from an English translation of the Companies Law (Royal Decree M/132, in force 19 Jan 2023). The Arabic text governs.
 
 ## Defaults
 
-- **Model LLC stakes (حصص) and JSC or SJSC shares (أسهم) separately.** Date each transfer from CR registration (LLC) or entry in the shareholders' register (JSC, SJSC), not from signing (Art. 25, **verify**).
-- Put investor protections in the articles as well as the shareholder agreement. Only the articles bind the company and void a non-compliant transfer (**inferred**).
-- Use the SJSC for venture rounds and employee equity (**inferred**, market practice).
+- Model LLC stakes (حصص) and JSC or SJSC shares (أسهم) separately. Date each transfer from CR registration (LLC) or entry in the shareholders' register (JSC, SJSC), not from signing (Art. 25, **verify**).
+- Use the SJSC for venture rounds and employee equity (market practice), and put investor protections in the articles as well as the shareholder agreement: only the articles bind the company and void a non-compliant transfer (both **inferred**).
 - Keep the shareholders' register and the UBO register in the Kingdom. Store nationality for every holder; it is a statutory register field and drives the zakat and income-tax split.
 - Treat the 2015 law as history. Figures such as "SAR 5m for a single-person JSC" are out of date (**inferred**).
 
 ## Decision guide
 
-Entity and ownership unit (Companies Law, **verify** unless marked):
+Entity and ownership unit (both tables, Companies Law: **verify** unless marked):
 
 | Entity | Unit | Ownership passes on | Minimum capital | Share classes |
 |---|---|---|---|---|
-| LLC | stakes (حصص) | registration in the commercial register (Art. 25) | none in the statute (**secondary-only**) | none in the law; economics go in the MoA or a side agreement (**inferred**) |
+| LLC | stakes (حصص) | registration in the commercial register (Art. 25) | none in the statute (secondary-only) | none in the law; economics go in the MoA or a side agreement (**inferred**) |
 | Unlisted JSC | shares (أسهم) | entry in the shareholders' register (Art. 25) | SAR 500,000, a quarter paid up (Art. 59) | ordinary, preferred, redeemable (Art. 108) |
 | SJSC | shares (أسهم) | entry in the shareholders' register (Art. 25) | none (Art. 139) | as JSC; articles set classes and rights (Art. 140) |
 | Listed JSC | shares | Capital Market Law rules | n/a | `../sectors/capital-markets.md` |
 
 All three unlisted forms may have a single owner (Arts. 98, 150, 156). The old 50-partner cap on LLCs appears to be gone (**inferred** from the English text).
 
-Clause and approval threshold (**verify**):
+Clause and approval threshold:
 
 | Clause | Basis | Approval to insert or change |
 |---|---|---|
@@ -37,35 +36,37 @@ Clause and approval threshold (**verify**):
 | Varying class rights or issuing shares ranking ahead | Art. 110 | special assembly of affected holders, plus EGM |
 | Convertible debt or sukuk | Art. 117 | EGM resolution setting the maximum conversion shares |
 
-**Ask the user when** the entity type is unknown; a foreign holder is involved (MISA and income tax, `operations.md`); the company is SAMA- or CMA-regulated, since sector rules on ownership changes prevail; an heir is involved.
+Ask the user when the entity type is unknown; a foreign holder is involved (MISA and income tax, `operations.md`); the company is SAMA- or CMA-regulated, since sector rules on ownership changes prevail; an heir is involved.
 
 ## Core knowledge
 
 ### The law and its dates
-- Companies Law: Royal Decree M/132 of 1/12/1443H (30 Jun 2022), in force 19 Jan 2023 (**verify**). Existing companies had two years to conform, to about 19 Jan 2025 (**inferred**); one law firm counts from 30 Dec 2022 (**secondary-only**).
-- The law does not displace SAMA's or the CMA's powers, so banks, insurers and listed companies follow sector rules on ownership changes (**verify**).
+Unless labelled: **verify**.
+- Companies Law: Royal Decree M/132 of 1/12/1443H (30 Jun 2022), in force 19 Jan 2023. Existing companies had two years to conform, to about 19 Jan 2025 (**inferred**); one law firm counts from 30 Dec 2022 (secondary-only).
+- The law does not displace SAMA's or the CMA's powers, so banks, insurers and listed companies follow sector rules on ownership changes.
 - SJSC governance (Art. 138): shareholders replace the general assemblies, and gaps are filled from JSC rules except listed articles. The English exclusion list looks garbled; check the Arabic.
-- SJSC articles state the number, classes and nominal value of shares, each class's rights, transfer rules and quorums (Art. 140). They list the matters that need unanimity (Art. 145(4)). Holders of ≥10% of voting shares can call a meeting on 5 days' notice (Art. 146). Disputes may go to arbitration (Art. 153). All **verify**.
+- SJSC articles state the number, classes and nominal value of shares, each class's rights, transfer rules and quorums (Art. 140). They list the matters that need unanimity (Art. 145(4)). Holders of ≥10% of voting shares can call a meeting on 5 days' notice (Art. 146). Disputes may go to arbitration (Art. 153).
 
 ### Share classes, buybacks and pledges
 All article references in this subsection: **verify**.
 - Art. 108: ordinary, preferred and redeemable shares; the articles may create classes with rights or restrictions; one class, equal rights.
 - Art. 109: conversion needs the articles plus an EGM, unless the issue resolution sets automatic conversion on conditions or after a time. So a preferred-to-ordinary conversion at IPO is lawful.
 - Shares carry a nominal value and cannot be issued below it (Art. 106). Cap tables need nominal value and premium per issue (**inferred**).
-- Art. 114: a JSC may buy back or pledge its own shares if the articles allow; bought-back shares do not vote. A pledgee receives profits and exercises share rights unless agreed otherwise, but may not attend or vote at the general assembly. Unlisted buybacks are at fair value (Art. 137).
+- Art. 114: a JSC may buy back or pledge its own shares if the articles allow. Bought-back shares do not vote. A pledgee receives profits and exercises share rights unless agreed otherwise, but may not attend or vote at the general assembly. Unlisted buybacks are at fair value (Art. 137).
 - Art. 180: an LLC may buy or pledge its own stakes if the MoA allows; a pledgee may receive profits unless agreed otherwise.
 - How to perfect a share pledge is **inferred**: record it in the shareholders' register (JSC) or with the CR or movables registry (LLC). The Commercial Pledge Law was not researched.
 
 ### Transfers, pre-emption and shareholder agreements
-- LLC (Art. 178, **verify**): partners transfer among themselves on the MoA's terms. A sale to an outsider goes through the manager; any partner, or the company, may buy pro rata within 30 days at the agreed price or an appraised fair value. The MoA may lengthen the period. The right does not apply to inheritance, bequest or a court judgment.
-- JSC (Arts. 128–131, **verify**): pre-emption applies to cash capital increases, not to transfers. The EGM may suspend it if the articles allow. No pre-emption applies to shares allotted to employees (Art. 127(2)).
+Article references below: **verify**.
+- LLC (Art. 178): partners transfer among themselves on the MoA's terms. A sale to an outsider goes through the manager; any partner, or the company, may buy pro rata within 30 days at the agreed price or an appraised fair value. The MoA may lengthen the period. The right does not apply to inheritance, bequest or a court judgment.
+- JSC (Arts. 128–131): pre-emption applies to cash capital increases, not to transfers. The EGM may suspend it if the articles allow. No pre-emption applies to shares allotted to employees (Art. 127(2)).
 - A JSC's articles may restrict trading but not ban it outright (Art. 111(2)). That limit is excluded for SJSCs, which may go further under Art. 151 (**inferred**).
-- Shareholder agreements and family charters are recognised (Art. 11, **verify**). Secondary sources read them as unable to override the law or the articles (**secondary-only**). Insert protections at incorporation or a new round, while unanimity is easy (**inferred**).
+- Shareholder agreements and family charters are recognised (Art. 11). Secondary sources read them as unable to override the law or the articles (secondary-only). Insert protections at incorporation or a new round, while unanimity is easy (**inferred**).
 - No Saudi court or arbitration decisions on enforcing drag, tag or SHA clauses were found.
 
 ### Registers
 - Unlisted JSCs and SJSCs keep a shareholders' register in KSA: names, nationality, residence, profession, shares, registration numbers and amounts paid. The company files the data and every change with the CR office within 15 days (Art. 112, **verify**). A third party may keep the register.
-- Shareholders can view their holdings through an MoC e-service (**verify**). Edaa sells an optional register service to closed JSCs, about SAR 30,000–50,000 a year (**secondary-only**).
+- Shareholders can view their holdings through an MoC e-service (**verify**). Edaa sells an optional register service to closed JSCs, about SAR 30,000–50,000 a year (secondary-only).
 - An LLC transfer means an amended MoA plus a CR update; it is not effective until registered (**inferred**).
 
 Register software, all **inferred** from Arts. 25 and 112 and the UBO Rules:
@@ -77,7 +78,7 @@ Register software, all **inferred** from Arts. 25 and 112 and the UBO Rules:
 - Entities key on the Unified National Number (prefix 7; `operations.md`).
 
 ### Beneficial ownership (UBO Rules)
-All points below: **secondary-only** (consistent across law firms; the MoC text was not retrieved).
+All points below: secondary-only (consistent across law firms; the MoC text was not retrieved).
 - In force 3 Apr 2025, issued under Companies Law Art. 274.
 - Scope: every company registered in KSA except listed JSCs, companies wholly owned by the state, companies in bankruptcy liquidation, and companies exempted by ministerial decision.
 - A UBO is a natural person with ≥25% of capital or votes, directly or indirectly; or the power to appoint or remove a board majority, the manager or the chair; or other control. If no one qualifies, the manager, a board member or the chair is deemed the UBO.
@@ -87,35 +88,34 @@ All points below: **secondary-only** (consistent across law firms; the MoC text 
 ### Startup equity
 - The SJSC is the onshore VC vehicle: no minimum capital, articles-driven governance, share classes, lock-ups and compulsory transfer.
 - Employee equity comes from EGM-approved allotments outside pre-emption (Art. 127(2), **verify**) or a treasury pool. Vesting is enforced by contract plus Art. 152 compulsory transfer (**inferred**).
-- The law has no share-option concept. An ESOP "option" is a contractual promise to allot or transfer shares later, which needs a resolution at that time (**inferred**). Describe it that way.
-- An LLC has no ESOP route short of making the employee a registered partner (**inferred**).
-- No ZATCA guidance on ESOPs was found. Saudi Arabia has no personal income tax on wages (**secondary-only**).
-- SAFEs and convertible notes: no statute or official model. Interest on a note raises riba problems (**secondary-only**). OQAL, a Saudi angel network, publishes the OQAL Note, a Sharia-adapted instrument modelled on KISS and SAFE, with a Qard Hassan variant (Nov 2021, **secondary-only**). The Saudi VC and PE association (VCPEA) offers a term-sheet template (**secondary-only**). No SVC model documents were found.
-- Funding: Saudi startups raised $1.72bn across 257 deals in 2025, then $219m across 72 deals in H1 2026, down 74% (MAGNiTT, **secondary-only**).
+- The law has no share-option concept. An ESOP "option" is a contractual promise to allot or transfer shares later, which needs a resolution at that time; describe it that way. An LLC has no ESOP route short of making the employee a registered partner (both **inferred**).
+- No ZATCA guidance on ESOPs was found. Saudi Arabia has no personal income tax on wages (secondary-only).
+- SAFEs and convertible notes have no statute or official model. Interest on a note raises riba problems. OQAL, a Saudi angel network, publishes the OQAL Note, a Sharia-adapted instrument modelled on KISS and SAFE, with a Qard Hassan variant (Nov 2021). The Saudi VC and PE association (VCPEA) offers a term-sheet template. All three: secondary-only. No SVC model documents were found.
+- Funding: Saudi startups raised $1.72bn across 257 deals in 2025, then $219m across 72 deals in H1 2026, down 74% (MAGNiTT, secondary-only).
 
 ### Crowdfunding
 - Licensing sits in `../sectors/fintech.md`: CMA arranging firms run equity crowdfunding, and since Sep 2025 crowdfunding of CMA debt instruments and sukuk (CMA_N_3862, **verify**); SAMA licenses debt-based lending platforms.
-- The CMA Offer Rules (11/2025) contain a SAR 25,000 per-offering limit for retail clients. Whether it applies to crowdfunding offers is unconfirmed (**verify**). The same rules reportedly limit offers under SAR 10m to 50 offerees and SAR 200,000 per offeree, and bar retail clients from shares of non-Saudi issuers; these look like general private-offer limits (**secondary-only**).
-- A May 2026 CMA draft proposed SAR 2m minimum capital for securities crowdfunding firms that hold client money. It is a proposal, not in force (**secondary-only**).
+- The CMA Offer Rules (11/2025) contain a SAR 25,000 per-offering limit for retail clients. Whether it applies to crowdfunding offers is unconfirmed (**verify**). The same rules reportedly limit offers under SAR 10m to 50 offerees and SAR 200,000 per offeree, and bar retail clients from shares of non-Saudi issuers; these look like general private-offer limits (secondary-only).
+- A May 2026 CMA draft proposed SAR 2m minimum capital for securities crowdfunding firms that hold client money. It is a proposal, not in force (secondary-only).
 - A crowdfunded round adds many small holders to the register; the unanimity clauses above get harder after it (**inferred**).
 
 ### Family firms and inheritance
-- About 538,000 family establishments, 63% of the total (SPA via Arab News, 2022, **secondary-only**).
-- A family charter may cover ownership, governance, family employment, dividends, disposal of shares and disputes; agreements may set how legal heirs take part (Art. 11, **verify**).
-- Shares pass under Sharia inheritance (faraid), which buy-sell clauses cannot override; wills are limited to one third without the heirs' consent (**secondary-only**). Inheritance runs through court deeds; estate mechanics are outside this file.
-- An LLC stake is indivisible. Co-heirs name one holder, or the company may suspend the stake's rights and, after a set time, sell it, offering it to partners first (Art. 174, **verify**).
-- A waqf company is one whose shares are all waqf (**secondary-only**).
+Article references below: **verify**.
+- About 538,000 family establishments, 63% of the total (SPA via Arab News, 2022, secondary-only).
+- A family charter may cover ownership, governance, family employment, dividends, disposal of shares and disputes; agreements may set how legal heirs take part (Art. 11).
+- Shares pass under Sharia inheritance (faraid), which buy-sell clauses cannot override; wills are limited to one third without the heirs' consent (secondary-only). Inheritance runs through court deeds; estate mechanics are outside this file.
+- An LLC stake is indivisible. Co-heirs name one holder, or the company may suspend the stake's rights and, after a set time, sell it, offering it to partners first (Art. 174).
+- A waqf company is one whose shares are all waqf (secondary-only).
 - A register needs inheritance transfers that cite the court deed, fractional heir interests, and a frozen status until the deed issues (**inferred**).
 
 ### Nationality and the state
-- Nitaqat governs the workforce, not ownership (**inferred**; `operations.md`).
-- When a non-GCC investor buys into a Saudi-owned company, it newly needs MISA registration and income tax on the foreign share (**inferred**; `operations.md`, `../compliance/tax-einvoicing.md`).
-- Privatization runs under the Private Sector Participation Law (Royal Decree M/63, 2021) (**secondary-only**). No source on government golden shares or PIF ownership patterns was found.
+- Nitaqat governs the workforce, not ownership. When a non-GCC investor buys into a Saudi-owned company, it newly needs MISA registration and income tax on the foreign share (both **inferred**; `operations.md`, `../compliance/tax-einvoicing.md`).
+- Privatization runs under the Private Sector Participation Law (Royal Decree M/63, 2021; secondary-only). No source on government golden shares or PIF ownership patterns was found.
 - Property-owning companies: `../sectors/real-estate.md`. Personal data in registers: `../compliance/data-protection.md`.
 
 ### Open questions
-- **Preferred and treasury caps.** A regulation text relayed by Nova Legal caps preferred plus redeemable shares at 50% of capital and treasury shares at 10% of a class, with buybacks executed within 12 months (**secondary-only**). These may come from the CMA's regulation for listed companies. Whether they bind unlisted JSCs and SJSCs is unresolved. A VC round with a large preferred class would hit a 50% cap, so send it to Saudi counsel.
-- Holders of preferred shares typically cannot vote them, so investors also hold ordinary shares (**secondary-only**; class rules largely untested).
+- Preferred and treasury caps: a regulation text relayed by Nova Legal caps preferred plus redeemable shares at 50% of capital and treasury shares at 10% of a class, with buybacks executed within 12 months (secondary-only). These may come from the CMA's regulation for listed companies. Whether they bind unlisted JSCs and SJSCs is unresolved. A VC round with a large preferred class would hit a 50% cap, so send it to Saudi counsel.
+- Holders of preferred shares typically cannot vote them, so investors also hold ordinary shares (secondary-only; class rules largely untested).
 - UBO Rules: official MoC text and decision number not retrieved. Whether the 2023 regulations required UBO data before April 2025 is unconfirmed.
 - SJSC exclusion list in Art. 138: English text garbled.
 - No official SJSC model articles with share classes; no data on offshore holding companies or "flips" for Saudi startups.

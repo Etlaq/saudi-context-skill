@@ -4,47 +4,47 @@ The Saudi Exchange, foreign access to it, Saudis investing abroad, and investmen
 
 ## Defaults
 
-- Say "Saudi Exchange" for the market and "Saudi Tadawul Group" for the listed holding company (symbol 1111). "Tadawul" is the everyday name for both (**inferred**).
-- **The QFI regime is gone.** Since 1 Feb 2026 any foreigner, resident or not, may buy listed securities directly through a CMA-licensed Saudi broker (CMA Board Resolution 1-2-2026, **verify**). Do not ask users for "QFI status" or describe swaps as the only route.
-- **The caps still stand.** A non-resident foreigner stays below 10% of an issuer, and all foreigners together at or below 49%. Foreign strategic investors are outside both caps (**verify**; a CMA review is pending).
-- Describe trading routes as "through a CMA-licensed capital market institution" (**inferred**). Call a firm "CMA-licensed" only when the CMA register shows it on the day.
-- **Without a CMA licence, investment content stays general education.** No paid or security-specific buy or sell calls, no model portfolios, no affiliate links to unlicensed brokers, no forex, CFD or crypto promotion (enforcement in CMA_N_4001, **verify**; the scope is **inferred**).
-- A Sharia label names the screen and the date it was run. Zakat tools offer both the trading and the investment method (**inferred**).
-- Never present IPO oversubscription as a sign of quality (**inferred**).
+- Say "Saudi Exchange" for the market and "Saudi Tadawul Group" for the listed holding company (symbol 1111). "Tadawul" is the everyday name for both (inferred).
+- **The QFI regime is gone.** Since 1 Feb 2026 any foreigner, resident or not, may buy listed securities directly through a CMA-licensed Saudi broker (CMA Board Resolution 1-2-2026, verify). Do not ask users for "QFI status" or describe swaps as the only route.
+- **The caps still stand.** A non-resident foreigner stays below 10% of an issuer, and all foreigners together at or below 49%. Foreign strategic investors are outside both caps (verify; a CMA review is pending).
+- Describe trading routes as "through a CMA-licensed capital market institution" (inferred). Call a firm "CMA-licensed" only when the CMA register shows it on the day.
+- **Without a CMA licence, investment content stays general education.** No paid or security-specific buy or sell calls, no model portfolios, no affiliate links to unlicensed brokers, no forex, CFD or crypto promotion (enforcement in CMA_N_4001, verify; the scope is inferred).
+- A Sharia label names the screen and the date it was run. Zakat tools offer both the trading and the investment method (inferred).
+- Never present IPO oversubscription as a sign of quality (inferred).
 
 ## Decision guide
 
-Foreign eligibility, from Art. 6 of the amended Rules for Foreign Investment in Securities (**verify**):
+Foreign eligibility, from Art. 6 of the amended Rules for Foreign Investment in Securities (verify):
 
 | Investor | 10% single cap | 49% aggregate cap | Route |
 |---|---|---|---|
-| Saudi and GCC nationals; GCC legal entities meeting the CMA's GCC conditions (majority owned by GCC nationals or GCC governments, with GCC nationality; Rules for Foreign Investment in Securities, Art. 2, **verify**) | no | no | Any CMA-licensed broker |
+| Saudi and GCC nationals; GCC legal entities meeting the CMA's GCC conditions (majority owned by GCC nationals or GCC governments, with GCC nationality; Rules for Foreign Investment in Securities, Art. 2, verify) | no | no | Any CMA-licensed broker |
 | Foreign residents (Iqama holders) | no | yes | Any CMA-licensed broker |
 | Non-resident foreigners, individual or institutional | yes | yes | CMA-licensed broker, direct since 1 Feb 2026 |
 | Foreign strategic investors (FSIs) | no | no | 2-year minimum hold, aim of improving the company |
 
-Model eligibility from two fields: nationality group (Saudi, GCC, other) and residency (KSA, GCC, non-resident). Check broker onboarding separately; legal eligibility does not mean a broker will accept the client (**inferred**).
+Model eligibility from two fields: nationality group (Saudi, GCC, other) and residency (KSA, GCC, non-resident). Check broker onboarding separately; legal eligibility does not mean a broker will accept the client (inferred).
 
 Routes abroad for a Saudi resident:
 
 | Route | Status | Note |
 |---|---|---|
-| International desk of a CMA-licensed Saudi broker | Licensed | Al Rajhi Capital, Derayah Global, Sahm, SNB Capital (**secondary-only**) |
-| Tadawul-listed feeder ETF | Licensed | Albilad CSOP MSCI Hong Kong China ETF (9410), Albilad Gold ETF (9405) (**secondary-only**) |
+| International desk of a CMA-licensed Saudi broker | Licensed | Al Rajhi Capital, Derayah Global, Sahm, SNB Capital (secondary-only) |
+| Tadawul-listed feeder ETF | Licensed | Albilad CSOP MSCI Hong Kong China ETF (9410), Albilad Gold ETF (9405) (secondary-only) |
 | Foreign fund sold through a CMA-licensed distributor | Licensed | Check the distributor, not only the fund |
 | Robo-advisor | Licensed for Managing Investments | Framework of 5 Mar 2026: `fintech.md` |
-| Foreign app (eToro, Interactive Brokers, Baraka, Saxo) | Licensed elsewhere; no CMA licence found | The user loses CMA protection (**inferred**) |
+| Foreign app (eToro, Interactive Brokers, Baraka, Saxo) | Licensed elsewhere; no CMA licence found | The user loses CMA protection (inferred) |
 
-**Ask the user when** nationality and residency are unknown; when it is unclear whether the product executes trades, advises or only educates; when the content is paid or sponsored.
+**Ask the user when** nationality and residency are unknown, it is unclear whether the product executes trades, advises or only educates, or the content is paid or sponsored.
 
 ## Core knowledge
 
 ### Structure
-- Saudi Tadawul Group owns the Saudi Exchange, Muqassa (clearing house and central counterparty), Edaa (depository) and Wamid (technology and data) (**unverified**).
-- The Exchange runs the Main Market (index: TASI), Nomu (the parallel market for smaller companies) and a derivatives market. Derivatives opened in Aug 2020 with MT30 index futures (**secondary-only**). Single-stock options on Aramco, Al Rajhi, stc and SABIC followed in 2023 (**unverified**).
-- Securities carry four-digit symbols. Global data vendors append ".SR", as in 2250.SR (**secondary-only**).
-- Size: market capitalisation about SAR 8.8tn at end-2025 (**secondary-only**). TASI fell about 12.8% in 2025 to close at 10,491, and value traded fell 30% to SAR 1.30tn (Argaam, 1 Jan 2026, **secondary-only**). The all-time high of 20,967 (intraday, 25 Feb 2006) still stands (**secondary-only**). Quote dated figures, not folklore about 2006.
-- Investors: about 7.16m individuals held 14.57m portfolios at end-2025 (**unverified**). Saudi retail held about SAR 164.7bn of a SAR 9.64tn market on 23 Oct 2025 (**unverified**). Foreigners held about 4.7% of market capitalisation at end-2025 (**unverified**). "Retail drives volume" is **inferred**; no official split of traded value was found.
+- Saudi Tadawul Group owns the Saudi Exchange, Muqassa (clearing house and central counterparty), Edaa (depository) and Wamid (technology and data) (unverified).
+- The Exchange runs the Main Market (index: TASI), Nomu (the parallel market for smaller companies) and a derivatives market. Derivatives opened in Aug 2020 with MT30 index futures (secondary-only). Single-stock options on Aramco, Al Rajhi, stc and SABIC followed in 2023 (unverified).
+- Securities carry four-digit symbols. Global data vendors append ".SR", as in 2250.SR (secondary-only).
+- Size (all secondary-only): market capitalisation about SAR 8.8tn at end-2025. TASI fell about 12.8% in 2025 to close at 10,491, and value traded fell 30% to SAR 1.30tn (Argaam, 1 Jan 2026). The intraday all-time high of 20,967, set on 25 Feb 2006, still stands. Quote dated figures, not folklore about 2006.
+- Investors (all unverified): about 7.16m individuals held 14.57m portfolios at end-2025. Saudi retail held about SAR 164.7bn of a SAR 9.64tn market on 23 Oct 2025, and foreigners about 4.7% of market capitalisation at end-2025. "Retail drives volume" is inferred; no official split of traded value was found.
 
 ### Trading mechanics
 All figures in this table: **verify** (Saudi Exchange notice, 9 Feb 2026).
@@ -55,56 +55,56 @@ All figures in this table: **verify** (Saudi Exchange notice, 9 Feb 2026).
 | ETFs, sukuk and bonds | none | 10:00–15:00 | Post-trade 15:00–16:00 |
 | Derivatives | Pre-open 09:00–09:30 | 09:30–15:30 | Post-trade 15:30–16:00 |
 
-- Ramadan 2025 and 2026 kept normal hours, so do not assume a Ramadan timetable (**inferred**). Holiday closures come from each notice; Eid al-Fitr 2026 closed the market from after 16 Mar to 24 Mar. Use Asia/Riyadh time (`../core/calendar-time.md`).
-- The closing-auction price is the official close (**inferred**).
-- Price limits: Main Market ±10% a day, new listings ±30% for their first three days; Nomu ±30% a day (**verify**). A ±10% move from the reference price triggers a 5-minute volatility auction (**secondary-only**).
-- Commission is capped at 0.155% of trade value per side: 0.105% to the broker, 0.05% to the CMA and the Exchange. It is a ceiling, in place since Jul 2016, with no minimum ticket (**verify**). Derayah advertises commission-free trading (**unverified**).
-- T+2 settlement rests on one stale broker page (**secondary-only**). Two tick-size tables circulate and which is in force is not confirmed (**unverified**).
-- Live quotes need a Saudi Exchange market-data distribution licence and per-user fees (**unverified**). Whether a delayed-only display needs one is not stated; tell builders to ask the Exchange.
+- Ramadan 2025 and 2026 kept normal hours, so do not assume a Ramadan timetable (inferred). Holiday closures come from each notice; Eid al-Fitr 2026 closed the market from after 16 Mar to 24 Mar. Use Asia/Riyadh time (`../core/calendar-time.md`).
+- The closing-auction price is the official close (inferred).
+- Price limits: Main Market ±10% a day, new listings ±30% for their first three days; Nomu ±30% a day (verify). A ±10% move from the reference price triggers a 5-minute volatility auction (secondary-only).
+- Commission is capped at 0.155% of trade value per side: 0.105% to the broker, 0.05% to the CMA and the Exchange. It is a ceiling, in place since Jul 2016, with no minimum ticket (verify). Derayah advertises commission-free trading (unverified).
+- T+2 settlement rests on one stale broker page (secondary-only). Two tick-size tables circulate and which is in force is not confirmed (unverified).
+- Live quotes need a Saudi Exchange market-data distribution licence and per-user fees (unverified). Whether a delayed-only display needs one is not stated; tell builders to ask the Exchange.
 
 ### IPOs
-- 2024 and 2025 each had about 13–15 Main Market IPOs and 24–28 Nomu offerings (**secondary-only**). 2025 totals conflict across sources; leave them unresolved.
-- By 30 Sep 2026 only three companies had listed in 2026, raising $144m. Bloomberg data showed 4 of 17 Main Market listings since 2025 trading above issue price (Fortune, 30 Sep 2026, **secondary-only**). Retail tranches were still oversubscribed (**unverified**).
-- Retail mechanics follow precedent: institutional bookbuilding sets the price, retail subscribes for two or three days, each subscriber gets a fixed minimum and the rest is pro rata, and refunds follow within about a week (**secondary-only**). The prospectus governs eligibility and allocation.
+- 2024 and 2025 each had about 13–15 Main Market IPOs and 24–28 Nomu offerings (secondary-only). 2025 totals conflict across sources; leave them unresolved.
+- By 30 Sep 2026 only three companies had listed in 2026, raising $144m. Bloomberg data showed 4 of 17 Main Market listings since 2025 trading above issue price (Fortune, 30 Sep 2026, secondary-only). Retail tranches were still oversubscribed (unverified).
+- Retail mechanics follow precedent: institutional bookbuilding sets the price, retail subscribes for two or three days, each subscriber gets a fixed minimum and the rest is pro rata, and refunds follow within about a week (secondary-only). The prospectus governs eligibility and allocation.
 
 ### Foreign access and ownership caps
-- Resolution 1-2-2026 (16/07/1447H, 5 Jan 2026) took effect on 1 Feb 2026. Art. 5 of the amended Rules: foreign natural and legal persons, "whether residing or not, may invest in all listed securities, debt instruments and units of investment funds" (**verify**). It ended the swap framework (CMA_N_3974, **verify**).
-- The July 2025 step (GCC-resident foreigners, CMA_N_3837) is superseded. Copy written before 2026 that says "only QFIs or swaps" is out of date (**inferred**).
-- A company's actual limit is the lowest of the CMA cap, its bylaws and any sector rule (**inferred**). Read it from the Exchange's Foreign Ownership report, not from the 49% default. Bahri appeared there at 0% (**secondary-only**).
-- Listed companies and funds holding Makkah or Madinah property other than their headquarters must have no FSI and keep non-Saudi ownership at or below 49% (CMA controls, Jan 2026, **secondary-only**).
-- A holder reaching 5% notifies the Exchange by the end of the third trading day (**secondary-only**).
+- Resolution 1-2-2026 (16/07/1447H, 5 Jan 2026) took effect on 1 Feb 2026. Art. 5 of the amended Rules: foreign natural and legal persons, "whether residing or not, may invest in all listed securities, debt instruments and units of investment funds" (verify). It ended the swap framework (CMA_N_3974, verify).
+- The July 2025 step (GCC-resident foreigners, CMA_N_3837) is superseded. Copy written before 2026 that says "only QFIs or swaps" is out of date (inferred).
+- A company's actual limit is the lowest of the CMA cap, its bylaws and any sector rule (inferred). Read it from the Exchange's Foreign Ownership report, not from the 49% default. Bahri appeared there at 0% (secondary-only).
+- Listed companies and funds holding Makkah or Madinah property other than their headquarters must have no FSI and keep non-Saudi ownership at or below 49% (CMA controls, Jan 2026, secondary-only).
+- A holder reaching 5% notifies the Exchange by the end of the third trading day (secondary-only).
 - Buying listed shares needs no MISA registration. A foreign stake in an unlisted company does (`../business/operations.md`).
-- Show non-resident dividends net of the 5% withholding, and flag off-market and pre-IPO holdings for a tax adviser (**inferred**). Withholding and capital-gains rules: `../compliance/tax-einvoicing.md`.
+- Show non-resident dividends net of the 5% withholding, and flag off-market and pre-IPO holdings for a tax adviser (inferred). Withholding and capital-gains rules: `../compliance/tax-einvoicing.md`.
 
 ### Investing abroad
-- Nobody may carry on securities business "in or for a person in" the Kingdom without a CMA licence. Unlicensed firms may not collect funds, and contracts with them are void (CMA warning, **verify**). A communication available online to people in KSA counts as made there (**secondary-only**).
-- Reverse inquiry needs client-initiated contact with no marketing in KSA, a client with SAR 10m net assets (institution) or SAR 50m (individual), and securities not issued in KSA (**secondary-only**). Ordinary retail users fall outside it.
-- No CMA licence was found for eToro, Interactive Brokers, Baraka or Saxo, but the register was not queried. No penalty on an investor using them was found. The exposure falls on the firm and its promoters (**inferred**).
-- CMA draft on dealing in foreign markets (CMA_N_4127, published 27 Sep 2026, **verify**): comments close 27 Oct 2026, proposed effective date 1 Nov 2026. It proposes suitability checks before dealing, at least 50% initial margin on foreign margin trades, and no margin on highly leveraged instruments or on companies whose accumulated losses exceed half their capital. Pinsent Masons adds a 25% maintenance margin, a margin ban on leveraged ETFs and commodity- and volatility-linked products, and consent before firms profit from client assets or orders (**secondary-only**). Treat all of it as a draft.
-- Robo-advisors held SAR 6.41bn across 534,571 portfolios at end-2025 (**secondary-only**). Licensing: `fintech.md`.
-- The riyal has been pegged at 3.75 to the dollar since 1986 (**verify**). Separate the trading currency from the underlying exposure: a USD-traded fund can still hold non-USD assets, and the Hong Kong dollar is itself linked to the USD within a band. State spreads, conversion costs and residual peg risk rather than calling any currency risk-free (**inferred**). No SAMA rule on outward transfers for investment was found.
-- US tax: there is no US–Saudi income tax treaty (IRS list, reviewed 3 Jan 2026, **verify**). A W-8BEN therefore still leaves 30% withholding on US dividends (**inferred**). A non-resident's estate must file Form 706-NA when US assets exceed $60,000 at death (**verify**). The Tax Information Exchange Agreement of 14 Apr 2026 covers information only (**secondary-only**).
-- Crypto: the 2018 interagency committee (CMA, SAMA, Interior, Media, Commerce) said virtual currencies are "not regulated" and "no parties or individuals are licensed" to deal in them (**secondary-only**). Describe crypto as not regulated or licensed in KSA, not as "illegal" or "approved". No 2026 licensing regime was found.
-- Flows through licensed local firms (all **secondary-only**): US equities traded SAR 216bn in Q3 2025, about SAR 254bn in Q4 2025 and SAR 241.9bn in Q1 2026. The US took about 28% of all trading by Saudi investors in Q1 2026, and client assets in foreign securities were SAR 36.5bn. Direct accounts at foreign brokers are not counted (**de facto**).
+- Nobody may carry on securities business "in or for a person in" the Kingdom without a CMA licence. Unlicensed firms may not collect funds, and contracts with them are void (CMA warning, verify). A communication available online to people in KSA counts as made there (secondary-only).
+- Reverse inquiry needs client-initiated contact with no marketing in KSA, a client with SAR 10m net assets (institution) or SAR 50m (individual), and securities not issued in KSA (secondary-only). Ordinary retail users fall outside it.
+- No CMA licence was found for eToro, Interactive Brokers, Baraka or Saxo, but the register was not queried. No penalty on an investor using them was found. The exposure falls on the firm and its promoters (inferred).
+- CMA draft on dealing in foreign markets (CMA_N_4127, published 27 Sep 2026, verify): comments close 27 Oct 2026, proposed effective date 1 Nov 2026. It proposes suitability checks before dealing, at least 50% initial margin on foreign margin trades, and no margin on highly leveraged instruments or on companies whose accumulated losses exceed half their capital. Pinsent Masons adds a 25% maintenance margin, a margin ban on leveraged ETFs and commodity- and volatility-linked products, and consent before firms profit from client assets or orders (secondary-only). Treat all of it as a draft.
+- Robo-advisors held SAR 6.41bn across 534,571 portfolios at end-2025 (secondary-only). Licensing: `fintech.md`.
+- The riyal has been pegged at 3.75 to the dollar since 1986 (verify). Separate the trading currency from the underlying exposure: a USD-traded fund can still hold non-USD assets, and the Hong Kong dollar is itself linked to the USD within a band. State spreads, conversion costs and residual peg risk rather than calling any currency risk-free (inferred). No SAMA rule on outward transfers for investment was found.
+- US tax: there is no US–Saudi income tax treaty (IRS list, reviewed 3 Jan 2026, verify). A W-8BEN therefore still leaves 30% withholding on US dividends (inferred). A non-resident's estate must file Form 706-NA when US assets exceed $60,000 at death (verify). The Tax Information Exchange Agreement of 14 Apr 2026 covers information only (secondary-only).
+- Crypto: the 2018 interagency committee (CMA, SAMA, Interior, Media, Commerce) said virtual currencies are "not regulated" and "no parties or individuals are licensed" to deal in them (secondary-only). Describe crypto as not regulated or licensed in KSA, not as "illegal" or "approved". No 2026 licensing regime was found.
+- Flows through licensed local firms (all secondary-only): US equities traded SAR 216bn in Q3 2025, about SAR 254bn in Q4 2025 and SAR 241.9bn in Q1 2026. The US took about 28% of all trading by Saudi investors in Q1 2026, and client assets in foreign securities were SAR 36.5bn. Direct accounts at foreign brokers are not counted (de facto).
 
 ### Sharia screening and purification
-- No single official Sharia screen exists for Saudi stocks. Broker Shariah boards publish their own lists with purification ratios (**secondary-only**).
-- AAOIFI-style screens cap interest-bearing debt at 30% of market cap and impermissible income at 5% of revenue. Index providers (Dow Jones, S&P, MSCI, FTSE) use about 33%, often against total assets. A stock can pass one and fail another (**secondary-only**).
-- Purification = impermissible-income share × dividends received. Present it as one methodology, not a ruling (**inferred**).
+- Secondary-only: no single official Sharia screen exists for Saudi stocks. Broker Shariah boards publish their own lists with purification ratios.
+- AAOIFI-style screens cap interest-bearing debt at 30% of market cap and impermissible income at 5% of revenue. Index providers (Dow Jones, S&P, MSCI, FTSE) use about 33%, often against total assets. A stock can pass one and fail another (secondary-only).
+- Purification = impermissible-income share × dividends received. Present it as one methodology, not a ruling (inferred).
 
 ### Zakat on shares (individuals)
-- ZATCA treats individuals' zakat as voluntary; its Zakaty app covers stocks and funds (ZATCA, 26 Mar 2024, **verify**).
-- Rulings relayed from the Permanent Committee and Ibn Uthaymeen: shares held for trading are zakatable at 2.5% of market value each lunar year; for shares held as investments, zakat falls on their income (**secondary-only**; the alifta.gov.sa text was not read).
-- Non-Saudi speculative traders: sources conflict on zakat versus income tax (**unverified**).
-- A zakat tool asks whether the shares are held for trading or investment, shows both methods with sources, and refers the user to Zakaty or a scholar (**inferred**). Company zakat: `../compliance/tax-einvoicing.md`.
+- ZATCA treats individuals' zakat as voluntary; its Zakaty app covers stocks and funds (ZATCA, 26 Mar 2024, verify).
+- Rulings relayed from the Permanent Committee and Ibn Uthaymeen: shares held for trading are zakatable at 2.5% of market value each lunar year; for shares held as investments, zakat falls on their income (secondary-only; the alifta.gov.sa text was not read).
+- For non-Saudi speculative traders, sources conflict on zakat versus income tax (unverified).
+- A zakat tool asks whether the shares are held for trading or investment, shows both methods with sources, and refers the user to Zakaty or a scholar (inferred). Company zakat: `../compliance/tax-einvoicing.md`.
 
 ### Investment content, finfluencers and apps
-- Saudi Arabia has no finfluencer licence; the CMA enforces the general licensing rule. On 16 Mar 2026 it announced a final SAR 250,000 fine on an individual who sold paid stock advice on Telegram and advertised it on X in 2023–24, under Capital Market Law Art. 31 and Securities Business Regulations Arts. 5 and 17 (CMA_N_4001, **verify**). Clients may sue to recover fees.
-- Earlier tip-sellers on WhatsApp and Twitter were fined SAR 50,000–60,000 (CMA_N_1797, **verify**). Price-pumping on social media is pursued as manipulation under Art. 49 (CMA_N_2142, **verify**).
-- The CMA says it bans the advertising and sponsorship of forex promoters (**unverified**).
-- The UAE registers finfluencers; Saudi Arabia does not (UAE SCA, **verify**, UAE only). Creator ad licensing (Mawthooq): `../business/marketing.md`.
-- An app that executes or routes trades, advises or runs portfolios needs a CMA licence or a licensed partner (**inferred**).
-- Arabic disclaimer pattern (**inferred**; the CMA prescribes no wording):
+- Saudi Arabia has no finfluencer licence; the CMA enforces the general licensing rule. On 16 Mar 2026 it announced a final SAR 250,000 fine on an individual who sold paid stock advice on Telegram and advertised it on X in 2023–24, under Capital Market Law Art. 31 and Securities Business Regulations Arts. 5 and 17 (CMA_N_4001, verify). Clients may sue to recover fees.
+- Earlier tip-sellers on WhatsApp and Twitter were fined SAR 50,000–60,000 (CMA_N_1797), and price-pumping on social media is pursued as manipulation under Art. 49 (CMA_N_2142); both verify.
+- The CMA says it bans the advertising and sponsorship of forex promoters (unverified).
+- The UAE registers finfluencers; Saudi Arabia does not (UAE SCA, verify, UAE only). Creator ad licensing (Mawthooq): `../business/marketing.md`.
+- An app that executes or routes trades, advises or runs portfolios needs a CMA licence or a licensed partner (inferred).
+- Arabic disclaimer pattern (inferred; the CMA prescribes no wording):
   «هذا المحتوى لأغراض تعليمية فقط ولا يُعدّ توصية أو استشارة استثمارية. تحقّق من ترخيص أي جهة لدى هيئة السوق المالية قبل التعامل معها.» [verify]
   Where a licensed firm is involved, name it and its CMA licence number. **A disclaimer does not cure an activity that needs a licence**; the Telegram case turned on paid advice.
 
@@ -126,7 +126,7 @@ MISA's negative list and the Investment Law date: `../business/operations.md`. U
 
 ## Check before delivering
 
-- [ ] No "QFI" requirement or swap-only access after 1 Feb 2026; the 10% and 49% caps carry **verify** and the pending review is flagged.
+- [ ] No "QFI" requirement or swap-only access after 1 Feb 2026; the 10% and 49% caps carry verify and the pending review is flagged.
 - [ ] Eligibility modelled from nationality group plus residency; FSIs handled separately; broker onboarding checked apart from legal eligibility.
 - [ ] A company's foreign limit read from the Foreign Ownership report, not assumed to be 49%.
 - [ ] Trading hours, price limits and the 0.155% cap match the current Exchange notice; no Ramadan session change assumed.

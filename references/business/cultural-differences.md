@@ -41,7 +41,7 @@ Census 2022: 32,175,224 residents, 41.6% non-Saudi (GASTAT via GLMM, **verify**;
 | Makkah | 8.02M | 48.2% |
 | Eastern Province | 5.13M | 42.4% |
 | Madinah | 2.14M | 36.8% |
-| Aseer, Jazan, Qassim, Tabuk, Hail, Al-Jouf, Najran, Northern Borders, Al-Baha | — | 26–33% (**inferred** from the table) |
+| Aseer, Jazan, Qassim, Tabuk, Hail, Al-Jouf, Najran, Northern Borders, Al-Baha | | 26–33% (**inferred** from the table) |
 
 
 - Regional dishes (Culinary Arts Commission, 2024; secondary-only): one dish per province, among them marqooq (Riyadh), saleeg (Makkah), Hasawi rice (Eastern Province), klija (Qassim), haneeth (Aseer) and maghsh (Jazan). Jareesh is the national dish and maqshush the national dessert. Take the full list from Saudipedia. Kabsa is on neither list; regional attributions for kabsa, mandi, masoob and areeka are **unverified**.

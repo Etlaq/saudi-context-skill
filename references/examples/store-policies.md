@@ -2,7 +2,7 @@
 
 This home-goods example includes Arabic and English returns policies, delivery terms by region and an outline of consumer terms.
 
-> **Pattern: adapt, don't copy.** «نَسَق للأدوات المنزلية» (Nasaq) and every identifier are invented. This is a drafting starting point, not legal advice: the statutory figures are marked **verify** against the current E-Commerce Law and its Implementing Regulation (MoC), and the final text needs review by a Saudi-licensed lawyer. `[fill]` slots are business decisions.
+> Pattern: adapt, don't copy. «نَسَق للأدوات المنزلية» (Nasaq) and every identifier are invented. This is a drafting starting point, not legal advice: the statutory figures are marked **verify** against the current E-Commerce Law and its Implementing Regulation (MoC), and the final text needs review by a Saudi-licensed lawyer. `[fill]` slots are business decisions.
 
 **Rules applied**
 - Statutory withdrawal window, late-delivery right, disclosures, terms checklist, refunds: [../business/sales-ecommerce.md](../business/sales-ecommerce.md)
@@ -39,11 +39,11 @@ Show the live last-return date on each order («آخر موعد للإرجاع: 
 
 All values are `[fill]` from the carrier's contract; publish only zones the carrier actually serves.
 
-- **أيام العمل:** من الأحد إلى الخميس، عدا العطل الرسمية.
-- **موعد الشحن:** الطلبات المؤكدة قبل الساعة 2:00 ظهرًا بتوقيت الرياض تُشحن في اليوم نفسه.
-- **رمضان والعيد:** نعلن قبل رمضان آخر موعد للطلب يضمن التوصيل قبل العيد، ومدة التوصيل في أيام إجازة العيد. لا يتغير موعد أي طلب مؤكد إذا تغيّر تاريخ العيد بعد الإعلان الرسمي.
-- **العنوان:** نوصّل إلى العنوان الوطني المسجّل، ويتواصل المندوب معك على الجوال قبل الوصول.
-- **عدم الاستلام:** نحاول التوصيل مرتين، ثم يعود الطلب إلينا ونعيد لك المبلغ عدا رسوم التوصيل [fill].
+- أيام العمل: من الأحد إلى الخميس، عدا العطل الرسمية.
+- موعد الشحن: الطلبات المؤكدة قبل الساعة 2:00 ظهرًا بتوقيت الرياض تُشحن في اليوم نفسه.
+- رمضان والعيد: نعلن قبل رمضان آخر موعد للطلب يضمن التوصيل قبل العيد، ومدة التوصيل في أيام إجازة العيد. لا يتغير موعد أي طلب مؤكد إذا تغيّر تاريخ العيد بعد الإعلان الرسمي.
+- العنوان: نوصّل إلى العنوان الوطني المسجّل، ويتواصل المندوب معك على الجوال قبل الوصول.
+- عدم الاستلام: نحاول التوصيل مرتين، ثم يعود الطلب إلينا ونعيد لك المبلغ عدا رسوم التوصيل [fill].
 
 ## 3. الشروط والأحكام (هيكل للصياغة)
 
@@ -68,19 +68,19 @@ All values are `[fill]` from the carrier's contract; publish only zones the carr
 ## English counterpart
 
 **Returns and exchanges** (last updated 25 October 2026, version 1.0)
-1. **Right of withdrawal:** return any item within 7 days of delivery without giving a reason, if it is unused and in its original condition and packaging (**verify**).
-2. **Exclusions:** items made or altered to your order, perishable items, and [any other exclusion in the E-Commerce Law's Implementing Regulation] (**verify**). Exclusions never remove your right to return a defective item.
-3. **Defective or not as described:** we replace or fully refund it within the warranty period shown on the product page, and pay shipping both ways.
-4. **Late delivery:** if delivery comes more than 15 days after the order where no delivery date was agreed, or more than 15 days after the agreed delivery date, you may cancel and get back what you paid, delivery fee and any costs caused by the delay included, unless the delay is due to force majeure. We tell you of any expected delay (**verify**).
-5. **How to return:** open the order in "My orders" and choose "Return an item". A courier collects it within [fill] business days.
-6. **Withdrawal return fee:** [fill: free / SAR 25 incl. VAT, deducted from the refund] (**verify**).
-7. **Refunds:** to the original payment method within [fill] business days of receiving the item, with a credit note against the original invoice. Store credit only if you ask for it.
-8. **Exchanges:** another size or colour of the same item within the same period, or a different item with the price difference paid or refunded.
-9. **Contact:** WhatsApp +966 5X XXX XXXX or care@nasaq.example, Sunday to Thursday, 9 am–9 pm Riyadh time.
+1. Right of withdrawal: return any item within 7 days of delivery without giving a reason, if it is unused and in its original condition and packaging (**verify**).
+2. Exclusions: items made or altered to your order, perishable items, and [any other exclusion in the E-Commerce Law's Implementing Regulation] (**verify**). Exclusions never remove your right to return a defective item.
+3. Defective or not as described: we replace or fully refund it within the warranty period shown on the product page, and pay shipping both ways.
+4. Late delivery: if delivery comes more than 15 days after the order where no delivery date was agreed, or more than 15 days after the agreed delivery date, you may cancel and get back what you paid, delivery fee and any costs caused by the delay included, unless the delay is due to force majeure. We tell you of any expected delay (**verify**).
+5. How to return: open the order in "My orders" and choose "Return an item". A courier collects it within [fill] business days.
+6. Withdrawal return fee: [fill: free / SAR 25 incl. VAT, deducted from the refund] (**verify**).
+7. Refunds: to the original payment method within [fill] business days of receiving the item, with a credit note against the original invoice. Store credit only if you ask for it.
+8. Exchanges: another size or colour of the same item within the same period, or a different item with the price difference paid or refunded.
+9. Contact: WhatsApp +966 5X XXX XXXX or care@nasaq.example, Sunday to Thursday, 9 am–9 pm Riyadh time.
 
-**Delivery** (business days, Sunday to Thursday excluding public holidays; fees include VAT): Riyadh 1–2 days, SAR 15, free over SAR 300 · Jeddah and Makkah 2–3 days, SAR 20 · Dammam, Khobar and Dhahran 2–3 days, SAR 20 · other main cities 3–5 days, SAR 25 · outlying governorates 5–7 days, SAR 35. Orders confirmed before 2 pm Riyadh time ship the same day. Before Ramadan we publish the last order date for delivery before Eid and the Eid holiday schedule; a later change to the Eid date never moves a confirmed order. Two delivery attempts, then a refund less the delivery fee [fill].
+Delivery (business days, Sunday to Thursday excluding public holidays; fees include VAT): Riyadh 1–2 days, SAR 15, free over SAR 300 · Jeddah and Makkah 2–3 days, SAR 20 · Dammam, Khobar and Dhahran 2–3 days, SAR 20 · other main cities 3–5 days, SAR 25 · outlying governorates 5–7 days, SAR 35. Orders confirmed before 2 pm Riyadh time ship the same day. Before Ramadan we publish the last order date for delivery before Eid and the Eid holiday schedule; a later change to the Eid date never moves a confirmed order. Two delivery attempts, then a refund less the delivery fee [fill].
 
-**Terms skeleton:** 1 Definitions · 2 Seller identity (legal name, Unified No., VAT No., National Address, contacts, Business Platform verification) · 3 Acceptance · 4 Prices (VAT-inclusive) and payment · 5 Order summary confirmed before payment · 6 Delivery · 7 Withdrawal and returns, never below statutory rights · 8 Warranty, honoured in the Kingdom · 9 Promotions only under an MoC licence · 10 Personal data (privacy notice, PDPL) · 11 Suspension only on listed grounds, with written reasons · 12 Complaints: reply within [fill] business days; the right to complain to MoC is kept · 13 Changes: [fill] days' notice; no reduction of rights for orders already confirmed · 14 Saudi law and the competent court in [city] · 15 Language: the Arabic text prevails; the English translation is for reference.
+Terms skeleton: 1 Definitions · 2 Seller identity (legal name, Unified No., VAT No., National Address, contacts, Business Platform verification) · 3 Acceptance · 4 Prices (VAT-inclusive) and payment · 5 Order summary confirmed before payment · 6 Delivery · 7 Withdrawal and returns, never below statutory rights · 8 Warranty, honoured in the Kingdom · 9 Promotions only under an MoC licence · 10 Personal data (privacy notice, PDPL) · 11 Suspension only on listed grounds, with written reasons · 12 Complaints: reply within [fill] business days; the right to complain to MoC is kept · 13 Changes: [fill] days' notice; no reduction of rights for orders already confirmed · 14 Saudi law and the competent court in [city] · 15 Language: the Arabic text prevails; the English translation is for reference.
 
 ## Slop and register pass
 

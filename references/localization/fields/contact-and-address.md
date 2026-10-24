@@ -13,9 +13,9 @@ Phone, email, National Address. Rendering LTR values in Arabic: `../arabic-ui.md
 
 ## Decision guide
 
-- **The app can call SPL from a backend** (API key on the server): let the user enter the short address and fill the rest in both languages. Otherwise collect the components.
-- **Full city and district coverage needed:** the city list in `lists.md` is a curated starter; fetch SPL's city and district lookups in both languages at build time with your own key and freeze them.
-- **A map pin** is collected in addition to the address.
+- The app can call SPL from a backend (API key on the server): let the user enter the short address and fill the rest in both languages. Otherwise collect the components.
+- Full city and district coverage needed: the city list in `lists.md` is a curated starter; fetch SPL's city and district lookups in both languages at build time with your own key and freeze them.
+- A map pin is collected in addition to the address.
 
 ## Core knowledge
 
@@ -31,7 +31,7 @@ Phone, email, National Address. Rendering LTR values in Arabic: `../arabic-ui.md
 
 - A well-formed number is unverified: only an OTP proves the user controls it, and only at that moment. Keep OTP codes out of logs.
 - Unverified: whether 800 and 9200 numbers can be dialled from abroad.
-- Help numbers to show in health or safety features (as cited by a Saudi app's safety specification from SRCA, 998.gov.sa, MOH and NCMH; **verify** before each release): **997** ambulance nationwide; **911** unified emergency in Makkah, Madinah, Riyadh and the Eastern Region; **937** MOH; **920033360** NCMH mental-health line, 08:00–20:00 and Saturday 13:00–20:00 (not 24 hours).
+- Help numbers to show in health or safety features (as cited by a Saudi app's safety specification from SRCA, 998.gov.sa, MOH and NCMH; **verify** before each release): 997 ambulance nationwide; 911 unified emergency in Makkah, Madinah, Riyadh and the Eastern Region; 937 MOH; 920033360 NCMH mental-health line, 08:00–20:00 and Saturday 13:00–20:00 (not 24 hours).
 
 ### Email
 
@@ -49,8 +49,8 @@ Trim; lower-case the domain; keep the local part as typed; validate with `z.emai
 | 6 | المدينة | City | city id | from a list |
 | 7 | الرمز البريدي | Postal code | 5 digits | `^\d{5}$` |
 
-- **Short address:** 4 letters (region, branch, division, a distinguishing letter) and the 4-digit building number. The letter-to-region table is **not published**: store it normalized, without decoding it or cross-checking it against the city.
-- **Postal code first digit → region** (1 Riyadh … 8 Jazan) comes from Wikipedia citing older SPL pages, **not SPL's current page**: a soft hint at most.
+- Short address: 4 letters (region, branch, division, a distinguishing letter) and the 4-digit building number. The letter-to-region table is **not published**: store it normalized, without decoding it or cross-checking it against the city.
+- Postal code first digit → region (1 Riyadh … 8 Jazan) comes from Wikipedia citing older SPL pages, **not SPL's current page**: a soft hint at most.
 - SPL's API returns one language per call; English values look machine-transliterated. A bilingual list needs two calls joined by id.
 - Keep a street name as typed, untranslated (SPL keeps one name per record).
 - Example Arabic display, with each number isolated LTR: `2929 طريق الملك فهد، العليا، الرياض 12211 - 7788`.
