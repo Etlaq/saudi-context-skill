@@ -9,7 +9,7 @@ Dialect notes generalise: speech varies by city, background and generation, and 
 - **Help-centre, government/bank/telecom body text, SMS/OTP** → plain, short MSA with Saudi word choices («جوال»، «رمز التحقق»، «الهوية الوطنية»).
 - **App UI buttons and labels** → MSA verbal nouns («تسجيل الدخول»، «متابعة»، «إرسال»). Warm microcopy (onboarding, empty states, success) may use neutral Saudi spoken Arabic if the brand voice is casual.
 - **National marketing, social posts, customer service, voice-over, anything personal or friendly** → neutral Saudi spoken Arabic: warm, polite, understood everywhere.
-- **Regional targeting** (Jeddah/Makkah, Eastern Province, the south) → the local dialect when a local writes or reviews it; otherwise neutral Saudi spoken Arabic.
+- **Regional targeting** (Jeddah/Makkah, Eastern Province, the south) → the local dialect when a local writes or reviews it; otherwise neutral Saudi spoken Arabic. The Riyadh and Makkah regions are about half non-Saudi (census 2022, **verify**), so say whether a "Jeddah audience" means Saudis. Arab expats (Yemeni, Egyptian, Sudanese, Syrian) read Saudi spoken Arabic easily; writing in their own dialect signals targeting them, not Saudis (**inferred**; `../business/cultural-differences.md`).
 - **One register per sentence.** Different registers across UI elements (an MSA button under a dialect headline) are fine.
 - **Gender:** verbal nouns and impersonal wording for UI labels and system text; the generic masculine imperative for marketing CTAs, as Saudi brands use it (`copywriting.md`). Keep one gender throughout a message.
 - **Saudi terminology:** «نظام» (not «قانون») for Saudi statutes, «جوال» (not «موبايل»), «الهوية الوطنية» (not «بطاقة») / «هوية مقيم».
@@ -84,6 +84,9 @@ Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُ�
 
 Royal titles follow genealogy, not office; «معالي» vs «سعادة» follows rank. When unsure, copy the title exactly as the recipient's own office or official media uses it, or ask. Use one suffix only: «حفظه الله» for the King, the Crown Prince and other royals; «المحترم» for ministers and officials («معالي وزير … المحترم»), unless the office's own correspondence uses «حفظه الله».
 
+#### Personal names in address
+Four-part name structure: `../localization/fields/identity.md`; title plus name, no «حضرتك»: `communication-defaults.md`. All **inferred**: women professionals take the same titles (الأستاذة، الدكتورة، المهندسة); mirror a kunya («أبو فلان») only when the customer uses it, never assign or guess one; never infer tribe from «آل» or a family name.
+
 ### Neutral Saudi spoken Arabic (educated Najdi base)
 
 Urban Najdi with rural and Bedouin markers stripped out and MSA vocabulary blended in. It is the voice of government campaigns, banks, telecoms, delivery apps and Saudi customer service. This is a product default, not a documented linguistic category; use the client's or reviewer's own name for the register when they have one.
@@ -132,7 +135,7 @@ The same message in three registers ("Your request has been approved"):
 
 - [ ] **Saudi, not Egyptian:** conversational copy uses the Neutral Saudi spoken or Hijazi columns of the vocabulary table; none of «عايز»، «دلوقتي»، «مش»، «أوي»، «إيه» (what), «حضرتك», or «اتـ» passives («اتقبل», «اتلغى»; Saudi «انقبل»).
 - [ ] **Saudi, not Levantine:** none of «بدّي»، «هلّق»، «شو»، «هيك»، «منيح»، «عم + verb»، «رح».
-- [ ] **Saudi, not other Gulf:** national copy has none of the Kuwaiti/Emirati «شلون»، «جذي»، «شحالك».
+- [ ] **Saudi, not other Gulf:** national copy has none of the Kuwaiti/Emirati «شلون»، «جذي»، «شحالك»; voice-over is checked by listening, not only by script (`../business/content-production.md`).
 - [ ] **Saudi terms** from Defaults are used in documents.
 - [ ] **Register:** legal, financial and official text is MSA throughout; each sentence holds one register.
 - [ ] **Greetings and idioms** are Arabic originals («أهلًا أحمد» / «حيّاك الله يا أحمد» for «هاي أحمد!»), with no "Dear user" calques.
@@ -150,3 +153,4 @@ Dialect usage is practice-based, not codified. Confirm official titles against t
 - Wikipedia, House of Saud (royal styles): https://en.wikipedia.org/wiki/House_of_Saud
 - Saudi administrative letter phrasing: https://tryadel.sa/blog/دليل-صياغة-الخطابات-والمكاتبات-الادارية-الاحترافية
 - Ministry of Finance leadership page (title usage example): https://mof.gov.sa/about/Ministryleaders
+- Census 2022 by region and nationality (GLMM reproducing GASTAT): https://gulfmigration.grc.net/?p=9681 ; https://gulfmigration.grc.net/?p=9655

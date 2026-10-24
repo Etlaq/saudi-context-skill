@@ -40,6 +40,7 @@ Apply these defaults to every Saudi task. Open only the references the task need
 | Store, payments, delivery, B2B and government sales | `references/business/sales-ecommerce.md` |
 | Company setup, HR, Saudization, government platforms, SMEs and startups | `references/business/operations.md` |
 | Etiquette, taboos, imagery, flag rules | `references/business/business-culture.md` |
+| Differences inside KSA (region, generation, expats), adapting content from other markets, what has relaxed vs not | `references/business/cultural-differences.md` |
 | Hijri, holidays, Ramadan, prayer times, scheduling | `references/core/calendar-time.md` |
 | RTL, bidi, digits, riyal sign, typography | `references/localization/arabic-ui.md` |
 | Launching a website or app: login, messaging, tracking consent, hosting, accessibility, app stores | `references/localization/digital-product-launch.md` |
@@ -63,5 +64,6 @@ Tasks often span files: a Ramadan campaign needs `references/business/marketing.
 - [ ] Titles, honorifics and entity names checked against a current source, or flagged.
 - [ ] Dates in Asia/Riyadh, fit the Saudi week, prayer, Ramadan and Eid; Islamic dates marked provisional.
 - [ ] Imagery, religious phrases and flag use pass `references/business/business-culture.md`; any Quran, tafsir or hadith was fetched via MCP and cited (`references/language/religious-text.md`).
+- [ ] Content adapted from another market passes `references/business/cultural-differences.md`; audience nationality and region named.
 - [ ] Every regulatory figure carries "verify"; every de facto, secondary or unverified rule keeps its label.
 - [ ] Software, where it applies: VAT-inclusive consumer prices with the riyal sign (`references/localization/arabic-ui.md`); every digit set accepted; each field matches its `fields/` shape; "not publicly documented" formats stay free text.

@@ -52,15 +52,15 @@ By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialec
 - Substantiate superlatives, keep urgency genuine, disclose any conditions on "free", certify any «حلال» claim, and compete without disparaging competitors.
 
 ### Social media
-- X: news, announcements, public complaints. Official accounts post MSA with a label («#تنويه») and a link; acknowledge complaints publicly once, then move to DM.
-- Snapchat, TikTok: dialect, face-to-camera, fast hooks, native creators. Instagram: polished visuals, Arabic-first captions. LinkedIn: professional MSA or English. WhatsApp: default messaging; marketing is opt-in only.
+- X: news, announcements, public complaints. Official accounts post MSA with a label («#تنويه») and a link; acknowledge complaints publicly once, then move to DM. X reach is declining; formal consumer complaints go to MoC («بلاغ تجاري», 1900) (**secondary-only**).
+- Snapchat, TikTok: dialect, face-to-camera, fast hooks, native creators; Snapchat leads among women. Instagram: polished visuals, Arabic-first captions, mid-tier reach among Saudis (**secondary-only**). LinkedIn: professional MSA or English. WhatsApp: default messaging; marketing is opt-in only.
 - Arabic hashtags use underscores (#اليوم_الوطني_السعودي). Pause promotional content during national mourning.
 
 ### Customer service
 - WhatsApp Business is the expected channel; IVR is Arabic-first. Bots must offer a route to a human («التحدث مع موظف»).
 - Phrases: open «حيّاك الله في [العلامة]، معك [الاسم]، كيف أقدر أخدمك؟»; acknowledge «أبشر»; wait «لحظات من وقتك لو سمحت»; apologise «نعتذر لك عن الإزعاج، وحقك علينا»; close «فيه شي ثاني أقدر أخدمك فيه؟» / «في أمان الله».
 - Address by name and title («أستاذ خالد» / «أستاذة نورة») in place of Egyptian «حضرتك» (`dialects.md`); use neutral phrasing when gender is unknown.
-- Resolve first, keep any disagreement out of public view, compensate discreetly, and leave customers free to use regulator complaint channels.
+- Resolve first, keep any disagreement out of public view, compensate discreetly, and leave customers free to use regulator complaint channels; resolve before regulator escalation (`../business/sales-ecommerce.md` Complaints).
 
 ### Transactional messaging
 - SMS is regulated by the telecom regulator (CST): registered sender IDs by message type, explicit opt-in for promotional SMS, prompt opt-out, and quiet hours for promotional sends (different in Ramadan). OTP/service messages are exempt from quiet hours.
@@ -76,11 +76,11 @@ Keep the Arabic message within one UCS-2 segment (70 characters; `copywriting.md
 
 ### One-to-one business communication
 - Email: open «السلام عليكم ورحمة الله وبركاته،» then «أرجو أن تكونوا بخير.»; use titles and the respectful plural; ask softly («نأمل التكرم بـ…»); close «وتقبلوا خالص التحية والتقدير». In English, "Dear Eng. Khalid," and "Kindly…" are normal.
-- WhatsApp: greet in full and identify yourself before the ask (a bare "Hi" reads as abrupt); business hours; ask before sending voice notes to new or senior contacts; confirm decisions in writing.
-- Saying no: soften, give a reason, offer an alternative («نعتذر منكم، يصعب علينا الالتزام بهذا الموعد، ونقترح…»). Read «نشوف» / «إن شاء الله خير» as "not yet" and ask for a concrete next step.
+- WhatsApp: greet in full and identify yourself before the ask (a bare "Hi" reads as abrupt); business hours; text by default (in a 2025 scenario study of 485 Saudi WhatsApp users, text was chosen ~60% of the time and voice in under 10% of non-emotional situations); voice notes only when the other person uses them, always with a text summary; confirm decisions in writing (rule **inferred**). This line owns the text-first rule.
+- Saying no: soften, give a reason, offer an alternative («نعتذر منكم، يصعب علينا الالتزام بهذا الموعد، ونقترح…»). Read «نشوف» / «إن شاء الله خير» as "not yet" and ask for a concrete next step. Send recaps as documentation (`../business/business-culture.md` Meetings).
 
 ### Timing
-- Post on weekday evenings and weekend nights (working week: `../core/calendar-time.md`).
+- Post on weekday evenings and Friday; peak hours and the push cut-off: `../business/marketing.md` Default 4 (working week: `../core/calendar-time.md`).
 - In Ramadan, move activity and support shifts later; content and viewing peak at night. Product notifications follow the Ramadan quiet hours and no-catch-up rule in `../core/calendar-time.md`.
 - Push and lock-screen text that reveals fasting or prayer (suhoor, iftar, prayer reminders) gets an optional neutral cover, e.g. «عندك تذكير في [اسم التطبيق]».
 - Service messages (order status, security, OTP) can go any time.
@@ -100,7 +100,7 @@ Scheduled maintenance, Sunday 01:00–03:00:
 - [ ] Every discount, influencer post and promotional SMS notes its licence or consent requirement.
 - [ ] Every printed fee, hotline number and URL is checked against its source.
 - [ ] Marketing sends miss Friday prayer and iftar and follow Ramadan quiet hours.
-- [ ] Decisions are confirmed in writing (`../business/business-culture.md`); a voice note is not a confirmation.
+- [ ] Decisions are confirmed in writing; a voice note is hard to authenticate and quote, so it isn't the confirmation (threshold for signed documents: `../business/business-culture.md` Contracts).
 
 ## Sources
 
@@ -112,3 +112,5 @@ Before shipping, check advertising, discount, influencer, SMS, e-commerce and go
 - CST-licensed provider SMS compliance guide: https://taqnyat.sa/assets/download/compliance-en.pdf
 - Mawthooq influencer licence overview: https://saudipedia.com/en/what-is-the-mawthooq-license
 - E-Commerce Law summary: https://www.globalcompliancenews.com/2020/03/16/saudi-arabia-regulates-e-commerce/
+- WhatsApp mode choice (Alsakaker, JLTR 2025): https://doi.org/10.17507/jltr.1603.15
+- CST *Saudi Internet 2025* platform use, via Arrajol: https://www.arrajol.com/content/407416/ ; MoC complaints Q3 2026, via Sabq: https://sabq.org/article/7omswt4

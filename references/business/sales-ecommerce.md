@@ -33,11 +33,12 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - The **E-Commerce Law** applies to stores serving consumers in KSA, including foreign sellers.
 - **Required disclosures:** identity and contact details, CR, product details, full price with taxes and fees, payment and delivery terms, warranty.
 - **Consumer rights:** a 7-day withdrawal window from receipt for unused goods (**verify**) (with standard exclusions such as custom-made items, opened media and perishables). Defective goods stay returnable. The customer can cancel and get a refund when delivery is more than 15 days late (**verify**).
-- **Complaints** reach MoC publicly and quickly; resolve issues first.
+- **Complaints** reach MoC fast: the «بلاغ تجاري» app and the 1900 hotline handled ~210,900 reports in Q3 2026 at ~36 hours on average, with online stores the largest category (~101,700) (secondary-only). Resolve delivery and refund issues within a day (**inferred**).
 - Publish terms, returns and privacy policy in Arabic. The Arabic text is what counts in a dispute.
 
 ### Payments and checkout
 - Card and wallet payments dominate. mada (debit) is essential, usually through Apple Pay. stc pay is now STC Bank, a bank rather than a wallet: check PSP support (**verify**). BNPL is mainstream for mid- and high-ticket items; show installments on the product page.
+- Electronic payments were 85% of retail payments in 2025 (SAMA, **verify**); 94% of in-store card transactions were contactless (Apr 2025) and mada e-commerce reached SAR 325bn in 2025, +65% (both secondary-only). Give no Apple Pay share: vendor figures conflict.
 - Cash on delivery has declined but still helps first-time and lower-trust buyers. If offered, show any fee up front and confirm COD orders on WhatsApp.
 - Checkout norms: phone number + SMS OTP login, National Address or short address with a map pin (`../localization/forms-and-fields.md`), Arabic RTL, mobile layout.
 - **Gateways:** local PSPs such as Moyasar, Tap, HyperPay, PayTabs and Checkout.com support mada and Apple Pay on mada; check merchant-of-record options and whether a seller without a CR can onboard. Confirm that a foreign PSP serves Saudi-registered businesses before designing around it (**verify**).
@@ -51,29 +52,31 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 
 ### Logistics and imports
 - Expect next-day or same-day delivery in the big cities and longer elsewhere. Publish delivery times by region and use free-shipping thresholds.
+- Cross-border buying is common: 55% of online buyers (a share of buyers, not spend) also bought from international sites (CST, secondary-only). Compete on delivery time, Arabic support and local returns (**inferred**). Don't state customs de minimis rules without a current ZATCA source.
 - Offer carrier pickup for returns and refund quickly; slow refunds become complaints.
 - Imports: clearance through ZATCA customs (VAT applies even on small consignments), conformity certificates via SABER for most consumer products, and SFDA registration for food, cosmetics, supplements and medical goods.
 
 ### Retail and F&B
-- Malls are family social destinations. Traffic peaks in the evening and at weekends, and shopping runs late after iftar in Ramadan.
+- Malls are family social destinations. Traffic peaks in the evening and at weekends, and shopping runs late after iftar in Ramadan. One large operator's footfall is flat to slightly up (Cenomi Q1 2026: +2.5% like-for-like, **verify**) while delivery grows at double digits: malls win on F&B, entertainment and events (**inferred**).
 - Shops are no longer required to close for prayer, but many still pause briefly. Plan staffing around prayer times.
-- Delivery apps (HungerStation, Jahez, Keeta and others) take substantial commissions. Price per channel and encourage direct ordering.
+- Delivery apps (HungerStation, Jahez, Keeta and others) take substantial commissions. Price per channel and encourage direct ordering. Delivery orders reached 124m in Q4 2025 (+60% YoY, Transport General Authority); Keeta took ~10% of volume within months of its Sept 2024 launch. Busiest windows are evenings and, in Ramadan, after taraweeh to suhoor (all secondary-only).
 - Franchising requires a disclosure document before signing and registration with MoC. Master franchises to Saudi family groups are a common entry route.
 
 ### Customer experience and pricing
 - Customers expect fast WhatsApp replies, a named human, polite address, Ramadan night coverage and proactive delay notices. Publish Ramadan support hours in Riyadh time, e.g. «ساعات الرد في رمضان من 21:00 إلى 01:00 بتوقيت الرياض.»
 - **Ramadan and Eid commerce:** the calendar rules — unchanged billing and subscriptions, purchase and delivery windows stated separately in Riyadh time, accepted orders unaffected by a moon-date correction, overnight slots dated by their start — are in `../core/calendar-time.md`.
-- Reviews matter (Google Maps, marketplace ratings, X). Fake reviews and undisclosed paid endorsements carry legal risk.
+- Reviews matter (Google Maps, marketplace ratings, X). Fake reviews and undisclosed paid endorsements carry legal risk. No measured data shows where Saudis read reviews or how fast they expect replies. Show reviewers as first name and initial, or anonymous; never name a customer in a public reply (**inferred**). What makes a negative review unlawful: `business-culture.md` (online content).
 - State warranty terms on the product page; customers expect a locally honoured warranty.
 - **B2B price lists and SaaS pricing pages** for business buyers may show prices before VAT if each one is clearly labelled «غير شامل ضريبة القيمة المضافة» and the VAT is added before payment; consumer-facing prices always include VAT (**product default**; **verify** with MoC for mixed audiences).
 - **Subscriptions:** show the monthly price VAT-inclusive with the billing period («49 ر.س شهريًا شامل الضريبة» in plain text; on the page, the riyal sign per `../localization/arabic-ui.md`), the annual saving only when it is real, the renewal date, and cancel-anytime terms at the point of purchase. Free trials state the charge date and amount before card entry.
-- **BNPL placement:** show the instalment split on the product page and at checkout («أو 4 دفعات بقيمة …»), with the provider's name; the instalments describe timing, not a discount (`../language/copywriting.md`). BNPL providers are SAMA-licensed; their own display rules apply (**verify**).
+- **BNPL placement:** show the instalment split on the product page and at checkout («أو 4 دفعات بقيمة …»), with the provider's name; the instalments describe timing, not a discount (`../language/copywriting.md`). BNPL providers are SAMA-licensed; their own display rules apply (**verify**). SAMA's rules define BNPL as having no term cost to the consumer, and ~85% of Saudi financing is Sharia-compliant (Fitch; secondary-only): don't write «قرض بدون فوائد» or "interest-free loan"; use the provider's approved wording, e.g. «قسّمها على 4 دفعات» (**inferred**).
 - Charm prices (99, 149, 199) and round premium prices are both common. Shoppers wait for White Friday, National Day, Ramadan/Eid and official sales seasons; discount rules in `marketing.md`.
+- Fixed, transparent pricing is the norm online; keep "make an offer" for used-goods marketplaces (cars, Haraj-style). Bargaining is a souq practice, not a mall, supermarket or pharmacy one (secondary-only; UX **inferred**).
 - **Policies where they apply:** show refund windows as live dates, renewal and cancellation terms at the point of purchase, and what each tier excludes; enforce the same rules in the backend.
 - **Consumer terms (drafting checklist; legal review required):** Arabic as the governing text («حُررت هذه الشروط باللغة العربية، وهي النص المعتمد»); Saudi law and a named competent court; a pre-payment summary the buyer confirms; withdrawal rights consistent with the E-Commerce Law; stated refund and complaint timelines with the right to approach the regulator kept; suspension only on listed grounds with written reasons; advance notice of changes, with reductions in rights not applied to packages already bought.
 
 ### B2B sales
-- A senior decision-maker approves after procurement and technical teams evaluate. Expect references, a pilot, and months, not weeks.
+- A senior decision-maker approves after procurement and technical teams evaluate. Expect references, a pilot, and months, not weeks. Recaps and the written-proof threshold: `business-culture.md` Meetings and Contracts.
 - Local agency and distribution agreements fall under the Commercial Agencies Law and are registered with MoC. Get Saudi counsel on exclusivity and termination.
 - Large buyers pay on extended terms; use advances or milestone billing for projects. Invoices must be ZATCA-compliant e-invoices.
 - Proposals: Arabic and English with a prevailing-language clause; an executive summary first; concrete Vision 2030, local content and Saudization sections (programs, KPIs, local jobs); answer RFPs in the buyer's template.
@@ -142,6 +145,9 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - [ ] Imports are checked against SASO/SABER and SFDA.
 - [ ] Delivery promises are per region.
 - [ ] Sales calendars, staffing and logistics cover Ramadan and Eid.
+- [ ] BNPL copy says instalments, not "interest-free loans"; no Apple Pay share or BNPL demographic figures without a primary source.
+- [ ] Complaint handling resolves within a day and keeps customers' names and details out of public replies.
+- [ ] B2B recaps and signed documents follow `business-culture.md` Meetings and Contracts.
 
 ## Sources
 
@@ -157,3 +163,9 @@ E-commerce, consumer and franchise rules: MoC. Procurement: Ministry of Finance 
 - Etimad, RHQ exception service manual (Nov 2025): https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment
 - E-Commerce Law (English): https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf
 - New procurement law approval: https://www.mof.gov.sa/en/mediacenter/News/Pages/News_05082026.aspx
+- MoC complaints, Q3 2026 (Sabq): https://sabq.org/article/7omswt4 ; (Slaati): https://slaati.com/2026/10/20/p2874618.html
+- SAMA, electronic payments 2025: https://sama.gov.sa/en-US/MediaCenter/News/Pages/news-1139.aspx ; contactless (MEA Tech Watch): https://meatechwatch.com/?p=25062 ; mada e-commerce 2025 (Okaz): https://www.okaz.com.sa/economy/na/2228181
+- SAMA BNPL rules: https://www.sama.gov.sa/en-US/RulesInstructions/FinanceRules/BNPL_rules_en.pdf ; Sharia-compliant share (AGBI/Fitch): https://www.agbi.com/banking-finance/2026/02/saudi-arabia-to-lead-surge-in-islamic-finance/
+- CST online buying (Zawya): https://www.zawya.com/en/business/local-retailers-account-for-95.3-of-online-purchases-in-saudi-arabia-419409
+- Delivery orders Q4 2025 (Mubasher): https://sharikatmubasher.com/news/article/21528275/saudi-delivery-sector-tops-124-mn-orders-in-q4-2025?lang=en ; Keeta share (Redseer): https://redseer.com/articles/keeta-has-gained-10-market-share-in-ksa-whats-next/ ; Cenomi Q1 2026 (Tadawul): https://www.saudiexchange.sa/Resources/fsPdf/30893_1381_2026-05-03_07-01-17_en.pdf
+- Souq bargaining and gold pricing (Fox/AP): https://www.foxnews.com/world/swords-incense-and-jewelry-draw-bargain-hunters-and-auction-bidders-to-outdoor-saudi-market

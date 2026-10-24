@@ -10,7 +10,7 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 4. **Keep it short and rhythmic.** Headlines and slogans of 2–6 words, ideally two balanced clauses (light saj').
 5. **Use generic masculine-singular imperatives** (اطلب، سجّل). Switch to feminine for women-targeted brands, to plural for family or social posts, or use gender-neutral nouns («التسجيل مجاني»).
 6. **Use Arabic punctuation and one numeral system per asset.** The digit rule (Western by default in digital, Arabic-Indic as a deliberate choice, often in formal print) is in `../localization/arabic-ui.md`.
-7. **Build national feeling from green, heritage patterns and everyday cultural cues.** The flag, the state emblem, leaders' images or names and religious symbols stay out of commercial use (`../business/business-culture.md`).
+7. **Build national feeling from green, heritage patterns and everyday cultural cues.** The flag, the state emblem, leaders' images or names, and religious or sectarian symbols stay out of commercial use (MoC decisions of 2022 and Nov 2024, **secondary-only**, **verify**; `../business/business-culture.md`).
 8. **Use religious phrases sincerely**, as genuine greetings and hopes ("Religious and cultural phrases").
 9. **Mark any line whose naturalness you're unsure of with [verify].**
 
@@ -39,12 +39,12 @@ Persuasive Arabic copy: ads, apps, social, email/SMS, OOH, voice-over, B2B, pres
 ## Core knowledge
 
 ### Principles
-- **Saudi warmth.** Hospitality words (حيّاك، يا هلا، أبشر، ولا يهمك) suit welcomes, confirmations and service recovery; payment errors stay plain.
+- **Saudi warmth.** Hospitality words (حيّاك، يا هلا، أبشر، ولا يهمك) suit welcomes, confirmations and service recovery; payment errors stay plain. Coffee in commercial copy is «قهوة سعودية», not «قهوة عربية» (**secondary-only**; `../business/business-culture.md` Coffee).
 - **Rhythm and saj'.** Short, parallel, lightly rhymed lines stick. Examples: «وفّر أكثر، وعيش أكثر» (*Save more, live more*); «اطلب بضغطة، ويوصلك بلحظة» (*Tap to order, here in a moment*) **[verify]**. Use one rhyme per line; forced saj' sounds dated.
 - **Pride and identity.** Local manufacturing, Saudi talent, cities and regions, and Vision 2030 ambition resonate. Celebrate achievement; leave politics out.
 - **Family and togetherness.** «اللمّة»، «السفرة»، «المجلس»، «الربع» (friends) are emotional anchors.
 - **Generosity over cheapness.** «علينا» (on us) and «بسعر يناسبك» work better than «رخيص», which can imply poor quality.
-- **Humour** is observational and self-aware: traffic, the heat, family group chats. Keep regions, tribes, accents, nationalities, religion and women out of the joke.
+- **Humour** is observational and self-aware: traffic, the heat, family group chats. Keep regions, tribes, accents, nationalities, religion and women out of the joke. Outside-in stereotype jokes (camels, oil, desert, heat as hardship) fail from a foreign brand even where Saudi creators make them land; don't translate English sarcasm or irony, brief a Saudi writer (**inferred**).
 - **Winning brand work:** 2–4-word Arabic lines with one clear benefit, colloquial warmth, and a mascot or ownable colour, e.g. HungerStation's «قبل الكل» (*Before everyone*) and Mobily's «منك أقرب» (*Ever closer*).
 
 ### Religious and cultural phrases
@@ -134,13 +134,16 @@ Dates are in `../core/calendar-time.md`. **Discount advertising needs a MoC lice
 | Occasion | Tone | Example lines (check the current year's official identity) |
 |---|---|---|
 | Ramadan | Calm, generous, family; pushes before iftar and after taraweeh | «مبارك عليكم الشهر» · «سفرتك جاهزة قبل الأذان» · «عروض الخير في شهر الخير» |
-| Eid al-Fitr / al-Adha | Joyful, greetings first | «عيدكم مبارك، وعساكم من عوّاده» · «عيديتك علينا 🎁» · «تقبّل الله منا ومنكم». Show Adha without slaughter; keep the Day of Arafah free of flash sales. |
+| Eid al-Fitr / al-Adha | Joyful, greetings first | «عيدكم مبارك، وعساكم من عوّاده» · «عيديتك علينا 🎁» · «تقبّل الله منا ومنكم». Show Adha without slaughter; keep the Day of Arafah free of flash sales. عيدية goes mainly to children and is moving to bank and app transfers (**secondary-only**): «عيديتك توصل بتحويل» **[verify]**; never frame عيدية as credit (**inferred**). |
+| Mother's Day, 21 Mar | Warm, practical | The Arab date, not the US/UK one (**secondary-only**). Show mothers working and deciding, not only in the kitchen. |
 | Founding Day, 22 Feb | Roots, heritage, Diriyah, **1727** | Identity line «يوم بدينا» (*the day we began*) · «جذورنا عميقة، وطموحنا أعلى» |
 | National Day, 23 Sep | Pride, achievement; **1932 unification**; has an edition number: the current year minus 1930 (96th in 2026) | Official slogan set by GEA, renewed periodically: use the current one from GEA (for example, 2025–2026 used «عزّنا بطبعنا»). · «كل عام والوطن بعزّ» |
 | Back to school | Practical, parental | «رجعة المدارس… جهّز عيالك من الحين» |
 | Sales season | Urgent, honest | «الجمعة البيضاء» rather than "Black Friday" (Friday is holy); "up to %" stated truthfully |
 | Riyadh/Jeddah seasons, summer | Fun, plans, travel | «الموسم بدأ… وش خطتك الليلة؟». Official season names and logos imply partnership; get permission. |
 | Hajj/Umrah | Service and greeting only, no sales hype | «حج مبرور وسعي مشكور» · «نتشرف بخدمة ضيوف الرحمن». No Kaaba or Haram imagery. Repeat official messages verbatim. |
+| Imported occasions | Reframe, don't import (**inferred**) | «عروض الشتاء» rather than Christmas; gifting "for someone you love" rather than Valentine's romance; «ليلة رعب» **[verify]** rather than «هالوين» in Arabic headlines. Tiers: `../business/cultural-differences.md`. |
+| Bereavement | No campaign copy | Employer to employee: a short private message, «أعظم الله أجرك، وأحسن عزاءك، وغفر لميتك» (**secondary-only**), no emoji, no offer (**inferred**). |
 
 **Founding Day and National Day are separate occasions** with separate identities: the edition number, the "unification" framing and the National Day slogan belong to National Day only. Check the current year's official identity before using either; GEA publishes National Day guidelines for private-sector use, usually in August.
 
@@ -158,7 +161,7 @@ Dates are in `../core/calendar-time.md`. **Discount advertising needs a MoC lice
 - **Loanwords** (أونلاين، كاش باك) suit youth and tech brands. Prefer Arabic when equally natural: توصيل over ديليفري, تخفيضات over سيل. MSA and B2G copy should use Arabic terms.
 - **Arabizi** ("3ndna") only in playful youth posts or hashtags where it's the joke; paid-ad body copy, UI, customer service, finance, health, B2B and government copy stay in Arabic script. Light English code-switching («خلّك smart») is fine once per piece in youth social.
 - **Words with an unintended reading** (**product default** from a Saudi app's specification or UX review): «مختلط» suggests mixed-gender (for "hybrid" use «مدمج»); «دورتك» suggests a menstrual period (for a billing cycle use «الشهر»); «موقوف» suggests detained (use «متوقف»); «يصل كل أحد» reads "everyone arrives" (use «كل يوم أحد»); «فيزا تنتهي بـ» assumes Visa (use «البطاقة المنتهية بـ»); «مسح» suggests barcode scanning (for photographing use «تصوير»); «كومبو» suggests a fast-food deal.
-- **Preferred everyday terms:** «عن بُعد» and «حضوريًا» rather than «أونلاين»; «وجبة خفيفة» rather than «سناك»; «أوافق» as the consent verb.
+- **Preferred everyday terms:** «عن بُعد» and «حضوريًا» rather than «أونلاين»; «وجبة خفيفة» rather than «سناك»; «أوافق» as the consent verb. Decline buttons stay neutral («لاحقًا»، «لا، شكرًا»), never confirm-shaming (**inferred**).
 - **Register inside an app** (**product default** from a Saudi app's specification or UX review): headings and short prompts can be light Saudi («شوف وش تغيّر»، «كيف مشى؟»); explanations, errors and anything legal stay in MSA.
 
 ## Check before delivering
@@ -170,7 +173,10 @@ Dates are in `../core/calendar-time.md`. **Discount advertising needs a MoC lice
 - [ ] **Religious phrases and symbols** follow "Religious and cultural phrases" and Default 7: no verses, sacred names, flag, emblem, Shahada or leader imagery used to sell.
 - [ ] **Founding Day and National Day kept distinct,** with this year's slogan checked.
 - [ ] **Honorifics match rank** (`dialects.md`): «معالي الوزير», not «سعادة الوزير».
-- [ ] **Imagery reads as Saudi:** Saudi dress, modest styling without intimacy, serving and eating with the right hand, the finjan not filled to the brim, everyday scenes over desert-and-camel clichés.
+- [ ] **Imagery reads as Saudi:** Saudi dress, wardrobe at GAMR's Sept 2025 published-content standard, modest styling without intimacy, coffee served to the guest of honour or eldest first with the right hand, the finjan not filled to the brim, everyday scenes over desert-and-camel clichés.
+- [ ] **Saudi coffee:** «قهوة سعودية» / "Saudi coffee" in commercial copy.
+- [ ] **Occasions and themed year:** imported occasions reframed (White Friday, 21 March Mother's Day; no Christmas, Valentine's-romance or «هالوين» theming in mass creative); the current themed year checked (2026: Year of AI, SDAIA, **verify**), earlier years cited as history, official logos only within the owner's guidance.
+- [ ] **Humour and buttons:** no outside-in stereotype jokes, no literal English sarcasm, no confirm-shaming in decline buttons.
 - [ ] **Licences:** every advertised sale has an MoC licence; every creator a Mawthooq licence (`../business/marketing.md`).
 - [ ] **Typography:** Arabic punctuation, one numeral system, no tatweel in UI text, bidi correct around brand names, codes and prices.
 - [ ] **Fits the platform:** each field within its limit; the key message survives RTL truncation.
@@ -183,6 +189,10 @@ Before launch, re-check the year's official slogans and identities, platform fie
 - National Day identity «عزّنا بطبعنا» (GEA): [Sabq](https://sabq.org/article/u7gw74w), [Communicate Online](https://communicateonline.me/news/saudi-reveals-national-day-2026-brand-identity-built-around-our-pride-is-our-nature/)
 - Founding Day identity «يوم بدينا»: [Asharq Al-Awsat](https://aawsat.com/node/3456066); differences between the two days: [Qoyod](https://www.qoyod.com/en/blog/business-knowledge/founding-day-vs-national-day-in-saudi-arabia/)
 - Ban on commercial use of the flag and national/religious symbols: [Gulf News](https://gulfnews.com/world/gulf/saudi/saudi-arabia-bans-commercial-use-of-national-religious-and-sectarian-symbols-1.1731838256178), [Arab News](https://www.arabnews.com/node/2164486/)
+- MoC symbols decision, Nov 2024: [Arabian Business](https://www.arabianbusiness.com/politics-economics/saudi-arabia-bans-commercial-use-of-national-religious-symbols-in-new-decision); GAMR rules, Sept 2025: [Gulf News](https://gulfnews.com/world/gulf/saudi/saudi-arabia-enforces-strict-social-media-rules-to-curb-bullying-and-misinformation-1.500278245)
+- Saudi coffee renaming: [Gulf News 2022](https://gulfnews.com/world/gulf/saudi/saudi-arabia-arabic-coffee-renamed-saudi-coffee-1.1643662973387), [Gulf News 2024](https://gulfnews.com/world/gulf/saudi/saudi-arabia-mandates-renaming-arabic-coffee-to-saudi-coffee-1.1719565107674)
+- Mother's Day 21 March: [Think with Google](https://www.thinkwithgoogle.com/intl/en-145/consumer-insights/consumer-trends/mothers-day-2022-mena); عيدية by transfer: [Al Jazeera](https://www.aljazeera.net/lifestyle/2026/5/27/بأكثر-من-لغة-العيدية-رسالة-حب-تكتب); condolence formula: [IslamQA](https://islamqa.org/?p=112084)
+- Year of AI (2026): [Al-Jazirah/SPA](https://www.al-jazirah.com/2026/20260311/ln13.htm), [Saudipedia](https://saudipedia.com/en/the-saudi-cultural-years-list)
 - Transcreation for the Gulf: [Campaign ME](https://campaignme.com/how-transcreation-fixes-what-translation-breaks-in-global-campaigns/)
 - Arabic text layout and kashida: [W3C ALReq](https://www.w3.org/TR/2021/WD-alreq-20211026/)
 - Influencer licensing: [Saudipedia: Mawthooq](https://saudipedia.com/en/what-is-the-mawthooq-license)

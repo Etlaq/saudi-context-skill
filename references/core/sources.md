@@ -12,7 +12,7 @@ Source precedence, claim labels, which authority to check. Each reference lists 
   - **secondary-only**: supported only by secondary sources (news, vendors, libraries, law-firm summaries).
   - **inferred**: derived here from a source, not stated by it.
   - **de facto**: common practice with no official basis. The National ID Luhn check is de facto.
-  - **product default**: a value or pattern taken from a shipped Saudi product's specification or review, with no official source. A sensible starting point; make it a setting.
+  - **product default**: a value or pattern taken from a shipped Saudi product's specification or review, with no official source. A sensible starting point; make it a setting. Research notes sometimes tag a researcher's recommendation "product default"; when promoting it into a reference, relabel it **inferred** unless a shipped product is the source.
   - **not publicly documented**: no public format exists; keep the field free text.
   - **[verify]**: a copy line whose naturalness a native Saudi copywriter should check; **[verify meter]** is the same for verse (`../language/poetry.md`).
   - **general knowledge**: widely known, not tied to a fetched source.

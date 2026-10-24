@@ -4,6 +4,8 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 
 ## 2026-10-24
 
+- **Culture research** (`research/reports/Saudi culture and differences 2026.md`, `research/reports/Saudi cultural behaviour patterns.md`) applied: new `references/business/cultural-differences.md`; updates to business culture, marketing, content production, copywriting, dialects, communication defaults, digital product launch, sales and operations; new checklist items.
+
 - **Worked examples:** Ramadan campaign, landing page, sign-up flow, B2G letter, store policies (`references/examples/`).
 - **New references:** `references/language/transcreation.md` (workflow, brand-voice template, termbase, Arabic plurals) and `references/sectors/` (food and beverage, real estate, tourism and hospitality, fintech).
 - **Reference scripts:** `scripts/` (field validators, phone normaliser, Arabic search normaliser, amount parser, Hijri), with self-tests.

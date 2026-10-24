@@ -7,7 +7,7 @@ Saudi audiences, channels, calendar, regulation, positioning, campaign workflows
 1. **Mobile-first, Arabic-first, vertical video.** Arabic is the primary version, English second, plus other languages for expat segments.
 2. **Short-form social leads consumer reach.** Snapchat and TikTok are the core reach channels for under-35s. Meta and Google carry conversion and intent, X news, sports and public conversation, LinkedIn B2B.
 3. **Plan on the Hijri calendar.** Ramadan, Eid al-Fitr, Hajj and Eid al-Adha move ~11 days earlier each Gregorian year; recompute each year's dates (`../core/calendar-time.md`) and mark them provisional until the official announcement.
-4. **Time for evenings and weekends.** Thursday night and evenings (~20:00–01:00) are peak. In Ramadan, shift weight to after iftar through late night.
+4. **Time for evenings.** The measured daily peak is 21:00–23:00 and Friday is the busiest day (CST 2025, secondary-only); Thursday night and the weekend are strong; a late tail to ~01:00 is common (**de facto**). Marketing pushes land before 23:00 (quiet hours: `../core/calendar-time.md`). In Ramadan, shift weight to after iftar and after taraweeh, to ~02:00 (secondary-only). This default owns peak hours and the push cut-off.
 5. **Build compliance into the plan:** discount and Mawthooq licences, VAT-inclusive prices, consent and opt-out, sector approvals (regulatory map below).
 6. **Localise execution, keep the brand core.** Use Saudi talent, Saudi dialect (`../language/dialects.md`), and real local settings and occasions; generic "Middle East" or Egyptian/Levantine creative reads as foreign.
 7. **Show trust signals:** Arabic support, local payment methods (mada, Apple Pay, BNPL), clear delivery and returns, verified-seller details.
@@ -19,12 +19,14 @@ Saudi audiences, channels, calendar, regulation, positioning, campaign workflows
 | Audience | Lead channels | Notes |
 |---|---|---|
 | Saudi youth (≈15–34) | Snapchat, TikTok, YouTube, gaming/esports | Humour in Saudi dialect, creators, events, football |
-| Saudi women | Snapchat, Instagram, TikTok, women creators | Big and growing spend: beauty, fashion, autos, finance, fitness |
+| Saudi women | Snapchat, TikTok, women creators, Instagram | Beauty, fashion, autos, finance, fitness. Women buy online more than men (CST: 85.6% vs 70.2%); Snapchat use 88% vs 80% (secondary-only). Workforce participation has plateaued (~34%, slipping in 2026); don't pair the spend claim with a labour-growth story (**inferred**) |
 | Families | Snapchat, Instagram, YouTube, WhatsApp, malls | Shared decisions. Bundles, delivery, entertainment, travel |
 | Arab expats | Facebook, YouTube, WhatsApp, Arabic in their own dialect | Value, remittance, telecom, groceries |
 | South/Southeast Asian expats | Facebook, YouTube, WhatsApp in Urdu/Hindi/Bengali/Tagalog/Malayalam/English | Price-led. Data bundles, remittances, value food |
-| Western expats | Instagram, LinkedIn, English | Premium and lifestyle |
+| Western expats | Instagram, LinkedIn, English | Premium and lifestyle. Small headcount, high spend; don't size it from the 44% non-Saudi share |
 | B2B / government | LinkedIn, X, events, direct relationships | Long cycles. Arabic proposals, in-Kingdom presence, local-content and Saudization credentials |
+
+Expat sizes (census 2022, **verify**): Arab ~4.75M; South Asian ~6.2M (90%+ male in Bangladeshi and Nepali groups); Filipino 0.73M (62% female); US + UK ~38k. Expat channel rows are practitioner observation with no Saudi source (**unverified**). Facebook and Messenger ad audiences are ~76–78% male (DataReportal 2026, **verify**), consistent with an expat-heavy audience (**inferred**). Segmenting expats: `business-culture.md` (audience); differences inside KSA: `cultural-differences.md`.
 
 ### By purpose
 | Purpose | Channel mix |
@@ -32,7 +34,7 @@ Saudi audiences, channels, calendar, regulation, positioning, campaign workflows
 | Awareness / launch | Snap + TikTok + YouTube, macro creators, OOH in Riyadh/Jeddah, AR lens or event for big launches |
 | Consideration / trust | Micro creators, reviews, Google Search, marketplace presence, PR in Arabic media |
 | Conversion | Meta + Google + marketplace ads, click-to-WhatsApp, codes, salary-week timing |
-| Retention | WhatsApp (opt-in), loyalty partnerships (e.g. Qitaf, Neqaty, Mokafaa), app push, email for B2B |
+| Retention | WhatsApp (opt-in), loyalty partnerships (Qitaf 19m+ members, Neqaty, Mokafaa; secondary-only), app push, email for B2B. No survey measures how points are valued; Qitaf's SAR 0.30 is a sell price, not a redemption value (**verify**) |
 | F&B / quick commerce | Delivery apps (HungerStation, Jahez, Keeta and others), Snap Map, food creators at openings |
 
 ### Ask the user when
@@ -46,30 +48,34 @@ Saudi audiences, channels, calendar, regulation, positioning, campaign workflows
 ## Core knowledge
 
 ### Market snapshot (headline numbers only, all verify)
-- Population is ~35M (GASTAT 2024), roughly 55% Saudi / 45% non-Saudi. The total skews male because of expat workers. Saudi citizens are young, roughly 60%+ under 30 (Census 2022).
-- About two-thirds of people live in the Riyadh, Makkah (Jeddah) and Eastern regions.
-- Internet penetration is ~99%, with many hours online daily (DataReportal 2026, CST 2025).
+- Population is ~35.3M (GASTAT 2024), 55.6% Saudi / 44.4% non-Saudi. Non-Saudis are ~77% male. Saudi citizens are young, roughly 60%+ under 30 (Census 2022).
+- About two-thirds of people live in the Riyadh, Makkah (Jeddah) and Eastern regions. Expat share by region ranges from ~48% (Riyadh, Makkah) to ~26% (Al-Baha, Al-Jouf).
+- Internet use ~99% (DataReportal 2026: 99.0%; CST's 99.6% refers to smartphone use); 61% of users are online 7+ hours a day (CST 2025, secondary-only).
 - **Most retail payments are electronic** (SAMA: ~85% in 2025); checkout mix in `sales-ecommerce.md`.
-- Platform reach: TikTok, YouTube and Snapchat reach the largest audiences, Instagram and Facebook are mid-sized, and X is influential but declining in reach (DataReportal 2026). Report reach per platform; ad reach is not unique users.
+- Platform use (CST survey, secondary-only): WhatsApp ~92%, Snapchat ~84%, TikTok ~77%, YouTube ~75% (men 81%, women 69%), Instagram ~41% (simple averages of men's and women's shares, **inferred**). Ad reach (DataReportal 2026): TikTok, YouTube and Snapchat largest; Instagram 52% against ~41% use; X down 6.8% YoY. Never merge use shares with ad reach; ad reach is not unique users.
 
 ### Consumer patterns
-- **Family and social proof.** Big purchases are shared; WhatsApp groups and trusted creators drive word of mouth.
-- **Status plus value.** Premium and gifting culture coexist with widespread deal-seeking. Loyalty is strong for heritage local brands and promo-driven in mid-tier categories.
-- **Influencers face scepticism** after licensing changes and past scandals: genuine use beats follower count.
-- **Ramadan reorganises life around iftar and suhoor.** Early in the month, spending goes to groceries and home; in the last 10 days, to fashion, gifts, perfume and electronics for Eid. Malls are busy at night (in-store remains strong). Viewers report ad fatigue, so run fewer, better, story-led spots.
-- **Regions differ in dialect, media and events,** not in a known personality. Eastern Province speech is Gulf-leaning and has Bahrain links; the South has summer tourism; dialect choice per region: `../language/dialects.md`. Regional temperament labels ("status-oriented Najd", "trade-minded Hijaz") are practitioner observations, not research: use no regional psychographic default without the user's own research, and test regional creative instead.
+- **Family and social proof.** Big purchases are often shared (**de facto**; no 2024–26 survey measures household decision roles). WhatsApp groups and trusted creators drive word of mouth; third-party voices, familiar local brands and local payment methods carry trust (YouGov 2025's most persuasive brands are all Saudi, secondary-only).
+- **Status plus value.** Value-seeking is measured: 48% compare prices and 46% switch to cheaper stores (Oliver Wyman, Dec 2024). Local brands hold 73% of top-FMCG purchase occasions (Worldpanel 2026), strongest in dairy, fresh and beverages. Stated "prefer Saudi-made" (~6 in 10) loses to price for 56% (PwC 2025); all secondary-only. Sell luxury on craft, not display (**inferred**; a reported GAMR 2025 bar on flaunting luxury is **unverified** in scope).
+- **Influencers:** trust evidence is mixed (YouGov 2025: trust in endorsed products rising, no figure published; an older poll found 39%; secondary-only / **unverified**). Trustworthiness, not expertise, raised purchase intent in one 2024 study (n=416, secondary-only). Genuine use beats follower count (**inferred**).
+- **Ramadan reorganises life around iftar and suhoor.** The grocery and home stock-up is measured in the week *before* Ramadan (POS +35%, F&B +75%, 2025); early-Ramadan weeks can run below last year; the last ten days go to Eid fashion, gifts, perfume and electronics (secondary-only). Malls are busy at night. Viewers report ad fatigue, so run fewer, better, story-led spots.
+- **Boycotts:** surveys report 71–80% "boycotting" (Edelman 2024); filings show a regional, time-limited hit to Western F&B and durable gains for local challengers (Kinza +8.6pp penetration); secondary-only. Quote surveys as stated behaviour, never as sales impact (**inferred**). The trigger is live (Adidas Arabia, Sept 2026; casting rule in `business-culture.md`).
+- **Announced price rises pull purchases forward:** POS peaked the week before the 2020 VAT rise, then fell 36% (secondary-only). Plan stock and messaging for a spike, then a dip (**inferred**).
+- **Regions differ in dialect, media and events,** not in a known personality. Eastern Province speech is Gulf-leaning and has Bahrain links; the South has summer tourism; dialect choice per region: `../language/dialects.md`. Regional temperament labels ("status-oriented Najd", "trade-minded Hijaz") are practitioner observations, not research: use no regional psychographic default without the user's own research, and test regional creative instead. For regional creative, cite state-designated references (2024 regional dishes, UNESCO elements, the 19-style Architecture Map). Digital adoption doesn't track city size (CST 2025 AI use: Tabuk 58.5%, Jazan 30.7%); secondary-only. Detail: `cultural-differences.md`.
 
 ### Annual calendar (pattern, not dates)
 | Period | Moments | Implication |
 |---|---|---|
 | Hijri, moving | **Ramadan → Eid al-Fitr**, **Hajj → Eid al-Adha** | The two biggest planning anchors. Ramadan falls in ~Feb in 2027 (verify), then earlier each year |
 | 22 Feb | **Founding Day** (heritage, 1727, Diriyah) | Heritage styling, distinct from National Day (`../language/copywriting.md`). Falls inside Ramadan in 2027, so adjust tone |
-| Jun–Aug | **Summer travel**, domestic summer destinations, gaming and esports season | Travel, BNPL, entertainment, data bundles |
-| Aug–Sep | **Back-to-school** (public schools returned to two semesters from 2025–26, verify) | Electronics, stationery, uniforms |
+| 21 Mar | **Mother's Day** (the Arab date, not the US/UK date; a second search spike in May) | Gifting, family; secondary-only |
+| Jun–Aug | **Summer travel**, domestic summer destinations, gaming and esports season | Travel, BNPL, entertainment, data bundles. Saudis increasingly holiday at home (93.3m domestic trips, SAR 127.1bn in 2025); Abha and Al-Baha rising (secondary-only) |
+| Aug–Sep | **Back-to-school** (public schools returned to two semesters from 2025–26, verify) | Electronics, stationery, uniforms. A second education spike follows the return from Eid al-Fitr (week ending 4 Apr 2026: +797%, secondary-only) |
 | 23 Sep | **National Day** | Biggest patriotic retail moment. Respect flag rules |
 | Oct–Dec/Jan | **Riyadh Season** and other city seasons, concerts, combat sports, tennis | Events, F&B, hospitality, sponsorships |
 | Nov | **11.11** and **White Friday** (KSA's Black Friday, usually a multi-day event) | Biggest e-commerce peak outside Ramadan/Eid. Book media early |
-| Monthly | **Government salary on the 27th** (Friday → Thursday, Saturday → Sunday; holidays can move it; MoF schedule, **verify**). Private-sector paydays follow each employer | Salary-week pushes (~25th–1st) |
+| Monthly | **Government salary on the 27th** (Friday → Thursday, Saturday → Sunday; holidays can move it; MoF schedule, **verify**). Private-sector paydays follow each employer | Salary-week pushes (~25th–1st); no source measures a payday lift in POS data, so treat them as **de facto**. Ignore claims of an early Ramadan payday unless MoF publishes it |
+| Yearly | **Themed year:** 2026 is the Year of Artificial Intelligence (SDAIA, secondary-only); 2022–25 themed years are history | Use the official logo only within SDAIA's guidance; check the current year's theme |
 
 Major events can move venues or dates (the 2026 Esports World Cup moved from Riyadh to Paris); confirm the current year.
 
@@ -78,7 +84,7 @@ Production (scripts, creator briefs, captions, community replies): `content-prod
 - **Snapchat:** full-screen, sound-on, creator-style footage, AR lenses, Snap Map for venues.
 - **TikTok:** creator-native, trend-aware. Spark-style boosting of creator posts. Heavy late-night use.
 - **Meta:** Reels plus performance. Click-to-WhatsApp ads convert well. Facebook is key for expats.
-- **X:** agenda-setting for news, sports, government and finance. Monitor sentiment here first.
+- **X:** sets the agenda for news, sports, government and finance, but its reach is falling (−6.8%, **verify**). Monitor sentiment on X, Snapchat and TikTok. Formal complaints go to MoC (`sales-ecommerce.md`).
 - **Google Search:** separate Arabic and English campaigns. Cover Arabic spelling variants and transliterated brand names. F&B and retail need a maintained Google Maps/Business Profile.
 - **Influencers:** one large creator for reach plus many micro/nano creators for trust. Verify licences and audience geography (KSA vs wider GCC).
 - **OOH and malls:** concentrated in Riyadh and Jeddah, digital screens growing. Malls suit activations, especially Ramadan nights and summer.
@@ -123,14 +129,14 @@ This file owns the page structure for Saudi consumer pages; the lines follow `..
 
 ### Brand positioning
 - **Localise vs global:** keep global brand assets; localise people, dialect, settings and occasions. Show contemporary Saudi life (women working and driving, young entrepreneurs, sport and entertainment).
-- **Saudi Made (صنع في السعودية):** a certification for local products, with the logo usable by registered members. It carries patriotic and procurement value.
+- **Saudi Made (صنع في السعودية):** a certification for local products, launched 28 Mar 2021, with the logo usable by registered members (secondary-only). «صنع في السعودية» must be true of origin. It carries patriotic and procurement value; recognition data for the logo is absent, and local preference is strongest in food (**inferred**).
 - **Vision 2030:** align through specific contributions (jobs, local sourcing, tourism, quality of life). Use official logos only with permission.
-- **CSR:** Ramadan giving, community and health causes. Route donations through licensed platforms such as Ehsan.
-- **Sponsorship:** football (club rivalries run deep, so choose fit or neutrality), entertainment seasons, combat sports, esports, motorsport, culture and film.
+- **CSR:** Ramadan giving, community and health causes. Route donations through licensed platforms such as Ehsan. Giving is high and discreet: 79% gave in 2024 (CAF, **verify**); Ehsan raised SAR 4.5bn in 2025 (secondary-only). Name donors or amounts only with opt-in (**inferred**). Peaks: the last ten nights of Ramadan, the first ten days of Dhu al-Hijjah, payday.
+- **Sponsorship:** football (club rivalries run deep, so choose fit or neutrality; fanaticism-inflaming content is fined: `business-culture.md` taboo table), entertainment seasons, combat sports, esports, motorsport, culture and film.
 
 ### Research with Saudi users
 
-- **Recruit to the real audience:** Saudis and residents, the right nationalities and languages, the right cities; panels skew to Riyadh and Jeddah, so set city quotas.
+- **Recruit to the real audience:** Saudis and residents, the right nationalities and languages, the right cities; panels skew to Riyadh and Jeddah, so set city quotas. No source measures values by urban or rural setting, or by age: don't assume "rural = conservative"; recruit and test (**inferred**).
 - **Moderation:** a woman researcher for women participants is the safe default for in-home and one-to-one sessions, and expected by many participants; mixed groups suit professional B2B topics (**product default**). Offer remote sessions; some women participants prefer camera off.
 - **Language:** run sessions in the participant's language; Saudi spoken Arabic for consumers. Translate survey items by transcreation, not literally (`../language/transcreation.md`), and pilot them with five people first.
 - **Timing:** avoid prayer times and Friday midday; in Ramadan, schedule after iftar.
@@ -170,8 +176,14 @@ This file owns the page structure for Saudi consumer pages; the lines follow `..
 - [ ] Track with codes or links per creator; monitor daily; prepare an Arabic holding statement.
 
 ## Check before delivering
-- [ ] Peaks sit on evenings and Thursday night; Ramadan and Eid dates are recomputed for the current year.
-- [ ] Segments cover the expat share and its languages; Snapchat is weighted as a core reach channel.
+- [ ] Peaks sit on evenings (21:00–23:00) and Friday, with Thursday night strong; marketing pushes land before 23:00; Ramadan and Eid dates are recomputed for the current year.
+- [ ] Calendars mark the pre-Ramadan stock-up week, the post-Eid school-return spike and any announced price change (expect pull-forward).
+- [ ] "Expat" segments name language, household type and size source; no Western-expat sizing from the 44% non-Saudi share.
+- [ ] Platform figures say whether they are CST use shares or DataReportal ad reach, never mixed; Snapchat is weighted first for Saudi women.
+- [ ] Survey figures (boycott shares, "prefer local", online share of spend, financial-security self-ratings) are labelled stated; market sizes use measured series (SAMA, mada, Worldpanel, GASTAT) with a date.
+- [ ] Regional creative cites a designated artefact (regional dish, UNESCO element, architecture style), not a regional temperament.
+- [ ] The current themed year is checked against the official source (2026: Year of AI, SDAIA, **verify**); official logos only within the owner's guidance.
+- [ ] Donor names and amounts appear only with opt-in; donations route through licensed platforms.
 - [ ] Every discount, giveaway or influencer post names its licence; health, finance and real-estate claims follow the sector regulator.
 - [ ] Creative carries no alcohol, gambling, dating or "party" cues, and no daytime eating in Ramadan.
 - [ ] Founding Day (heritage) and National Day (modern state) stay distinct (`../language/copywriting.md`).
@@ -188,6 +200,16 @@ Re-check regulator names and licence rules with MoC and GAMR, PDPL marketing pro
 - SAMA, e-payments share 2025: https://sama.gov.sa/en-US/MediaCenter/News/Pages/news-1139.aspx
 - MoC (discounts, e-commerce, pricing): https://mc.gov.sa
 - GAMR (Mawthooq, advertising content): https://gmedia.gov.sa ; GCAM-to-GAMR rename: https://saudipedia.com/en/article/307/government-and-politics/commissions/the-general-authority-of-media-regulation (secondary-only)
+- Census 2022 by nationality and sex (GLMM): https://gulfmigration.grc.net/?p=9655 ; regional shares: https://gulfmigration.grc.net/?p=9681 ; GASTAT 2024 sex split: https://gulfmigration.grc.net/?p=10629
+- CST platform use, peak hours and online buying (secondary reports of the CST PDF): Arrajol https://www.arrajol.com/content/407416/ ; Zawya https://www.zawya.com/en/business/local-retailers-account-for-95.3-of-online-purchases-in-saudi-arabia-419409 ; regional AI use https://www.zawya.com/en/business/ai-shaping-digital-future/ai-adoption-more-than-doubles-in-saudi-arabia-reaching-45.2-of-internet-users-426198
+- Worldpanel Brand Footprint 2026: https://worldpanelbynumerator.com/insights/saudi-arabia-brand-footprint-2026-local-fmcg-brands-kinza-growth ; Oliver Wyman 2025: https://www.oliverwyman.com/middle-east/our-expertise/insights/2025/may/successfully-adapt-to-saudi-evolving-retail-consumer-trends.html
+- POS weeks: pre-Ramadan 2025 (Arab News) https://www.arabnews.com/node/2592495/amp ; post-Eid school return 2026 (Arab News) https://www.arabnews.com/node/2639432 ; VAT 2020 pull-forward (Argaam) https://argaam.com/en/article/articledetail/id/1393187 ; domestic tourism 2025 (Argaam) https://www.argaam.com/en/article/articledetail/id/1913838
+- Giving: CAF/Circle 2025 https://www.circlemena.org/media/ezun2llp/wgr-2025-saudi-arabia-giving-report-final-checked2.pdf ; Ehsan 2025 (Arab News) https://www.arabnews.com/node/2633251/amp
+- Qitaf: members (Riyadh Daily) https://alriyadhdaily.com/article/35e50f1a28004b5488e03db18d018f9c ; point price (stc) https://www.stc.com.sa/content/stc/sa/en/personal/loyalty/qitaf/buy-qitaf-points.html
+- Made in Saudi launch (Argaam): https://www.argaam.com/en/article/articledetail/id/1454424 ; themed years (Saudipedia): https://saudipedia.com/en/the-saudi-cultural-years-list ; Year of AI (Al-Jazirah/SPA): https://www.al-jazirah.com/2026/20260311/ln13.htm ; regional dishes (Saudipedia): https://saudipedia.com/en/article/2423/society/food-and-drinks/list-of-regional-dishes-in-the-kingdom ; Architecture Map: https://saudipedia.com/en/saudi-architecture-characters-map
+- Influencer trustworthiness study (SDL, 2024): https://drepo.sdl.edu.sa/items/04927760-d891-4d85-a4a9-c9c75c3d6a27
+- Mother's Day 21 March (Think with Google): https://www.thinkwithgoogle.com/intl/en-145/consumer-insights/consumer-trends/mothers-day-2022-mena
+- Stated, secondary-only: Edelman 2024 boycott survey (Axios https://www.axios.com/2024/06/13/foreign-brand-politics-edelman-survey); YouGov 2025 persuasive brands (Gulf News https://gulfnews.com/business/retail/why-saudi-shoppers-love-buying-from-homegrown-retail-brands-1.500301242); PwC 2025 local preference https://www.pwc.com/m1/en/media-centre/2025/cost-technology-and-local-food-trends-reshape-consumer-choices-in-saudi-arabia.html ; VML Future Shopper 2025 (Campaign ME https://campaignme.com/uae-62-and-ksa-59-consumers-unhappy-with-online-shopping-vml-study-reveals/). Expat channel rows: no source (**unverified**).
 - MoF government salary schedule 2026: https://www.mof.gov.sa/mediacenter/Payroll/Pages/2026.aspx
 - MoC, e-stores register on the Business Platform instead of Maroof (2023): https://mc.gov.sa/en/mediacenter/News/Pages/29-03-23-02.aspx
 - Ad-platform conversion APIs (provider docs; check current setup): Meta https://developers.facebook.com/docs/marketing-api/conversions-api ; TikTok https://business-api.tiktok.com/portal/docs?id=1771100865818625 ; Snap https://developers.snap.com/api/marketing-api/Conversions-API ; Google https://support.google.com/google-ads/answer/9888656

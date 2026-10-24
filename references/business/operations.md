@@ -39,7 +39,7 @@ Setup, HR, Saudization, expat workflows, admin, finance. Names the platform and 
 
 ### HR and labour
 - **Contracts:** written and documented on Qiwa. Expat contracts are written and fixed-term; if no term is stated, the contract runs one year from the worker's actual start, and continued work renews it for a like period (Labor Law Art. 37 as amended, HRSD; **verify**); Saudi contracts can be fixed-term or indefinite. The probation period must be stated in the contract.
-- **Hours:** the standard is an 8-hour day or 48-hour week. Ramadan limits for Muslim employees (private sector 6 a day / 36 a week) and who they cover: `../core/calendar-time.md`. Overtime is paid at a premium; work on official holidays counts as overtime.
+- **Hours:** the standard is an 8-hour day or 48-hour week. Ramadan limits for Muslim employees (private sector 6 a day / 36 a week) and who they cover: `../core/calendar-time.md`. Overtime is paid at a premium; work on official holidays counts as overtime. Riyadh flexible-hours pilot (from 2 Jun 2026, 50+ entities, HRSD and the Royal Commission for Riyadh City): civil-service starts 05:30–09:30, Labour-Law entities 07:00–11:00; health and public education excluded (secondary-only, **verify** current scope).
 - **Leave:** statutory annual, sick, maternity, paternity, marriage, bereavement and Hajj leave all exist. Entitlements depend on service length and changed with the 2025 amendments; quote them from HRSD.
 - **Notice and termination:** notice must be written and give a lawful reason. The law lists serious causes that allow dismissal without notice, and the employee must first be given a chance to respond. Termination without a valid reason triggers compensation on top of EOSB.
 - **End-of-service benefit (EOSB, مكافأة نهاية الخدمة):** about half a month's wage per year for the first five years, then a full month per year, calculated on the last wage (Art. 84). On resignation: nothing under 2 years' service, one-third for 2–5 years, two-thirds for 5–10, full from 10 (Art. 85). Due in full on termination or contract expiry, except dismissals under the Art. 80 cases (**verify** on HRSD).
@@ -48,6 +48,8 @@ Setup, HR, Saudization, expat workflows, admin, finance. Names the platform and 
 - **Wage protection (WPS/Mudad):** salaries are paid by bank transfer to a Saudi account, and payroll files are uploaded monthly. Non-compliance blocks Qiwa services such as visas, renewals and transfers.
 - **GOSI:** Saudis pay pension and unemployment contributions, which are rising in steps for new entrants under the 2024 law. Expats are covered only for occupational hazards. Get rates from GOSI.
 - **Pay structure:** a package is usually basic pay plus housing and transport allowances. Basic pay is often a minority of the package, which affects GOSI and EOSB calculations. Health insurance is mandatory for all private-sector employees, Saudi and expat, and their covered family members (spouses, sons to 25, unmarried non-working daughters, fostered orphans); the employer pays the premium (Insurance Authority, which took over CHI's health-insurance mandate in 2024; **verify** scope and exceptions).
+- **Remote work:** 190,000 registered remote workers at Q2 2025, 85% of them women (HRSD, secondary-only). Offer remote or hybrid as a benefit to all; expect women candidates to weigh it (**inferred**).
+- **Employer value proposition for Saudi Gen Z:** lead with stability, growth, learning and flexibility (LinkedIn 2024, UAE and KSA combined: 74% of Gen Z put a stable, secure career first; secondary-only); avoid hustle framing (**inferred**).
 
 ### Saudization (Nitaqat)
 - **Bands:** employers are banded Platinum, High Green, Medium Green, Low Green or Red, based on their Saudi ratio for their activity and size.
@@ -78,11 +80,11 @@ Setup, HR, Saudization, expat workflows, admin, finance. Names the platform and 
 Also relevant: Nafath (national login), MISA (foreign investment, RHQ), Najiz (labour cases, powers of attorney), Ejar (leases, needed for Balady), Salamah (Civil Defense certificate) and HRDF (Saudi hiring subsidies).
 
 ### Admin norms
-- **Hours:** private offices run roughly Sunday to Thursday, 8 or 9 am to 5 or 6 pm; government offices close in the early afternoon; retail stays open late. Replies slow on Thursday afternoon and almost stop on Friday.
+- **Hours:** private offices run roughly Sunday to Thursday, 8 or 9 am to 5 or 6 pm; government offices close in the early afternoon; retail stays open late. Replies slow on Thursday afternoon and almost stop on Friday. In Ramadan, many private offices run ~09:00–15:00 and meetings move to the morning (Arab News PK, secondary-only; statutory limits and civil-service hours in `../core/calendar-time.md`); some staff log back in after taraweeh, but don't expect or chase late-night replies (**inferred**).
 - **Payroll timing:** many employers pay near the end of the Gregorian month. Paying before Eid, when Eid falls late in the month, is appreciated.
 - **Prayer:** short breaks for the prayers that fall in working hours, a prayer room (مصلى), and Dhuhr clear of meetings; times and scheduling in `../core/calendar-time.md`.
 - **Mixed workplaces** are lawful and normal. Provide separate restrooms and prayer areas, an anti-harassment policy and a complaint channel.
-- **Communication:** WhatsApp is the default for quick coordination. Keep official decisions in email or the HRMS, and personal data out of group chats.
+- **Communication:** WhatsApp is the default for quick coordination. Keep official decisions in email or the HRMS, and personal data out of group chats. Work messages default to text, with decisions in writing (`../language/communication-defaults.md` WhatsApp).
 - **Government Relations Officer (GRO, معقّب):** most companies have one, or use a service provider, to handle platform work and in-person visits.
 - **Summer midday outdoor-work ban:** outdoor work in direct sun is banned around midday through the summer months. Re-plan field, delivery and construction shifts, and check each year's announcement for the dates.
 - **Signage:** shop signs need Arabic, with any foreign-language name secondary. Follow the city's guide on Balady.
@@ -93,7 +95,7 @@ Follow the company's approved templates where they exist, and the conventions in
 - **Offer letter (عرض وظيفي):** job title, start date, location; contract type (fixed or indefinite) and probation; basic pay, housing and transport allowances, other benefits; hours and annual leave "as per the Labor Law"; a clause that the offer is subject to Qiwa contract documentation and that the Arabic text prevails; the deadline to sign.
 - **Salary certificate (تعريف بالراتب):** addressed "To whom it may concern" (إلى من يهمه الأمر); the company's Unified Number; the employee's name, nationality, and ID or Iqama number; job title and start date; total salary in figures and words, with the breakdown; the line "issued at the employee's request without liability"; signature and stamp.
 - **Experience certificate (شهادة خبرة):** the employee's identity, job title and dates of employment; a neutral or positive conduct line; the "issued at request" line. The employer must provide it free of charge when employment ends.
-- **Written warning (إنذار كتابي):** the violation, described precisely, with its date; the date the employee was investigated and heard; the article of the company's approved work regulations that was breached; the consequence of a repeat; the appeal window; the employee's acknowledgement. The penalty process requires written notice and a hearing: act promptly after discovering the violation, and check the statutory window.
+- **Written warning (إنذار كتابي):** the violation, described precisely, with its date; the date the employee was investigated and heard; the article of the company's approved work regulations that was breached; the consequence of a repeat; the appeal window; the employee's acknowledgement. The penalty process requires written notice and a hearing: act promptly after discovering the violation, and check the statutory window. Recognition can be public; warnings, PIPs, rankings and attendance lists stay private; publish no individual performance league tables (**inferred**).
 
 ### Finance basics
 - **Corporate bank accounts** need the CR or Unified Number, the Articles of Association, the MISA registration for foreign-owned companies (some banks still say "licence"), the National Address, signatories' IDs or Iqamas, and beneficial ownership details. Expect weeks of KYC and in-person signing.
@@ -112,6 +114,7 @@ Follow the company's approved templates where they exist, and the conventions in
 - [ ] Hire plans model the Nitaqat band, with quotas looked up on Qiwa or HRSD.
 - [ ] Deadlines, audits and launches avoid the last ten days of Ramadan and Eid.
 - [ ] Platform integrations rest on documented APIs (such as Wathq); otherwise the portal step is manual.
+- [ ] Corrective feedback, rankings and attendance stay private; work messaging defaults to text with written decisions.
 
 ## Sources
 
@@ -127,6 +130,8 @@ Check figures on HRSD, Qiwa, GOSI, Mudad, Muqeem, the Ministry of Commerce (MoC)
 - MoF government salary schedule 2026 (Friday → Thursday, Saturday → Sunday): https://www.mof.gov.sa/mediacenter/Payroll/Pages/2026.aspx (TLS/redirect errors on direct fetch Oct 2026; rule read from the search index)
 - MoC, Companies Law relief for micro and small companies (audit exemption, 2023): https://mc.gov.sa/ar/mediacenter/News/Pages/29-01-23-01.aspx
 - Etimad, RHQ exception service manual (Nov 2025): https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment
+- Riyadh flexible-hours pilot (DLA Piper): https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/flexible-working-hours-initiative-launched-to-ease-traffic ; remote workers Q2 2025 (Argaam): https://www.argaam.com/en/article/articledetail/id/1831391
+- Gen Z careers (LinkedIn via Gulf Business): https://gulfbusiness.com/en/2024/insights/gen-z-at-the-workplace-linkedin-survey-results ; Ramadan office hours (Arab News PK): https://www.arabnews.pk/node/2634669
 - Monsha'at, Estrdad initiative: https://monshaat.gov.sa/en/node/360739 ; progress update (Aug 2026): https://www.monshaat.gov.sa/en/node/507371
 - Kafalah: https://www.kafalah.gov.sa/en/Pages/default.aspx ; SVC: https://svc.com.sa (secondary coverage of fund counts: https://sharikatmubasher.com/media-hub/news/21539897/report-svcs-total-committed-capital-records-sar-45-bn?lang=en)
 - Official portals: https://qiwa.sa · https://www.gosi.gov.sa · https://mudad.com.sa · https://muqeem.sa · https://balady.gov.sa · https://business.sa · https://etimad.sa · https://zatca.gov.sa · https://misa.gov.sa · https://mc.gov.sa
