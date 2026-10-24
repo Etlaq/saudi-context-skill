@@ -4,6 +4,8 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 
 ## 2026-10-24
 
+- **Audit, de-slop and new references (afternoon):** Codex audit A01–A16 (`research/reports/content-audit-2026-10-24.md`) and a parallel de-slop pass; new `references/sectors/capital-markets.md`, `references/business/company-ownership.md`, `references/compliance/legal-system.md`, `references/core/government-directory.md`, `references/business/official-documents.md` and `references/business/best-practices.md`, from the stocks, legal and culture research reports; Quran, tafsir and hadith remain MCP-first with التفسير الميسر as the default tafsir; Nafath link updated (portal inferred at iam.gov.sa).
+
 - Audit and editorial review: [report](research/reports/content-audit-2026-10-24.md) records 16 findings and their corrections, supporting-research issues, source-access results and qualification limits. Simplified active prose, narrowed cultural and legal generalizations, aligned religious-text fallback and invoice/transfer examples, and corrected IBAN check digits and Python date validation. Documented ICU/hijridate disagreement and added reproducible evidence under `research/reports/audit-2026-10-24/`. Concurrent expansion beyond checkpoint `82435c4` remains separately identified in the report.
 
 - **Culture research** (`research/reports/Saudi culture and differences 2026.md`, `research/reports/Saudi cultural behaviour patterns.md`) applied: new `references/business/cultural-differences.md`; updates to business culture, marketing, content production, copywriting, dialects, communication defaults, digital product launch, sales and operations; new checklist items.

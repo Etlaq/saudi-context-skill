@@ -71,7 +71,7 @@ Starting points, not exhaustive; verify each one's current mandate and scope:
 
 Re-fetch laws, circulars, fees, thresholds, holiday dates, officeholders, provider support and statistics for every consequential use. This skill maps authorities and engineering questions; legal, tax and compliance opinions come from a licensed adviser.
 
-- Bureau of Experts: https://laws.boe.gov.sa/ ; Umm al-Qura gazette: https://uqn.gov.sa/
+- Bureau of Experts (intermittently unreachable from abroad, and it lags: it still listed the 2003 Copyright Law in Oct 2026; use uqn.gov.sa when they differ): https://laws.boe.gov.sa/ ; Umm al-Qura gazette: https://uqn.gov.sa/
 - SDAIA data-protection platform: https://dgp.sdaia.gov.sa/wps/portal/pdp/home/
 - SAMA Rulebook: https://rulebook.sama.gov.sa/en ; ZATCA: https://zatca.gov.sa/en/ ; CST: https://www.cst.gov.sa/en ; DGA: https://dga.gov.sa/en
 - Insurance Authority: https://www.ia.gov.sa/en (FAQ: https://www.ia.gov.sa/en/help-and-supports/faqs)

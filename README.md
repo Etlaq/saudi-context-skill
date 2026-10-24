@@ -23,13 +23,14 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 - Language and tone: register, dialect, communication defaults, copywriting, transcreation (English-to-Saudi-Arabic workflow, brand-voice template, termbase, Arabic plurals).
 - Arabic quality: a `references/language/arabic-slop.md` pass on every Arabic deliverable; Saudi verse forms, quoting and scansion (`references/language/poetry.md`).
 - Religious text: Quran, tafsir and hadith retrieved from named editions, cited and graded, with connector and primary-publisher options.
-- Business: marketing, content production (social and video scripts, creator briefs, shot lists, content calendar, community replies, AI-generated media), sales, business culture.
+- Business: marketing, content production (social and video scripts, creator briefs, shot lists, content calendar, community replies, AI-generated media), sales, business culture, a best-practices playbook (market entry, government relations, contracting and collection, compliance calendar, common mistakes).
 - Culture and behaviour: differences inside KSA (region, generation, expats), adapting content from other markets, what has relaxed vs not, consumer and digital behaviour.
 - Business automation: company setup, HR, Saudization, government platforms; company ownership (share classes, transfers, UBO, ESOPs).
 - Time and calendar: Asia/Riyadh, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan, Eid, prayer times, date storage.
 - Localization: RTL, bidi, digits, the riyal sign, typography, UI copy mechanics; forms and fields (entry, storage, validation, masking, per-field shapes and option lists); vehicle plates (the 17-letter mapping, reading order, plate form and storage).
 - Digital products: website and app launch (login, messaging, tracking consent, hosting, accessibility, app stores), Arabic SEO and site search, domains.
 - Compliance: VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency.
+- Legal system and documents: sources of law, in-force checks, courts and Najiz, contract drafting, arbitration, the compliance map; government directory; official documents, attestation and Apostille.
 - Sectors: food and beverage, real estate, tourism and hospitality, fintech, capital markets (Saudi Exchange, foreign access, investing abroad, investment content).
 - Worked examples: Ramadan campaign, landing page, sign-up flow, B2G letter, store policies.
 - Sources and tools: precedence, claim labels, which authority to check; MCP servers and APIs to query instead of memory.
@@ -40,10 +41,10 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 |---|---|
 | `SKILL.md` | Global defaults and the routing table |
 | `references/language/` | Dialects, communication defaults, copywriting, transcreation, Arabic slop, poetry, religious text |
-| `references/business/` | Marketing, content production, sales and e-commerce, operations, company ownership, business culture, cultural differences |
-| `references/core/` | Calendar and time, sources, tools and MCP servers |
+| `references/business/` | Marketing, content production, sales and e-commerce, operations, company ownership, official documents, best practices, business culture, cultural differences |
+| `references/core/` | Calendar and time, sources, tools and MCP servers, government directory |
 | `references/localization/` | Arabic UI, digital product launch, search and discovery, forms and fields, license plates, field shapes |
-| `references/compliance/` | Tax and e-invoicing, data protection |
+| `references/compliance/` | Tax and e-invoicing, data protection, legal system |
 | `references/sectors/` | Food and beverage, real estate, tourism and hospitality, fintech, capital markets |
 | `references/examples/` | Complete worked examples to adapt |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |

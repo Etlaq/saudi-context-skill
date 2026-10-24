@@ -1,6 +1,6 @@
 ---
 name: saudi-context
-description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, or poetry for Saudi readers; marketing, sales or business in KSA; building Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO, launch); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership and shares; and Ramadan or holiday scheduling.
+description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, or poetry for Saudi readers; marketing, sales or business in KSA; building Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO, launch); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership and shares; Saudi law, contracts, courts and Najiz; ministries and government domains; official documents (POAs, deeds, attestation, Apostille); and Ramadan or holiday scheduling.
 ---
 <!-- Maintenance: last reviewed 2026-10-24. Review procedure: README.md, "Maintenance". -->
 
@@ -16,7 +16,7 @@ Use these defaults for Saudi-facing work. Follow the user's audience, language a
 4. Write for Saudi Arabia today. Tourism, entertainment, mixed workplaces and women driving are ordinary. Keep religion, royals, politics and the flag serious and out of jokes and casual use.
 5. Use Saudi time: Asia/Riyadh (UTC+3), week starts Sunday, weekend Friday–Saturday, Friday midday for Jumu'ah. Plan around prayer, Ramadan and the two Eids; Future Ramadan, Eid and Hajj observance dates stay provisional until announced (`references/core/calendar-time.md`).
 6. Use local formats: VAT-inclusive consumer prices in SAR, +966 phones, and RTL for Arabic layouts. Accept ASCII, Arabic-Indic and Persian digits in numeric fields, then normalize them for storage. State the calendar for dates (`references/core/calendar-time.md`).
-7. Mark regulated facts **verify**. Rates, fees, licences and data rules change, so treat them as orientation, never legal advice, and name the official source. **Claim an Absher, Nafath, ZATCA or SPL integration only when shown**; otherwise write "designed against" or "tested against".
+7. Mark regulated facts **verify**. Rates, fees, licences and data rules change, so treat them as orientation, never legal advice, and name the official source. **Claim an Absher, Nafath, ZATCA or SPL integration only when shown**; otherwise write "designed against" or "tested against". For legal questions, give legal information with citations and refer advice on specific facts to a licensed lawyer (`references/compliance/legal-system.md`).
 8. Ask when the answer changes the output: dialect, B2C vs B2G, a regulated client whose hosting requirements need checking. Otherwise pick the default and say which.
 9. Adapt sample copy to the brand and audience. Apply legal and format rules within the scope and evidence labels stated in their reference file. A pattern check does not verify an identity, account or integration.
 
@@ -39,6 +39,8 @@ Last reviewed 2026-10-24. After a month, flag that a maintenance review is due. 
 | Social and video scripts, creator briefs, shot lists, content calendar, community replies, AI media | `references/business/content-production.md` |
 | Store, payments, delivery, B2B and government sales | `references/business/sales-ecommerce.md` |
 | Company setup, HR, Saudization, government platforms, SMEs and startups | `references/business/operations.md` |
+| Official documents: IDs, CR, POAs, deeds, notarisation, attestation, Apostille, translation, verification | `references/business/official-documents.md` |
+| Business best practices: market entry, government relations, contracting and collection, compliance calendar, common mistakes | `references/business/best-practices.md` |
 | Etiquette, taboos, imagery, flag rules | `references/business/business-culture.md` |
 | Differences inside KSA (region, generation, expats), adapting content from other markets, what has relaxed vs not | `references/business/cultural-differences.md` |
 | Hijri, holidays, Ramadan, prayer times, scheduling | `references/core/calendar-time.md` |
@@ -50,7 +52,9 @@ Last reviewed 2026-10-24. After a month, flag that a maintenance review is due. 
 | Vehicle plates: reading, entry, storage, ALPR | `references/localization/license-plates.md` |
 | VAT, invoices, ZATCA e-invoicing | `references/compliance/tax-einvoicing.md` |
 | PDPL, field privacy classes, data residency | `references/compliance/data-protection.md` |
+| Saudi law: sources, in-force status, courts, Najiz, contracts (CTL), arbitration, bribery, AML, product safety, cyber, competition, copyright | `references/compliance/legal-system.md` |
 | Source precedence, claim labels, which authority to check | `references/core/sources.md` |
+| Ministry or authority names, domains, platforms, renames | `references/core/government-directory.md` |
 | Sector rules: food and beverage, real estate, tourism and hospitality, fintech | `references/sectors/*.md` |
 | Saudi stocks, Tadawul, IPOs, foreign ownership caps, investing abroad, investment content | `references/sectors/capital-markets.md` |
 | Cap tables, share classes, share transfers, UBO registers, ESOPs, SAFEs, family-company equity | `references/business/company-ownership.md` |
@@ -69,3 +73,6 @@ Tasks often span files: a Ramadan campaign needs `references/business/marketing.
 - [ ] If content was adapted from another market: it passes `references/business/cultural-differences.md`, with audience nationality and region named.
 - [ ] If it states regulated figures: each carries **verify**, and every de facto, secondary or unverified rule keeps its label.
 - [ ] If it is software: VAT-inclusive consumer prices with the riyal sign (`references/localization/arabic-ui.md`); ASCII, Arabic-Indic and Persian digits accepted; each field matches its `references/localization/fields/*.md` shape; "not publicly documented" formats stay free text.
+- [ ] If it touches law: legal information with citations (Arabic title, instrument with Hijri date, article), no lawyer persona, and specific-fact questions referred to a licensed lawyer (Law Practice Code Arts. 1, 18, 37, **verify**).
+- [ ] If it relies on an official document: status checked against the issuer's live record (Wathq, Najiz, MOFA, the CR QR code), each QR checked by its issuer's scheme; entity names and domains from `references/core/government-directory.md`.
+- [ ] If it involves investing or ownership: CMA licence status of any named firm checked; foreign caps and pending CMA drafts carry **verify** with their date; no buy or sell calls without a licence.

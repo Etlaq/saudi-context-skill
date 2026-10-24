@@ -22,8 +22,10 @@ Tools for retrieving religious text, poetry, dates, statistics, company records 
 | National statistics (population, prices, labour) | GASTAT `stats.gov.sa`, `database.stats.gov.sa` | Web, downloads | `sources.md` |
 | Government open data | National Open Data Portal `open.data.gov.sa` | Web, downloads, some APIs | `sources.md` |
 | Verified company data (CR, Unified Number, owners) | Wathq `developer.wathq.sa` | Paid API, contract | `../business/operations.md` |
+| Laws in force, amendments | BOE `laws.boe.gov.sa`; Umm al-Qura `uqn.gov.sa` | Web | `../compliance/legal-system.md` |
+| Lawyer directory, POA and deed verification | Najiz `najiz.sa` | Web; API by agreement | `../business/official-documents.md` |
 | National Address lookup and validation | SPL National Address API `api.address.gov.sa` | API key, contract | `../localization/fields/contact-and-address.md` |
-| Identity login and verification | Nafath, Yakeen (via licensed providers) | Contracted integration only | `../localization/digital-product-launch.md` |
+| Identity login and verification | Nafath (portal inferred at `iam.gov.sa`), Yakeen (via licensed providers) | Contracted integration only | `../localization/digital-product-launch.md` |
 
 ## Core knowledge
 

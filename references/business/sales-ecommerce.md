@@ -77,7 +77,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 
 ### B2B sales
 - A senior decision-maker approves after procurement and technical teams evaluate. Plan for references, a pilot and the buyer's procurement timetable. Recaps and the written-proof threshold: `business-culture.md` Meetings and Contracts.
-- Local agency and distribution agreements fall under the Commercial Agencies Law and are registered with MoC. Get Saudi counsel on exclusivity and termination.
+- Local agency and distribution agreements fall under the Commercial Agencies Law and are registered with MoC. The 1962 law still applies; amendments are a draft (**secondary-only**; `../compliance/legal-system.md`). Get Saudi counsel on exclusivity and termination.
 - Large buyers may seek extended payment terms; consider advances or milestone billing for projects. Apply ZATCA e-invoicing rules when the supplier and supply are in scope (`../compliance/tax-einvoicing.md`).
 - Proposals: Arabic and English with a prevailing-language clause; an executive summary first; concrete Vision 2030, local content and Saudization sections (programs, KPIs, local jobs); answer RFPs in the buyer's template.
 

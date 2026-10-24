@@ -35,7 +35,7 @@ The following requirements depend on the organisation and processing:
 
 | Concept | What to know |
 |---|---|
-| Law | Personal Data Protection Law (Royal Decree M/19, 2021; amended by M/148, 2023). In force 14 Sep 2023; enforced since 14 Sep 2024. |
+| Law | Personal Data Protection Law (Royal Decree M/19 of 1443H (2021); amended by M/148 of 1444H (2023); decree numbers repeat across years, see `legal-system.md`). In force 14 Sep 2023; enforced since 14 Sep 2024. |
 | Regulator | SDAIA, via the National Data Governance Platform. A move of competence to NDMO was discussed; no evidence it has happened (unverified). |
 | Scope | Processing in KSA, and processing abroad of data about people in KSA |
 | Lawful bases | Assessed per purpose. Consent (default), explicit when it covers sensitive data, credit data or automated decisions; data subject's actual interest when unreachable; law or agreement; public-entity security/judicial needs; legitimate interest (excluded for sensitive data; documented assessment first) |

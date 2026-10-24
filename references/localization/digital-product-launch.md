@@ -112,7 +112,7 @@ Telecom and messaging: CST. Cybersecurity: NCA. Government digital standards: DG
 - NCA (ECC, CCC): https://nca.gov.sa
 - DGA: https://dga.gov.sa ; Platforms Code design system: https://design.dga.gov.sa
 - CST: https://www.cst.gov.sa
-- Nafath: https://nafath.sa
+- Nafath (National Single Sign-On): https://www.iam.gov.sa (Nafath's current home **inferred** from the site title; nafath.sa had no DNS from outside KSA on 24 Oct 2026; re-check from a Saudi IP)
 - WhatsApp Business Platform policy: https://business.whatsapp.com/policy
 - Apple App Store Review Guidelines (4.8 login services): https://developer.apple.com/app-store/review/guidelines/
 - StatCounter KSA mobile OS: https://gs.statcounter.com/os-market-share/mobile/saudi-arabia ; SCOP eGaming 2025: https://scop.sa/wp-content/uploads/2026/01/eGaming-english-1-1.pdf
