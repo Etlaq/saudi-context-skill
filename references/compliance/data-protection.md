@@ -9,7 +9,7 @@ PDPL, field classification, masking, cross-border transfers, hosting residency.
 - **National ID/Iqama numbers, passport numbers, IBANs, phones, emails and addresses are personal data** (not sensitive) under the PDPL. Minimize them, mask them in UI and logs, and delete on schedule; masking is often a sector or contractual requirement.
 - **Build data-subject rights in:** self-serve access/export, correction and deletion, answered within 30 days, with an audit log.
 - **Keep a breach runbook** (see Breach notification).
-- **Every cross-border transfer needs a legal route:** adequacy, or SDAIA safeguards (unmodified SCCs, binding common rules, an accreditation certificate). The Art. 4 special cases still require their own named safeguards. List every sub-processor and its country.
+- **Every cross-border transfer needs a legal route:** adequacy, or one of the five Art. 4(2) exemption cases with the safeguard that case names (unmodified SDAIA SCCs, binding common rules or an accreditation certificate). Record the case and its safeguard together; a safeguard with no case is not a route (**inferred** from Art. 4(1)). List every sub-processor and its country.
 - **Default to in-Kingdom hosting** (storage, backups, logs) for government, critical-infrastructure, finance (SAMA-regulated) or health clients, and have their compliance team confirm data classification.
 - **Privacy notice and consent text in Arabic and English:** purpose, legal basis, retention, recipients, transfers and rights.
 
@@ -50,8 +50,8 @@ PDPL, field classification, masking, cross-border transfers, hosting residency.
 - A transfer must not prejudice national security or vital interests, and protection must stay no lower than the PDPL's (Art. 29).
 - Legal routes (Transfer Regulation, amended Sep 2024):
   1. **Adequacy (Art. 3):** the destination is on SDAIA's list (whether a list has been published is unverified).
-  2. **Appropriate safeguards (Art. 4):** SDAIA Standard Contractual Clauses (four modules, governed by Saudi law, used unmodified), binding common rules for groups, or an accreditation certificate. These exempt the adequacy conditions of PDPL Art. 29(2)(b)–(c); they do not remove the transfer's other conditions.
-- **Art. 4 special cases are not safeguard-free.** Each keeps a named safeguard: government-to-government (data-protection clauses in the agreement); occasional or limited transfers (SCCs or an accredited recipient; no sensitive data); central processing in a multinational group (binding common rules, SCCs or an accredited recipient); a service delivered to the data subject (accredited recipient; no sensitive data); scientific research (minimum data, SCCs or an accredited recipient; no sensitive data). Without the safeguard the exemption lapses and the transfer stops (Art. 6).
+  2. **Art. 4(2) exemption cases:** the controller is exempt from the conditions of PDPL Art. 29(2)(b)–(c) only in the listed cases, and only with that case's safeguard (Art. 4(1)): SDAIA Standard Contractual Clauses (four modules, governed by Saudi law, used unmodified), binding common rules for groups, or an accreditation certificate. The transfer's other conditions still apply.
+- **Record each Art. 4 transfer as case plus safeguard:** government-to-government (data-protection clauses in the agreement); occasional or limited transfers (SCCs or an accredited recipient; no sensitive data); central processing in a multinational group (binding common rules, SCCs or an accredited recipient); a service delivered to the data subject (accredited recipient; no sensitive data); scientific research (minimum data, SCCs or an accredited recipient; no sensitive data). Without the safeguard the exemption lapses and the transfer stops (Art. 6).
 - PDPL Art. 29 lifts its conditions only in extreme necessity to protect a person's life or vital interests, or to prevent, test for or treat disease.
 - Keep a **risk assessment** before every Art. 4 transfer and before continuous or large-scale sensitive-data transfers (Art. 7).
 - **Tooling counts:** logs, backups, analytics, error tracking, AI/LLM APIs and support tooling that copy personal data abroad are transfers. A CDN that terminates TLS outside the Kingdom sees the data in clear; use DNS-only routing or a Saudi-pinned region where residency matters (**inferred** from PDPL Art. 29). Ad pixels and analytics tags from a launch perspective: `../localization/digital-product-launch.md`.
@@ -97,7 +97,7 @@ Mask identifiers in lists and logs to the last four characters. Field formats: `
 | **NCA CCC-2:2024** | Cloud providers and tenants serving those entities. |
 | **Government Cloud First Policy** (MCIT, October 2020; earlier text a February 2019 draft; approval status **unverified**) | Government entities (excluding SAMA and defence/security bodies). Level 1–2 (top secure, secure) data goes to the government cloud (NIC) if it meets the requirements, otherwise approved internal hosting; Level 3 (restricted) needs NDMO approval for commercial government cloud; Level 4 (open) may use commercial government cloud providers. **verify** against current DGA/NDMO rules. |
 | **CST cloud regulations** | Providers are licensed by class; higher classes may host more sensitive government data. |
-| **SAMA** | Cyber Security Framework; cloud use needs SAMA approval before contracting, and in principle only cloud services located in Saudi Arabia; services outside need explicit SAMA approval (SAMA Rulebook, Cloud Computing; **verify** the current version). |
+| **SAMA** | Cyber Security Framework 3.4.3; public and hybrid cloud use needs SAMA approval before contracting (private cloud is out of scope), and in principle only cloud services located in Saudi Arabia; services outside need explicit SAMA approval (SAMA Rulebook, Cloud Computing; **verify** the current version). |
 
 As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) and an Alibaba partner region (Riyadh) were reported GA; Microsoft is expected in November 2026 and AWS in December 2026, and neither was live yet. Confirm on the provider's region page.
 
@@ -118,7 +118,7 @@ As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) an
 - [ ] ID document copies are collected only where a law or a competent authority requires them, and destroyed after the purpose.
 - [ ] The sensitive-data list is the 2023 one, without credit or location data (old law-firm summaries still list them).
 - [ ] IDs, IBANs and phones are called personal data; health is the sensitive example.
-- [ ] SCC transfers use SDAIA's SCCs, unmodified.
+- [ ] Each non-adequacy transfer records its Art. 4(2) case and that case's safeguard; SCCs are SDAIA's, unmodified.
 - [ ] Government, bank and hospital projects default to in-Kingdom hosting, and cloud region availability was checked on the provider's page.
 
 ## Sources
@@ -127,7 +127,7 @@ Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud reg
 - PDPL text (SDAIA): https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL
 - Implementing Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2
 - SAMA Rulebook, Cloud Computing: https://rulebook.sama.gov.sa/en/343-cloud-computing-0
-- Transfer Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/RegulationonPersonalDataTransferOutsidetheKingdom
+- Transfer Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/RegulationonPersonalDataTransferOutsidetheKingdom ; English PDF: https://sdaia.gov.sa/Documents/RegulationonPersonalDataEN.pdf ; update announcement (SPA): https://spa.gov.sa/en/w2163905
 - SDAIA Standard Contractual Clauses: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/StandardContractualClauses
 - Controller registration rules: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/Rulesandguidelinesp2
 - NCA ECC-2:2024: https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf ; CCC: https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/

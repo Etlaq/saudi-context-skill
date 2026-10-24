@@ -8,7 +8,7 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 - **No licence, no live product.** Holding funds, lending, issuing a wallet, initiating payments or reading bank data each needs its own SAMA licence or sandbox permit. Integrating a licensed PSP is not the same thing (`../business/sales-ecommerce.md`). Say "licensed by SAMA" only when the entity appears on SAMA's licensed-entities list.
 - **Finance ads show the APR** (معدل النسبة السنوي) and the finance term, and no other rate such as the term cost. Arabic is the ad language. The ad states that the firm is supervised by SAMA (rules below, **verify**).
 - **Remote onboarding uses Nafath biometric verification** at high assurance or above, for any SAMA-supervised institution. SMS OTP alone is not enough (SAMA circular 44037856, **verify**).
-- **Host in the Kingdom by default.** A SAMA-regulated client needs SAMA approval before using any cloud service, and explicit approval for cloud outside Saudi Arabia (Cyber Security Framework 3.4.3, **verify**). Detail: `../compliance/data-protection.md`.
+- **Host in the Kingdom by default.** A SAMA-regulated client needs SAMA approval before using a public or hybrid cloud service (private cloud is out of scope), and explicit approval for cloud outside Saudi Arabia (Cyber Security Framework 3.4.3, **verify**). Detail: `../compliance/data-protection.md`.
 - **Write Sharia-structured products in Sharia terms.** Say ربح or هامش الربح and تكلفة الأجل rather than فائدة, and name the contract (مرابحة، تورق، إجارة). Show the APR anyway, as SAMA requires. The wording is **de facto**; the APR duty is regulatory.
 
 ## Decision guide
@@ -80,7 +80,7 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 - [ ] Finance ads show the APR and term, in Arabic, with the supervision statement; no term-cost rate is shown alone.
 - [ ] BNPL copy shows no consumer fee beyond permitted late or collection charges; instalments ≤ 12; consent pop-ups present.
 - [ ] Remote onboarding uses Nafath biometric; SMS OTP is not the only factor; Yaqeen or Nafath described as integrated only when it is live.
-- [ ] Hosting and cloud plan noted as needing SAMA approval (`../compliance/data-protection.md`).
+- [ ] Hosting plan noted; public or hybrid cloud use needs SAMA approval (`../compliance/data-protection.md`).
 - [ ] Islamic-product names and claims cleared by the Shariah committee; profit wording, not interest.
 - [ ] Every capital, cap, fee and date carries **verify**; open-banking PIS status rechecked.
 

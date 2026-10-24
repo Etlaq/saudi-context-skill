@@ -29,9 +29,34 @@
 // U+202A-202E (embeddings/overrides) are deliberately NOT stripped: unexpected
 // controls in identifiers are treated as spoofing (arabic-ui.md) and fail shape.
 const BIDI_RE = /[‎‏؜⁦-⁩]/g;
-// Whitespace (incl. NBSP) and dash-like characters, removed only where the
-// field rules say spaces/dashes are accepted (IDs, phones, IBAN, VAT, UNN).
-const SPACE_DASH_RE = /[\s  \-‐-―−]+/g;
+// One explicit whitespace set, identical in both twins (Python \s / str.strip()
+// and JS \s / trim() disagree, e.g. on U+FEFF, U+0085 and U+001C-001F).
+// Listed one by one on purpose: no range may touch U+202A-202E.
+export const WHITESPACE_CODEPOINTS = [
+  0x0009, 0x000a, 0x000b, 0x000c, 0x000d, 0x0020, 0x0085, 0x00a0, 0x1680,
+  0x2000, 0x2001, 0x2002, 0x2003, 0x2004, 0x2005, 0x2006, 0x2007, 0x2008,
+  0x2009, 0x200a, 0x2028, 0x2029, 0x202f, 0x205f, 0x3000, 0xfeff,
+];
+const WS_CLASS = WHITESPACE_CODEPOINTS.map((cp) => "\\u" + cp.toString(16).padStart(4, "0")).join("");
+const WS_RE = new RegExp(`[${WS_CLASS}]+`);
+const WS_TRIM_RE = new RegExp(`^[${WS_CLASS}]+|[${WS_CLASS}]+$`, "g");
+// Dash-like characters: hyphen-minus, U+2010-2015, U+2212.
+const DASH_CLASS = "\\-\\u2010-\\u2015\\u2212";
+
+// Embedding/override controls U+202A-202E: checked on the RAW value, before any
+// normalisation or label stripping, and rejected as spoofing (arabic-ui.md).
+const BIDI_OVERRIDE_RE = /[\u202a-\u202e]/;
+
+// Whitespace and dash-like characters, removed only where the field rules say
+// spaces/dashes are accepted (IDs, phones, IBAN, VAT, UNN).
+const SPACE_DASH_RE = new RegExp(`[${WS_CLASS}${DASH_CLASS}]+`, "g");
+
+// null/undefined -> "" (so they get the *.required key); anything else -> String().
+const text = (value) => (value == null ? "" : String(value));
+const hasBidiOverride = (value) => BIDI_OVERRIDE_RE.test(text(value));
+const stripWs = (s) => s.replace(WS_TRIM_RE, "");
+// Code points, like Python len(); .length counts UTF-16 units.
+const cpLen = (s) => Array.from(s).length;
 
 /**
  * Map Arabic-Indic (U+0660-0669) and Persian (U+06F0-06F9) digits to ASCII and
@@ -40,7 +65,7 @@ const SPACE_DASH_RE = /[\s  \-‐-―−]+/g;
  * pasted bidi marks").
  */
 export function normalizeDigits(value, stripSpacesDashes = false) {
-  let s = String(value)
+  let s = text(value)
     .replace(/[٠-٩]/g, (c) => String(c.charCodeAt(0) - 0x0660))
     .replace(/[۰-۹]/g, (c) => String(c.charCodeAt(0) - 0x06f0))
     .replace(BIDI_RE, "");
@@ -85,6 +110,7 @@ export function luhnOk(digits) {
 export function nationalId(value, { citizenOnly = false } = {}) {
   const s = normalizeDigits(value, true);
   const fail = (key, kind = null) => ({ ok: false, value: s, kind, luhn_ok: null, error_key: key });
+  if (hasBidiOverride(value)) return fail("id.format");
   if (s === "") return fail("id.required");
   if (!/^[0-9]{10}$/.test(s)) return fail("id.format");
   if (s[0] !== "1" && s[0] !== "2") return fail("id.kind");
@@ -102,7 +128,7 @@ export function nationalId(value, { citizenOnly = false } = {}) {
 // A pasted label such as "جوال: " or "Mobile -" before the number.
 const LEADING_LABEL_RE = /^[^0-9+]*/;
 // Separators people type inside a number: whitespace, dashes, brackets, dots.
-const PHONE_SEP_RE = /[\s  \-‐-―−().]+/g;
+const PHONE_SEP_RE = new RegExp(`[${WS_CLASS}${DASH_CLASS}().]+`, "g");
 
 /**
  * Normalise a Saudi mobile to E.164 +9665XXXXXXXX.
@@ -120,8 +146,10 @@ const PHONE_SEP_RE = /[\s  \-‐-―−().]+/g;
  *                code, too many digits, stray characters).
  */
 export function mobile(value) {
-  let s = normalizeDigits(value).trim().replace(LEADING_LABEL_RE, "").replace(PHONE_SEP_RE, "");
   const r = (state, key, e164 = null) => ({ ok: state === "complete", state, e164, error_key: key });
+  // Before label stripping, which would otherwise eat a leading U+202E.
+  if (hasBidiOverride(value)) return r("invalid", "phone.format");
+  const s = stripWs(normalizeDigits(value)).replace(LEADING_LABEL_RE, "").replace(PHONE_SEP_RE, "");
 
   if (s === "") return r("partial", "phone.required");
   // Extra characters make the field invalid (forms-and-fields.md "Keep every character").
@@ -163,6 +191,7 @@ export function mobile(value) {
  */
 export function vatNumber(value) {
   const s = normalizeDigits(value, true);
+  if (hasBidiOverride(value)) return { ok: false, error_key: "vat.format", value: s, vat_group: null };
   if (s === "") return { ok: false, error_key: "vat.required", value: s, vat_group: null };
   if (!/^3[0-9]{13}3$/.test(s)) return { ok: false, error_key: "vat.format", value: s, vat_group: null };
   return { ok: true, error_key: null, value: s, vat_group: s[10] === "1" };
@@ -178,6 +207,7 @@ export function vatNumber(value) {
  */
 export function unifiedNumber(value, { acceptLegacyCr = false, relaxLength = false } = {}) {
   const s = normalizeDigits(value, true);
+  if (hasBidiOverride(value)) return { ok: false, error_key: "unn.format", value: s, kind: null };
   if (s === "") return { ok: false, error_key: "unn.required", value: s, kind: null };
   const unnRe = relaxLength ? /^7[0-9]{8,9}$/ : /^7[0-9]{9}$/;
   if (unnRe.test(s)) return { ok: true, error_key: null, value: s, kind: "unn" };
@@ -227,9 +257,10 @@ function mod97(s) {
 export function iban(value) {
   const s = normalizeDigits(value, true).toUpperCase();
   const fail = (key) => ({ ok: false, error_key: key, value: s, bank_code: null, bank_ar: null, bank_en: null });
+  if (hasBidiOverride(value)) return fail("iban.format");
   if (s === "") return fail("iban.required");
   if (!s.startsWith("SA")) return fail("iban.country");
-  if (s.length !== 24) return fail("iban.length");
+  if (cpLen(s) !== 24) return fail("iban.length");
   if (!/^SA[0-9]{4}[A-Z0-9]{18}$/.test(s)) return fail("iban.format");
   if (mod97(s) !== 1) return fail("iban.checksum");
   const code = s.slice(4, 6);
@@ -240,6 +271,11 @@ export function iban(value) {
 // ---------------------------------------------------------------------------
 // Amounts (business-and-money.md "Amount input")
 // ---------------------------------------------------------------------------
+
+// At most 15 integer digits (< 10^15 SAR): the halala value stays below 10^17,
+// inside signed 64-bit / SQL bigint, and the Python twin never hits its int()
+// digit limit. BigInt is still needed here (10^17 > 2^53). Leading zeros count.
+export const AMOUNT_MAX_INT_DIGITS = 15;
 
 const AMOUNT_RE = /^([0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)(?:\.([0-9]+))?$/;
 
@@ -256,7 +292,8 @@ const AMOUNT_RE = /^([0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)(?:\.([0-9]+))?$/;
  * (more decimals, ZATCA) need a different parser at their own scale.
  */
 export function parseAmount(value) {
-  const s = normalizeDigits(value).trim().replace(/٬/g, ",").replace(/٫/g, ".");
+  if (hasBidiOverride(value)) return { ok: false, error_key: "amount.format", halalas: null };
+  const s = stripWs(normalizeDigits(value)).replace(/٬/g, ",").replace(/٫/g, ".");
   if (s === "") return { ok: false, error_key: "amount.required", halalas: null };
   const m = AMOUNT_RE.exec(s);
   if (!m) {
@@ -266,6 +303,7 @@ export function parseAmount(value) {
   const frac = m[2] ?? "";
   if (frac.length > 2) return { ok: false, error_key: "amount.decimals", halalas: null };
   const whole = m[1].replace(/,/g, "");
+  if (whole.length > AMOUNT_MAX_INT_DIGITS) return { ok: false, error_key: "amount.too_long", halalas: null };
   return { ok: true, error_key: null, halalas: BigInt(whole) * 100n + BigInt(frac.padEnd(2, "0")) };
 }
 
@@ -301,13 +339,13 @@ function lightStem(token) {
  * 5. Optional light stemming of «ال», «و», «ب», «ل», «ف» prefixes when the
  *    remainder is at least STEM_MIN_REMAINDER letters. Don't use it for names.
  */
-export function arabicSearchNormalize(text, { foldHamza = true, lightStem: stem = false } = {}) {
-  let s = String(text).normalize("NFKC");
+export function arabicSearchNormalize(input, { foldHamza = true, lightStem: stem = false } = {}) {
+  let s = text(input).normalize("NFKC");
   s = normalizeDigits(s); // also strips bidi marks (step 4), harmless here
   s = s.replace(TASHKEEL_RE, "");
   s = s.replace(foldHamza ? FOLD_RE : FOLD_NO_HAMZA_RE, (c) => FOLD[c]);
   s = s.toLowerCase().replace(BIDI_RE, "");
-  if (stem) s = s.split(/\s+/).filter(Boolean).map(lightStem).join(" ");
+  if (stem) s = s.split(WS_RE).filter(Boolean).map(lightStem).join(" ");
   return s;
 }
 
@@ -332,9 +370,14 @@ const HIJRI_FMT = new Intl.DateTimeFormat("en-SA-u-ca-islamic-umalqura-nu-latn",
 /**
  * Gregorian -> Umm al-Qura parts. The date is fixed at 12:00 UTC and formatted
  * in the UTC zone to avoid off-by-one errors at midnight.
+ *
+ * year, month and day must be finite integers (year 1-9999, month 1-12,
+ * day 1-31); anything else is "date.invalid" before any Date is built.
  */
 export function gregorianToHijri(year, month, day, { minYear = ICU_MIN_YEAR, maxYear = ICU_MAX_YEAR } = {}) {
   const fail = (key) => ({ ok: false, error_key: key, hijri: null });
+  if (![year, month, day].every(Number.isInteger)) return fail("date.invalid");
+  if (!(year >= 1 && year <= 9999 && month >= 1 && month <= 12 && day >= 1 && day <= 31)) return fail("date.invalid");
   if (HIJRI_FMT.resolvedOptions().calendar !== "islamic-umalqura") return fail("date.converter_missing");
   const d = new Date(Date.UTC(year, month - 1, day, 12));
   d.setUTCFullYear(year); // Date.UTC maps years 0-99 to 1900-1999
@@ -435,6 +478,39 @@ function selfTest() {
   check("amount 3 decimals", parseAmount("1.234").error_key, "amount.decimals");
   check("amount arabic comma", parseAmount("1،5").error_key, "amount.format");
   check("amount negative", parseAmount("-5").error_key, "amount.format");
+
+  // Shared adversarial vectors (identical in saudi_fields.py): explicit
+  // whitespace set, U+202A-202E rejected before any stripping, amount bound.
+  for (const inp of ["\ufeff1000000008", "\u00851000000008", "1000000008\u0085", "\u20071000000008\u202f"]) {
+    check(`adv id ws ${JSON.stringify(inp)}`, nationalId(inp).ok, true);
+  }
+  for (const inp of ["\u001c1000000008", "\u202a1000000008", "\u202d1000000008", "1000000008\u202e"]) {
+    check(`adv id format ${JSON.stringify(inp)}`, nationalId(inp).error_key, "id.format");
+  }
+  check("adv id undefined", nationalId(undefined).error_key, "id.required");
+  for (const inp of ["0501234567\u0085", "\ufeff0501234567", "\u00a0050\u2007123\u202f4567"]) {
+    check(`adv mobile ws ${JSON.stringify(inp)}`, mobile(inp).e164, "+966501234567");
+  }
+  for (const inp of ["\u202e0501234567", "\u202d0501234567", "\u202eجوال: 0501234567", "0501234567\u202c"]) {
+    r = mobile(inp);
+    check(`adv mobile override ${JSON.stringify(inp)}`, [r.state, r.error_key], ["invalid", "phone.format"]);
+  }
+  check("adv mobile undefined", mobile(undefined).error_key, "phone.required");
+  check("adv vat override", vatNumber("\u202a300000000000003").error_key, "vat.format");
+  check("adv unn override", unifiedNumber("\u202c7001234567").error_key, "unn.format");
+  check("adv iban override", iban("\u202eSA0380000000608010167519").error_key, "iban.format");
+  check("adv iban astral", iban("SA038000000060801016751\u{1d7cf}").error_key, "iban.format");
+  check("adv amount 15 digits", parseAmount("9".repeat(15)).halalas, 99999999999999900n);
+  for (const inp of ["1" + "0".repeat(15), "1,000,000,000,000,000", "1".repeat(4301), "0".repeat(16)]) {
+    check(`adv amount too long ${inp.length}`, parseAmount(inp).error_key, "amount.too_long");
+  }
+  check("adv amount ws", parseAmount("\ufeff12\u0085").halalas, 1200n);
+  check("adv amount override", parseAmount("\u202e12").error_key, "amount.format");
+  check("adv search ws split", arabicSearchNormalize("والمدينة\u0085بالرياض", { lightStem: true }), "مدينه رياض");
+  check("adv search undefined", arabicSearchNormalize(undefined), "");
+  for (const ymd of [[2026.5, 10, 24], [2026, 10.5, 24], [2026, 10, 24.5], [true, 1, 1], ["2026", 10, 24], [10000, 1, 1], [2026, 13, 1]]) {
+    check(`adv hijri invalid ${JSON.stringify(ymd)}`, gregorianToHijri(...ymd).error_key, "date.invalid");
+  }
 
   // Search normaliser (search-and-discovery.md)
   check("search mecca", arabicSearchNormalize("مكة"), arabicSearchNormalize("مكه"));

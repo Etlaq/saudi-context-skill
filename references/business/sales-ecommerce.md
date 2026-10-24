@@ -32,7 +32,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 ### Online store rules (verify current text)
 - The **E-Commerce Law** applies to stores serving consumers in KSA, including foreign sellers.
 - **Required disclosures:** identity and contact details, CR, product details, full price with taxes and fees, payment and delivery terms, warranty.
-- **Consumer rights:** a 7-day withdrawal window from receipt for unused goods (**verify**) (with standard exclusions such as custom-made items, opened media and perishables). Defective goods stay returnable. The customer can cancel and get a refund when delivery is more than 15 days late (**verify**).
+- **Consumer rights:** a 7-day withdrawal window from receipt for unused goods (**verify**) (with standard exclusions such as custom-made items, opened media and perishables). Defective goods stay returnable. Late delivery (Art. 14): unless the parties agreed another period, the customer can rescind and recover what they paid plus costs caused by the delay when delivery runs more than 15 days from contracting (no agreed date), or more than 15 days past the agreed date; force majeure excepted, and the seller must notify any expected delay. The Arabic text controls; the English translation reads "agree to extend" where the Arabic says "another period" (**verify**).
 - **Complaints** reach MoC fast: the «بلاغ تجاري» app and the 1900 hotline handled ~210,900 reports in Q3 2026 at ~36 hours on average, with online stores the largest category (~101,700) (secondary-only). Resolve delivery and refund issues within a day (**inferred**).
 - Publish terms, returns and privacy policy in Arabic. The Arabic text is what counts in a dispute.
 
@@ -161,7 +161,7 @@ E-commerce, consumer and franchise rules: MoC. Procurement: Ministry of Finance 
 - SAMA: https://sama.gov.sa
 - MoC, nine rules for discounts and promotional offers (2022): https://mc.gov.sa/en/mediacenter/News/Pages/26-09-22-01.aspx
 - Etimad, RHQ exception service manual (Nov 2025): https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment
-- E-Commerce Law (English): https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf
+- E-Commerce Law (English): https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf ; Arabic (BOE, controlling): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/360de590-0286-4fa5-a243-aa9100c31979/1
 - New procurement law approval: https://www.mof.gov.sa/en/mediacenter/News/Pages/News_05082026.aspx
 - MoC complaints, Q3 2026 (Sabq): https://sabq.org/article/7omswt4 ; (Slaati): https://slaati.com/2026/10/20/p2874618.html
 - SAMA, electronic payments 2025: https://sama.gov.sa/en-US/MediaCenter/News/Pages/news-1139.aspx ; contactless (MEA Tech Watch): https://meatechwatch.com/?p=25062 ; mada e-commerce 2025 (Okaz): https://www.okaz.com.sa/economy/na/2228181

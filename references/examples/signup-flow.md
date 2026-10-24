@@ -47,25 +47,31 @@ Buttons: «متابعة» / Continue, «إعادة إرسال الرمز» / Res
 | Key | Arabic | English |
 |---|---|---|
 | `phone.required` | يُرجى إدخال رقم الجوال. | Enter your mobile number. |
-| `phone.invalid` | رقم الجوال غير صحيح. مثال: 0501234567 | That mobile number isn't valid. Example: 0501234567 |
-| `phone.notMobile` | نرسل رمز التحقق برسالة نصية، لذا نقبل أرقام الجوال السعودية فقط. | We send the code by SMS, so we accept Saudi mobile numbers only. |
+| `phone.format` | رقم الجوال غير صحيح. مثال: 0501234567 | That mobile number isn't valid. Example: 0501234567 |
+| `phone.incomplete` | رقم الجوال ناقص. مثال: 0501234567 | That mobile number is incomplete. Example: 0501234567 |
+| `phone.too_long` | رقم الجوال أطول من اللازم. مثال: 0501234567 | That mobile number is too long. Example: 0501234567 |
+| `phone.country` | رمز الدولة غير مدعوم. نقبل أرقام الجوال السعودية فقط. | That country code isn't supported. We accept Saudi mobile numbers only. |
+| `phone.not_mobile` | نرسل رمز التحقق برسالة نصية، لذا نقبل أرقام الجوال السعودية فقط. | We send the code by SMS, so we accept Saudi mobile numbers only. |
 | `otp.incomplete` | أدخل الرمز المكوّن من 6 أرقام. | Enter the 6-digit code. |
 | `otp.wrong` | الرمز غير صحيح. تحقّق منه وأعد إدخاله. | That code isn't right. Check it and try again. |
 | `otp.expired` | انتهت صلاحية الرمز. اطلب رمزًا جديدًا. | This code has expired. Request a new one. |
 | `otp.locked` | تجاوزت عدد المحاولات المسموح بها. يمكنك طلب رمز جديد الساعة {time}. | Too many attempts. You can request a new code at {time}. |
-| `otp.resendLimit` | طلبت الرمز 3 مرات. يمكنك طلبه مجددًا الساعة {time}. | You've requested the code 3 times. Try again at {time}. |
+| `otp.resend_limit` | طلبت الرمز 3 مرات. يمكنك طلبه مجددًا الساعة {time}. | You've requested the code 3 times. Try again at {time}. |
 | `name.required` | يُرجى إدخال اسمك. | Enter your name. |
-| `name.tooLong` | يجب ألا يزيد الاسم على 100 حرف. | Names can be up to 100 characters. |
-| `address.shortInvalid` | العنوان المختصر 4 حروف إنجليزية ثم 4 أرقام، مثل RRRD2929. | A short address is 4 letters then 4 digits, like RRRD2929. |
+| `name.too_long` | يجب ألا يزيد الاسم على 100 حرف. | Names can be up to 100 characters. |
+| `address.short_invalid` | العنوان المختصر 4 حروف إنجليزية ثم 4 أرقام، مثل RRRD2929. | A short address is 4 letters then 4 digits, like RRRD2929. |
 | `address.building` | رقم المبنى 4 أرقام. | The building number has 4 digits. |
 | `address.additional` | الرقم الإضافي 4 أرقام. | The additional number has 4 digits. |
 | `address.postal` | الرمز البريدي 5 أرقام. | The postal code has 5 digits. |
 | `address.city` | اختر المدينة من القائمة. | Select a city from the list. |
-| `id.shape` | رقم الهوية أو الإقامة 10 أرقام، يبدأ بـ 1 أو 2. | A National ID or Iqama number has 10 digits and starts with 1 or 2. |
+| `id.required` | يُرجى إدخال رقم الهوية أو الإقامة. | Enter your National ID or Iqama number. |
+| `id.format` | رقم الهوية أو الإقامة 10 أرقام. | A National ID or Iqama number has 10 digits. |
+| `id.kind` | رقم الهوية يبدأ بـ 1، ورقم الإقامة يبدأ بـ 2. | A National ID starts with 1 and an Iqama number with 2. |
 | `id.checksum` | تأكد من الأرقام المدخلة. إن كان الرقم صحيحًا، اضغط «متابعة» وسنتحقق منه. | Please check the digits. If the number is correct, tap Continue and we'll verify it. |
-| `id.issuerMismatch` | لم تتطابق البيانات مع سجلات الجهة المصدرة. تأكد من الرقم وأعد المحاولة. | The details didn't match the issuer's records. Check the number and try again. |
+| `id.issuer_mismatch` | لم تتطابق البيانات مع سجلات الجهة المصدرة. تأكد من الرقم وأعد المحاولة. | The details didn't match the issuer's records. Check the number and try again. |
 | `network` | تعذّر الاتصال. تحقّق من الإنترنت وأعد المحاولة. | Couldn't connect. Check your internet and try again. |
 
+- `phone.*` and `id.*` keys are the ones `scripts/saudi_fields.py` returns (`phone.incomplete` is held until blur; `id.citizen_only` is unused, since residents can be providers). `otp.*`, `name.*`, `address.*`, `network` and `id.issuer_mismatch` are app or server keys.
 - `id.checksum` is the **de facto** Luhn check: calm wording; the user confirms and continues, and the record is flagged for issuer verification, never a hard block.
 - Remaining-attempt counts use CLDR plural keys, one full sentence per form («تبقّت محاولتان»، «تبقّت 3 محاولات»), not `${n}` in one string.
 - `{time}` is formatted in Asia/Riyadh with Western digits (`ar-SA-u-nu-latn`).

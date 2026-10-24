@@ -39,7 +39,7 @@ Purpose: a complete Arabic landing page for a consumer grocery-delivery app, in 
 | Benefit (Saudi spoken heading) | Proof line (MSA) |
 |---|---|
 | توصيل خلال 45 دقيقة | متوسط زمن التوصيل في الرياض خلال آخر 90 يومًا: [fill] دقيقة. |
-| خضار وفاكهة طازجة، أو نبدّلها | إذا وصلك صنف تالف، صوّره من التطبيق خلال 24 ساعة، ونستبدله أو نعيد قيمته. |
+| خضار وفاكهة طازجة، أو نبدّلها | إذا وصلك صنف تالف، نستبدله أو نعيد قيمته. صوّره من التطبيق، ويُفضَّل خلال 24 ساعة لنسرّع المعالجة. |
 | اختر موعد التوصيل اللي يناسبك | مواعيد كل ساعة، ويمكنك تغيير الموعد قبل تجهيز الطلب. |
 | ادفع بالطريقة اللي تريحك | مدى، وApple Pay، والبطاقات الائتمانية، والتقسيط مع تابي. |
 
@@ -63,7 +63,7 @@ Logos stay unmirrored. Real reviews only, with the customer's permission; no sto
 | الرياض، باقي الأحياء | في اليوم التالي | 15 ر.س |
 | خارج الرياض | لا نوصّل حاليًا | — |
 
-> **الاسترجاع:** يحق لك إرجاع المنتجات غير القابلة للتلف خلال 7 أيام من الاستلام، بحالتها الأصلية ودون استخدام. تُستثنى الأطعمة الطازجة والمبرّدة، ويُستبدل التالف منها أو تُعاد قيمته وفق سياسة الطازج أعلاه. [سياسة الاسترجاع كاملة]
+> **الاسترجاع:** يحق لك إرجاع المنتجات غير القابلة للتلف خلال 7 أيام من الاستلام، بحالتها الأصلية ودون استخدام. تُستثنى الأطعمة الطازجة والمبرّدة من العدول، ويبقى حقك في استبدال التالف أو المعيب منها أو استرداد قيمته. [سياسة الاسترجاع كاملة]
 > **الدعم:** واتساب +966 5X XXX XXXX يوميًا من 8:00 صباحًا إلى 12:00 منتصف الليل بتوقيت الرياض.
 
 Map the statutory window and exclusions to the current E-Commerce Law text (**verify**); store policy in `store-policies.md`.
@@ -74,7 +74,7 @@ Map the statutory window and exclusions to the current E-Commerce Law text (**ve
 - **هل الأسعار شاملة ضريبة القيمة المضافة؟** نعم، جميع الأسعار المعروضة شاملة الضريبة، وتصلك فاتورة ضريبية إلكترونية مع كل طلب.
 - **ما المناطق التي تخدمونها؟** نوصّل حاليًا داخل الرياض فقط. أدخل عنوانك في التطبيق لتعرف مدة التوصيل إلى حيّك.
 - **كيف أُرجع منتجًا؟** اختر الطلب من «طلباتي» ثم «إرجاع منتج». نستلم المنتج من بابك، ونعيد المبلغ إلى وسيلة الدفع الأصلية خلال [fill] أيام عمل من استلامه.
-- **ماذا لو وصل منتج تالف أو ناقص؟** أبلغنا من التطبيق خلال 24 ساعة مع صورة، ونستبدله أو نعيد قيمته.
+- **ماذا لو وصل منتج تالف أو ناقص؟** أبلغنا من التطبيق مع صورة، ونستبدله أو نعيد قيمته. نرجو الإبلاغ خلال 24 ساعة لنسرّع المعالجة، ولا تُسقط هذه المدة حقك النظامي في إرجاع المعيب.
 - **هل يشمل الضمان الأجهزة الصغيرة؟** نعم، تخضع الأجهزة لضمان الشركة المصنّعة المذكور في صفحة كل منتج.
 
 **6. Closing CTA**
@@ -95,18 +95,18 @@ Transcreated for English readers, not a word-for-word copy; same facts, same `[f
 > Covered Riyadh districts, 7 am to 1 am. Delivery SAR 9 incl. VAT; free over SAR 150.
 > **[Download the app]**
 
-**Benefits:** *Delivery in 45 minutes* (Riyadh median, last 90 days: [fill] min) · *Fresh, or we replace it* (photo a damaged item in the app within 24 hours; we replace or refund it) · *Pick your slot* (hourly slots, changeable until packing starts) · *Pay your way* (mada, Apple Pay, credit cards, Tabby instalments).
+**Benefits:** *Delivery in 45 minutes* (Riyadh median, last 90 days: [fill] min) · *Fresh, or we replace it* (we replace or refund a damaged item; photo it in the app, ideally within 24 hours, so we can act fast) · *Pick your slot* (hourly slots, changeable until packing starts) · *Pay your way* (mada, Apple Pay, credit cards, Tabby instalments).
 
 **Trust strip:** Raff Trading Company · CR / Unified No. 7000000000 (placeholder) · VAT No. 300000000000003 (placeholder) · Business Platform verified store · payment logos · real reviews with first name and city.
 
-**Delivery and returns:** covered Riyadh districts within 45 minutes or your slot (SAR 9, free over SAR 150); other Riyadh districts next day (SAR 15); outside Riyadh not yet served. Return non-perishable items unused within 7 days of delivery; fresh and chilled food is excluded and covered by the freshness promise. WhatsApp support daily 8 am–midnight, Riyadh time.
+**Delivery and returns:** covered Riyadh districts within 45 minutes or your slot (SAR 9, free over SAR 150); other Riyadh districts next day (SAR 15); outside Riyadh not yet served. Return non-perishable items unused within 7 days of delivery; fresh and chilled food is excluded from withdrawal, but damaged or defective items are still replaced or refunded. WhatsApp support daily 8 am–midnight, Riyadh time.
 
 **FAQ**
 - **How can I pay?** mada, Apple Pay, credit cards, or Tabby instalments. We don't take cash on delivery yet.
 - **Do prices include VAT?** Yes. Every price shown includes VAT, and each order comes with an electronic tax invoice.
 - **Where do you deliver?** Riyadh only for now. Enter your address in the app to see the delivery time to your district.
 - **How do I return an item?** Open the order in "My orders" and choose "Return an item". We collect it from your door and refund the original payment method within [fill] business days of receiving it.
-- **What if an item arrives damaged or missing?** Tell us in the app within 24 hours, with a photo, and we'll replace or refund it.
+- **What if an item arrives damaged or missing?** Tell us in the app with a photo, and we'll replace or refund it. Please report within 24 hours so we can act fast; that window is a request and doesn't limit your statutory rights for defective items.
 - **Are small appliances under warranty?** Yes, the manufacturer's warranty shown on each product page applies.
 
 **Closing:** *Weekly shop? Leave it to us.* [Download the app] · [Chat on WhatsApp]

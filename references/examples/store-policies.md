@@ -18,7 +18,7 @@ Purpose: an Arabic return and exchange policy, a delivery policy by region and a
 1. **حق العدول:** يحق لك إرجاع المنتج خلال 7 أيام من تاريخ استلامه دون إبداء سبب، بشرط ألا يكون مستخدمًا، وأن يكون بحالته وتغليفه الأصليين (**verify**).
 2. **ما لا يشمله العدول:** المنتجات المصنوعة أو المعدّلة بناءً على طلبك، والمنتجات سريعة التلف، و[أي استثناء آخر تنص عليه اللائحة التنفيذية لنظام التجارة الإلكترونية] (**verify**). لا تسقط هذه الاستثناءات حقك في إرجاع المنتج المعيب.
 3. **المنتج المعيب أو المخالف للوصف:** نستبدله أو نعيد قيمته كاملة خلال مدة الضمان المذكورة في صفحة المنتج، ونتحمّل تكلفة الشحن في الاتجاهين.
-4. **تأخر التوصيل:** إذا تأخر التوصيل أكثر من 15 يومًا عن الموعد المحدد، يحق لك إلغاء الطلب واسترداد كامل المبلغ، بما فيه رسوم التوصيل (**verify**).
+4. **تأخر التوصيل:** إذا تأخر التوصيل أكثر من 15 يومًا من تاريخ الطلب إن لم يُتفق على موعد للتوصيل، أو أكثر من 15 يومًا عن موعد التوصيل المتفق عليه، يحق لك فسخ الطلب واسترداد ما دفعته، بما فيه رسوم التوصيل وأي تكاليف ترتبت على التأخير، ما لم يكن التأخير بسبب قوة قاهرة. ونبلغك بأي تأخير متوقع (**verify**).
 5. **طريقة الإرجاع:** اختر الطلب من «طلباتي» ثم «إرجاع منتج». يستلم المندوب المنتج من عنوانك خلال [fill] أيام عمل.
 6. **تكلفة الإرجاع عند العدول:** [fill: مجانًا / 25 ر.س شاملة الضريبة تُخصم من المبلغ المسترد] (**verify** whether a fee is permitted).
 7. **الاسترداد:** نعيد المبلغ إلى وسيلة الدفع الأصلية خلال [fill] أيام عمل من استلامنا المنتج، ونصدر إشعارًا دائنًا مقابل الفاتورة الأصلية. لا نحوّل المبلغ إلى رصيد في المتجر إلا بطلبك.
@@ -71,7 +71,7 @@ All values are `[fill]` from the carrier's contract; publish only zones the carr
 1. **Right of withdrawal:** return any item within 7 days of delivery without giving a reason, if it is unused and in its original condition and packaging (**verify**).
 2. **Exclusions:** items made or altered to your order, perishable items, and [any other exclusion in the E-Commerce Law's Implementing Regulation] (**verify**). Exclusions never remove your right to return a defective item.
 3. **Defective or not as described:** we replace or fully refund it within the warranty period shown on the product page, and pay shipping both ways.
-4. **Late delivery:** if delivery is more than 15 days late, you may cancel and get a full refund, delivery fee included (**verify**).
+4. **Late delivery:** if delivery comes more than 15 days after the order where no delivery date was agreed, or more than 15 days after the agreed delivery date, you may cancel and get back what you paid, delivery fee and any costs caused by the delay included, unless the delay is due to force majeure. We tell you of any expected delay (**verify**).
 5. **How to return:** open the order in "My orders" and choose "Return an item". A courier collects it within [fill] business days.
 6. **Withdrawal return fee:** [fill: free / SAR 25 incl. VAT, deducted from the refund] (**verify**).
 7. **Refunds:** to the original payment method within [fill] business days of receiving the item, with a credit note against the original invoice. Store credit only if you ask for it.

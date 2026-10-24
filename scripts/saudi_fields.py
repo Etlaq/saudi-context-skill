@@ -44,9 +44,40 @@ _DIGITS.update({0x06F0 + i: ord("0") + i for i in range(10)})
 # controls in identifiers are treated as spoofing (arabic-ui.md) and fail shape.
 _BIDI = {cp: None for cp in (0x200E, 0x200F, 0x061C, 0x2066, 0x2067, 0x2068, 0x2069)}
 
-# Whitespace (incl. NBSP) and dash-like characters, removed only where the
-# field rules say spaces/dashes are accepted (IDs, phones, IBAN, VAT, UNN).
-_SPACE_DASH_RE = re.compile(r"[\s  \-‐-―−]+")
+# One explicit whitespace set, identical in both twins (Python \s / str.strip()
+# and JS \s / trim() disagree, e.g. on U+FEFF, U+0085 and U+001C-001F).
+# Listed one by one on purpose: no range may touch U+202A-202E.
+WHITESPACE_CODEPOINTS = (
+    0x0009, 0x000A, 0x000B, 0x000C, 0x000D, 0x0020, 0x0085, 0x00A0, 0x1680,
+    0x2000, 0x2001, 0x2002, 0x2003, 0x2004, 0x2005, 0x2006, 0x2007, 0x2008,
+    0x2009, 0x200A, 0x2028, 0x2029, 0x202F, 0x205F, 0x3000, 0xFEFF,
+)
+WHITESPACE = "".join(chr(cp) for cp in WHITESPACE_CODEPOINTS)
+_WS_CLASS = "".join(f"\\u{cp:04x}" for cp in WHITESPACE_CODEPOINTS)
+_WS_RE = re.compile(f"[{_WS_CLASS}]+")
+# Dash-like characters: hyphen-minus, U+2010-2015, U+2212.
+_DASH_CLASS = "\\-\\u2010-\\u2015\\u2212"
+
+# Embedding/override controls U+202A-202E: checked on the RAW value, before any
+# normalisation or label stripping, and rejected as spoofing (arabic-ui.md).
+_BIDI_OVERRIDE_RE = re.compile("[\\u202a-\\u202e]")
+
+# Whitespace and dash-like characters, removed only where the field rules say
+# spaces/dashes are accepted (IDs, phones, IBAN, VAT, UNN).
+_SPACE_DASH_RE = re.compile(f"[{_WS_CLASS}{_DASH_CLASS}]+")
+
+
+def _text(value: Any) -> str:
+    """None -> "" (so it gets the *.required key); anything else -> str()."""
+    return "" if value is None else str(value)
+
+
+def _has_bidi_override(value: Any) -> bool:
+    return bool(_BIDI_OVERRIDE_RE.search(_text(value)))
+
+
+def _strip_ws(s: str) -> str:
+    return s.strip(WHITESPACE)
 
 
 def normalize_digits(value: str, strip_spaces_dashes: bool = False) -> str:
@@ -56,7 +87,7 @@ def normalize_digits(value: str, strip_spaces_dashes: bool = False) -> str:
     (identity.md: "Accept spaces, dashes, Arabic-Indic and Persian digits and
     pasted bidi marks").
     """
-    s = str(value).translate(_DIGITS).translate(_BIDI)
+    s = _text(value).translate(_DIGITS).translate(_BIDI)
     if strip_spaces_dashes:
         s = _SPACE_DASH_RE.sub("", s)
     return s
@@ -110,6 +141,8 @@ def national_id(value: str, citizen_only: bool = False) -> NationalIdResult:
     (passport / border number); they get "id.kind" here.
     """
     s = normalize_digits(value, strip_spaces_dashes=True)
+    if _has_bidi_override(value):
+        return {"ok": False, "value": s, "kind": None, "luhn_ok": None, "error_key": "id.format"}
     if s == "":
         return {"ok": False, "value": s, "kind": None, "luhn_ok": None, "error_key": "id.required"}
     if not re.fullmatch(r"[0-9]{10}", s):
@@ -131,7 +164,7 @@ def national_id(value: str, citizen_only: bool = False) -> NationalIdResult:
 # A pasted label such as "جوال: " or "Mobile -" before the number.
 _LEADING_LABEL_RE = re.compile(r"^[^0-9+]*")
 # Separators people type inside a number: whitespace, dashes, brackets, dots.
-_PHONE_SEP_RE = re.compile(r"[\s  \-‐-―−().]+")
+_PHONE_SEP_RE = re.compile(f"[{_WS_CLASS}{_DASH_CLASS}().]+")
 
 
 def mobile(value: str) -> dict[str, Any]:
@@ -150,12 +183,15 @@ def mobile(value: str) -> dict[str, Any]:
       "invalid"  - can no longer become valid (e.g. "95...", a foreign
                    country code, too many digits, stray characters).
     """
-    s = normalize_digits(value)
-    s = _LEADING_LABEL_RE.sub("", s.strip())
-    s = _PHONE_SEP_RE.sub("", s)
-
     def r(state: str, key: Optional[str], e164: Optional[str] = None) -> dict[str, Any]:
         return {"ok": state == "complete", "state": state, "e164": e164, "error_key": key}
+
+    # Before label stripping, which would otherwise eat a leading U+202E.
+    if _has_bidi_override(value):
+        return r("invalid", "phone.format")
+    s = normalize_digits(value)
+    s = _LEADING_LABEL_RE.sub("", _strip_ws(s))
+    s = _PHONE_SEP_RE.sub("", s)
 
     if s == "":
         return r("partial", "phone.required")
@@ -206,6 +242,8 @@ def vat_number(value: str) -> dict[str, Any]:
     VAT group (informational only).
     """
     s = normalize_digits(value, strip_spaces_dashes=True)
+    if _has_bidi_override(value):
+        return _res(False, "vat.format", value=s, vat_group=None)
     if s == "":
         return _res(False, "vat.required", value=s, vat_group=None)
     if not re.fullmatch(r"3[0-9]{13}3", s):
@@ -223,6 +261,8 @@ def unified_number(value: str, accept_legacy_cr: bool = False, relax_length: boo
     a location code).
     """
     s = normalize_digits(value, strip_spaces_dashes=True)
+    if _has_bidi_override(value):
+        return _res(False, "unn.format", value=s, kind=None)
     if s == "":
         return _res(False, "unn.required", value=s, kind=None)
     unn_re = r"7[0-9]{8,9}" if relax_length else r"7[0-9]{9}"
@@ -270,6 +310,8 @@ def iban(value: str) -> dict[str, Any]:
     """
     s = normalize_digits(value, strip_spaces_dashes=True).upper()
     base = {"value": s, "bank_code": None, "bank_ar": None, "bank_en": None}
+    if _has_bidi_override(value):
+        return _res(False, "iban.format", **base)
     if s == "":
         return _res(False, "iban.required", **base)
     if not s.startswith("SA"):
@@ -289,6 +331,11 @@ def iban(value: str) -> dict[str, Any]:
 # Amounts (business-and-money.md "Amount input")
 # --------------------------------------------------------------------------
 
+# At most 15 integer digits (< 10^15 SAR): the halala value stays below 10^17,
+# inside signed 64-bit / SQL bigint, and Python never hits its int() digit
+# limit. JS still needs BigInt (10^17 > 2^53). Leading zeros count.
+AMOUNT_MAX_INT_DIGITS = 15
+
 _AMOUNT_RE = re.compile(r"(?P<int>[0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)(?:\.(?P<frac>[0-9]+))?")
 
 
@@ -302,7 +349,9 @@ def parse_amount(value: str) -> dict[str, Any]:
     a trailing ".", and spaces as group separators. Unit prices and quantities
     (more decimals, ZATCA) need a different parser at their own scale.
     """
-    s = normalize_digits(value).strip().replace("٬", ",").replace("٫", ".")
+    if _has_bidi_override(value):
+        return _res(False, "amount.format", halalas=None)
+    s = _strip_ws(normalize_digits(value)).replace("٬", ",").replace("٫", ".")
     if s == "":
         return _res(False, "amount.required", halalas=None)
     m = _AMOUNT_RE.fullmatch(s)
@@ -313,6 +362,8 @@ def parse_amount(value: str) -> dict[str, Any]:
     if len(frac) > 2:
         return _res(False, "amount.decimals", halalas=None)
     whole = m.group("int").replace(",", "")
+    if len(whole) > AMOUNT_MAX_INT_DIGITS:
+        return _res(False, "amount.too_long", halalas=None)
     return _res(True, None, halalas=int(whole) * 100 + int(frac.ljust(2, "0")))
 
 
@@ -349,13 +400,13 @@ def arabic_search_normalize(text: str, fold_hamza: bool = True, light_stem: bool
     5. Optional light stemming of «ال», «و», «ب», «ل», «ف» prefixes when the
        remainder is at least STEM_MIN_REMAINDER letters. Don't use it for names.
     """
-    s = unicodedata.normalize("NFKC", text)
+    s = unicodedata.normalize("NFKC", _text(text))
     s = normalize_digits(s)  # also strips bidi marks (step 4), harmless here
     s = _TASHKEEL_RE.sub("", s)
     s = s.translate(_FOLD if fold_hamza else _FOLD_NO_HAMZA)
     s = s.lower().translate(_BIDI)
     if light_stem:
-        s = " ".join(_light_stem(t) for t in s.split())
+        s = " ".join(_light_stem(t) for t in _WS_RE.split(s) if t)
     return s
 
 
@@ -376,7 +427,24 @@ except ImportError:  # pragma: no cover
 
 
 def gregorian_to_hijri(year: int, month: int, day: int) -> dict[str, Any]:
-    """Gregorian -> Umm al-Qura via hijridate, if installed."""
+    """Gregorian -> Umm al-Qura via hijridate, if installed.
+
+    year, month and day must be integers (bool excluded; an integral float is
+    accepted, as JS cannot tell 2026.0 from 2026), year 1-9999, month 1-12,
+    day 1-31; anything else is "date.invalid" before any conversion.
+    """
+    parts = []
+    for x in (year, month, day):
+        if isinstance(x, bool) or not isinstance(x, (int, float)):
+            return _res(False, "date.invalid", hijri=None)
+        if isinstance(x, float):
+            if not x.is_integer():
+                return _res(False, "date.invalid", hijri=None)
+            x = int(x)
+        parts.append(x)
+    year, month, day = parts
+    if not (1 <= year <= 9999 and 1 <= month <= 12 and 1 <= day <= 31):
+        return _res(False, "date.invalid", hijri=None)
     if _Gregorian is None:
         return _res(False, "date.converter_missing", hijri=None)
     try:
@@ -475,6 +543,33 @@ def _self_test() -> int:
     check("amount 3 decimals", parse_amount("1.234")["error_key"], "amount.decimals")
     check("amount arabic comma", parse_amount("1،5")["error_key"], "amount.format")
     check("amount negative", parse_amount("-5")["error_key"], "amount.format")
+
+    # Shared adversarial vectors (identical in saudi-fields.mjs): explicit
+    # whitespace set, U+202A-202E rejected before any stripping, amount bound.
+    for inp in ["\ufeff1000000008", "\u00851000000008", "1000000008\u0085", "\u20071000000008\u202f"]:
+        check(f"adv id ws {inp!r}", national_id(inp)["ok"], True)
+    for inp in ["\u001c1000000008", "\u202a1000000008", "\u202d1000000008", "1000000008\u202e"]:
+        check(f"adv id format {inp!r}", national_id(inp)["error_key"], "id.format")
+    check("adv id None", national_id(None)["error_key"], "id.required")
+    for inp in ["0501234567\u0085", "\ufeff0501234567", "\u00a0050\u2007123\u202f4567"]:
+        check(f"adv mobile ws {inp!r}", mobile(inp)["e164"], "+966501234567")
+    for inp in ["\u202e0501234567", "\u202d0501234567", "\u202eجوال: 0501234567", "0501234567\u202c"]:
+        r = mobile(inp)
+        check(f"adv mobile override {inp!r}", (r["state"], r["error_key"]), ("invalid", "phone.format"))
+    check("adv mobile None", mobile(None)["error_key"], "phone.required")
+    check("adv vat override", vat_number("\u202a300000000000003")["error_key"], "vat.format")
+    check("adv unn override", unified_number("\u202c7001234567")["error_key"], "unn.format")
+    check("adv iban override", iban("\u202eSA0380000000608010167519")["error_key"], "iban.format")
+    check("adv iban astral", iban("SA038000000060801016751\U0001d7cf")["error_key"], "iban.format")
+    check("adv amount 15 digits", parse_amount("9" * 15)["halalas"], 99999999999999900)
+    for inp in ["1" + "0" * 15, "1,000,000,000,000,000", "1" * 4301, "0" * 16]:
+        check(f"adv amount too long {len(inp)}", parse_amount(inp)["error_key"], "amount.too_long")
+    check("adv amount ws", parse_amount("\ufeff12\u0085")["halalas"], 1200)
+    check("adv amount override", parse_amount("\u202e12")["error_key"], "amount.format")
+    check("adv search ws split", arabic_search_normalize("والمدينة\u0085بالرياض", light_stem=True), "مدينه رياض")
+    check("adv search None", arabic_search_normalize(None), "")
+    for ymd in [(2026.5, 10, 24), (2026, 10.5, 24), (2026, 10, 24.5), (True, 1, 1), ("2026", 10, 24), (10000, 1, 1), (2026, 13, 1)]:
+        check(f"adv hijri invalid {ymd!r}", gregorian_to_hijri(*ymd)["error_key"], "date.invalid")
 
     # Search normaliser (search-and-discovery.md)
     check("search mecca", arabic_search_normalize("مكة"), arabic_search_normalize("مكه"))
