@@ -1,10 +1,10 @@
-# Fields: Sector Records
+# Fields: sector records
 
 Vehicle (plates: `../license-plates.md`), health, education, real-estate, employment records. Most have **no public format**.
 
 ## Defaults
 
-- **Key people by their MOI number** (ID or Iqama, per `identity.md`) unless the sector requires its own id.
+- Use an internal record ID as the primary key. Collect an MOI or sector identifier only when the workflow requires it, and preserve its issuer and type. Visitor and other document paths are in `identity.md`.
 - **Store sector ids as trimmed strings**, digits normalized, leading zeros kept, no checksum unless one is published. Where no format is public, say so.
 - **Health data is sensitive data** under the PDPL (`../../compliance/data-protection.md`): collect it only for the health service itself and keep it out of browser storage, analytics and third-party scripts.
 - **Dates on Hijri documents** (deeds, licences): store the Gregorian key plus the Hijri parts (see `../../core/calendar-time.md`).

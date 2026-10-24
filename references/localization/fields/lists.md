@@ -1,4 +1,4 @@
-# Fields: Lists
+# Fields: lists
 
 Bilingual option lists for Saudi forms.
 

@@ -97,7 +97,7 @@ Step 5, above the ID field:
 > نطلب رقم الهوية أو الإقامة للتحقق من هويتك قبل أول تحويل لمستحقاتك. لا نطلب صورة الهوية، ونعرض الرقم مخفيًا إلا لك.
 > We ask for your ID or Iqama number to verify you before your first payout. We never ask for a photo of it, and we show it masked to everyone but you.
 
-Store a consent receipt for each: user id, text version, language, timestamp, channel. Analytics and ad pixels wait for the separate cookie banner choice.
+Keep a versioned record of terms acceptance and privacy-notice acknowledgement. Record marketing and analytics consent separately, including user ID, text version, language, timestamp and channel. Fire consent-based analytics and ad pixels only after the corresponding choice.
 
 ## Privacy-notice summary (Arabic, MSA)
 
@@ -106,9 +106,11 @@ Store a consent receipt for each: user id, text version, language, timestamp, ch
 > **الأغراض:** إنشاء حسابك وتسجيل دخولك، وتنفيذ طلبات الخدمة في عنوانك، والتحقق من هوية مقدّمي الخدمة قبل تحويل مستحقاتهم، وإرسال العروض لمن وافق عليها.
 > **الأساس النظامي:** تنفيذ الاتفاقية بيننا (الشروط والأحكام) للحساب والطلبات والتحقق، وموافقتك للعروض التسويقية والتحليلات.
 > **مدة الاحتفاظ:** نحتفظ ببيانات الحساب ما دام حسابك قائمًا، ونحذفها خلال [fill] يومًا من إغلاقه، ونحتفظ بالفواتير 6 سنوات على الأقل وفق متطلبات هيئة الزكاة والضريبة والجمارك.
-> **النقل خارج المملكة:** تُحفظ بياناتك في مراكز بيانات داخل المملكة. تُنقل بيانات الاستخدام إلى مزوّد التحليلات [الاسم، الدولة] بموجب البنود التعاقدية القياسية الصادرة عن سدايا، بعد موافقتك فقط.
+> **النقل خارج المملكة:** تُحفظ بيانات الحساب في [موقع الاستضافة]. وبعد موافقتك على التحليلات، تُنقل [فئات البيانات المحددة] إلى [اسم المزوّد، الدولة] لغرض [الغرض المحدد]. يستند النقل إلى [المسار النظامي الذي تحققت منه الجهة، مع بيان الضمانات الواجبة].
 > **حقوقك:** العلم، والوصول إلى بياناتك، والحصول على نسخة منها، وتصحيحها، وإتلافها، وسحب موافقتك في أي وقت. نرد على طلبك خلال 30 يومًا من «الإعدادات ← الخصوصية»، ويحق لك تقديم شكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا).
 > [إشعار الخصوصية كاملًا]
+
+The transfer paragraph is a placeholder: consent to analytics and signed standard clauses alone do not establish every condition for transfer. Confirm the applicable transfer route, any Article 4 exemption case, safeguards and risk-assessment duties under `../compliance/data-protection.md` before completing it.
 
 English mirrors it section for section. Retention, hosting and the sub-processor list are `[fill]` from the real data map (**verify** the 30-day response, invoice retention and the SDAIA complaint route).
 

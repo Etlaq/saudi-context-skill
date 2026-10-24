@@ -2,27 +2,27 @@
 name: saudi-context
 description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, or poetry for Saudi readers; marketing, sales or business in KSA; building Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO, launch); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; and Ramadan or holiday scheduling.
 ---
-<!-- Maintenance: last updated 2026-10-24. Review monthly; if a month has passed since the last update, update the whole skill fully and bump the date. -->
+<!-- Maintenance: last reviewed 2026-10-24. Review procedure: README.md, "Maintenance". -->
 
-# Saudi Context
+# Saudi context
 
-Apply these defaults to every Saudi task. Open only the references the task needs.
+Use these defaults for Saudi-facing work. Follow the user's audience, language and format choices. Open only the references the task needs.
 
 ## Defaults
 
-1. **Name the audience first:** government, B2B, consumer, or staff/expats. Register follows it.
-2. **Arabic first, written natively.** MSA in Saudi administrative style for official and legal text; neutral Saudi spoken Arabic for conversational copy (`references/language/dialects.md`). Run the `references/language/arabic-slop.md` pass on every Arabic deliverable. When unsure, ship Arabic and English.
-3. **Respect hierarchy.** Lead with the relationship, use titles, soften refusals.
-4. **Write for Saudi Arabia today:** tourism, entertainment, mixed workplaces, women driving are ordinary. Keep religion, royals, politics and the flag serious: out of jokes and casual use.
-5. **Use Saudi time:** Asia/Riyadh (UTC+3), week starts Sunday, weekend Friday–Saturday, Friday midday for Jumu'ah. Plan around prayer, Ramadan and the two Eids; Islamic dates stay provisional until announced (`references/core/calendar-time.md`).
-6. **Use local formats:** VAT-inclusive consumer prices in SAR, +966 phones, dd/mm/yyyy, RTL layouts, any digit set in, ASCII stored.
-7. **Mark regulated facts "verify".** Rates, fees, licences and data rules change: orientation only, never legal advice; name the official source. Claim an Absher, Nafath, ZATCA or SPL integration only when shown; otherwise "designed against" or "tested against".
-8. **Ask when the answer changes the output:** dialect, B2C vs B2G, government/finance client (in-Kingdom hosting). Otherwise pick the default and say which.
-9. **Sample copy is direction; hard rules are fixed.** Adapt example lines to the brand. Fixed: Arabic on tax invoices, VAT-inclusive consumer prices, PDPL duties, flag rules, ID/IBAN/VAT shapes, the plate mapping.
+1. Name the audience first: government, B2B, consumer, or staff/expats. Register follows it.
+2. Write Arabic first, natively. Use MSA in Saudi administrative style for official and legal text and neutral Saudi spoken Arabic for conversational copy (`references/language/dialects.md`). Run the `references/language/arabic-slop.md` pass on every Arabic deliverable. For bilingual audiences, provide Arabic and English. If the language is unspecified, state the language you chose.
+3. Match the relationship. Use appropriate titles in formal correspondence. Keep refusals courteous and clear.
+4. Write for Saudi Arabia today. Tourism, entertainment, mixed workplaces and women driving are ordinary. Keep religion, royals, politics and the flag serious and out of jokes and casual use.
+5. Use Saudi time: Asia/Riyadh (UTC+3), week starts Sunday, weekend Friday–Saturday, Friday midday for Jumu'ah. Plan around prayer, Ramadan and the two Eids; Islamic dates stay provisional until announced (`references/core/calendar-time.md`).
+6. Use local formats: VAT-inclusive consumer prices in SAR, +966 phones, and RTL for Arabic layouts. Accept ASCII, Arabic-Indic and Persian digits in numeric fields, then normalize them for storage. State the calendar for dates (`references/core/calendar-time.md`).
+7. Mark regulated facts **verify**. Rates, fees, licences and data rules change, so treat them as orientation, never legal advice, and name the official source. **Claim an Absher, Nafath, ZATCA or SPL integration only when shown**; otherwise write "designed against" or "tested against".
+8. Ask when the answer changes the output: dialect, B2C vs B2G, a regulated client whose hosting requirements need checking. Otherwise pick the default and say which.
+9. Adapt sample copy to the brand and audience. Apply legal and format rules within the scope and evidence labels stated in their reference file. A pattern check does not verify an identity, account or integration.
 
-**Dates age.** Figures are as of 2026. In a later year, re-verify regulated figures and recompute moving dates (Ramadan, Eid and Hajj move about 11 days earlier each Gregorian year). Dated examples show a format, not the current value.
+Dated examples illustrate a format. Check current regulated figures and holiday announcements before use. Check deadlines against the applicable calendar and counting rules.
 
-**Last updated 2026-10-24.** If more than a month has passed, tell the user the skill is due for a full update. Don't rewrite it during an ordinary task; verify any regulated figure, fee, licence, quota or date before relying on it.
+Last reviewed 2026-10-24. After a month, flag that a maintenance review is due. During ordinary tasks, verify the facts needed for that task. Update the full skill only when maintenance is requested, and change the review date only after recording what was checked.
 
 ## References
 
@@ -60,10 +60,10 @@ Tasks often span files: a Ramadan campaign needs `references/business/marketing.
 
 ## Before delivering
 
-- [ ] Audience named; register matches it; Arabic deliverables passed `references/language/arabic-slop.md`.
+- [ ] Audience named and register matched; Arabic deliverables passed `references/language/arabic-slop.md`.
 - [ ] Titles, honorifics and entity names checked against a current source, or flagged.
-- [ ] Dates in Asia/Riyadh, fit the Saudi week, prayer, Ramadan and Eid; Islamic dates marked provisional.
-- [ ] Imagery, religious phrases and flag use pass `references/business/business-culture.md`; any Quran, tafsir or hadith was fetched via MCP and cited (`references/language/religious-text.md`).
-- [ ] Content adapted from another market passes `references/business/cultural-differences.md`; audience nationality and region named.
-- [ ] Every regulatory figure carries "verify"; every de facto, secondary or unverified rule keeps its label.
-- [ ] Software, where it applies: VAT-inclusive consumer prices with the riyal sign (`references/localization/arabic-ui.md`); every digit set accepted; each field matches its `fields/` shape; "not publicly documented" formats stay free text.
+- [ ] If the work has dates: Asia/Riyadh, the Saudi week, prayer, Ramadan and Eid respected; Islamic dates marked provisional.
+- [ ] If it has imagery, religious phrases or the flag: they pass `references/business/business-culture.md`. Any Quran, tafsir or hadith was retrieved from a named edition through an available connector or verified primary publisher, copied unchanged and cited (`references/language/religious-text.md`).
+- [ ] If content was adapted from another market: it passes `references/business/cultural-differences.md`, with audience nationality and region named.
+- [ ] If it states regulated figures: each carries **verify**, and every de facto, secondary or unverified rule keeps its label.
+- [ ] If it is software: VAT-inclusive consumer prices with the riyal sign (`references/localization/arabic-ui.md`); ASCII, Arabic-Indic and Persian digits accepted; each field matches its `references/localization/fields/*.md` shape; "not publicly documented" formats stay free text.

@@ -1,6 +1,6 @@
-# Arabic Slop
+# Editing generated Arabic
 
-Tells that mark Arabic page content, UI and copy as generated or translated, and the pass that removes them. Register: `dialects.md`; formulas: `copywriting.md`; UI mechanics: `../localization/arabic-ui.md`.
+Patterns to check in generated or translated Arabic page content, UI and copy. Register: `dialects.md`; formulas: `copywriting.md`; UI mechanics: `../localization/arabic-ui.md`.
 
 Practitioner observation (a Saudi agency and a press columnist, not reader research): AI Arabic draws complaints less for grammar than for tone: correct but cold, «ركيك», translated in feel. Two likely causes are English structures carried into Arabic and register drift.
 
@@ -8,12 +8,12 @@ Evidence tags: **[A]** Arabic language authority, error manual or the Microsoft 
 
 ## Defaults
 
-- **Draft in Arabic from the facts:** what the product does, for whom, with which numbers. Then write the Arabic sentence. Never invent numbers, features, customers or reviews to fill a template; models do this readily.
-- **Lead with the verb.** Arabic prose prefers the verbal sentence: «أعلنت الشركة اليوم إطلاق…», not the English-order «الشركة أعلنت اليوم عن إطلاق…» [A].
-- **Concrete over grand.** A number, a place, a time or a named feature beats abstract praise.
-- **Hold the register.** Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English, and frontier models scored about half marks on an expert Saudi-dialect rubric in one 31-prompt benchmark [D]; that measures models, not readers. Name the region, then re-read every line for register (`dialects.md`).
-- **Judge clusters, not single words.** «تم»، «خلال»، «تواجد»، «اعتبر» and «يمكن» are normal in human Gulf prose. A text is slop when the tells pile up, not when one appears.
-- **Run the slop pass** below on every Arabic page, screen or post, then have a native Saudi writer read anything published.
+- Draft in Arabic from the facts: what the product does, for whom, with which numbers. Then write the Arabic sentence. Never invent numbers, features, customers or reviews to fill a template; models do this readily.
+- Check sentence order. A verb-first sentence often makes an announcement direct: «أعلنت الشركة اليوم إطلاق…». Subject-first order is also valid when the subject is the topic or emphasis. Judge the sentence in context, rather than treating either order as proof of translation [A].
+- Concrete over grand. A number, a place, a time or a named feature beats abstract praise.
+- Hold the register. Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English, and frontier models scored about half marks on an expert Saudi-dialect rubric in one 31-prompt benchmark [D]; that measures models, not readers. Name the region, then re-read every line for register (`dialects.md`).
+- **Judge clusters, not single words.** «تم»، «خلال»، «تواجد»، «اعتبر» and «يمكن» are normal in human Gulf prose. Review repeated patterns in context rather than rejecting a word on sight.
+- Run the slop pass below on every Arabic page, screen or post, then have a native Saudi writer read anything published.
 
 ## Core knowledge
 
@@ -26,7 +26,7 @@ English grammar in Arabic words. These are the tells Arabic editors and a critic
 | «تم/يتم + مصدر» chains in prose | «يتم تحديث التطبيق تلقائيًا» | «يُحدَّث التطبيق تلقائيًا» | [A][D] |
 | «قام بـ / قم بـ + مصدر» | «قم بتحميل التطبيق»؛ «قامت الشركة بإطلاق…» | «حمّل التطبيق»؛ «أطلقت الشركة…» | [A] |
 | «الخاص بك / الخاص بي» for "your/my" | «أدخل كلمة المرور الخاصة بك»؛ «الملفات الخاصة بي» | «أدخل كلمة مرورك»؛ «ملفاتي» | [A] |
-| «بشكل / بصورة + صفة» (the strongest single-word tell) | «يعمل التطبيق بشكل سلس»؛ «أعلن وبشكل رسمي» | «يعمل التطبيق بسلاسة»؛ «أعلن رسميًا» | [A][D] |
+| Repeated «بشكل / بصورة + صفة» | «يعمل التطبيق بشكل سلس»؛ «أعلن وبشكل رسمي» | «يعمل التطبيق بسلاسة»؛ «أعلن رسميًا» | [A][D] |
 | «من قِبَل» as the passive agent | «دُوّنت الملاحظات من قِبَل اللجنة» | «دوّنت اللجنة الملاحظات» | [A] |
 | «أكثر + صفة» for the elative | «تجربة أكثر سلاسة وأكثر أمانًا» | «تجربة أسلس وأكثر أمانًا» | [A] |
 | «كـ» for "as" | «أنا كمصمم…»؛ «نحن كفريق نؤمن…» | «بصفتي مصممًا…»؛ «نؤمن…» | [A] |
@@ -62,7 +62,7 @@ Words that make product copy sound like an official circular. Microsoft's Saudi 
 Detection research finds these overused in LLM Arabic compared with human text [D]: «بشكل»، «تعزيز»، «تسليط الضوء على»، «أهمية»، «تهدف إلى»، «يبرز»، «يمكن»، «يتم». LLM Arabic also leans on its top few words and uses fewer rare ones.
 
 > Slop: «تهدف هذه المبادرة إلى تعزيز الوعي وتسليط الضوء على أهمية الاستدامة»
-> Rewrite: say who does what: «تعلّم المبادرة أصحاب المتاجر فرز النفايات وتقليل التغليف»
+> Rewrite: say who does what: «تُعلّم المبادرة أصحاب المتاجر فرز النفايات وتقليل التغليف»
 
 ### Discourse tells
 
@@ -89,14 +89,14 @@ The [W] rows are calques of known English AI tells; no Arabic study lists them y
 
 ### Page content
 
-Generated landing pages share a template. Saudi brand sites use the clichés too (Salla's «الرائدة» and «شركاء النجاح», Foodics's «الحل الأمثل»), so "a Saudi site does it" is no defence. The better Saudi pattern is a concrete number plus a light dialect touch: Tamara «قسّم مدفوعاتك حتى 24 شهر!» (MSA agreement would be «24 شهرًا»), Tabby «ادفع على مهلك», Foodics «أكثر من 40,000 مطعم» («أكثر من» with a number is fine; the tell is «أكثر» plus an adjective).
+Generated landing pages share a template. Saudi brand sites use the clichés too (Salla's «الرائدة» and «شركاء النجاح», Foodics's «الحل الأمثل»), so "a Saudi site does it" is no defence. For product copy, prefer a supported detail and a register that fits the audience. Examples include Tamara «قسّم مدفوعاتك حتى 24 شهر!» (MSA agreement would be «24 شهرًا»), Tabby «ادفع على مهلك», Foodics «أكثر من 40,000 مطعم» («أكثر من» with a number is fine; the tell is «أكثر» plus an adjective).
 
 | Section | Slop version | Better default |
 |---|---|---|
 | Hero | «اكتشف مستقبل التسوق الذكي» | The benefit with a number: «مقاضيك عند بابك خلال 30 دقيقة في الرياض» |
 | Subhead | A restatement of the hero | Who it is for, or the one proof point |
 | Features | Three cards: «سرعة»، «أمان»، «موثوقية» with one line each | The real features, named as the user would name them |
-| About | «نحن شركة رائدة تسعى جاهدة لتقديم أفضل الحلول» | When, where, how many customers, which licence (CR, VAT number) |
+| About | «نحن شركة رائدة تسعى جاهدة لتقديم أفضل الحلول» | Founding date, location, verified customer count and relevant registration or licence; CR and VAT numbers are identifiers |
 | Testimonials | Invented names and quotes | Real, attributed reviews only |
 | FAQ | Questions nobody asks | What support actually gets: delivery, returns, payment, VAT invoice |
 | Closing CTA | «انضم إلينا في هذه الرحلة» | One verb from the CTA set in `copywriting.md` |
@@ -121,7 +121,7 @@ Run this on every Arabic deliverable:
 4. Count list items, cards and adjectives: the count matches the facts.
 5. Check register line by line against the requested register and region (`dialects.md`).
 6. In differentiating marketing claims, rewrite or cut any sentence that would fit a competitor unchanged; delete every number you cannot source. Functional UI text, required disclosures, legal and safety wording, factual specs and exact quotations are exempt.
-7. Read it aloud: it should sound like a Saudi professional speaking.
+7. Read it aloud in the intended register. Conversational copy should sound natural to the audience; formal notices should remain formal.
 
 ## Check before delivering
 

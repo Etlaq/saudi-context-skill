@@ -1,4 +1,4 @@
-# Fields: Contact & Address
+# Fields: contact and address
 
 Phone, email, National Address. Rendering LTR values in Arabic: `../arabic-ui.md`.
 

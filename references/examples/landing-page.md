@@ -23,7 +23,7 @@ Purpose: a complete Arabic landing page for a consumer grocery-delivery app, in 
 | meta description | اطلب خضارك ومقاضي البيت من تطبيق رفّ، ويوصلك الطلب خلال 45 دقيقة في أحياء الرياض المشمولة. ادفع بمدى أو Apple Pay أو تابي. |
 | `og:locale` | `ar_SA`, alternate `en_SA` |
 
-"45 دقيقة" is a `[fill]`: the measured median for the named service zone, or remove it.
+"45 دقيقة" is an illustrative promise. Use it only when the business can meet it in the named zone and hours, with the order cut-off and exceptions stated. A median delivery time alone does not support an unconditional deadline; otherwise qualify or remove the promise.
 
 ## Page (Arabic)
 
@@ -38,7 +38,7 @@ Purpose: a complete Arabic landing page for a consumer grocery-delivery app, in 
 
 | Benefit (Saudi spoken heading) | Proof line (MSA) |
 |---|---|
-| توصيل خلال 45 دقيقة | متوسط زمن التوصيل في الرياض خلال آخر 90 يومًا: [fill] دقيقة. |
+| توصيل خلال 45 دقيقة | نسبة الطلبات المسلّمة خلال 45 دقيقة في الأحياء المشمولة خلال آخر 90 يومًا: [fill]%. |
 | خضار وفاكهة طازجة، أو نبدّلها | إذا وصلك صنف تالف، نستبدله أو نعيد قيمته. صوّره من التطبيق، ويُفضَّل خلال 24 ساعة لنسرّع المعالجة. |
 | اختر موعد التوصيل اللي يناسبك | مواعيد كل ساعة، ويمكنك تغيير الموعد قبل تجهيز الطلب. |
 | ادفع بالطريقة اللي تريحك | مدى، وApple Pay، والبطاقات الائتمانية، والتقسيط مع تابي. |
@@ -95,7 +95,7 @@ Transcreated for English readers, not a word-for-word copy; same facts, same `[f
 > Covered Riyadh districts, 7 am to 1 am. Delivery SAR 9 incl. VAT; free over SAR 150.
 > **[Download the app]**
 
-**Benefits:** *Delivery in 45 minutes* (Riyadh median, last 90 days: [fill] min) · *Fresh, or we replace it* (we replace or refund a damaged item; photo it in the app, ideally within 24 hours, so we can act fast) · *Pick your slot* (hourly slots, changeable until packing starts) · *Pay your way* (mada, Apple Pay, credit cards, Tabby instalments).
+**Benefits:** *Delivery in 45 minutes* (covered districts, last 90 days: [fill]% delivered within 45 minutes) · *Fresh, or we replace it* (we replace or refund a damaged item; photo it in the app, ideally within 24 hours, so we can act fast) · *Pick your slot* (hourly slots, changeable until packing starts) · *Pay your way* (mada, Apple Pay, credit cards, Tabby instalments).
 
 **Trust strip:** Raff Trading Company · CR / Unified No. 7000000000 (placeholder) · VAT No. 300000000000003 (placeholder) · Business Platform verified store · payment logos · real reviews with first name and city.
 

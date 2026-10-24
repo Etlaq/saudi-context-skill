@@ -1,12 +1,12 @@
 # Sector: Fintech (KSA)
 
-Payments, BNPL, consumer and SME finance, open banking, investment and crowdfunding products for Saudi users. This file adds the sector delta. Payment UX and PSP roles: `../business/sales-ecommerce.md`. Ad licensing: `../business/marketing.md`. Hosting: `../compliance/data-protection.md`. Nafath: `../localization/digital-product-launch.md`.
+Payments, BNPL, consumer and SME finance, open banking, investment and crowdfunding products for Saudi users. Use this reference for the sector's regulator and licensing questions. Payment UX and PSP roles: `../business/sales-ecommerce.md`. Ad licensing: `../business/marketing.md`. Hosting: `../compliance/data-protection.md`. Nafath: `../localization/digital-product-launch.md`.
 
 ## Defaults
 
 - **Name the regulator before designing.** SAMA covers payments, banking, finance companies (consumer, BNPL, SME, debt crowdfunding) and open banking. The CMA covers securities: investment, robo-advice and equity crowdfunding. A product can touch both.
-- **No licence, no live product.** Holding funds, lending, issuing a wallet, initiating payments or reading bank data each needs its own SAMA licence or sandbox permit. Integrating a licensed PSP is not the same thing (`../business/sales-ecommerce.md`). Say "licensed by SAMA" only when the entity appears on SAMA's licensed-entities list.
-- **Finance ads show the APR** (معدل النسبة السنوي) and the finance term, and no other rate such as the term cost. Arabic is the ad language. The ad states that the firm is supervised by SAMA (rules below, **verify**).
+- **Confirm licensing before launch.** Holding funds, lending, issuing a wallet, initiating payments and providing account-information services can require distinct SAMA permissions. Accessing bank data with user consent does not itself establish permission to offer a regulated service. Integrating a licensed PSP is not the same thing (`../business/sales-ecommerce.md`). Say "licensed by SAMA" only when the entity appears on SAMA's licensed-entities list.
+- **Finance ads show the APR** (معدل النسبة السنوي) and finance term where required; do not substitute a term-cost rate. Arabic is the default ad language, with the non-Arabic-audience exception described below. The ad states that the firm is supervised by SAMA (rules below, **verify**).
 - **Remote onboarding uses Nafath biometric verification** at high assurance or above, for any SAMA-supervised institution. SMS OTP alone is not enough (SAMA circular 44037856, **verify**).
 - **Host in the Kingdom by default.** A SAMA-regulated client needs SAMA approval before using a public or hybrid cloud service (private cloud is out of scope), and explicit approval for cloud outside Saudi Arabia (Cyber Security Framework 3.4.3, **verify**). Detail: `../compliance/data-protection.md`.
 - **Write Sharia-structured products in Sharia terms.** Say ربح or هامش الربح and تكلفة الأجل rather than فائدة, and name the contract (مرابحة، تورق، إجارة). Show the APR anyway, as SAMA requires. The wording is **de facto**; the APR duty is regulatory.
@@ -77,7 +77,7 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 ## Check before delivering
 
 - [ ] Regulator and licence type named; "licensed by SAMA/CMA" appears only for entities on the official list.
-- [ ] Finance ads show the APR and term, in Arabic, with the supervision statement; no term-cost rate is shown alone.
+- [ ] Finance ads show the APR and term, in Arabic, with the supervision statement; a term-cost rate does not replace the required APR.
 - [ ] BNPL copy shows no consumer fee beyond permitted late or collection charges; instalments ≤ 12; consent pop-ups present.
 - [ ] Remote onboarding uses Nafath biometric; SMS OTP is not the only factor; Yaqeen or Nafath described as integrated only when it is live.
 - [ ] Hosting plan noted; public or hybrid cloud use needs SAMA approval (`../compliance/data-protection.md`).

@@ -1,10 +1,10 @@
 # Sector playbook: Real estate
 
-Listings, brokerage, leasing, off-plan sales and non-Saudi ownership in KSA. This file routes to owner files and adds only real-estate facts; the regulator is the **Real Estate General Authority (REGA, الهيئة العامة للعقار)**.
+Listings, brokerage, leasing, off-plan sales and non-Saudi ownership in KSA. The regulator is the Real Estate General Authority (REGA, الهيئة العامة للعقار). Linked references cover shared tax, identity and advertising questions.
 
 ## Defaults
 
-- **Every property ad needs its own REGA advertisement licence** (ترخيص إعلان عقاري) before it is published, issued to a FAL-licensed broker or establishment under a brokerage contract that grants marketing rights. No licence number, no listing.
+- **Confirm the REGA advertisement-licence requirement before publishing each property ad.** For broker listings, require the advertisement licence (ترخيص إعلان عقاري), issued under the applicable marketing-rights contract. Confirm the direct-owner route with REGA.
 - **Brokerage is a licensed activity.** Brokering, marketing and advertising property for others needs a **FAL** licence (رخصة فال) from REGA (Real Estate Brokerage Law, Art. 4). Property management, facilities management and auctions are for licensed establishments only.
 - **Show the licence on the ad:** the broker's name and licence number on every ad (Law Art. 10(7)), plus the ad licence number. Ad-licence status is publicly checkable on REGA's inquiry service; link to it rather than claiming "verified".
 - **Leases go through Ejar** (إيجار) on the unified lease contract; new residential rent is paid through Ejar's digital channels (below).
@@ -39,7 +39,7 @@ Listings, brokerage, leasing, off-plan sales and non-Saudi ownership in KSA. Thi
 
 ### Advertising and platforms
 - One ad licence per ad, after a valid brokerage contract that grants marketing rights; applications cite the title-deed number. Status: active, expired or cancelled, searchable by licence number, brokerage-contract number or deed (REGA service, May 2024).
-- **New Real Estate Marketing and Advertising Regulations**, approved by REGA's board (reported May 2026), effective on publication in Umm al-Qura (date **unverified**). As reported (**secondary-only**): ads carry the property description, condition, location, rights and disputes, advertiser name, ad-licence number and expiry, and broker licence number, or a QR code linking to them; ads come down when the deal closes or the licence expires; rules cover social media, broadcast, billboards and events; e-platforms must link technically to REGA, host servers in the Kingdom, verify advertisers via Nafath, block unlicensed ads, offer a complaints page, answer REGA data requests within two working days, and give 10 working days' notice before closing. Build to these and confirm the gazetted text.
+- **New Real Estate Marketing and Advertising Regulations**, approved by REGA's board (reported May 2026), effective on publication in Umm al-Qura (date **unverified**). As reported (**secondary-only**): ads carry the property description, condition, location, rights and disputes, advertiser name, ad-licence number and expiry, and broker licence number, or a QR code linking to them; ads come down when the deal closes or the licence expires; rules cover social media, broadcast, billboards and events; e-platforms must link technically to REGA, host servers in the Kingdom, verify advertisers via Nafath, block unlicensed ads, offer a complaints page, answer REGA data requests within two working days, and give 10 working days' notice before closing. Treat these as reported requirements for planning. Confirm the gazetted text, scope and commencement before implementing them as mandatory launch gates.
 - Fines for unlicensed ads up to SAR 200,000 appear only in a vendor guide (**secondary-only**).
 
 ### Ejar and leasing

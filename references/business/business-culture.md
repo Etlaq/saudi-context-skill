@@ -1,85 +1,90 @@
-# Business Culture & Content
+# Business culture and content
 
 Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs" or "Gulf" in general.
 
 ## Defaults
 
-1. **Treat post-2016 Saudi Arabia as the baseline.** Women drive and work, mixed workplaces are normal, and cinema, concerts and tourism exist; present these as ordinary. Limits on alcohol, public behaviour and political speech remain.
-2. **Use a formal, warm, respectful tone,** especially with seniors and government. Use titles (Dr., Eng., أستاذ).
-3. **Disagree and refuse indirectly.** Praise in public; criticise in private, frame the point around the work, pair it with an alternative (the documented indirect route is "suggesting alternatives", secondary-only), and leave the other person a graceful exit.
-4. **Keep content modest and family-friendly:** Saudis in real Saudi settings; no alcohol, pork, gambling, romantic contact, nightlife cues, generic "Middle East" stock, or landmark clichés from elsewhere.
+1. Treat post-2016 Saudi Arabia as the baseline. Women drive and work, mixed workplaces are normal, and cinema, concerts and tourism exist; present these as ordinary. Limits on alcohol, public behaviour and political speech remain.
+2. Use a formal, warm, respectful tone, especially with seniors and government. Use titles (Dr., Eng., أستاذ).
+3. Disagree and refuse indirectly. Praise in public and criticise in private. Frame the point around the work, pair it with an alternative (the documented indirect route is "suggesting alternatives", secondary-only), and leave the other person a graceful exit.
+4. Keep content modest and family-friendly: Saudis in real Saudi settings. **No alcohol, pork, gambling, romantic contact or nightlife cues**, no generic "Middle East" stock, no landmark clichés from elsewhere.
 5. **Keep religion, royals, politics, sect, tribe and regional rivals out** of Saudi-facing content. Give a factual, balanced analysis only when the user explicitly asks.
-6. **Arabic first, natively reviewed** (`../language/dialects.md`); equal weight on bilingual consumer material.
-7. **Show women as full professional participants** in examples, personas and imagery.
-8. **Describe the country in specific, contemporary terms.** "Mystical", "desert kingdom", desert/camel/oil clichés read as foreign; if a brief relies on them, say so and offer an alternative.
+6. Write Arabic first and have it natively reviewed (`../language/dialects.md`); give it equal weight in bilingual consumer material.
+7. Show women as full professional participants in examples, personas and imagery.
+8. Describe the country in specific, contemporary terms. "Mystical", "desert kingdom" and desert, camel or oil clichés read as foreign; if a brief relies on them, say so and offer an alternative.
 
 ## Decision guide
 
-- **Who is the audience?** Citizens, residents/workers, visitors, pilgrims, government staff, minors: their workflow, language and documents differ. Many workforce, health, logistics and pilgrim products serve large multilingual resident audiences.
+- Who is the audience? Citizens, residents and workers, visitors, pilgrims, government staff and minors differ in workflow, language and documents. Many workforce, health, logistics and pilgrim products serve large multilingual resident audiences.
   - Government or senior executives: formal Arabic (فصحى), honorifics and patience (`../language/dialects.md`).
   - Young consumers: warmer tone, sometimes light Saudi dialect (`../language/communication-defaults.md`).
-  - Expats: mixed register. ~44% of residents and ~77% male (GASTAT 2024 estimate); in the 2022 census, ~48% of the Riyadh and Makkah regions, 42% of the Eastern Province, 37% of Madinah and 26–33% of the other nine regions (shares computed from GASTAT counts, **inferred**; **verify**). Segment by language, household (single worker vs family in-country), income or visa band and tenure, not nationality as personality; never infer religion from nationality (**inferred**). Regional, generational and expat detail: `cultural-differences.md`.
+  - Expats: mixed register. Segment and size them by language and household, never by nationality as personality: `cultural-differences.md` (Saudis and expats).
   - Register unclear, or a regional or conservative audience: ask, or take the more conservative choice.
-- **Is it public-facing creative?** Run it through the taboo table below, check imagery for modesty and casting, and apply the flag and emblem rule to National Day work and religious occasions.
-- **Is it a business plan or a pitch?** Build in time for relationships, find the real decision-maker, confirm agreements in writing, and link the pitch to a named Vision 2030 programme or KPI rather than the slogan.
-- **Does it touch government?** Local presence, Arabic documents and localisation (data residency, Saudization, local content) often decide the outcome; procurement runs formally through Etimad (`sales-ecommerce.md`). Keep dealings with officials formal and free of gifts or benefits (anti-bribery law).
-- **Does it state a law, fine, quota or date?** Say it may have changed and point to the official source. Take holiday dates from `../core/calendar-time.md`.
+- Is it public-facing creative? Run it through the taboo table below, check imagery for modesty and casting, and apply the flag and emblem rule to National Day work and religious occasions.
+- Is it a business plan or a pitch? Build in time for relationships, find the real decision-maker, confirm agreements in writing, and link the pitch to a named Vision 2030 programme or KPI rather than the slogan.
+- Does it touch government? Local presence, Arabic documents and localisation (data residency, Saudization, local content) often decide the outcome; procurement runs formally through Etimad (`sales-ecommerce.md`). Keep dealings with officials formal and free of gifts or benefits (anti-bribery law).
+- Does it state a law, fine, quota or date? Say it may have changed and point to the official source. Take holiday dates from `../core/calendar-time.md`.
 
 ## Core knowledge
 
 ### Values
-- **Family** is the main social unit. Weddings, funerals, illness and Eid visits are legitimate reasons to reschedule. Ask after "the family" in general terms, not about a man's wife.
+- Family is the main social unit. Weddings, funerals, illness and Eid visits are legitimate reasons to reschedule. Ask after "the family" in general terms, not about a man's wife.
   - Weddings are usually separate women's and men's celebrations (**de facto**); never request or feature images from the women's hall.
   - Condolence runs about three days; the formula is «أعظم الله أجرك وأحسن عزاءك وغفر لميتك» (secondary-only). No marketing that names a bereavement, and brands don't post condolences for private individuals (**inferred**).
-- **Seniority:** stand when a senior person enters, greet the most senior person first, and raise any disagreement or correction with them in private.
-- **Honour and face:** reputation is shared across the family and colleagues. An indirect answer is often a polite no. Reputational harm online is felt as a family matter, especially for women (HCI studies 2015–16, small samples, secondary-only); publishing people without consent can be a cybercrime (Art. 3, **verify**). Privacy defaults for products: `../localization/digital-product-launch.md`.
-- **Hospitality (كرم):** hosts insist on paying and serving, and insisting back is part of the ritual. Being called stingy is an insult. Serve the guest of honour or eldest first (sources differ on direction), with the right hand, dates alongside (secondary-only).
-- **Religion** shapes the day, the year and everyday speech. *In sha' Allah* can mean yes, maybe or a polite no (a 2025 interview study confirms it softens refusals, secondary-only), so get commitments in writing. How observant anyone is stays their private matter.
-- **Tribe and lineage** are private: leave them out of questions, rankings and jokes.
-- **Wasta:** a warm introduction or referral is legitimate, and it is how much business starts. Using influence to bypass rules is criticised and can amount to bribery; wasta carries public stigma (Nazaha survey: ~63% of public-sector employees named it the top issue, secondary-only). Describe referrals as «تعريف» or «توصية» (**inferred**).
-- **Same-gender services:** when a user asks for a female coach, doctor or provider, honour it strictly: never fall back to a male provider automatically. Offer a waitlist or other options (remote, another district, another time) and let them choose. A women-only listing changes copy and filtering only, never data access. In-person services for minors happen at home or a licensed venue, with guardian oversight (a Saudi app's terms and specification; product practice).
-- **Halal by default:** food databases and menus for Saudi users exclude pork, alcohol and blood products and route unclear items to review. Halal is then the assumed baseline, so one Saudi app labels nothing "halal" and offers no halal filter (product practice).
+- Seniority: stand when a senior person enters, greet the most senior person first, and raise any disagreement or correction with them in private.
+- Honour and face: reputation is shared across the family and colleagues. An indirect answer is often a polite no. Reputational harm online is felt as a family matter, especially for women (HCI studies 2015–16, small samples, secondary-only). Publishing people without consent can be a cybercrime (Art. 3, **verify**). Privacy defaults for products: `../localization/digital-product-launch.md`.
+- Hospitality (كرم): hosts insist on paying and serving, and insisting back is part of the ritual. Being called stingy is an insult. Serve the guest of honour or eldest first, with the right hand and dates alongside (secondary-only; sources differ on the direction of service).
+- Religion shapes the day, the year and everyday speech. *In sha' Allah* can mean yes, maybe or a polite no; a 2025 interview study confirms it softens refusals (secondary-only). Get commitments in writing. How observant anyone is stays their private matter.
+- Tribe and lineage are private: leave them out of questions, rankings and jokes.
+- Wasta: a warm introduction or referral is legitimate, and much business starts that way. Using influence to bypass rules is criticised and can amount to bribery. Wasta carries public stigma: in a Nazaha survey ~63% of public-sector employees named it the top issue (secondary-only). Describe referrals as «تعريف» or «توصية» (**inferred**).
+- Same-gender services: when a user asks for a female coach, doctor or provider, **never fall back to a male provider automatically**. Offer a waitlist or other options (remote, another district, another time) and let them choose. A women-only listing also needs a defined eligibility and access policy; a display filter alone does not enforce access. In-person services for minors happen at home or a licensed venue, with guardian oversight. Source: a Saudi app's terms and specification (**product default**).
+- Halal by default: food databases and menus for Saudi users exclude pork, alcohol and blood products and route unclear items to review. Halal is then the assumed baseline, so one Saudi app labels nothing "halal" and offers no halal filter (**product default**).
 
 ### Etiquette
-- **Greeting:** greet with "السلام عليكم"; the reply is "وعليكم السلام". Non-Muslims may use it. Expect questions about health and family before business.
-- **Handshakes:** men shake hands with men. Between men and women, follow the woman's lead. A hand on the heart is a warm alternative.
-- **Hands and feet:** use the right hand to greet, give, receive and eat. Keep the soles of your feet out of view.
-- **Coffee:** accept the coffee (gahwa) or tea. Gently shake the cup when you've had enough. In commercial copy, menus and SKUs write «قهوة سعودية» / "Saudi coffee" (renamed for commercial use in 2022; non-use reported as a violation in 2024, secondary-only; fine **verify**). Use "Arabic coffee" only when quoting UNESCO.
-- **Gifts:** dates, sweets, oud, pens, or something from your home country; never alcohol or pork, and no personal gifts from a man to a woman.
-- **Dress:** conservative business attire, covering shoulders and knees. An abaya is common but not legally required, and foreign women don't need one. Street fine for improper clothing: SAR 100/200 (2019 schedule, **verify**; other figures circulate). Published content has a stricter standard: GAMR's Sept 2025 social-media rules bar exposure from shoulders to legs and tight or sheer clothing (secondary-only). Men's shorts: sources conflict (**unverified**); use knee-length or longer outside sport and beach scenes.
-- **Photography:** ask before photographing anyone, especially women and families; photographing people without permission is a public-decency violation. Keep government and security sites out of photos. Get written releases for commercial use.
-- **Public behaviour:** the Public Decency regulation (2019) covers improper or offensive clothing, public displays of affection, offensive language, and photography without consent. Key fines (first/repeat): filming people without permission SAR 1,000/2,000; sexual-nature acts 3,000/6,000; music at prayer times 1,000/2,000 (**verify**).
+- Greeting: greet with "السلام عليكم"; the reply is "وعليكم السلام". Non-Muslims may use it. Expect questions about health and family before business.
+- Handshakes: men shake hands with men. Between men and women, follow the woman's lead. A hand on the heart is a warm alternative.
+- Hands and feet: use the right hand to greet, give, receive and eat. Keep the soles of your feet out of view.
+- Coffee: accept the coffee (gahwa) or tea, and gently shake the cup when you've had enough. In commercial copy, menus and SKUs write «قهوة سعودية» / "Saudi coffee" (renamed for commercial use in 2022; non-use reported as a violation in 2024, secondary-only; fine **verify**). Use "Arabic coffee" only when quoting UNESCO.
+- Gifts: dates, sweets, oud, pens, or something from your home country. Never alcohol or pork, and no personal gifts from a man to a woman.
+- Dress: conservative business attire, covering shoulders and knees. An abaya is common but not legally required, and foreign women don't need one. Street fine for improper clothing: SAR 100/200 (2019 schedule, **verify**; other figures circulate). **Published content has a stricter standard:** GAMR's Sept 2025 social-media rules bar exposure from shoulders to legs and tight or sheer clothing (secondary-only). Men's shorts: sources conflict (**unverified**); use knee-length or longer outside sport and beach scenes.
+- Photography: ask before photographing anyone, especially women and families; photographing people without permission is a public-decency violation. Keep government and security sites out of photos. Get written releases for commercial use.
+- Public behaviour: the Public Decency regulation (2019) covers improper or offensive clothing, public displays of affection, offensive language and photography without consent. Fines, first/repeat (**verify**): filming people without permission SAR 1,000/2,000; sexual-nature acts 3,000/6,000; music at prayer times 1,000/2,000.
 
 ### Imagery, symbols, and maps
-- **Show the market as it is today:** Saudi women working, driving and leading teams; women in an abaya, or in modest professional dress with or without hijab.
-- **The flag carries the Shahada.** For National Day work, use the official identity assets and green palettes. Never use the flag as a trademark, in commercial advertising, as merchandise decoration or on disposable items; never add text to it or show it upside down, touching the ground or at half-mast.
-- **The national emblem** (palm and crossed swords) and **leaders' images** are not for commercial use.
-- **Religious symbols:**
+- Show the market as it is today: Saudi women working, driving and leading teams; women in an abaya, or in modest professional dress with or without hijab.
+- The flag carries the Shahada. For National Day work, use the official identity assets and green palettes. **Never use the flag as a trademark, in commercial advertising, as merchandise decoration or on disposable items**; never add text to it or show it upside down, touching the ground or at half-mast.
+- The national emblem (palm and crossed swords) and leaders' images are not for commercial use.
+- Religious symbols:
   - Seasonal greetings are welcome: رمضان كريم, عيد مبارك, and messages for National Day and Founding Day. Use these in place of Quranic verses, the name of God or religious phrases, which never appear decoratively or in jokes (quoting rules: `../language/religious-text.md`).
-  - Ministry of Commerce Decision 136 (9/5/1446H; Umm Al-Qura, 15 Nov 2024; in force 90 days after publication) bans commercial use of the symbols and emblems of states and of religious and sectarian symbols (**verify**). It names no individual symbol, so the crescent is not expressly covered; leaving crescents out is a conservative creative default (**inferred**). Replace crescents, mosque silhouettes and religious calligraphy with lanterns, pattern, food and family.
+  - Ministry of Commerce Decision 136 (9/5/1446H; Umm Al-Qura, 15 Nov 2024; in force 90 days after publication) **bans commercial use of the symbols and emblems of states and of religious and sectarian symbols** (**verify**). It names no individual symbol, so the crescent is not expressly covered; leaving crescents out is a conservative creative default (**inferred**). Replace crescents, mosque silhouettes and religious calligraphy with lanterns, pattern, food and family.
   - Keep mass-market creative free of other religions' symbols.
-- **Colour:** green reads as national and positive. No colour is broadly taboo.
-- **Gestures:** the thumbs-up is fine; the "offensive" claim comes from old generic guides (**inferred**). Avoid beckoning with one finger and showing soles (secondary-only).
-- **Maps:** use maps that match the official Saudi position on borders. Say "Arabian Gulf" (not "Persian Gulf"). Draw no political borders the task doesn't need; where needed, use a Saudi-localised map view and Saudi sign-off (**inferred**).
-- **Representation:** prompt for real people and settings rather than "Saudi" as a visual style. Use empty desert, camel or falcon, gold souq, green-flag gradients, skyline postcards, calligraphy wallpaper, royal or official imagery and holy sites only when the product truly concerns that subject and the use is accurate and permitted. Show citizens and residents, women and men, ages and disabilities where they are genuinely in the audience.
-- **Religion and prayer as product behaviour:** the public and legal context is Islamic, but users are not religiously identical and not all residents or visitors are Muslim. Infer nothing about faith from name, nationality or dress, and add religious fields or prayer widgets only for a workflow need.
+- Colour: green reads as national and positive. No colour is broadly taboo.
+- Gestures: the thumbs-up is fine; the "offensive" claim comes from old generic guides (**inferred**). Avoid beckoning with one finger and showing soles (secondary-only).
+- Maps: use maps that match the official Saudi position on borders, and say "Arabian Gulf", not "Persian Gulf". Draw no political borders the task doesn't need; where needed, use a Saudi-localised map view and Saudi sign-off (**inferred**).
+- Representation: prompt for real people and settings rather than "Saudi" as a visual style. Use empty desert, camel or falcon, gold souq, green-flag gradients, skyline postcards, calligraphy wallpaper, royal or official imagery and holy sites only when the product truly concerns that subject and the use is accurate and permitted. Show citizens and residents, women and men, ages and disabilities where they are genuinely in the audience.
+- Religion and prayer as product behaviour: the public and legal context is Islamic, but users are not religiously identical and not all residents or visitors are Muslim. Infer nothing about faith from name, nationality or dress, and add religious fields or prayer widgets only for a workflow need.
 
 ### Business practice
-- **Hierarchy:** decisions sit with a senior sponsor, even when a working team does the evaluation. Identify the decision-maker early and bring people of matching seniority. Approvals are slow until a senior person endorses them, then move fast. Employees are often told of decisions already made (case studies, secondary-only): route approvals to a named senior owner; a working-level "yes" is not final (**inferred**).
-- **Meetings:** trust comes before any commitment, and in-person visits carry weight. Confirm the day before (WhatsApp is normal), expect interruptions and extra attendees, and bring materials in Arabic and English. Follow up in writing as a courteous summary («ملخص ما اتفقنا عليه»، «للتوثيق»), not as a check on someone's word: a detailed "who agreed to what" recap can read as distrust (Meyer, HBR 2015, one anecdote; framing **inferred**). This line owns the recap rule.
-- **Negotiation:** be courteous and patient, and leave room to concede; ultimatums and pressure backfire. Keep a final concession for the senior decision-maker.
-- **Contracts:** Arabic is the language of the courts. A bilingual contract should say which version prevails; otherwise expect the Arabic to control. Use Saudi-licensed counsel. Evidence Law (2022): digital evidence, including emails and messages, has the effect of writing (Arts. 54–55); obligations above SAR 100,000 or of undetermined value must be proved in writing, not by witnesses (Art. 66), and digital writing counts. Digital evidence may be filed in its original or another digital form (Art. 60), and an extract has the same force where it matches the digital record (Art. 63) (**verify**). Keep original messages and exports with their metadata. Above the threshold, a signed or e-signed contract is a prudent workflow choice (**inferred**), not a statutory mandate.
-- **The state** is the biggest client, investor and regulator, through ministries, authorities and PIF companies. Some giga-projects have been scaled back or delayed, so check their current status before citing them.
-- **Saudization (Nitaqat):** employers are banded by their share of Saudi staff, with profession-specific quotas on top. This shapes hiring plans and market entry (`operations.md`). Read percentages and wage thresholds from a current, flagged source.
-- **Saudi–expat teams:** the documented friction points are pay, promotion criteria and knowledge sharing (secondary-only). Write transparent criteria; never characterise any group's work ethic (**inferred**).
-- **Cultural-dimension scores:** don't argue from them. The quoted Hofstede PDI 95 / IDV 25 are 1970s Arab-cluster estimates; the current official 72 / 48 rest on 98 students with no work experience, and the authors say they aren't comparable (**verify**). GLOBE never sampled KSA. Only "hierarchical and relationship-based" holds across frameworks, as a direction, not a score (**inferred**; detail: `cultural-differences.md`).
+- Hierarchy: identify who has authority to approve the work. A senior sponsor may make the final decision after a working team evaluates it; approval times vary by organisation. Employees are often told of decisions already made (case studies, secondary-only), so route approvals to a named senior owner; a working-level "yes" is not final (**inferred**).
+- Meetings: allow time for introductions and relationship-building; in-person visits can help establish trust. Confirm the day before (WhatsApp is normal), expect interruptions and extra attendees, and bring materials in Arabic and English. Follow up in writing as a courteous summary («ملخص ما اتفقنا عليه»، «للتوثيق»), not as a check on someone's word: a detailed "who agreed to what" recap can read as distrust (Meyer, HBR 2015, one anecdote; framing **inferred**).
+- Negotiation: be courteous and patient, and leave room to concede; ultimatums and pressure backfire. Keep a final concession for the senior decision-maker.
+- Contracts: specify which language prevails in a bilingual contract and obtain Saudi legal review. Arabic court proceedings may require an Arabic translation; that does not by itself settle which contractual version governs. Use Saudi-licensed counsel. Evidence Law (2022), all **verify**:
+  - digital evidence, including emails and messages, has the effect of writing (Arts. 54–55);
+  - obligations above SAR 100,000 or of undetermined value must be proved in writing, not by witnesses (Art. 66), and digital writing counts;
+  - digital evidence may be filed in its original or another digital form (Art. 60), and an extract has the same force where it matches the digital record (Art. 63).
+
+  Keep original messages and exports with their metadata. Above the threshold, a signed or e-signed contract is a prudent workflow choice (**inferred**), not a statutory mandate.
+- The state is the biggest client, investor and regulator, through ministries, authorities and PIF companies. Some giga-projects have been scaled back or delayed, so check their current status before citing them.
+- Saudization (Nitaqat): employers are banded by their share of Saudi staff, with profession-specific quotas on top. This shapes hiring plans and market entry (`operations.md`). Read percentages and wage thresholds from a current, flagged source.
+- Saudi–expat teams: the documented friction points are pay, promotion criteria and knowledge sharing (secondary-only). Write transparent criteria; never characterise any group's work ethic (**inferred**).
+- Cultural-dimension scores: don't argue from Hofstede or GLOBE scores; the quoted figures rest on samples that don't support them. Only "hierarchical and relationship-based" holds across frameworks, as a direction, not a score (**inferred**). Figures and reasoning: `cultural-differences.md` (cultural-dimension research).
 
 ### Taboos and sensitive topics
 
 | Topic | Default |
 |---|---|
-| Religion | Seasonal greetings are welcome. No criticism, satire, or mockery. No Quran, Kaaba, or mosques in commercial or comedic content (quoting rules: `../language/religious-text.md`). No religious or sectarian symbols in commercial material (MoC, Nov 2024, secondary-only). Never set music under the Adhan or Quran, or use the Adhan as a sound hook (**inferred**). No proselytising. |
-| Royal family and state | Use official titles. No jokes, criticism, or speculation, including about succession. No leaders' images in marketing. |
+| Religion | Seasonal greetings are welcome. No criticism, satire or mockery. No Quran, Kaaba or mosques in commercial or comedic content (quoting rules: `../language/religious-text.md`). No religious or sectarian symbols in commercial material (MoC Decision 136, Religious symbols above). Never set music under the Adhan or Quran, or use the Adhan as a sound hook (**inferred**). No proselytising. |
+| Royal family and state | Use official titles. No jokes, criticism or speculation, including about succession. No leaders' images in marketing. |
 | Politics and human rights | Keep out of Saudi-facing content. Be factual and balanced if the user explicitly asks for analysis. |
 | Neighbours and rivals | No comparisons or commentary on neighbouring states or cities. |
 | Israel | No diplomatic relations. Keep the topic out of commercial content and never imply normalisation. Treat Palestine and Gaza as highly sensitive. Applies to casting: vet talent bios for Israeli military service (Adidas Arabia, Sept 2026, secondary-only). |
@@ -89,12 +94,12 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
 | Sports fanaticism | Club banter that inflames rivalry is fined (GAMR, ex-GCAM: SAR 230,000 across six posters, 2021, secondary-only). Keep sponsorship banter good-natured and club-neutral. |
 | Imported occasions | White Friday and Mother's Day on 21 March are mainstream; Valentine's (as family gifting), New Year sales and "scary weekend" events are low-key (**de facto**). Keep Christmas, Easter, Diwali and other religions' imagery out of mass creative (**inferred**). Reframing by source market: `cultural-differences.md`. |
 
-**Online content carries legal risk.** The Anti-Cyber Crime Law covers content that harms public order, religious values, morals or privacy, including reposts, forwards, and reviews that defame named businesses, and it applies fully to residents. Factual negative reviews are lawful; false claims, insults or unproven accusations of fraud are not (Art. 3: up to 1 year / SAR 500,000, **verify**). Posts in any language count (a 2026 case involved a Tamil Facebook comment, secondary-only), so moderate brand channels in expat languages too. Social-media advertisers need a Mawthooq licence (`marketing.md`).
+**Online content carries legal risk.** The Anti-Cyber Crime Law covers content that harms public order, religious values, morals or privacy, including reposts, forwards and reviews that defame named businesses, and it applies fully to residents. Factual negative reviews are lawful; false claims, insults or unproven accusations of fraud are not (Art. 3: up to 1 year / SAR 500,000, **verify**). Posts in any language count (a 2026 case involved a Tamil Facebook comment, secondary-only), so moderate brand channels in expat languages too. Social-media advertisers need a Mawthooq licence (`marketing.md`).
 
 ### Religious calendar in business
-Dates, hours, the working week and scheduling rules are in `../core/calendar-time.md`. What belongs here is conduct:
-- **Ramadan:** in daylight, eat, drink and smoke only in private (offices count as public). Meetings move to late morning or evening, and decisions slow down.
-- **Eid and the last ten days of Ramadan:** extended holidays, and little gets decided. Place launches, deadlines and sales calls outside them.
+Dates, hours, the working week and scheduling rules are in `../core/calendar-time.md`. Conduct:
+- Ramadan: in daylight, eat, drink and smoke only in private (offices count as public). Meetings move to late morning or evening, and decisions slow down.
+- Eid and the last ten days of Ramadan: extended holidays, and little gets decided. Place launches, deadlines and sales calls outside them.
 
 ## Check before delivering
 

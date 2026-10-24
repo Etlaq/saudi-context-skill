@@ -1,15 +1,15 @@
 # Sector playbook: Food and beverage
 
-Restaurants, cafés, cloud kitchens, kiosks and F&B retail. This file adds the F&B-specific facts and routes everything else to its owner file.
+Restaurants, cafés, cloud kitchens, kiosks and F&B retail. Use this reference for outlet licences, food-handler records and menu disclosures. Linked references cover shared business and product rules.
 
 ## Defaults
 
-- **Two regulators, two scopes.** The municipality (Ministry of Municipalities and Housing, MOMAH, through **Balady**) licenses and inspects the outlet; **SFDA** sets the food-safety, labelling and menu-disclosure standards the outlet must meet. The MOMAH restaurant requirements cite the SFDA standards directly.
+- **Check municipal and SFDA requirements.** The municipality (Ministry of Municipalities and Housing, MOMAH, through **Balady**) licenses and inspects the outlet; **SFDA** sets the food-safety, labelling and menu-disclosure standards the outlet must meet. The MOMAH restaurant requirements cite the SFDA standards directly.
 - **Every food handler holds a Balady health certificate** (الشهادة الصحية) before working; the establishment keeps them on file for inspectors.
 - **Menus carry calories and allergens** in Arabic (another language may sit beside it), on every menu the outlet offers, including screens and delivery listings (**verify** the digital scope with SFDA).
 - **Accept electronic payment.** Refusing it is prohibited and the accepted methods are posted at the entrance or inside.
 - **Plan around Ramadan:** iftar and suhoor menus, night trading and staff hours (`../core/calendar-time.md`; copy in `../language/copywriting.md`).
-- **Halal is the baseline**, not a selling point (`../business/business-culture.md`).
+- **Check halal sourcing and claims.** Do not assume a supplier's compliance; use approved ingredients and verify any certification claim (`../business/business-culture.md`).
 - Mark every fee, ratio and date **verify**; this is orientation, not a licence opinion.
 
 ## Decision guide

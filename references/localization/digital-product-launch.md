@@ -1,10 +1,10 @@
 # Digital product launch
 
-A launch checklist for a website, web app or mobile app serving Saudi users. Most rules are owned elsewhere; this file orders them for a build and adds what sits between them: login, messaging, tracking and consent, hosting, accessibility, government clients and app stores.
+Launch checks for websites and apps serving Saudi users: login, messaging, tracking, hosting, accessibility and app stores. Linked references hold the detailed rules.
 
 ## Defaults
 
-1. **Arabic-first, RTL, mobile-first** (`arabic-ui.md`). Build both languages from day one; retrofitting RTL costs more than building it. Offer a language toggle on every screen: bilingual use is common (SCOP 2025: 60% of gamers want both, **verify**; "Translator" is CST's top search term, **secondary-only**; default **inferred**).
+1. **Arabic-first, RTL, mobile-first** (`arabic-ui.md`). For bilingual products, build both languages together and keep the language switch available. This is an **inferred** design default; gamer survey results and search terms do not establish every audience's language needs.
 2. **Phone number + OTP is the default login** for consumers (`../language/communication-defaults.md` for OTP rules). Add Sign in with Apple and Google as options. Use Nafath only where identity assurance is needed and an integration is actually in place.
 3. **No non-essential tracking before consent.** Analytics, ad pixels and session replay are optional processing under PDPL; pixels that send data abroad are transfers (`../compliance/data-protection.md`).
 4. **Decide data residency before choosing hosting** (`../compliance/data-protection.md`): government, finance, health and critical-infrastructure clients usually need in-Kingdom hosting and NCA controls.
@@ -20,7 +20,7 @@ A launch checklist for a website, web app or mobile app serving Saudi users. Mos
 | Online store | `../business/sales-ecommerce.md` → this checklist → `../compliance/tax-einvoicing.md` |
 | SaaS for Saudi businesses | This checklist → `../compliance/tax-einvoicing.md` (your own invoices) → `../business/sales-ecommerce.md` (B2B sales) → `../compliance/data-protection.md` (processor duties) |
 | Government portal or app | This checklist (government section) → `../language/communication-defaults.md` (government websites) → `../compliance/data-protection.md` |
-| Fintech, health, insurance | Sector regulator first (SAMA, MOH/CHI, Insurance Authority) → `../compliance/data-protection.md` → `fields/sector-records.md` |
+| Fintech, health, insurance | Applicable regulator first (SAMA for regulated finance, MOH for health services, Insurance Authority for insurance; CHI/NPHIES for applicable operational standards) → `../compliance/data-protection.md` → `fields/sector-records.md` |
 | Landing page or marketing site | `../business/marketing.md` (landing pages) → `search-and-discovery.md` → this checklist (tracking and consent) |
 
 **Ask the user when:** the client is government, regulated finance or health (hosting, NCA, sector rules); users are consumers or businesses (VAT display, invoices); identity assurance is needed (Nafath vs phone OTP).
@@ -31,7 +31,7 @@ A launch checklist for a website, web app or mobile app serving Saudi users. Mos
 
 - **Phone OTP:** Saudi mobiles only for SMS (`fields/contact-and-address.md`); sender ID registered with CST; code rules in `../language/communication-defaults.md`.
 - **Social login:** on iOS, offering a third-party login (Google, Snapchat) also requires a privacy-focused login option; Sign in with Apple satisfies it (App Store guideline 4.8, **verify**). Google for Android-heavy audiences.
-- **Nafath (النفاذ الوطني):** national single sign-on for identity-grade flows (financial onboarding, contracts, government services). Access is through a contracted integration; plan the onboarding time and never show a Nafath button that isn't wired (**verify** current onboarding route). Users know it: Absher recorded 448m transactions in 2025 and 500+ entities use Nafath (**secondary-only**), so identity steps are familiar and judged against government-app speed (**inferred**).
+- **Nafath (النفاذ الوطني):** national single sign-on for identity-grade flows (financial onboarding, contracts, government services). Access is through a contracted integration; plan the onboarding time and never show a Nafath button that isn't wired (**verify** current onboarding route). Absher transaction counts and Nafath adoption figures describe service use, not the usability expectations of a particular audience. Test identity steps with the intended users.
 - **National ID or Iqama** collected only at the step that needs it, verified through the issuer (`forms-and-fields.md`, `fields/identity.md`).
 
 ### Messaging and notifications
@@ -76,7 +76,7 @@ A launch checklist for a website, web app or mobile app serving Saudi users. Mos
 
 ### Privacy and social features
 
-Reputational harm online is felt as a family matter, more heavily for women, and publishing people without consent can be a cybercrime (`../business/business-culture.md` Honour and face). Offer controls rather than assume either behaviour; defaults **inferred**, studies **secondary-only**:
+The cited privacy studies report family and reputation concerns in their samples. Do not assume these preferences from gender or nationality. Check consent and applicable publication rules (`../business/business-culture.md`). The following controls are **inferred** design defaults:
 - Profiles private or audience-selectable; avatar optional, non-face images allowed; editable display name, no public full name.
 - No auto-tagging or location publishing; share cards carry no faces or family details by default; ask before showing a relative's name in invite flows.
 - Reviews show first name and initial, or are anonymous.
@@ -84,7 +84,7 @@ Reputational harm online is felt as a family matter, more heavily for women, and
 
 ### AI features
 
-45% of internet users use AI tools, mostly as search (81%); women and under-30s lead, and global tools outrank local ones (CST 2025, **secondary-only**). Answer in Arabic with sources; route government-procedure questions to the official service; don't market "Saudi AI" as a benefit in itself (**inferred**). 2026 is the Year of AI (`../business/content-production.md`).
+For Arabic-language AI features, answer in Arabic, cite sources and route government-procedure questions to the official service. Describe the feature's task and limits. These are **inferred** product recommendations; national adoption figures do not establish a particular audience's needs. Dated campaign references are in `../business/content-production.md`.
 
 ### Performance and devices
 

@@ -1,6 +1,6 @@
-# Fields: Business & Money
+# Fields: business and money
 
-CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage. Invoice fields: `../../compliance/tax-einvoicing.md`.
+Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels and monetary precision. Invoice fields are in `../../compliance/tax-einvoicing.md`.
 
 ## Defaults
 
@@ -13,7 +13,7 @@ CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage.
 ## Decision guide
 
 - **Label by what it is:** "الرقم الوطني الموحد" / "Unified National Number" for `7…` numbers; "رقم السجل التجاري" / "CR number" otherwise; "السجل التجاري أو الرقم الوطني الموحد" when both are accepted.
-- **Unknown bank code in a valid IBAN:** accept it and show no bank name; reject unknown codes only if the app maintains the bank list.
+- **Unknown bank code in a valid IBAN:** accept it and show no bank name. A maintained display-name list alone does not justify rejection; apply an eligibility restriction only where the payment provider documents it.
 - **Salary fields:** split basic, housing and other allowances, each in halalas. Read any minimum wage or Saudization threshold from configuration: the SAR 4,000 Nitaqat figure for counting a Saudi as a full employee is secondary-only and **not verified** on the Ministry of Human Resources and Social Development (HRSD) site.
 
 ## Core knowledge
@@ -24,7 +24,7 @@ CR, Unified National Number, VAT number, IBAN shapes; bank names; money storage.
 | Legacy CR number | `^\d{10}$` | none published | Old prefixes (1010 Riyadh, 4030 Jeddah) are folklore with no official source: treat them as opaque digits, not a location code. Whether old numbers stay valid as identifiers is **not publicly documented**. |
 | VAT registration number | `^3\d{13}3$` | none beyond the shape | ZATCA rules BR-KSA-40 (seller) and BR-KSA-44 (buyer). An 11th digit `1` marks a VAT group (informational only). |
 | TIN | `^\d{10}$` | none published | A different field from the VAT number. |
-| Saudi IBAN | `SA` + 2 check digits + 2-digit bank code + 18 account characters = 24 (registry `18!c`; digits in practice; validate `^SA\d{4}[A-Z0-9]{18}$`) | ISO 13616 mod-97 = 1 | SAMA examples `SA0380000000608010167519` and `SA3915000999103143430001` pass. The layout is from the ISO/SWIFT registry (SWIFT itself unreachable; secondary). |
+| Saudi IBAN | `SA` + 2 check digits + 2-digit bank code + 18 account characters = 24 (registry `18!c`; digits in practice; validate `^SA\d{4}[A-Z0-9]{18}$`) | Recalculate ISO 13616 check digits (02–98); mod-97 = 1 alone admits noncanonical 00/01/99 aliases | SAMA examples `SA0380000000608010167519` and `SA3915000999103143430001` pass. The layout is from the ISO/SWIFT registry (SWIFT itself unreachable; secondary). |
 
 - The Commercial Register Law came into force on 3 April 2025: one register per establishment, no branch registers, CRs confirmed annually instead of renewed. SAMA Circular 106900951 adopts the UNN "beginning with (7)" as the sole identifier in place of the CR number.
 - **Bank codes:** SAMA publishes no code-to-bank list. The table below is secondary, corroborated by SAMA's examples for codes 80 (Al Rajhi) and 15 (AlBilad). Legacy codes of merged banks (Samba 40 → SNB; Alawwal 50 → SAB) map to the current bank by public merger history. Codes for digital banks (STC Bank, Saudi Digital Bank, D360, Vision Bank) are **not publicly documented**. Arabic bank names come from SAMA's licensed-banks page, which still shows pre-merger names and has no Emirates NBD row; the current Arabic names for SNB, SAB and Emirates NBD are from general knowledge (**unverified**).

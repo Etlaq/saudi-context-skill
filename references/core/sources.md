@@ -1,28 +1,28 @@
 # Sources
 
-Source precedence, claim labels, which authority to check. Each reference lists its own sources; the research record is `research/sources-and-research.md`.
+Source precedence, claim labels, which authority to check. Each reference lists its own sources; the research record is `research/sources-and-research.md` (repo root).
 
 ## Defaults
 
-- **Retrieve regulated or current claims** rather than recalling them: law, regulation, government services, taxes, fees, licences, identity, telecom, payments, addresses, market size, prices, providers and consequential cultural claims.
-- **Classify every consequential statement:** verified fact (a current authoritative source, within its scope); domain requirement (applies because of the sector, entity or workflow); product decision; default (a reversible starter assumption); unknown (missing, stale or conflicting evidence: leave it marked unknown rather than filling it with a stereotype).
-- **Keep each claim's label** wherever the claim is repeated:
+- Retrieve regulated or current claims rather than recalling them: law, regulation, government services, taxes, fees, licences, identity, telecom, payments, addresses, market size, prices, providers and consequential cultural claims.
+- Classify every consequential statement into one of five classes: verified fact (a current authoritative source, within its scope); domain requirement (applies because of the sector, entity or workflow); product decision; default (a reversible starter assumption); unknown (missing, stale or conflicting evidence: leave it marked unknown rather than filling it with a stereotype).
+- Keep each claim's label wherever the claim is repeated:
   - **verify**: a regulated figure to re-check against the official source before relying on it.
   - **unverified**: the official source could not be reached or does not confirm the claim.
   - **secondary-only**: supported only by secondary sources (news, vendors, libraries, law-firm summaries).
   - **inferred**: derived here from a source, not stated by it.
   - **de facto**: common practice with no official basis. The National ID Luhn check is de facto.
-  - **product default**: a value or pattern taken from a shipped Saudi product's specification or review, with no official source. A sensible starting point; make it a setting. Research notes sometimes tag a researcher's recommendation "product default"; when promoting it into a reference, relabel it **inferred** unless a shipped product is the source.
+  - **product default**: a value or pattern taken from a shipped Saudi product's specification or review, with no official source. Treat it as a starting point and make it a setting. Research notes sometimes tag a researcher's recommendation "product default"; when promoting it into a reference, relabel it inferred unless a shipped product is the source.
   - **not publicly documented**: no public format exists; keep the field free text.
   - **[verify]**: a copy line whose naturalness a native Saudi copywriter should check; **[verify meter]** is the same for verse (`../language/poetry.md`).
   - **general knowledge**: widely known, not tied to a fetched source.
-  - Evidence tiers **[A] [D] [P] [W]** for Arabic-style tells are defined in `../language/arabic-slop.md`.
-- **Keep de facto and secondary rules at their label; an official source alone upgrades them.**
-- **Integration claims** also cover "approved" and "government-verified", and Nusuk and Etimad as well as Nafath, Absher, ZATCA and SPL. A mock, link-out, login screen or redirect is not an integration.
+  - Evidence tiers [A] [D] [P] [W] for Arabic-style tells are defined in `../language/arabic-slop.md`.
+- Keep de facto and secondary rules at their label; only an official source upgrades them.
+- The integration-claim rule (`../../SKILL.md`, default 7) also covers "approved" and "government-verified", and Nusuk and Etimad as well as Nafath, Absher, ZATCA and SPL. A mock, link-out, login screen or redirect is not an integration.
 
 ## Decision guide
 
-**Source precedence**, highest first:
+Source precedence, highest first:
 1. the current Arabic legal instrument and the responsible authority's publication;
 2. official regulator or government-service documentation;
 3. provider documentation, for provider behaviour and eligibility;
@@ -32,9 +32,9 @@ Source precedence, claim labels, which authority to check. Each reference lists 
 
 If official Arabic and English differ, treat the current official Arabic text as controlling unless the authority says otherwise, and disclose the mismatch.
 
-**Scope test** for every prescriptive claim: what class is it (statute, regulation, circular, government-channel condition, provider contract, standard, common practice, product decision)? Which entities, sectors, places and dates does it cover? Is it mandatory, recommended, transitional, inferred or unknown? When a source covers one channel, sector or provider, attribute the claim to that scope instead of writing "Saudi requires".
+Scope test for every prescriptive claim: what class is it (statute, regulation, circular, government-channel condition, provider contract, standard, common practice, product decision)? Which entities, sectors, places and dates does it cover? Is it mandatory, recommended, transitional, inferred or unknown? When a source covers one channel, sector or provider, attribute the claim to that scope instead of writing "Saudi requires".
 
-**Blocked sources:** many government sites block automated fetching, sit behind a WAF or have TLS problems. Record the attempt and look for another official page from the same authority. If none is reachable, label the claim **unverified**; model memory, social posts and vendor blogs do not stand in for the official source.
+Blocked sources: many government sites block automated fetching, sit behind a WAF or have TLS problems. Record the attempt and look for another official page from the same authority. If none is reachable, label the claim unverified; model memory, social posts and vendor blogs do not stand in for the official source.
 
 ## Core knowledge
 

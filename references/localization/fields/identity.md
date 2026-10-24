@@ -1,4 +1,4 @@
-# Fields: Identity
+# Fields: identity
 
 National ID, Iqama, visitor, border, passport, GCC numbers; names, gender, nationality.
 

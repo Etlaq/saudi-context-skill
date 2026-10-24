@@ -21,7 +21,7 @@ Online stores, payments, logistics, retail and F&B, B2B and government (B2G) sal
 | Marketplace (Noon, Amazon.sa) | Focus on Arabic listings, pricing and fulfilment | Whether they also want a brand store |
 | Imported physical goods | Check product conformity (SASO/SABER) and SFDA scope (food, cosmetics, health) before launch | The product category is unknown |
 | Retail / F&B | Plan for evening peaks, Ramadan hours, delivery apps as a channel, and franchise rules | Franchisor, franchisee, or owner-operated? |
-| B2B deal | Relationship plan, bilingual proposal, legal review of any local agent/distributor | Who decides, and whether the buyer is government-linked |
+| B2B deal | Identify decision-makers, prepare the required language versions and obtain legal review of any local agent/distributor | Who decides, and whether the buyer is government-linked |
 | Government tender | Use the B2G bid checklist below. Check which procurement rules apply on the tender date | Tender date and entity; Saudi entity or foreign group? |
 | Sales copy, offers | Use `../language/copywriting.md`; a discount needs a licence (`marketing.md`) | Sale dates and licence status |
 
@@ -34,7 +34,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - **Required disclosures:** identity and contact details, CR, product details, full price with taxes and fees, payment and delivery terms, warranty.
 - **Consumer rights:** a 7-day withdrawal window from receipt for unused goods (**verify**) (with standard exclusions such as custom-made items, opened media and perishables). Defective goods stay returnable. Late delivery (Art. 14): unless the parties agreed another period, the customer can rescind and recover what they paid plus costs caused by the delay when delivery runs more than 15 days from contracting (no agreed date), or more than 15 days past the agreed date; force majeure excepted, and the seller must notify any expected delay. The Arabic text controls; the English translation reads "agree to extend" where the Arabic says "another period" (**verify**).
 - **Complaints** reach MoC fast: the «بلاغ تجاري» app and the 1900 hotline handled ~210,900 reports in Q3 2026 at ~36 hours on average, with online stores the largest category (~101,700) (secondary-only). Resolve delivery and refund issues within a day (**inferred**).
-- Publish terms, returns and privacy policy in Arabic. The Arabic text is what counts in a dispute.
+- Publish terms, returns and privacy information in Arabic. Have counsel confirm any bilingual document's governing-language clause and applicable translation requirements.
 
 ### Payments and checkout
 - Card and wallet payments dominate. mada (debit) is essential, usually through Apple Pay. stc pay is now STC Bank, a bank rather than a wallet: check PSP support (**verify**). BNPL is mainstream for mid- and high-ticket items; show installments on the product page.
@@ -51,7 +51,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - Name the merchant of record, payer, payee, funds holder, PSP, refund and chargeback owner and settlement account before integrating. Using a licensed PSP is different from acting as a payment facilitator, wallet issuer or BNPL lender, which SAMA regulates.
 
 ### Logistics and imports
-- Expect next-day or same-day delivery in the big cities and longer elsewhere. Publish delivery times by region and use free-shipping thresholds.
+- Set delivery promises from carrier coverage and measured fulfilment times. Publish them by region; use a free-shipping threshold only when the economics support it.
 - Cross-border buying is common: 55% of online buyers (a share of buyers, not spend) also bought from international sites (CST, secondary-only). Compete on delivery time, Arabic support and local returns (**inferred**). Don't state customs de minimis rules without a current ZATCA source.
 - Offer carrier pickup for returns and refund quickly; slow refunds become complaints.
 - Imports: clearance through ZATCA customs (VAT applies even on small consignments), conformity certificates via SABER for most consumer products, and SFDA registration for food, cosmetics, supplements and medical goods.
@@ -65,7 +65,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 ### Customer experience and pricing
 - Customers expect fast WhatsApp replies, a named human, polite address, Ramadan night coverage and proactive delay notices. Publish Ramadan support hours in Riyadh time, e.g. «ساعات الرد في رمضان من 21:00 إلى 01:00 بتوقيت الرياض.»
 - **Ramadan and Eid commerce:** the calendar rules — unchanged billing and subscriptions, purchase and delivery windows stated separately in Riyadh time, accepted orders unaffected by a moon-date correction, overnight slots dated by their start — are in `../core/calendar-time.md`.
-- Reviews matter (Google Maps, marketplace ratings, X). Fake reviews and undisclosed paid endorsements carry legal risk. No measured data shows where Saudis read reviews or how fast they expect replies. Show reviewers as first name and initial, or anonymous; never name a customer in a public reply (**inferred**). What makes a negative review unlawful: `business-culture.md` (online content).
+- Reviews matter (Google Maps, marketplace ratings, X). Fake reviews and undisclosed paid endorsements carry legal risk. This research did not establish a representative breakdown of review channels or response-time expectations. Show reviewers as first name and initial, or anonymous; never name a customer in a public reply (**inferred**). What makes a negative review unlawful: `business-culture.md` (online content).
 - State warranty terms on the product page; customers expect a locally honoured warranty.
 - **B2B price lists and SaaS pricing pages** for business buyers may show prices before VAT if each one is clearly labelled «غير شامل ضريبة القيمة المضافة» and the VAT is added before payment; consumer-facing prices always include VAT (**product default**; **verify** with MoC for mixed audiences).
 - **Subscriptions:** show the monthly price VAT-inclusive with the billing period («49 ر.س شهريًا شامل الضريبة» in plain text; on the page, the riyal sign per `../localization/arabic-ui.md`), the annual saving only when it is real, the renewal date, and cancel-anytime terms at the point of purchase. Free trials state the charge date and amount before card entry.
@@ -76,9 +76,9 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - **Consumer terms (drafting checklist; legal review required):** Arabic as the governing text («حُررت هذه الشروط باللغة العربية، وهي النص المعتمد»); Saudi law and a named competent court; a pre-payment summary the buyer confirms; withdrawal rights consistent with the E-Commerce Law; stated refund and complaint timelines with the right to approach the regulator kept; suspension only on listed grounds with written reasons; advance notice of changes, with reductions in rights not applied to packages already bought.
 
 ### B2B sales
-- A senior decision-maker approves after procurement and technical teams evaluate. Expect references, a pilot, and months, not weeks. Recaps and the written-proof threshold: `business-culture.md` Meetings and Contracts.
+- A senior decision-maker approves after procurement and technical teams evaluate. Plan for references, a pilot and the buyer's procurement timetable. Recaps and the written-proof threshold: `business-culture.md` Meetings and Contracts.
 - Local agency and distribution agreements fall under the Commercial Agencies Law and are registered with MoC. Get Saudi counsel on exclusivity and termination.
-- Large buyers pay on extended terms; use advances or milestone billing for projects. Invoices must be ZATCA-compliant e-invoices.
+- Large buyers may seek extended payment terms; consider advances or milestone billing for projects. Apply ZATCA e-invoicing rules when the supplier and supply are in scope (`../compliance/tax-einvoicing.md`).
 - Proposals: Arabic and English with a prevailing-language clause; an executive summary first; concrete Vision 2030, local content and Saudization sections (programs, KPIs, local jobs); answer RFPs in the buyer's template.
 
 ### Government (B2G) sales
@@ -88,7 +88,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - **Local content** rules give price preference to national products and SMEs, enforce a mandatory list of national products, and may score the bidder's local content.
 - Government entities generally can't contract foreign companies without a Saudi regional HQ, unless the entity obtains an exception through Etimad before tendering (Etimad manual, Nov 2025; **verify** current rules). Platform access, tender participation and award eligibility are separate questions (`operations.md`).
 - PIF and giga-project companies buy through their own supplier portals and prequalification, not Etimad.
-- Conduct: formal Arabic correspondence, no gifts to officials (anti-bribery law), questions only through the official inquiry channel. Model cash flow conservatively; government payments can be slow.
+- Conduct: formal Arabic correspondence, no gifts to officials (anti-bribery law), questions only through the official inquiry channel. Model cash flow conservatively; payment timing varies by contract and entity.
 
 ### Buying centre and claims
 - Classify B2C, B2B, B2G, hybrid or internal before design, and name the end user, the economic buyer, the approvers (procurement, legal, security, IT), the operator, the payer and the regulator dependency. The user is often not the buyer, and a public programme is not a reachable market.
@@ -103,7 +103,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - [ ] Arabic + English storefront, RTL, mobile-first.
 - [ ] Footer: legal name, CR, VAT number, address, WhatsApp/phone, email.
 - [ ] Arabic terms, return policy, privacy policy (`../compliance/data-protection.md`), delivery times by region.
-- [ ] VAT-inclusive prices, full total before payment, ZATCA e-invoice.
+- [ ] VAT treatment and invoice obligations assessed for the seller and supply; consumer totals shown before payment, VAT-inclusive where applicable. Generate ZATCA e-invoices when in scope.
 - [ ] mada, Apple Pay, cards, BNPL; COD optional.
 - [ ] Phone + OTP login; National Address with map pin.
 - [ ] Carrier or aggregator, returns pickup, fast refunds.
@@ -159,6 +159,7 @@ E-commerce, consumer and franchise rules: MoC. Procurement: Ministry of Finance 
 - SABER product conformity: https://saber.sa
 - SFDA: https://sfda.gov.sa
 - SAMA: https://sama.gov.sa
+- ZATCA, E-Invoicing Regulation, Article 3 (resident taxable persons and non-resident exclusion): https://zatca.gov.sa/en/E-Invoicing/Introduction/LawsAndRegulations/Documents/E-invoicing-Regulations.pdf
 - MoC, nine rules for discounts and promotional offers (2022): https://mc.gov.sa/en/mediacenter/News/Pages/26-09-22-01.aspx
 - Etimad, RHQ exception service manual (Nov 2025): https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment
 - E-Commerce Law (English): https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf ; Arabic (BOE, controlling): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/360de590-0286-4fa5-a243-aa9100c31979/1

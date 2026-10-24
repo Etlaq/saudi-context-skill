@@ -4,7 +4,7 @@ Arabic-first, bilingual (`ar-SA` / `en-SA`) interfaces: direction, bidi, digits,
 
 ## Defaults
 
-- **Build RTL in from the first screen.**
+- **Support RTL from the first screen.**
 - **Set `lang` and `dir` on `<html>` before first paint.** Arabic: `lang="ar-SA" dir="rtl"`; English: `lang="en-SA" dir="ltr"`. For a bilingual app, apply a saved choice in a tiny blocking `<script>` in `<head>` before the bundle loads, so the first render already has its final direction (setting it later, for example in a client-side effect, flashes the wrong layout). Persist the user's choice and take the language from it, not from IP or country.
 - **Lay out with logical properties only**: `margin-inline-start`, `inset-inline-end`; in utility-class frameworks such as Tailwind, `ms- me- ps- pe- start- end- text-start text-end border-s border-e rounded-s rounded-e`. Keep the DOM in reading order and let `dir` reverse it, rather than "fixing" RTL with `flex-row-reverse`.
 - **Western digits `0-9` in Arabic UI** by default, via `ar-SA-u-nu-latn`. Arabic-Indic digits are a deliberate product choice (more common in formal or government print); if chosen, use `nu-arab` everywhere, including charts. One digit system per product or asset. Always pin `-u-nu-` and `-u-ca-` explicitly.
@@ -31,14 +31,14 @@ Arabic-first, bilingual (`ar-SA` / `en-SA`) interfaces: direction, bidi, digits,
 
 ### What `Intl` actually does
 
-CLDR/ICU behaviour, shown through JavaScript `Intl` and measured with Bun 1.4.2 on 2026-10-19. Chromium ships the same CLDR data with minor drift; other ICU- or CLDR-based libraries vary by runtime and CLDR version.
+The table records JavaScript `Intl` output from Bun 1.4.2 on 2026-10-19. Output can differ by runtime and CLDR version; re-run these probes on supported targets.
 
 | Call | Output | Consequence |
 |---|---|---|
 | `NumberFormat('ar-SA').format(1234.5)` | `١٬٢٣٤٫٥` | Bare `ar-SA` gives Arabic-Indic digits. Pin `nu-latn` or `nu-arab`. |
 | `NumberFormat('ar-SA-u-nu-latn').format(1234.5)` | `1,234.5` | Western digits, `,` grouping, `.` decimal. |
 | `…('ar-SA-u-nu-latn', {style:'currency', currency:'SAR'})` | RLM `1,234.50` NBSP `ر.س.` RLM | Adds bidi marks and a dotted abbreviation. Format the number and add the unit yourself. |
-| `…('en-SA', {style:'currency', currency:'SAR'})` | `SAR 1,234.50` | No runtime emits U+20C1 yet. |
+| `…('en-SA', {style:'currency', currency:'SAR'})` | `SAR 1,234.50` | This probe did not emit U+20C1. Check the deployed runtime. |
 | `…('ar-SA-u-nu-latn', {style:'percent'}).format(0.15)` | `15٪` | Arabic percent sign; append `%` yourself if the design wants it. |
 | `…('ar-SA-u-nu-latn').format(-1234.5)` | LRM `-1,234.5` | Negative numbers carry an LRM. |
 | `new Intl.Locale('ar-SA').getWeekInfo()` | `{ firstDay: 7, weekend: [5, 6] }` | Sunday first; Friday–Saturday weekend. |
@@ -56,7 +56,7 @@ Tests that compare formatted strings strip U+200E, U+200F and U+061C and turn U+
 - **Latin names inside Arabic** (store names, brands): isolate them with LRI…PDI and join with a no-break space: «⁦App Store⁩».
 - **Compound values** such as "P 44 · C 68 · F 18" go in separate labelled cells in logical order, not one string. A stepper (`− value +`) stays one LTR group in both languages, with accessible names «زيادة» / «إنقاص».
 
-### Saudi Riyal sign
+### Saudi riyal sign
 
 - Approved 20 February 2025; designed and published by SAMA as SVG, PNG and EPS. Encoded as U+20C1 SAUDI RIYAL SIGN in Unicode 17.0 (September 2025).
 - SAMA's usage rules as widely reported: the sign sits **to the left of the number in every language, with a space**; keep its proportions, clear space and contrast, and use the artwork as published, without redrawing, distorting or mirroring it. SAMA's guidelines also say to align the sign with the text direction; read that as placement of the glyph, not as mirroring or repositioning it relative to the number.

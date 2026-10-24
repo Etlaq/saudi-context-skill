@@ -1,6 +1,6 @@
-# Saudi License Plates
+# Saudi license plates
 
-Reading, showing, searching, storing Saudi plates: registration, parking, violations, rental, insurance, fleet, ALPR.
+Read, display, search and store Saudi vehicle plates for registration, parking, rental, insurance and fleet workflows.
 
 ## Defaults
 

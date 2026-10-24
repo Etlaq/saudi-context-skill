@@ -1,6 +1,6 @@
-# Forms & Fields
+# Forms and fields
 
-Cross-field rules for Saudi form fields: modelling, normalizing, validating, storing, displaying. Per-field shapes: `fields/`.
+Rules for collecting, validating, storing and displaying Saudi form data. Field formats are in `fields/`.
 
 ## Defaults
 
@@ -10,12 +10,13 @@ Cross-field rules for Saudi form fields: modelling, normalizing, validating, sto
 4. **Free text stays as typed.** Street names, job titles and display names are stored with their script and shown as typed in both UIs, untranslated and untransliterated.
 5. **Validation proves shape only.** Identity, account ownership and registration are confirmed by the issuer (Absher, Yakeen/Nafath, SPL, the bank, ZATCA) through a backend; a check-digit-valid ID or mod-97-valid IBAN is still unconfirmed.
 6. **Where no public format exists, accept a trimmed string and say so.** The "not publicly documented" list below is part of the contract; add no invented format to it.
-7. **Accept every way people write a value.** A phone may arrive as `05…`, `5…`, `966…`, `+966…`, `00966…` or a mix (`+966 05…`), with Arabic-Indic digits, spaces, dashes or a pasted label. Normalize all of them to one stored form.
+7. **Accept common input formats.** A phone may arrive as `05…`, `5…`, `966…`, `+966…`, `00966…` or a mix (`+966 05…`), with Arabic-Indic digits, spaces, dashes or a pasted label. Normalize all of them to one stored form.
 8. **Collect only what the flow needs**, mask identifiers outside the owner's own screens, and keep them out of URLs, logs, analytics and browser storage. Paths and query strings carry record ids, never ID, IBAN, phone or health values.
 
 ## Decision guide
 
-**Ask the user when:**
+Ask the user when:
+
 - the flow is identity-grade (KYC, contracts, HR, insurance, travel): ask for the right ID kind, and the name in the structure and scripts the document or the issuer's API holds;
 - the audience includes visitors, pilgrims or GCC citizens: they need a passport or border-number path, not a citizen/resident ID check;
 - a field has no public format (GOSI, Qiwa, Ejar, MRN, policy numbers): confirm what the users' documents actually show;
@@ -24,14 +25,14 @@ Cross-field rules for Saudi form fields: modelling, normalizing, validating, sto
 - the product accepts B2B invoices: it needs the full structured National Address and the buyer's VAT number (`../compliance/tax-einvoicing.md`);
 - the product handles vehicles (`license-plates.md`).
 
-**Three kinds of field:**
+Choose how each field stores its language values:
 - **Single-language:** one value, the same in both UIs (digits, Latin codes, or free text in its typed script).
 - **Derived:** one stored id or value; the other language is computed.
 - **Truly bilingual:** two independent official values, both entered. Only legal names, and only where the document or issuer has both.
 
 ## Core knowledge
 
-Every pattern here and in `fields/` runs after digits, bidi marks and spaces are normalized. `\d` means ASCII 0-9: use `[0-9]` where the engine's `\d` is Unicode-aware (Python, .NET). In Python, `$` also matches before a trailing newline: use `re.fullmatch` or `\Z`.
+Apply each pattern here and in `fields/` after its field-specific normalization. Remove permitted separators and presentation marks; reject bidi embeddings and overrides U+202A–U+202E in identifiers. `\d` means ASCII 0-9: use `[0-9]` where the engine's `\d` is Unicode-aware (Python, .NET). In Python, `$` also matches before a trailing newline: use `re.fullmatch` or `\Z`.
 
 ### Decision table
 
@@ -51,9 +52,9 @@ Every pattern here and in `fields/` runs after digits, bidi marks and spaces are
 | IBAN | Single, bank name derived | `SA` + 2 check digits + 20 (2 bank + 18 account) | ISO 13616 mod-97 | `fields/business-and-money.md` |
 | Amount, salary | Single | integer halalas | at most 2 decimals | `fields/business-and-money.md` |
 | Unit price, quantity | Single | decimal at its own scale | more than 2 decimals allowed (ZATCA) | `fields/business-and-money.md` |
-| Calendar date | Derived | Gregorian key (+ Hijri parts if the document is Hijri) | real date, within the bounds of the pinned converter shared by frontend and backend | `../core/calendar-time.md` |
+| Calendar date | Derived | Gregorian key (+ Hijri parts if the document is Hijri) | real date, with one pinned converter/table or conversion service shared by frontend and backend | `../core/calendar-time.md` |
 | Vehicle plate | Derived | type + Latin letters + number | 17-letter set, reversed order | `license-plates.md` |
-| VIN, Istimara, licence, insurance | Single | upper-case string | VIN shape; check digit warns only | `fields/sector-records.md` |
+| VIN, Istimara, licence, insurance | Single | VIN upper case; other identifiers as the issuer prints them | VIN shape; check digit warns only | `fields/sector-records.md` |
 | Health, education, real estate, employment ids | Single | trimmed string | mostly length only | `fields/sector-records.md` |
 
 ### Check digits: what is verified
@@ -88,7 +89,8 @@ Labels stay in the UI language; only the input's direction changes. Aligning an 
 
 ### Dynamic inputs
 
-Fields adapt as the user types (plates already do: `license-plates.md`):
+Adapt fields as the user types. Plate-specific rules are in `license-plates.md`.
+
 - **Three states:** *partial* (a valid start such as `+`, `0`, `00`, `9`, `96` or `05`), *complete*, and *invalid* (can no longer become valid, e.g. `95…` for a mobile, a foreign country code, too many digits). Hold any error for a partial value until blur.
 - **Keep the user's style while typing** (`+966 5X XXX XXXX` stays international, `05X XXX XXXX` stays local), group digits as they type, and switch to the product's display form on blur.
 - **Caret-safe formatting:** map the caret by counting significant characters, and make Backspace over an inserted space delete the digit behind it. If that isn't reliable, format on blur only.
@@ -114,7 +116,7 @@ Fields adapt as the user types (plates already do: `license-plates.md`):
 
 - [ ] Legal names follow the document's structure; a second script is required only where the document or issuer API has it; a user-confirmed transliteration is stored as such, not as the official name.
 - [ ] Amounts are 2-decimal; unit prices and quantities keep ZATCA's precision.
-- [ ] Hijri input bounds match the converter actually pinned on both frontend and backend.
+- [ ] Hijri conversion uses one pinned converter/table or service on frontend and backend, with matching bounds.
 - [ ] List fields store ids, not labels.
 - [ ] Digits, bidi marks and spaces are normalized before validating.
 - [ ] Luhn on an ID is presented as de facto, and a failure leaves an override path.

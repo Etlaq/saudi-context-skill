@@ -1,8 +1,10 @@
-# Saudi Context
+# Saudi context
 
-An Agent Skill with defaults for work **in or for Saudi Arabia**: Arabic register and dialect, tone, copy and marketing, sales, operations, culture, calendar and time, software localization (RTL, the riyal sign, form fields, vehicle plates), business automation (company setup, HR, Saudization, government platforms, tax and e-invoicing, PDPL), and compliance (ZATCA, VAT, PDPL). It covers content and business automation alike. Each file gives defaults, decisions and pass/fail checks.
+An Agent Skill with defaults for work in or for Saudi Arabia: Arabic register and dialect, tone, copy and marketing, sales, operations, culture, calendar and time, software localization (RTL, the riyal sign, form fields, vehicle plates), business automation (company setup, HR, Saudization, government platforms) and compliance (ZATCA, VAT, e-invoicing, PDPL). Each file gives defaults, decisions and pass/fail checks.
 
 ## Install
+
+The repository is private as of 24 October 2026. You need repository access and authenticated Git credentials. Unauthenticated requests may return 404.
 
 ```sh
 npx skills add Etlaq/saudi-context-skill
@@ -18,22 +20,19 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 
 ## What it covers
 
-- **Language & tone** — register, dialect, communication defaults, copywriting, marketing, sales, operations, business culture
-- **Arabic quality** — an `references/language/arabic-slop.md` pass on every Arabic deliverable; Saudi verse forms, quoting and scansion (`references/language/poetry.md`)
-- **Religious text** — Quran, tafsir and hadith fetched through MCP servers, cited and graded, kept out of commerce
-- **Content production** — social and video scripts, creator briefs, shot lists, content calendar, community replies, AI-generated media
-- **Digital products** — website and app launch (login, messaging, tracking consent, hosting, accessibility, app stores), Arabic SEO and site search, domains
-- **Time & calendar** — Asia/Riyadh, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan, Eid, prayer times, date storage
-- **Localization** — RTL, bidi, digits, the riyal sign, typography, UI copy mechanics
-- **Forms & fields** — entry, storage, validation, masking; per-field shapes and option lists
-- **Vehicle plates** — the 17-letter mapping, reading order, plate form and storage
-- **Compliance** — VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency
-- **Business automation** — company setup, HR, Saudization, government platforms, forms and fields, tax and e-invoicing, data protection
-- **Transcreation** — English-to-Saudi-Arabic workflow, brand-voice template, termbase, Arabic plurals
-- **Culture and behaviour** — differences inside KSA (region, generation, expats), adapting content from other markets, what has relaxed vs not, consumer and digital behaviour
-- **Sectors** — food and beverage, real estate, tourism and hospitality, fintech
-- **Worked examples** — Ramadan campaign, landing page, sign-up flow, B2G letter, store policies
-- **Sources & tools** — precedence, claim labels, which authority to check; MCP servers and APIs to query instead of memory
+- Language and tone: register, dialect, communication defaults, copywriting, transcreation (English-to-Saudi-Arabic workflow, brand-voice template, termbase, Arabic plurals).
+- Arabic quality: a `references/language/arabic-slop.md` pass on every Arabic deliverable; Saudi verse forms, quoting and scansion (`references/language/poetry.md`).
+- Religious text: Quran, tafsir and hadith retrieved from named editions, cited and graded, with connector and primary-publisher options.
+- Business: marketing, content production (social and video scripts, creator briefs, shot lists, content calendar, community replies, AI-generated media), sales, business culture.
+- Culture and behaviour: differences inside KSA (region, generation, expats), adapting content from other markets, what has relaxed vs not, consumer and digital behaviour.
+- Business automation: company setup, HR, Saudization, government platforms.
+- Time and calendar: Asia/Riyadh, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan, Eid, prayer times, date storage.
+- Localization: RTL, bidi, digits, the riyal sign, typography, UI copy mechanics; forms and fields (entry, storage, validation, masking, per-field shapes and option lists); vehicle plates (the 17-letter mapping, reading order, plate form and storage).
+- Digital products: website and app launch (login, messaging, tracking consent, hosting, accessibility, app stores), Arabic SEO and site search, domains.
+- Compliance: VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency.
+- Sectors: food and beverage, real estate, tourism and hospitality, fintech.
+- Worked examples: Ramadan campaign, landing page, sign-up flow, B2G letter, store policies.
+- Sources and tools: precedence, claim labels, which authority to check; MCP servers and APIs to query instead of memory.
 
 ## Files
 
@@ -41,28 +40,28 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 |---|---|
 | `SKILL.md` | Global defaults and the routing table |
 | `references/language/` | Dialects, communication defaults, copywriting, transcreation, Arabic slop, poetry, religious text |
-| `references/sectors/` | Food and beverage, real estate, tourism and hospitality, fintech |
-| `references/examples/` | Complete worked examples to adapt |
-| `scripts/` | Reference validators and normalisers with self-tests |
-| `CHANGELOG.md` | Change sets; read before editing |
 | `references/business/` | Marketing, content production, sales and e-commerce, operations, business culture, cultural differences |
 | `references/core/` | Calendar and time, sources, tools and MCP servers |
 | `references/localization/` | Arabic UI, digital product launch, search and discovery, forms and fields, license plates, field shapes |
 | `references/compliance/` | Tax and e-invoicing, data protection |
+| `references/sectors/` | Food and beverage, real estate, tourism and hospitality, fintech |
+| `references/examples/` | Complete worked examples to adapt |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
+| `scripts/` | Reference validators and normalisers with self-tests |
+| `CHANGELOG.md` | Change sets; read before editing |
 | `research/` | Maintainers only: research record, recorded disagreements and notes. Reference files cite it as evidence; the routing table does not load it |
 
 ## Conventions
 
 - Reference files use the same sections: Defaults, Decision guide, Core knowledge, Check before delivering, Sources (which opens with where to verify). Facts are as of 2026.
 - Each rule has one owner file; other files point to it.
-- Claims keep their label wherever they are repeated. `references/core/sources.md` defines the set: **verify**, **unverified**, **secondary-only**, **inferred**, **de facto**, **product default**, **not publicly documented**.
+- Claims keep their label wherever they are repeated. `references/core/sources.md` defines the full set: verify, unverified, secondary-only, inferred, de facto, product default, not publicly documented, general knowledge, and the copy tags [verify] and [verify meter].
 - Sample copy is illustrative; hard legal and format rules are stated as such.
 - This skill is orientation, not legal, tax or immigration advice.
 
 ## Maintenance
 
-Review this skill at least monthly. If a month has passed since the last update (the date in `SKILL.md`), update the whole skill fully: re-verify every file, refresh the "as of" notes, and bump the date.
+Review the skill monthly. During ordinary tasks, flag a due review and verify the facts needed for the task. For a requested maintenance review, check every active reference, record source-access limits and outstanding gaps, then update the review date in `SKILL.md`. Historical reports retain their original dates and conclusions; use the active references for current guidance.
 
 ## License
 

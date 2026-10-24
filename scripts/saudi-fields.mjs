@@ -262,7 +262,10 @@ export function iban(value) {
   if (!s.startsWith("SA")) return fail("iban.country");
   if (cpLen(s) !== 24) return fail("iban.length");
   if (!/^SA[0-9]{4}[A-Z0-9]{18}$/.test(s)) return fail("iban.format");
-  if (mod97(s) !== 1) return fail("iban.checksum");
+  // Recalculate rather than testing remainder alone: 00/01/99 can alias
+  // canonical check digits 97/98/02 under modulo 97.
+  const expectedCheck = String(98 - mod97("SA00" + s.slice(4))).padStart(2, "0");
+  if (s.slice(2, 4) !== expectedCheck) return fail("iban.checksum");
   const code = s.slice(4, 6);
   const [ar, en] = BANKS[code] ?? [null, null];
   return { ok: true, error_key: null, value: s, bank_code: code, bank_ar: ar, bank_en: en };
@@ -355,8 +358,9 @@ export function arabicSearchNormalize(input, { foldHamza = true, lightStem: stem
 
 // ICU's Umm al-Qura table covers 1300-1600 AH; outside it ICU silently falls
 // back to the arithmetic calendar (older ICU builds covered 1318-1480).
-// Python hijridate covers 1343-1500 AH. Pin one converter and share its bounds:
-// a pipeline using both must reject outside 1343-1500 AH.
+// Python hijridate covers 1343-1500 AH but uses a different table. Pin one
+// converter/table for canonical dates; matching bounds do not ensure parity.
+// A pipeline using both must at least reject outside 1343-1500 AH.
 export const ICU_MIN_YEAR = 1300;
 export const ICU_MAX_YEAR = 1600;
 
@@ -462,6 +466,12 @@ function selfTest() {
   check("iban SAMA 2", [r.ok, r.bank_code, r.bank_en], [true, "15", "Bank AlBilad"]);
   check("iban grouped", iban("SA03 8000 0000 6080 1016 7519").ok, true);
   check("iban lower + arabic digits", iban("sa٠٣80000000608010167519").ok, true);
+  for (const [valid, alias] of [["SA9780000000000000000044", "SA0080000000000000000044"],
+    ["SA9880000000000000000026", "SA0180000000000000000026"],
+    ["SA0280000000000000000008", "SA9980000000000000000008"]]) {
+    check(`iban canonical ${valid}`, iban(valid).ok, true);
+    check(`iban noncanonical ${alias}`, iban(alias).error_key, "iban.checksum");
+  }
   check("iban corrupted", iban("SA0380000000608010167518").error_key, "iban.checksum");
   check("iban length", iban("SA038000000060801016751").error_key, "iban.length");
   check("iban country", iban("GB0380000000608010167519").error_key, "iban.country");

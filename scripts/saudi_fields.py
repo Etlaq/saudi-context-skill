@@ -27,6 +27,7 @@ matches before a trailing newline (forms-and-fields.md, Core knowledge).
 from __future__ import annotations
 
 import re
+from datetime import date
 import sys
 import unicodedata
 from typing import Any, Optional, TypedDict
@@ -320,7 +321,9 @@ def iban(value: str) -> dict[str, Any]:
         return _res(False, "iban.length", **base)
     if not re.fullmatch(r"SA[0-9]{4}[A-Z0-9]{18}", s):
         return _res(False, "iban.format", **base)
-    if _mod97(s) != 1:
+    # Remainder alone accepts 00/01/99 aliases of canonical 97/98/02.
+    expected_check = f"{98 - _mod97('SA00' + s[4:]):02d}"
+    if s[2:4] != expected_check:
         return _res(False, "iban.checksum", **base)
     code = s[4:6]
     ar, en = BANKS.get(code, (None, None))
@@ -415,8 +418,9 @@ def arabic_search_normalize(text: str, fold_hamza: bool = True, light_stem: bool
 # --------------------------------------------------------------------------
 
 # hijridate bounds: 1343-01-01 to 1500-12-30 AH (1924-08-01 to 2077-11-16).
-# ICU (the .mjs twin) covers 1300-1600 AH. Pin one converter and share its
-# bounds: a pipeline using both must reject outside 1343-1500 AH.
+# ICU (the .mjs twin) covers 1300-1600 AH but uses a different table. Pin one
+# converter/table for canonical dates; shared bounds do not ensure parity.
+# A pipeline using both must at least reject outside 1343-1500 AH.
 HIJRIDATE_MIN_YEAR = 1343
 HIJRIDATE_MAX_YEAR = 1500
 
@@ -444,6 +448,10 @@ def gregorian_to_hijri(year: int, month: int, day: int) -> dict[str, Any]:
         parts.append(x)
     year, month, day = parts
     if not (1 <= year <= 9999 and 1 <= month <= 12 and 1 <= day <= 31):
+        return _res(False, "date.invalid", hijri=None)
+    try:
+        date(year, month, day)
+    except ValueError:
         return _res(False, "date.invalid", hijri=None)
     if _Gregorian is None:
         return _res(False, "date.converter_missing", hijri=None)
@@ -527,6 +535,11 @@ def _self_test() -> int:
     check("iban SAMA 2", (r["ok"], r["bank_code"], r["bank_en"]), (True, "15", "Bank AlBilad"))
     check("iban grouped", iban("SA03 8000 0000 6080 1016 7519")["ok"], True)
     check("iban lower + arabic digits", iban("sa٠٣80000000608010167519")["ok"], True)
+    for valid, alias in [("SA9780000000000000000044", "SA0080000000000000000044"),
+                         ("SA9880000000000000000026", "SA0180000000000000000026"),
+                         ("SA0280000000000000000008", "SA9980000000000000000008")]:
+        check(f"iban canonical {valid}", iban(valid)["ok"], True)
+        check(f"iban noncanonical {alias}", iban(alias)["error_key"], "iban.checksum")
     check("iban corrupted", iban("SA0380000000608010167518")["error_key"], "iban.checksum")
     check("iban length", iban("SA038000000060801016751")["error_key"], "iban.length")
     check("iban country", iban("GB0380000000608010167519")["error_key"], "iban.country")
@@ -570,6 +583,10 @@ def _self_test() -> int:
     check("adv search None", arabic_search_normalize(None), "")
     for ymd in [(2026.5, 10, 24), (2026, 10.5, 24), (2026, 10, 24.5), (True, 1, 1), ("2026", 10, 24), (10000, 1, 1), (2026, 13, 1)]:
         check(f"adv hijri invalid {ymd!r}", gregorian_to_hijri(*ymd)["error_key"], "date.invalid")
+
+    # Calendar validity must not depend on the optional converter.
+    for ymd in [(2026, 2, 30), (2025, 2, 29), (2026, 4, 31)]:
+        check(f"hijri invalid calendar date {ymd!r}", gregorian_to_hijri(*ymd)["error_key"], "date.invalid")
 
     # Search normaliser (search-and-discovery.md)
     check("search mecca", arabic_search_normalize("مكة"), arabic_search_normalize("مكه"))

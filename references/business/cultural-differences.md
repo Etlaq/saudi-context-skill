@@ -1,20 +1,20 @@
 # Cultural Differences
 
-Differences inside KSA (region, settlement, generation, Saudis and expats), what goes wrong when content arrives from another market, and what has relaxed or held since 2017. Describe differences with census figures and state-designated artefacts, never with regional or national personalities. The rules themselves (etiquette, taboos, symbols, fines) live in `business-culture.md`.
+Differences inside KSA (region, settlement, generation, Saudis and expats), adaptation from other markets, and what has relaxed or held since 2017. The rules themselves (etiquette, taboos, symbols, fines) live in `business-culture.md`.
 
 ## Defaults
 
 1. **Name the nationality and region before the dialect.** About half of the Riyadh and Makkah regions' residents are not Saudi, so a "Riyadh audience" or "Jeddah audience" brief without a nationality is underspecified (**inferred**).
-2. **Segment expats by language, household (single worker or family in-country), visa or income band and tenure,** not by nationality as personality (**inferred**). Never infer religion from nationality.
-3. **Cite regional heritage by its official name:** a designated regional dish, a UNESCO element, an Architecture Map style. Never use a regional temperament (**inferred**).
-4. **Present the 2017–2019 reforms as ordinary,** not new: cinema, concerts, women driving and mixed venues are the whole adult life of a 25-year-old Saudi (**inferred**). Baseline: `business-culture.md` Default 1.
-5. **Reframe imported occasions by tier** (tiers: `business-culture.md` taboo table, "Imported occasions"); never import them as-is.
-6. **Re-cast rather than re-dub** creative made for another Arabic market (**inferred**).
-7. **Ask "stated or measured?"** of every behavioural claim. Survey shares are direction, not size (**inferred**).
+2. Segment expats by language, household (single worker or family in-country), visa or income band and tenure, not by nationality as personality (**inferred**). Never infer religion from nationality.
+3. Describe differences with census figures and state-designated artefacts. Cite regional heritage by its official name (a designated regional dish, a UNESCO element, an Architecture Map style), never a regional temperament (**inferred**).
+4. Present the 2017–2019 reforms as ordinary, not new: cinema, concerts, women driving and mixed venues are the whole adult life of a 25-year-old Saudi (**inferred**). Baseline: `business-culture.md` Default 1.
+5. Reframe imported occasions by tier (tiers: `business-culture.md` taboo table, "Imported occasions"); never import them as-is.
+6. Re-cast rather than re-dub creative made for another Arabic market (**inferred**).
+7. Ask "stated or measured?" of every behavioural claim. Survey shares are direction, not size (**inferred**).
 
 ## Decision guide
 
-**Source market → first checks** (the patterns are in creative assets, not people):
+**Source market → first checks.** The patterns sit in creative assets, not in people.
 
 | Content arrives from | Check first |
 |---|---|
@@ -33,7 +33,7 @@ Differences inside KSA (region, settlement, generation, Saudis and expats), what
 
 ### Regions: population and heritage facts
 
-Census 2022: **32,175,224 residents, 41.6% non-Saudi** (GASTAT via GLMM, **verify**; shares computed from the published counts; GASTAT's 2024 estimate is ~44%). Three regions held about 68%:
+Census 2022: 32,175,224 residents, 41.6% non-Saudi (GASTAT via GLMM, **verify**; shares computed from the published counts; GASTAT's 2024 estimate is ~44%). Three regions held about 68%:
 
 | Region | Residents (2022) | Non-Saudi share |
 |---|---|---|
@@ -43,31 +43,34 @@ Census 2022: **32,175,224 residents, 41.6% non-Saudi** (GASTAT via GLMM, **verif
 | Madinah | 2.14M | 36.8% |
 | Aseer, Jazan, Qassim, Tabuk, Hail, Al-Jouf, Najran, Northern Borders, Al-Baha | — | 26–33% (**inferred** from the table) |
 
-- **Regional dishes (Culinary Arts Commission, 2024; secondary-only):** one dish per province, among them marqooq (Riyadh), saleeg (Makkah), Hasawi rice (Eastern Province), klija (Qassim), haneeth (Aseer) and maghsh (Jazan); **jareesh** is the national dish and **maqshush** the national dessert. Take the full list from Saudipedia. Kabsa is on neither list; regional attributions for kabsa, mandi, masoob and areeka are **unverified**.
-- **UNESCO intangible heritage (secondary-only):** Saudi elements include the Najdi Ardah (2015), Al-Qatt Al-Asiri (2017), Khawlani coffee from Jazan (2022) and Taif roses (2024). Name elements, never a total: sources conflict (16 as of Nov 2025 per Saudipedia and Arab News; Wikipedia adds the bisht and Arabic kohl from 2025; Sadu's co-nominating states differ). "Arabic coffee, a symbol of generosity" is a multinational entry; commercial naming is «قهوة سعودية» (`business-culture.md` Etiquette).
-- **Saudi Architecture Characters Map (launched 16 Mar 2025; secondary-only):** **19 styles** defined by geography and climate, not administrative region, e.g. Central Najdi, Hejazi Coast, Asir Escarpment, Farasan Islands, Al-Ahsa Oasis, Al-Qatif Oasis (spellings vary by outlet). With the King Salman Urban Charter (2021, "Salmani style") it makes regional heritage an official design vocabulary: name the style, and don't present Najdi as all of Saudi Arabia (**inferred**).
-- **Digital use by region:** the one usable split is AI-tool use (CST *Saudi Internet 2025*, secondary-only): Tabuk 58.5%, Jazan 30.7%, national 45.2%. Adoption does not follow a simple city-versus-periphery line (**inferred**). No public source gives Snapchat, TikTok or X shares by region.
-- **Regional customs** (weddings, hospitality) appear only in single-informant journalism: not rules.
+
+- Regional dishes (Culinary Arts Commission, 2024; secondary-only): one dish per province, among them marqooq (Riyadh), saleeg (Makkah), Hasawi rice (Eastern Province), klija (Qassim), haneeth (Aseer) and maghsh (Jazan). Jareesh is the national dish and maqshush the national dessert. Take the full list from Saudipedia. Kabsa is on neither list; regional attributions for kabsa, mandi, masoob and areeka are **unverified**.
+- UNESCO intangible heritage (secondary-only): Saudi elements include the Najdi Ardah (2015), Al-Qatt Al-Asiri (2017), Khawlani coffee from Jazan (2022) and Taif roses (2024). Name elements, never a total. Sources conflict: 16 as of Nov 2025 per Saudipedia and Arab News; Wikipedia adds the bisht and Arabic kohl from 2025; Sadu's co-nominating states differ. "Arabic coffee, a symbol of generosity" is a multinational entry; commercial naming: `business-culture.md` Etiquette (Coffee).
+- Saudi Architecture Characters Map (launched 16 Mar 2025; secondary-only): 19 styles defined by geography and climate, not administrative region, e.g. Central Najdi, Hejazi Coast, Asir Escarpment, Farasan Islands, Al-Ahsa Oasis, Al-Qatif Oasis (spellings vary by outlet). With the King Salman Urban Charter (2021, "Salmani style") it makes regional heritage an official design vocabulary: name the style, and don't present Najdi as all of Saudi Arabia (**inferred**).
+- Digital use by region: the one usable split is AI-tool use (CST *Saudi Internet 2025*, secondary-only): Tabuk 58.5%, Jazan 30.7%, national 45.2%. Adoption does not follow a simple city-versus-periphery line (**inferred**). No public source gives Snapchat, TikTok or X shares by region.
+- Regional customs (weddings, hospitality) appear only in single-informant journalism, so they are not rules.
 
 ### Urban and rural: access gap closed, attitude gap unmeasured
 
-- About **85% urban** (World Bank via Statista; varies by definition). Internet use **~99%**: CST 2025 gives 99.6% internet penetration and, separately, 99.6% internet use on mobile phones (by device type); DataReportal 2026 gives 99.0% of the total population, its 99% cap (**verify**). Penetration among 60–74-year-olds is 92.8% (CST 2025); the rise from 88.9% a year earlier is secondary-only.
-- No GASTAT or CST cross-tab of behaviour, values or digital use by settlement type exists. "Rural means more conservative" is an assumption, not a finding. The only adjacent evidence is a 2009 study (n=60 men): rural speakers used more indirect refusals.
+- About 85% urban (World Bank via Statista; varies by definition). Internet use is ~99% (figures and sources: `marketing.md` Market snapshot). Penetration among 60–74-year-olds is 92.8% (CST 2025); the rise from 88.9% a year earlier is secondary-only.
+- No GASTAT or CST cross-tab of behaviour, values or digital use by settlement type exists. "Rural means more conservative" is an assumption, not a finding. The only adjacent evidence is a 2009 study (n=60 men) in which rural speakers used more indirect refusals.
 - Real differences more likely sit in delivery coverage, retail density and logistics than in device access or taste (**inferred**). Delivery promises per region: `sales-ecommerce.md`.
 
 ### Generations: a decade of reform is a young adult's whole life
 
-- Census 2022: median age 29; Saudi-only average age 25; **63% of Saudis under 30** (outlets disagree whether the share is of Saudis or all residents; secondary-only).
-- **Reform dates (all secondary-only):** cinema ban lifted Dec 2017 (first screenings Apr–May 2018); women's driving in force Jun 2018 (decree Sept 2017); guardianship eased Aug 2019 (passport and travel without permission over 21; weakened, not abolished); separate "singles" and "families" restaurant entrances dropped 8 Dec 2019.
-- **Women's labour-force participation (GASTAT LFS):** 20.5% in Q1 2019 (pre-revision series, not directly comparable), a peak of 36.3% in Q1 2025, 33.9% in Q1 2026 and 33.7% in Q2 2026 (**verify** on stats.gov.sa; Q2 2026 secondary-only). Describe it as a **plateau since 2022, now slipping**, not a surge. Women are ~41% of Saudis employed in the private sector (Q1 2025, secondary-only).
-- **Media by age:** 18–35s spend 2–6 hours a day on social media against 30 minutes–2 hours for 36–55s (YouGov 2024). AI-tool use falls from 55.7% at 20–29 to 14.8% at 60–74, and women use AI more than men, 52.8% vs 39.4% (CST via press, secondary-only). TV stays cross-generational (BCG, undated, secondary-only).
-- No independent, nationally representative survey of values by age exists. The Arab Youth Survey is PR-agency-commissioned and asks about leadership in a constrained speech environment: indicative at most.
+- Census 2022: median age 29; Saudi-only average age 25; 63% of Saudis under 30 (outlets disagree whether the share is of Saudis or all residents; secondary-only).
+- Reform dates (all secondary-only): cinema ban lifted Dec 2017 (first screenings Apr–May 2018); women's driving in force Jun 2018 (decree Sept 2017); guardianship eased Aug 2019 (passport and travel without permission over 21; weakened, not abolished); separate "singles" and "families" restaurant entrances dropped 8 Dec 2019.
+- Women's labour-force participation (GASTAT LFS): 20.5% in Q1 2019 (pre-revision series, not directly comparable), a peak of 36.3% in Q1 2025, 33.9% in Q1 2026 and 33.7% in Q2 2026 (**verify** on stats.gov.sa; Q2 2026 secondary-only). Describe it as a plateau since 2022, now slipping, **not a surge**. Women are ~41% of Saudis employed in the private sector (Q1 2025, secondary-only).
+- Media by age: 18–35s spend 2–6 hours a day on social media against 30 minutes–2 hours for 36–55s (YouGov 2024). AI-tool use falls from 55.7% at 20–29 to 14.8% at 60–74, and women use AI more than men, 52.8% vs 39.4% (CST via press, secondary-only). TV stays cross-generational (BCG, undated, secondary-only).
+- No independent, nationally representative survey of values by age exists. The Arab Youth Survey is PR-agency-commissioned and asks about leadership in a constrained speech environment, so treat it as indicative at most.
 - Gen Z at work (stability, flexibility): `operations.md`.
 
 ### Saudis and expats: segment by language and household
 
-- GASTAT 2024 estimate: **35.3M residents, 55.6% Saudi, 44.4% non-Saudi**; non-Saudis ~**77% male** (12.09M of 15.67M) (**verify**).
-- Census 2022 non-Saudi residents by nationality (GASTAT via GLMM, **verify**):
+All figures in this section: **verify**.
+
+- GASTAT 2024 estimate: 35.3M residents, 55.6% Saudi, 44.4% non-Saudi; non-Saudis ~77% male (12.09M of 15.67M).
+- Census 2022 non-Saudi residents by nationality (GASTAT via GLMM):
 
 | Nationality | Residents | Sex ratio |
 |---|---|---|
@@ -82,16 +85,16 @@ Census 2022: **32,175,224 residents, 41.6% non-Saudi** (GASTAT via GLMM, **verif
 | United States | 20,485 | |
 | United Kingdom | 17,865 | |
 
-- Consequences (**inferred**): "expat family" creative fits household segments with families in-country; the Bangladeshi (92% male) and Nepali (98% male) groups point to single-worker households, so check the household type before using family creative. Sizing a "Western expat" market from the 44% non-Saudi share is a large error: US + UK residents number ~38,000.
-- Premium Residency: a record **8,074 permits in 2024**, with a professional tier (secondary-only).
+- Consequences (**inferred**): "expat family" creative fits household segments with families in-country. The Bangladeshi (92% male) and Nepali (98% male) groups point to single-worker households, so check the household type before using family creative. Sizing a "Western expat" market from the 44% non-Saudi share is a large error: US + UK residents number ~38,000.
+- Premium Residency: a record 8,074 permits in 2024, with a professional tier (secondary-only).
 - Expat-language media is real but thin: SRMG's *Urdu News* and *Malayalam News* (digital-only from 19 Jan 2024; secondary-only). Channel rows per nationality: `marketing.md` (labelled **unverified**).
-- Community moderation must cover expat languages: the cybercrime law reaches posts in any language (`business-culture.md`).
+- Community moderation must cover expat languages, because the cybercrime law reaches posts in any language (`business-culture.md`).
 
 ### Adaptation pitfalls by source market
 
 | From | Pitfall | Saudi-correct alternative | Evidence |
 |---|---|---|---|
-| Egypt, Levant | Ramadan creative with crescents, mosque silhouettes, religious calligraphy | Lanterns, geometric pattern, food, family; seasonal greetings | MoC Decision 136, Umm Al-Qura 15 Nov 2024 (**verify**); it names no crescent, so leaving it out is a conservative default (**inferred**) |
+| Egypt, Levant | Ramadan creative with crescents, mosque silhouettes, religious calligraphy | Lanterns, geometric pattern, food, family; seasonal greetings | MoC Decision 136 (rule and labels: `business-culture.md` Religious symbols) |
 | Egypt | Pop-hit Ramadan jingle reused; Egyptian voice with Saudi words pasted in | Saudi artists, Saudi-dialect lyrics, Saudi VO; review by listening (ج, ق, intonation) | Distinct Egyptian ad-song genre (Orient XXI); check **inferred** |
 | Egypt, Levant | Flirting or harassment-as-comedy tropes | Family and situational humour | Citroën Egypt ad withdrawn (Amr Diab); market pattern **inferred** |
 | Other Gulf | "Khaleeji" VO from Dubai or Kuwait (شلون، جذي); Emirati ghutra styling | Saudi-born talent and wardrobe; re-cast, don't re-dub | Vendors sell "Saudi and Gulf" VO as one product (Khamsat); wardrobe differences **unverified** |
@@ -100,13 +103,13 @@ Census 2022: **32,175,224 residents, 41.6% non-Saudi** (GASTAT via GLMM, **verif
 | Global | Talent with Israeli military service | Vet talent bios before regional campaigns | Adidas Arabia, early Sept 2026 (secondary-only) |
 | Global | Pride variants; rainbow palettes on children's goods | Strip them from Saudi geos | Riyadh shop raids, 2022 (secondary-only) |
 | Western | Revealing sports or performance wear in mass ads | Modest wardrobe to GAMR's published-content standard | WWE Jeddah apology, Apr 2018; GAMR, Sept 2025 (secondary-only) |
-| Western | Christmas, Valentine's, Halloween as themes | Winter or year-end sale; gifting "for someone you love" within family; "scary weekend"; Mother's Day on **21 March** (secondary-only) | Retail **de facto** open (roses 2023, Christmas goods since ~2020, Riyadh Season "Scary Weekend" 2022) |
+| Western | Christmas, Valentine's, Halloween as themes | Winter or year-end sale; gifting "for someone you love" within family; "scary weekend"; Mother's Day on 21 March (secondary-only) | Retail **de facto** open (roses 2023, Christmas goods since ~2020, Riyadh Season "Scary Weekend" 2022) |
 | Western | "Cheers" clinks, champagne pops, flutes even with soft drinks | Gahwa, dates, juice in plain glassware | Alcohol ban reaffirmed, 26 May 2025 (secondary-only); glass cue **inferred** |
 | Western | Skin-tone "purity" wordplay | No colour-goodness link when people are in frame | Nivea Middle East ad pulled, 2017 |
 | Western UX | Resetting countdowns, fake strike-through prices, fake scarcity | Licensed discounts with real dates and genuine before prices (`marketing.md`) | MoC discount licensing, fines up to SAR 1M (**verify**); timers **inferred** |
 | Western UX | Confirm-shaming; public-by-default profiles; women's real names and photos in social proof | «لاحقاً» / «لا، شكراً»; private-by-default sharing; consented testimonials | Filming without permission is fined (`business-culture.md`); rest **inferred** |
 
-Two scoping notes (**inferred**): lanterns are a fine *seasonal* Ramadan motif and a cliché only as a *year-round* brand look. Dogs fit pet-care ads for urban owners (pet numbers reportedly 0.8M → 2.4M, 2020–2023, concentrated in Riyadh and the Eastern Province, secondary-only), but stay risky in family-home, food or kitchen scenes for unrelated products.
+Two scoping notes (**inferred**). Lanterns are a fine *seasonal* Ramadan motif and a cliché only as a *year-round* brand look. Dogs fit pet-care ads for urban owners (pet numbers reportedly 0.8M → 2.4M, 2020–2023, concentrated in Riyadh and the Eastern Province, secondary-only), but stay risky in family-home, food or kitchen scenes for unrelated products.
 
 ### What relaxed, what held, what tightened (2017 – Oct 2026)
 
@@ -135,7 +138,7 @@ Public life relaxed at scale; speech, religion, sexuality and symbols held or ti
 | Jul–Oct 2026 | Facebook comment in Tamil: 5 years, then death on appeal, set aside 14 Oct | Held, at the extreme |
 | Sept 2026 | Adidas Arabia casting backlash | Held |
 
-Conflicting and unresolved: men's shorts rules (**unverified**). Two dress standards now apply: light street enforcement, a stricter written standard for published content (`business-culture.md` Dress).
+Conflicting and unresolved: men's shorts rules (**unverified**). Published content has a stricter written dress standard than the street: `business-culture.md` Dress.
 
 ### Culture-guide claims not to import
 
@@ -155,9 +158,9 @@ Rules for quoting: `marketing.md` Consumer patterns. Evidence (secondary-only un
 ### What cultural-dimension research supports
 
 Rule (no scores in deliverables): `business-culture.md` Business practice. The reasoning, for pushing back when a user cites "PDI 95":
-- **Hofstede:** the quoted PDI 95 / IDV 25 came from an Arab-world cluster of 141 IBM respondents in seven states (1969–72); IBM destroyed the raw data. The current official tool shows PDI 72, IDV 48, motivation 43, UAI 64, LTO 27, indulgence 14 (**verify**), from 98 Saudi students with no work experience; the authors say the scores "cannot be used as a comparison tool" with the IBM ones. 95 → 72 is not evidence of change, and a no-work-experience sample probably understates workplace hierarchy (**inferred**).
-- **GLOBE never sampled KSA:** its Middle East cluster was Egypt, Kuwait, Morocco, Qatar and Turkey (secondary-only).
-- **What holds:** only "hierarchical and relationship-based", as a direction. Individualism, masculinity, uncertainty avoidance and indulgence swing too widely to argue from (**inferred**).
+- Hofstede: the quoted PDI 95 / IDV 25 came from an Arab-world cluster of 141 IBM respondents in seven states (1969–72); IBM destroyed the raw data. The current official tool shows PDI 72, IDV 48, motivation 43, UAI 64, LTO 27, indulgence 14 (**verify**), from 98 Saudi students with no work experience. The authors say the scores "cannot be used as a comparison tool" with the IBM ones. 95 → 72 is not evidence of change, and a no-work-experience sample probably understates workplace hierarchy (**inferred**).
+- GLOBE never sampled KSA: its Middle East cluster was Egypt, Kuwait, Morocco, Qatar and Turkey (secondary-only).
+- What holds: only "hierarchical and relationship-based", as a direction. Individualism, masculinity, uncertainty avoidance and indulgence swing too widely to argue from (**inferred**).
 
 ## Check before delivering
 
@@ -170,6 +173,8 @@ Rule (no scores in deliverables): `business-culture.md` Business practice. The r
 - [ ] No thumbs-up, owl, colour or OK-sign taboos imported from generic guides.
 
 ## Sources
+
+Source access check, 24 October 2026: the cited Arrajol page returned 404. CST figures attributed to it remain secondary evidence pending retrieval of the underlying report.
 
 Re-check population and labour figures on GASTAT (stats.gov.sa), internet figures on CST, heritage lists with the Ministry of Culture commissions and UNESCO, and rules with MoC and GAMR. Many items below are press reports of official data.
 

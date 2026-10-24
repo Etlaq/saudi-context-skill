@@ -1,14 +1,14 @@
 # Sector playbook: Tourism and hospitality
 
-Hotels, holiday homes, travel agencies, tour guides, visitor visas, Umrah and Hajj services, seasons and destinations. This file routes to owner files and adds only the sector's licences, platforms and seasons. Copy: `../language/copywriting.md`; imagery and religion: `../business/business-culture.md`; dates: `../core/calendar-time.md`.
+Hotels, holiday homes, travel agencies, tour guides, visitor visas, Umrah and Hajj services, seasons and destinations. Use this reference for tourism licences, booking platforms and seasonal services. Copy: `../language/copywriting.md`; imagery and religion: `../business/business-culture.md`; dates: `../core/calendar-time.md`.
 
 ## Defaults
 
 - **Licensing sits with the Ministry of Tourism (وزارة السياحة, MT)**, through its Tourism Activities Licensing portal (TLG). The **Saudi Tourism Authority** (الهيئة السعودية للسياحة, STA) promotes the destination and runs Visit Saudi (visitsaudi.com); it does not license (**inferred** from MT's regulations naming MT as licensor; STA's own pages did not render). Name the right body in copy and decks.
 - **Every paid stay needs a licence or permit.** A furnished private unit rented to tourists needs an MT permit; operating without one, after expiry or during suspension is barred (Private Tourist Accommodation Facility Regulations, Art. 3).
 - **Hajj and Umrah are a separate regime:** the Ministry of Hajj and Umrah (MoHU) and the **Nusuk** platform. A tourism licence does not cover pilgrim services.
-- **Bilingual and dual-calendar by rule** for holiday homes: Arabic or English and Hijri or Gregorian in official dealings and publications, as the tourist wishes; a price list in Arabic and English that includes fees and taxes (Art. 11.8, 13). Treat this as the sector baseline for all stays (**inferred**). VAT-inclusive display: `../business/marketing.md`.
-- **Copy for pilgrims is service and greeting, never sales hype**, and shows no Kaaba or Haram imagery (`../language/copywriting.md` line 143; `../business/business-culture.md`). Hajj and Umrah dates stay provisional and keep MoHU's exact Gregorian milestones (`../core/calendar-time.md`).
+- **Offer the specified language and calendar choices** for holiday homes: Arabic or English and Hijri or Gregorian in official dealings and publications, as the tourist wishes; a price list in Arabic and English that includes fees and taxes (Art. 11.8, 13). Treat this as the sector baseline for all stays (**inferred**). VAT-inclusive display: `../business/marketing.md`.
+- **Use service information and greetings in pilgrim copy.** Follow the seasonal-copy guidance in `../language/copywriting.md` and imagery restrictions in `../business/business-culture.md`. Hajj and Umrah dates stay provisional and keep MoHU's exact Gregorian milestones (`../core/calendar-time.md`).
 - **Integration claims:** say "integrated with Nusuk, Shomoos or NTMP" only when live (`../core/sources.md`).
 
 ## Decision guide

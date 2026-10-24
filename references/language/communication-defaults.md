@@ -1,16 +1,16 @@
-# Communication Defaults by Channel
+# Communication by channel
 
 Tone and conventions per channel: government, B2B, consumer, social, service, transactional, one-to-one.
 
 ## Defaults
 
-- **Arabic first.** Arabic is the authoritative version; English is a complete companion of equal depth, written by hand.
-- **Government tone:** formal, impersonal, calm, factual; plain words with no emoji, slang, puns or superlatives. The user is «المستفيد».
-- **Consumer tone:** warm, proud, family-centred, lightly witty, local.
-- **Service tone:** hospitable and fast ("أبشر" energy); return greetings («وعليكم السلام»), use name + title, mirror the customer's language and register.
-- **Transactional messages:** short neutral MSA (or bilingual), state the purpose, Western digits for codes.
-- **Humour stays observational,** aimed at everyday life, and national feeling comes from green and heritage cues. Off-limits topics, plus the flag, emblem and leaders' images: `../business/business-culture.md`. Humour mechanics: `copywriting.md`.
-- **Respect the rhythm** (`../core/calendar-time.md`): send outside Friday midday prayer and Maghrib/iftar; shift sends later in Ramadan.
+- **Arabic first for Saudi consumer and government content.** Give English readers the same information when an English version is provided. Identify the governing language for each legal document from its applicable rules and approved language clause; do not assume every bilingual document has the same rule.
+- Government tone: formal, impersonal, calm, factual; plain words with no emoji, slang, puns or superlatives. The user is «المستفيد».
+- Consumer tone: use familiar language and situations that fit the audience; keep humour light.
+- Service tone: return greetings («وعليكم السلام»), explain the next step and respond promptly. Mirror the customer's language and register; use their name and title when known.
+- Transactional messages: short neutral MSA (or bilingual), state the purpose, Western digits for codes.
+- Humour stays observational, aimed at everyday life, and national feeling comes from green and heritage cues. Off-limits topics, plus the flag, emblem and leaders' images: `../business/business-culture.md`. Humour mechanics: `copywriting.md`.
+- Respect the rhythm (`../core/calendar-time.md`): send outside Friday midday prayer and Maghrib/iftar; shift sends later in Ramadan.
 
 ## Decision guide
 
@@ -23,7 +23,7 @@ Tone and conventions per channel: government, B2B, consumer, social, service, tr
 | Transactional SMS / OTP / push | Arabic or bilingual | Short MSA | Neutral, explicit | Gregorian |
 | Marketing push / SMS | Arabic first | Neutral Saudi spoken (`copywriting.md`) | Warm, brief | Gregorian; occasions by name |
 
-By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialect and warmth; resolve a problem → apologise, act, then follow up in writing.
+Use MSA for notices and obligations, with active or passive voice as the sentence needs. Conversational campaigns can use dialect. In service recovery, acknowledge the problem, act and confirm the outcome in writing.
 
 **Ask the user when:** brand voice is unknown; audience region, gender or nationality mix is unknown; the piece is for a government entity; content involves a promotion, influencer, health/financial/property claim, or SMS marketing; leaders, state symbols or official entities would appear.
 
@@ -48,7 +48,7 @@ By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialec
 - Dialect by target region (`dialects.md`): national campaigns → neutral Saudi spoken Arabic; Jeddah/Makkah → Hijazi; Eastern Province → Gulf flavour, each reviewed by a local.
 - Seasonal tone and lines (Ramadan without party framing), including keeping Founding Day (22 Feb) and National Day (23 Sep) distinct: `copywriting.md`.
 - Imagery: contemporary Saudi people and places, women in competent visible roles; taboos in `../business/business-culture.md`.
-- Regulated areas — ad labelling («إعلان») and the Mawthooq licence, the MoC discount licence and genuine before/after prices, e-commerce disclosures, sector claim approval: the regulatory map in `../business/marketing.md`, required disclosures in `../business/sales-ecommerce.md`.
+- Regulated areas: ad labelling («إعلان») and the Mawthooq licence, the MoC discount licence and genuine before/after prices, e-commerce disclosures, sector claim approval: the regulatory map in `../business/marketing.md`, required disclosures in `../business/sales-ecommerce.md`.
 - Substantiate superlatives, keep urgency genuine, disclose any conditions on "free", certify any «حلال» claim, and compete without disparaging competitors.
 
 ### Social media
@@ -60,7 +60,7 @@ By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialec
 - WhatsApp Business is the expected channel; IVR is Arabic-first. Bots must offer a route to a human («التحدث مع موظف»).
 - Phrases: open «حيّاك الله في [العلامة]، معك [الاسم]، كيف أقدر أخدمك؟»; acknowledge «أبشر»; wait «لحظات من وقتك لو سمحت»; apologise «نعتذر لك عن الإزعاج، وحقك علينا»; close «فيه شي ثاني أقدر أخدمك فيه؟» / «في أمان الله».
 - Address by name and title («أستاذ خالد» / «أستاذة نورة») in place of Egyptian «حضرتك» (`dialects.md`); use neutral phrasing when gender is unknown.
-- Resolve first, keep any disagreement out of public view, compensate discreetly, and leave customers free to use regulator complaint channels; resolve before regulator escalation (`../business/sales-ecommerce.md` Complaints).
+- Resolve before any regulator escalation, keep disagreement out of public view, compensate discreetly, and leave customers free to use regulator complaint channels (`../business/sales-ecommerce.md` Complaints).
 
 ### Transactional messaging
 - SMS is regulated by the telecom regulator (CST): registered sender IDs by message type, explicit opt-in for promotional SMS, prompt opt-out, and quiet hours for promotional sends (different in Ramadan). OTP/service messages are exempt from quiet hours.
@@ -71,13 +71,13 @@ By purpose: inform/oblige → MSA and passive voice; persuade/delight → dialec
 ```
 Keep the Arabic message within one UCS-2 segment (70 characters; `copywriting.md`); send the English version separately to English-language users rather than both in one message.
 - Payment OTPs name the amount and merchant. Emails: Arabic block first (`dir="rtl"`), subject in the user's language. Apply SMS-style quiet hours to marketing pushes too.
-- **OTP** (**product default** from a Saudi app's specification or UX review): 6 digits, stored hashed, 5-minute expiry, 5 attempts, 3 sends per 15 minutes, through a Saudi SMS provider with the sender name registered before launch.
-- **Errors from the backend** carry a code; the app renders the message in the user's language.
+- OTP (**product default** from a Saudi app's specification or UX review): 6 digits, stored hashed, 5-minute expiry, 5 attempts, 3 sends per 15 minutes, through a Saudi SMS provider with the sender name registered before launch.
+- Errors from the backend carry a code; the app renders the message in the user's language.
 
 ### One-to-one business communication
-- Email: open «السلام عليكم ورحمة الله وبركاته،» then «أرجو أن تكونوا بخير.»; use titles and the respectful plural; ask softly («نأمل التكرم بـ…»); close «وتقبلوا خالص التحية والتقدير». In English, "Dear Eng. Khalid," and "Kindly…" are normal.
-- WhatsApp: greet in full and identify yourself before the ask (a bare "Hi" reads as abrupt); business hours; text by default (in a 2025 scenario study of 485 Saudi WhatsApp users, text was chosen ~60% of the time and voice in under 10% of non-emotional situations); voice notes only when the other person uses them, always with a text summary; confirm decisions in writing (rule **inferred**). This line owns the text-first rule.
-- Saying no: soften, give a reason, offer an alternative («نعتذر منكم، يصعب علينا الالتزام بهذا الموعد، ونقترح…»). Read «نشوف» / «إن شاء الله خير» as "not yet" and ask for a concrete next step. Send recaps as documentation (`../business/business-culture.md` Meetings).
+- Email: open «السلام عليكم ورحمة الله وبركاته،» then «أرجو أن تكونوا بخير.»; use titles and the respectful plural; ask softly («نأمل التكرم بـ…»); close «وتقبلوا خالص التحية والتقدير». In English, "Dear Eng. Khalid," and "Kindly…" are common conventions.
+- WhatsApp: greet in full and identify yourself before the ask (a bare "Hi" reads as abrupt); business hours; text by default (in a 2025 scenario study of 485 Saudi WhatsApp users, text was chosen ~60% of the time and voice in under 10% of non-emotional situations); use voice notes when the other person accepts them, add a text summary, and confirm decisions in writing (rule **inferred**).
+- Saying no: explain the constraint and offer an alternative («نعتذر منكم، يصعب علينا الالتزام بهذا الموعد، ونقترح…»). Read «نشوف» / «إن شاء الله خير» as "not yet" and ask for a concrete next step. Send recaps as documentation (`../business/business-culture.md` Meetings).
 
 ### Timing
 - Post on weekday evenings and Friday; peak hours and the push cut-off: `../business/marketing.md` Default 4 (working week: `../core/calendar-time.md`).
@@ -103,6 +103,8 @@ Scheduled maintenance, Sunday 01:00–03:00:
 - [ ] Decisions are confirmed in writing; a voice note is hard to authenticate and quote, so it isn't the confirmation (threshold for signed documents: `../business/business-culture.md` Contracts).
 
 ## Sources
+
+Source access check, 24 October 2026: the cited Arrajol page returned 404. CST figures attributed to it remain secondary evidence pending retrieval of the underlying report.
 
 Before shipping, check advertising, discount, influencer, SMS, e-commerce and government-web rules with the regulator (MoC, GAMR, CST, DGA, SAMA, SFDA, REGA) or a licensed SMS provider's current compliance guide. Confirm leader titles and entity names against official media.
 

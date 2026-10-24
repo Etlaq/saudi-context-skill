@@ -1,14 +1,14 @@
 # Poetry (شعر)
 
-Saudi verse forms, quoting and display, and the limits of generated verse. Poetry is the prestige art: officials write it, competitions fill prime-time TV, and audiences hear a broken line at once.
+Saudi verse forms, quoting and display, and the limits of generated verse. Poetry appears in official speeches, competitions and popular performance. Check meter and attribution before publication.
 
 ## Defaults
 
 - **Quote real verse; commission new verse.** For anything published, use attributed lines by a known poet or a poem written by a human poet. AI drafts are sketches for a poet to fix.
-- **Call unscanned AI metered verse «كلمات» or a slogan, marked [verify meter];** keep «قصيدة» and «شعر» for metered verse that scans, or for a قصيدة نثر the user asked for (no meter to check). A model trained only on Arabic poetry matched the requested meter in about 64% of poems, as judged by its own meter classifier; no published meter-breakage rate for general chat models was found, and no independent Nabati benchmark was found.
-- **Match the form to the audience:** Nabati for national, heritage and popular occasions; فصيح for formal, institutional, religious-adjacent or pan-Arab contexts. Keep one form per poem.
-- **Verify every attribution** against a published diwan or the poet's official source. Misattribution is common: famous lines credited to الشافعي are documented as not his, and lines by living poets have been aired as his.
-- **Get permission for modern verse.** Saudi copyright lasts the poet's life plus 50 years (Copyright Law 2026, Art. 22); attribution (a moral right) applies forever.
+- Call unscanned AI metered verse «كلمات» or a slogan, marked **[verify meter]**; keep «قصيدة» and «شعر» for metered verse that scans, or for a قصيدة نثر the user asked for (no meter to check). A model trained only on Arabic poetry matched the requested meter in about 64% of poems, as judged by its own meter classifier; no published meter-breakage rate for general chat models was found, and no independent Nabati benchmark was found.
+- Match the form to the audience: Nabati for national, heritage and popular occasions; فصيح for formal, institutional, religious-adjacent or pan-Arab contexts. Keep one form per poem.
+- Verify every attribution against a published diwan or the poet's official source. Misattribution is common: famous lines credited to الشافعي are documented as not his, and lines by living poets have been aired as his.
+- Get permission for modern verse. Saudi copyright lasts the poet's life plus 50 years (Copyright Law 2026, Art. 22); attribution (a moral right) applies forever.
 
 ## Decision guide
 
@@ -27,16 +27,16 @@ Saudi verse forms, quoting and display, and the limits of generated verse. Poetr
 
 ### Forms
 
-- **الشعر الفصيح (classical/standard):** MSA grammar, one of the sixteen classical meters (بحور الخليل: 15 by al-Khalil, plus al-Akhfash's المتدارك) such as الطويل، الكامل، البسيط، الوافر، الرجز، and one rhyme letter (الروي) through the whole poem in the عمودي form. Modern variants: شعر التفعيلة (a repeated foot, free line length) and قصيدة النثر (no meter).
-- **الشعر النبطي (Nabati):** vernacular poetry in Najdi/Bedouin Arabic, the most popular form in Saudi Arabia and the Gulf. It scans by spoken syllables, not classical case endings. Its meters have their own names; mappings to Khalili meters differ between sources, so confirm per poem (**verify**):
+- الشعر الفصيح (classical/standard): MSA grammar, one of the sixteen classical meters (بحور الخليل: 15 by al-Khalil, plus al-Akhfash's المتدارك) such as الطويل، الكامل، البسيط، الوافر، الرجز، and one rhyme letter (الروي) through the whole poem in the عمودي form. Modern variants: شعر التفعيلة (a repeated foot, free line length) and قصيدة النثر (no meter).
+- الشعر النبطي (Nabati): vernacular poetry in Najdi/Bedouin Arabic, the most popular form in Saudi Arabia and the Gulf. It scans by spoken syllables, not classical case endings. Its meters have their own names; mappings to Khalili meters differ between sources, so confirm per poem (**verify**):
   - المسحوب: «مستفعلن مستفعلن فاعلاتن» (one source gives «…فعلن»).
   - الهلالي: close to الطويل (the best-attested pairing).
   - الصخري and other named meters: no reliable mapping. الوافر، الكامل، المضارع، المنسرح and الخفيف are reported absent from modern Najdi verse.
   - المروبع is a stanza form, not a meter.
-- **Rhyme in Nabati:** each بيت usually carries two rhymes (القافيتين): the صدر has one rhyme and the عجز another, both held through the poem. محسن الهزاني is credited with popularising it.
-- **الشيلة:** Nabati verse chanted without instruments (دون معازف) by a منشد with a chorus. Studio layering is the modern commercial style. The منشد is often better known than the poet. The sound of weddings, sport, National Day and social video; it needs a poet and a منشد.
-- **المحاورة / القلطة:** improvised duelling verse between two poets, each answering in the same meter and rhyme, usually within minutes. Leave it to performers.
-- **العرضة النجدية:** the sword dance of two facing rows of men with chanted poetry and drums, inscribed by UNESCO in 2015; central to Founding Day and royal occasions. Regional variants exist in the south (secondary-only).
+- Rhyme in Nabati: each بيت usually carries two rhymes (القافيتين): the صدر has one rhyme and the عجز another, both held through the poem. محسن الهزاني is credited with popularising it.
+- الشيلة: Nabati verse chanted without instruments (دون معازف) by a منشد with a chorus. Studio layering is the modern commercial style. The منشد is often better known than the poet. The sound of weddings, sport, National Day and social video; it needs a poet and a منشد.
+- المحاورة / القلطة: improvised duelling verse between two poets, each answering in the same meter and rhyme, usually within minutes. Leave it to performers.
+- العرضة النجدية: the sword dance of two facing rows of men with chanted poetry and drums, inscribed by UNESCO in 2015; central to Founding Day and royal occasions. Regional variants exist in the south (**secondary-only**).
 
 Terms: البيت (line), الصدر (first half), العجز (second half), القافية (rhyme), الروي (rhyme letter), البحر (meter), الوزن (metric correctness), كسر (a metric break), التقطيع العروضي (scansion).
 
@@ -49,23 +49,23 @@ Terms: البيت (line), الصدر (first half), العجز (second half), ا�
 - Religious and national themes are serious ground: keep verse on religion, the King, the state or tribes out of humour, parody and commercial puns.
 - Tribal and regional pride is a common Nabati theme; in brand content, praise the nation and its people rather than one tribe or region.
 
-### AI-written verse: what goes wrong
+### Checking AI-written verse
 
 Evidenced:
-- **Broken meter:** lines that rhyme but do not scan; the failure native readers notice first.
-- **Fabricated or wrong attribution:** invented lines credited to real poets, or real lines credited to the wrong one.
+- Broken meter: lines rhyme but do not scan in the claimed meter.
+- Fabricated or wrong attribution: invented lines credited to real poets, or real lines credited to the wrong one.
 
 Seen in practice (not yet studied):
-- **Unstable rhyme:** the روي drifts between letters, or ـة/ـه/ـا endings are treated as rhyming.
-- **Mixed forms:** Nabati vocabulary in a فصيح poem, or MSA case endings in a Nabati one.
-- **Cliché stacks:** «يا وطني»، «المجد»، «الشموخ»، «العز»، «رايتنا تعانق السماء» in every line with no image of its own.
-- **English free verse in Arabic dress:** short unmetered lines presented as عمودي or Nabati verse. A قصيدة نثر the user asked for is a different case.
+- Unstable rhyme: the روي drifts between letters, or ـة/ـه/ـا endings are treated as rhyming.
+- Mixed forms: Nabati vocabulary in a فصيح poem, or MSA case endings in a Nabati one.
+- Cliché stacks: «يا وطني»، «المجد»، «الشموخ»، «العز»، «رايتنا تعانق السماء» in every line with no image of its own.
+- English free verse in Arabic dress: short unmetered lines presented as عمودي or Nabati verse. A قصيدة نثر the user asked for is a different case.
 
 When drafting anyway, check by form:
-- **عمودي:** one meter and one روي, both stated, with the scansion given.
-- **تفعيلة:** one repeated foot, stated and scanned; rhyme is free.
-- **قصيدة نثر:** no meter or rhyme check; check imagery, rhythm and register, and do not call it scanned.
-- **Nabati:** one Nabati meter, the صدر and عجز rhymes held, scansion by spoken syllables.
+- عمودي: one meter and one روي, both stated, with the scansion given.
+- تفعيلة: one repeated foot, stated and scanned; rhyme is free.
+- قصيدة نثر: no meter or rhyme check; check imagery, rhythm and register, and do not call it scanned.
+- Nabati: one Nabati meter, the صدر and عجز rhymes held, scansion by spoken syllables.
 
 Scansion tools:
 - Ashaar (open source, ARBML, فصيح): https://huggingface.co/spaces/arbml/Ashaar. Its meter classifier scored about 94–96% accuracy on held-out lines from its own corpus (with or without diacritics); that is meter classification, not proof that a generated line scans, and the 64% generation figure uses the same classifier with a majority vote. Its analysis diacritizes unvocalized input itself (about 14% character and 48% word diacritization error), so supplying tashkeel still helps.
@@ -78,9 +78,9 @@ A tool result does not replace a human metrical read; Nabati drafts need a poet.
 
 Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic poetry: poems with poet, era, meter, rhyme and theme, from جاهلي to معاصر. Code is MIT, data is CC0. It covers فصيح (عمودي and حر) and Nabati: its `nabati` type listed 10,932 poems by 576 poets in October 2026.
 
-- **MCP server:** https://mcp.qafiyah.com/mcp. If it is connected, use it to search the catalog, pull a poem's exact text and link the poem. Its tools are read-only: `search`, `get_poem`, `get_poet`, `list_poems`, `list_poets`, `list_terms`, `random_poem`, `list_feelings`, `feeling_verses` (verses by feeling). Quote verses exactly as it returns them. If it is not connected, tell the user it exists rather than quoting from memory.
-- **API:** a read-only JSON API (https://api.qafiyah.com/v1/docs) with free keys (https://qafiyah.com/developers), for products that show verse.
-- It is one collection, not a critical edition: for a published attribution, still confirm against a diwan when the line matters, and check copyright for modern and contemporary poets. Nabati entries are mostly modern (**inferred**), so check the edition and get permission before publishing them.
+- MCP server: https://mcp.qafiyah.com/mcp. If it is connected, use it to search the catalog, pull a poem's exact text and link the poem. Its tools are read-only: `search`, `get_poem`, `get_poet`, `list_poems`, `list_poets`, `list_terms`, `random_poem`, `list_feelings`, `feeling_verses` (verses by feeling). Quote verses exactly as it returns them. If it is not connected, tell the user it exists rather than quoting from memory.
+- API: a read-only JSON API (https://api.qafiyah.com/v1/docs) with free keys (https://qafiyah.com/developers), for products that show verse.
+- Confirm published attributions against a diwan or the poet's official source, and check copyright for modern and contemporary poets. The catalog is a discovery source. Nabati entries are mostly modern (**inferred**), so check the edition and get permission before publishing them.
 
 ### Displaying verse
 
@@ -106,6 +106,8 @@ Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/144
 - [ ] Verse on religion, the King, the state or tribes is serious in tone.
 
 ## Sources
+
+Source access check, 24 October 2026: the Asian Ethnology download and Shaqra University page returned 404. Their earlier evidence remains cited here, but the meter-mapping and شيلة-definition claims were not reverified from those pages in this review.
 
 Nabati meter names and mappings vary by source and region; confirm them with the poet. Confirm competition names and seasons before citing them, and read Article 27 of the 2026 Copyright Law before relying on the quotation exception. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
 
