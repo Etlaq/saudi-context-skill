@@ -134,7 +134,7 @@ Columns: English, Saudi product Arabic, avoid, note. "Avoid" lists calques, loan
 | IBAN | رقم الآيبان | | Formal: رقم الحساب الدولي (IBAN) **[verify]** |
 | Card | البطاقة | الكارت، فيزا for any card | «البطاقة المنتهية بـ» (`copywriting.md`) |
 | Pay later / instalments | ادفع لاحقًا / التقسيط | | Timing, not savings (`copywriting.md`) |
-| Transaction | العملية / العمليات | المعاملة | معاملة is a government transaction **[verify]** |
+| Transaction | العملية / العمليات | المعاملة | معاملة is a government transaction **[verify]** (`glossary.md`) |
 | Download / upload | تنزيل / رفع | داونلود | «حمّل التطبيق» is the usual store CTA; some style guides use تحميل for upload; pick one pair per product **[verify]** |
 | Filter / sort | تصفية / ترتيب | فلتر | فلترة acceptable in casual UI |
 | Address | العنوان / العنوان الوطني | | |

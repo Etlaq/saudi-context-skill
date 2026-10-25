@@ -4,6 +4,8 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 
 ## 2026-10-24
 
+- **Coverage expansion:** new `references/core/country-primer.md`, `everyday-life.md`, `government-services.md`, `islam-in-practice.md`, `references/business/consumer-apps.md`, `vision-2030.md`, `references/language/glossary.md`, `references/localization/developer-resources.md`; router regrouped into five areas with progressive loading; validation scenarios in `tests/agent-scenarios.md`; gaps and verification backlog in `research/coverage-gaps.md`; regional assortment practice (from a Mukhtalif/Batroli podcast clip).
+
 - **Final de-slop pass:** bold cut to hard rules and labels across business, sectors, compliance, core, localization and examples; shared labels consolidated per block; em dashes removed from prose; one-owner fixes (RHQ exception and commercial agency in sales-ecommerce; best-practices points to owners).
 
 - **Audit, de-slop and new references (afternoon):** Codex audit A01–A16 (`research/reports/content-audit-2026-10-24.md`) and a parallel de-slop pass; new `references/sectors/capital-markets.md`, `references/business/company-ownership.md`, `references/compliance/legal-system.md`, `references/core/government-directory.md`, `references/business/official-documents.md` and `references/business/best-practices.md`, from the stocks, legal and culture research reports; Quran, tafsir and hadith remain MCP-first with التفسير الميسر as the default tafsir; Nafath link updated (portal inferred at iam.gov.sa).

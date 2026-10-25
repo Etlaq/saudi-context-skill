@@ -1,6 +1,6 @@
 # Differences within Saudi audiences
 
-Differences inside KSA (region, settlement, generation, Saudis and expats), adaptation from other markets, and what has relaxed or held since 2017. The rules themselves (etiquette, taboos, symbols, fines) live in `business-culture.md`.
+Differences inside KSA (region, settlement, generation, Saudis and expats), adaptation from other markets, and what has relaxed or held since 2017. The rules themselves (etiquette, taboos, symbols, fines) live in `business-culture.md`; country background (history, government, regions, climate) in `../core/country-primer.md`.
 
 ## Defaults
 
@@ -44,7 +44,7 @@ Census 2022: 32,175,224 residents, 41.6% non-Saudi (GASTAT via GLMM, **verify**;
 | Aseer, Jazan, Qassim, Tabuk, Hail, Al-Jouf, Najran, Northern Borders, Al-Baha | | 26–33% (**inferred** from the table) |
 
 
-- Regional dishes (Culinary Arts Commission, 2024; secondary-only): one dish per province, among them marqooq (Riyadh), saleeg (Makkah), Hasawi rice (Eastern Province), klija (Qassim), haneeth (Aseer) and maghsh (Jazan). Jareesh is the national dish and maqshush the national dessert. Take the full list from Saudipedia. Kabsa is on neither list; regional attributions for kabsa, mandi, masoob and areeka are **unverified**.
+- Regional dishes (Culinary Arts Commission, 2024; secondary-only): one dish per province, among them marqooq (Riyadh), saleeg (Makkah), Hasawi rice (Eastern Province), klija (Qassim), haneeth (Aseer) and maghsh (Jazan). Jareesh is the national dish and maqshush the national dessert. Take the full list from Saudipedia. Kabsa is on neither list; regional attributions for kabsa, mandi, masoob and areeka are **unverified**. Breakfast, meal times and coffee habits: `../core/everyday-life.md`.
 - UNESCO intangible heritage (secondary-only): Saudi elements include the Najdi Ardah (2015), Al-Qatt Al-Asiri (2017), Khawlani coffee from Jazan (2022) and Taif roses (2024). Name elements, never a total. Sources conflict: 16 as of Nov 2025 per Saudipedia and Arab News; Wikipedia adds the bisht and Arabic kohl from 2025; Sadu's co-nominating states differ. "Arabic coffee, a symbol of generosity" is a multinational entry; commercial naming: `business-culture.md` Etiquette (Coffee).
 - Saudi Architecture Characters Map (launched 16 Mar 2025; secondary-only): 19 styles defined by geography and climate, not administrative region, e.g. Central Najdi, Hejazi Coast, Asir Escarpment, Farasan Islands, Al-Ahsa Oasis, Al-Qatif Oasis (spellings vary by outlet). With the King Salman Urban Charter (2021, "Salmani style") it makes regional heritage an official design vocabulary: name the style, and don't present Najdi as all of Saudi Arabia (**inferred**).
 - Digital use by region: the one usable split is AI-tool use (CST *Saudi Internet 2025*, secondary-only): Tabuk 58.5%, Jazan 30.7%, national 45.2%. Adoption does not follow a simple city-versus-periphery line (**inferred**). This research did not establish Snapchat, TikTok or X use shares by region.

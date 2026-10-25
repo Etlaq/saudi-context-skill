@@ -11,7 +11,7 @@ Bilingual option lists for Saudi forms.
 
 ### Regions
 
-The 13 administrative regions by ISO 3166-2:SA (there is no SA-13). The postal first digit is an **unofficial** mapping: a soft hint only.
+The 13 administrative regions by ISO 3166-2:SA (there is no SA-13). What each region and city is known for: `../../core/country-primer.md`. The postal first digit is an **unofficial** mapping: a soft hint only.
 
 | ID | Arabic | English | Capital | Postal first digit |
 |---|---|---|---|---|

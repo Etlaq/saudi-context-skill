@@ -91,7 +91,7 @@ Production (scripts, creator briefs, captions, community replies): `content-prod
 - Influencers: choose creator size and mix from the objective, audience evidence and budget. Test trust and conversion rather than assuming follower count predicts them. Verify licences and audience geography (KSA vs wider GCC).
 - OOH and malls: concentrated in Riyadh and Jeddah, digital screens growing. Malls suit activations, especially Ramadan nights and summer.
 - SMS/WhatsApp: low frequency and promotional labelling; sender IDs, consent, opt-out and sending hours per `../language/communication-defaults.md`.
-- Marketplaces and delivery apps: Noon, Amazon.sa and others for retail, delivery apps for F&B. Test in-app ads and co-funded promotions against the channel's net margin.
+- Marketplaces and delivery apps: Noon, Amazon.sa and others for retail, delivery apps for F&B (app directory: `consumer-apps.md`). Test in-app ads and co-funded promotions against the channel's net margin.
 
 ### Performance marketing
 - Tracking stack (**product default**): Snap Pixel + Conversions API, TikTok Pixel + Events API, Meta Pixel + Conversions API, Google tag with enhanced conversions. Send purchases server-side with a shared event ID for deduplication; split Arabic and English campaigns.
@@ -132,9 +132,9 @@ Use this structure as a starting point for Saudi consumer pages; the lines follo
 ### Brand positioning
 - Localise vs global: keep global brand assets; localise people, dialect, settings and occasions. Show contemporary Saudi life (women working and driving, young entrepreneurs, sport and entertainment).
 - Saudi Made (صنع في السعودية): a certification for local products, launched 28 Mar 2021, with the logo usable by registered members (secondary-only). «صنع في السعودية» must be true of origin. It carries patriotic and procurement value; recognition data for the logo is absent, and local preference is strongest in food (**inferred**).
-- Vision 2030: align through specific contributions (jobs, local sourcing, tourism, quality of life). Use official logos only with permission.
+- Vision 2030: align through specific contributions (jobs, local sourcing, tourism, quality of life). Use official logos only with permission. Programmes, KPIs and giga-project status: `vision-2030.md`.
 - CSR: Ramadan giving, community and health causes. Route donations through licensed platforms such as Ehsan. Giving is high and discreet: 79% gave in 2024 (CAF, **verify**); Ehsan raised SAR 4.5bn in 2025 (secondary-only). Name donors or amounts only with opt-in (**inferred**). Peaks: the last ten nights of Ramadan, the first ten days of Dhu al-Hijjah, payday.
-- Sponsorship: football (club rivalries run deep, so choose fit or neutrality; fanaticism-inflaming content is fined: `business-culture.md` taboo table), entertainment seasons, combat sports, esports, motorsport, culture and film.
+- Sponsorship: football (club rivalries run deep, so choose fit or neutrality; fanaticism-inflaming content is fined: `business-culture.md` taboo table), entertainment seasons, combat sports, esports, motorsport, culture and film. Clubs and derbies: `../core/everyday-life.md`.
 
 ### Research with Saudi users
 

@@ -112,7 +112,7 @@ Not confirmed live from abroad: gac.gov.sa, safiu.gov.sa, pp.gov.sa and cpa.org.
 | Real Estate Registry | Licensed by REGA | rer.sa | Loads |
 | Sehhaty | MOH | sehhaty.sa | Loads |
 
-What each platform is for in HR and company workflows: `../business/operations.md`. Integration claims follow `../../SKILL.md` default 7.
+What each platform is for in HR and company workflows: `../business/operations.md`; for individuals (Absher, traffic, Sehhaty, social support): `government-services.md`. Integration claims follow `../../SKILL.md` default 7.
 
 ### Renames and mergers
 

@@ -22,7 +22,7 @@ Use this reference when quoting the Quran, tafsir or hadith. Verify the text and
 | A hadith for a speech, article or app | Fetch the text via the hadith MCP; check the grade on Dorar; cite collection, number and grade |
 | A quote "everyone knows" is a hadith | Check it; if it is not found or is ضعيف/موضوع, say so and drop it |
 | An Islamic app (Quran reader, adhkar, prayer) | Use a verified publisher corpus with a named edition and checked reuse terms; quran.ai and the Quran Foundation API are retrieval options. Prayer times: `../core/calendar-time.md` |
-| A fatwa or ruling question | Don't issue one; point to the General Presidency of Scholarly Research and Ifta (alifta.gov.sa) |
+| A fatwa or ruling question | Don't issue one; point to the General Presidency of Scholarly Research and Ifta (alifta.gov.sa). Ruling vs custom vs law: `../core/islam-in-practice.md` |
 
 ## Core knowledge
 

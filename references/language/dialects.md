@@ -12,7 +12,7 @@ Dialect notes generalise: speech varies by city, background and generation, and 
 - Regional targeting (Jeddah/Makkah, Eastern Province, the south) → the local dialect when a local writes or reviews it; otherwise neutral Saudi spoken Arabic. The Riyadh and Makkah regions are about half non-Saudi (census 2022, **verify**), so say whether a "Jeddah audience" means Saudis. Arab expats (Yemeni, Egyptian, Sudanese, Syrian) read Saudi spoken Arabic easily; writing in their own dialect signals targeting them, not Saudis (**inferred**; `../business/cultural-differences.md`).
 - **One register per sentence.** Different registers across UI elements (an MSA button under a dialect headline) are fine.
 - Gender: verbal nouns and impersonal wording for UI labels and system text; the generic masculine imperative for marketing CTAs, as Saudi brands use it (`copywriting.md`). Keep one gender throughout a message.
-- Saudi terminology: «نظام» (not «قانون») for Saudi statutes, «جوال» (not «موبايل»), «الهوية الوطنية» (not «بطاقة») / «هوية مقيم».
+- Saudi terminology: «نظام» (not «قانون») for Saudi statutes, «جوال» (not «موبايل»), «الهوية الوطنية» (not «بطاقة») / «هوية مقيم». More admin terms and false friends: `glossary.md`.
 - **Native Saudi review before launch** for customer-facing Arabic, with a reviewer familiar with the target region. Without a reviewer, say so in the delivery and list the lines that most need it.
 
 ## Decision guide

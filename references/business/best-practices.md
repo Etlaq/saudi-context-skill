@@ -81,6 +81,7 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 - Reviews within the law. Answer without legal threats and never name a customer publicly. Factual negative reviews are lawful; false claims and insults are not (`business-culture.md` online content; `content-production.md` Community management).
 - Honest offers. Licence every discount before announcing it, with genuine before prices, the exact percentage and dates. No fake countdowns or scarcity (`marketing.md` Regulatory map; `cultural-differences.md` Adaptation pitfalls).
 - Privacy by default. Private or pseudonymous profiles, opt-in leaderboards, consent before tracking tags (`../localization/digital-product-launch.md` Privacy and social features; `../compliance/data-protection.md`).
+- Close the loop on small complaints. A single comment about a missing product or a slow reply is often a pattern; send it to the person who owns the range or the process, answer the customer by name, and track it by city and region (regional assortment: `sales-ecommerce.md`, **inferred**).
 
 ### Compliance hygiene
 Keep one calendar with an owner per line, and re-check every figure on the named platform. Day counts in the CR, shareholders' register and PDPL rows: **verify**.

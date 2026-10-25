@@ -22,6 +22,7 @@ Launch checks for websites and apps serving Saudi users: login, messaging, track
 | Government portal or app | This checklist (government section) → `../language/communication-defaults.md` (government websites) → `../compliance/data-protection.md` |
 | Fintech, health, insurance | Applicable regulator first (SAMA for regulated finance, MOH for health services, Insurance Authority for insurance; CHI/NPHIES for applicable operational standards) → `../compliance/data-protection.md` → `fields/sector-records.md` |
 | Landing page or marketing site | `../business/marketing.md` (landing pages) → `search-and-discovery.md` → this checklist (tracking and consent) |
+| Picking vendors, libraries, fonts or test data | `developer-resources.md` |
 
 **Ask the user when:** the client is government, regulated finance or health (hosting, NCA, sector rules); users are consumers or businesses (VAT display, invoices); identity assurance is needed (Nafath vs phone OTP).
 

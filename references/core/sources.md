@@ -57,6 +57,7 @@ Starting points, not exhaustive; verify each one's current mandate and scope:
 | Food, drugs, cosmetics, medical devices | SFDA |
 | Media, advertising, influencers | General Authority for Media Regulation (GAMR) |
 | Hajj and Umrah | Ministry of Hajj and Umrah, Nusuk |
+| Religious rulings (fatwa) | General Presidency of Scholarly Research and Ifta (alifta.gov.sa); not a legal source (`islam-in-practice.md`) |
 | Laws and the official gazette | Bureau of Experts, Umm al-Qura gazette |
 | Statistics | GASTAT |
 

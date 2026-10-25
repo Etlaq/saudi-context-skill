@@ -61,7 +61,7 @@ Keeping the typed Hijri parts lets the app show the date exactly as the document
 
 ### Working hours
 
-- Government offices run from about 7:30–8:00 to 14:30–15:00. Private-sector hours vary.
+- Government offices run from about 7:30–8:00 to 14:30–15:00. Private-sector hours vary. Shop hours, meal times and summer behaviour: `everyday-life.md`.
 - In Ramadan, the Labor Law (Art. 98) limits actual working hours for Muslim employees in the private sector to 6 a day and 36 a week. Civil-service Ramadan hours are 5 a day, normally 10:00–15:00 (civil-service regulations Arts. 11–12, as cited in secondary material; **verify**).
 - Freelancers and contractors set their own hours; employee limits don't cap them.
 

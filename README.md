@@ -31,6 +31,8 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 - Digital products: website and app launch (login, messaging, tracking consent, hosting, accessibility, app stores), Arabic SEO and site search, domains.
 - Compliance: VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency.
 - Legal system and documents: sources of law, in-force checks, courts and Najiz, contract drafting, arbitration, the compliance map; government directory; official documents, attestation and Apostille.
+- Country and daily life: history and government structure, regions and cities, climate, everyday life (utilities, telecom, housing, transport, healthcare, schools, leisure, football), government services for individuals, Islam in daily life and products, Saudi terminology and slang.
+- Markets: consumer apps by category, Vision 2030 programmes and giga-projects, regional assortment.
 - Sectors: food and beverage, real estate, tourism and hospitality, fintech, capital markets (Saudi Exchange, foreign access, investing abroad, investment content).
 - Worked examples: Ramadan campaign, landing page, sign-up flow, B2G letter, store policies.
 - Sources and tools: precedence, claim labels, which authority to check; MCP servers and APIs to query instead of memory.
@@ -40,15 +42,17 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 | Path | Contents |
 |---|---|
 | `SKILL.md` | Global defaults and the routing table |
-| `references/language/` | Dialects, communication defaults, copywriting, transcreation, Arabic slop, poetry, religious text |
-| `references/business/` | Marketing, content production, sales and e-commerce, operations, company ownership, official documents, best practices, business culture, cultural differences |
-| `references/core/` | Calendar and time, sources, tools and MCP servers, government directory |
+| `references/language/` | Dialects, glossary, communication defaults, copywriting, transcreation, Arabic slop, poetry, religious text |
+| `references/business/` | Marketing, content production, sales and e-commerce, operations, company ownership, official documents, best practices, business culture, cultural differences, consumer apps, Vision 2030 |
+| `references/core/` | Country primer, everyday life, government services, government directory, Islam in practice, calendar and time, sources, tools and MCP servers |
 | `references/localization/` | Arabic UI, digital product launch, search and discovery, forms and fields, license plates, field shapes |
 | `references/compliance/` | Tax and e-invoicing, data protection, legal system |
 | `references/sectors/` | Food and beverage, real estate, tourism and hospitality, fintech, capital markets |
 | `references/examples/` | Complete worked examples to adapt |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
 | `scripts/` | Reference validators and normalisers with self-tests |
+| `tests/agent-scenarios.md` | Manual validation scenarios: prompts, expected routing, pass and fail criteria |
+| `research/coverage-gaps.md` | Maintainers: unconfirmed claims, verification backlog and uncovered topics |
 | `CHANGELOG.md` | Change sets; read before editing |
 | `research/` | Maintainers only: research record, recorded disagreements and notes. Reference files cite it as evidence; the routing table does not load it |
 

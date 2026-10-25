@@ -1,6 +1,6 @@
 # Sector: Fintech (KSA)
 
-Payments, BNPL, consumer and SME finance, open banking, investment and crowdfunding products for Saudi users: which regulator, which licence. Payment UX and PSP roles: `../business/sales-ecommerce.md`. Ad licensing: `../business/marketing.md`. Hosting: `../compliance/data-protection.md`. Nafath: `../localization/digital-product-launch.md`.
+Payments, BNPL, consumer and SME finance, open banking, investment and crowdfunding products for Saudi users: which regulator, which licence. Payment UX and PSP roles: `../business/sales-ecommerce.md`. Ad licensing: `../business/marketing.md`. Hosting: `../compliance/data-protection.md`. Nafath: `../localization/digital-product-launch.md`. Consumer wallets, banks and BNPL brands: `../business/consumer-apps.md`.
 
 ## Defaults
 

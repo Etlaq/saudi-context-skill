@@ -33,7 +33,7 @@ Use this reference for company setup, employment, Saudization, residency workflo
 ### Small business and startups
 - Monsha'at (SME General Authority) is the front door: size certificate (micro/small/medium), support programmes, and the Estrdad initiative. Get the company's size class first; most programmes key on it.
 - Estrdad (استرداد) refunds listed government fees to new SMEs: CR issuance and renewal, articles publication, chamber membership, municipal and activity licences, Saudi Post, one trademark and one patent, and up to 80% of the expat levy (cap 30 workers, dependants excluded). Eligible: activity started on or after 1 Jan 2024 and within three years (the first employee's registration counts), a valid CR and size certificate, Nitaqat compliance, and Saudi ownership rules by activity. Registration closes end of 2026; payouts run to 2028; eligibility is rechecked before payment (Monsha'at; **verify**).
-- Kafalah, a government guarantee programme, covers SME financing from banks and finance companies; the business applies through the lender, not to Kafalah. Coverage caps differ by product (one product page states up to 80% of the financing); quote the current product terms (**verify**).
+- Kafalah, a government guarantee programme, covers SME financing from banks and finance companies; the business applies through the lender, not to Kafalah. Coverage caps differ by product (one product page states up to 80% of the financing); quote the current product terms (**verify**). Not related to كفيل sponsorship (`../language/glossary.md`).
 - Saudi Venture Capital (SVC): government-backed, mainly a fund-of-funds that commits to VC managers, plus co-investment. Startups usually raise from those funds, angels and corporate VCs, not from SVC directly. Fund counts and capital figures move quickly; quote a dated source (secondary-only unless SVC publishes it).
 - Entity for VC: the Simplified Joint Stock Company (above) suits share classes and investor rounds (share classes, ESOPs, OQAL Note: `company-ownership.md`). Micro and small companies may skip the auditor (exemption under Finance basics).
 
@@ -71,7 +71,7 @@ Use this reference for company setup, employment, Saudization, residency workflo
 | Qiwa (قوى) | Establishment file, Nitaqat band, work visas, contract documentation, transfers |
 | GOSI (التأمينات الاجتماعية) | Registering employees, contributions, wage changes, injury claims |
 | Mudad (مدد) | Payroll and wage-protection (WPS) uploads |
-| Muqeem / Absher Business | Expat Iqama issuance and renewal, exit/re-entry, final exit |
+| Muqeem / Absher Business | Expat Iqama issuance and renewal, exit/re-entry, final exit (dependants and individual services: `../core/government-services.md`) |
 | Balady (بلدي) | Municipal licences, signage, health certificates |
 | Etimad (اعتماد) | Government tenders, contracts, supplier payments |
 | ZATCA / Fatoora | Zakat, VAT, e-invoicing (see `../compliance/tax-einvoicing.md`) |

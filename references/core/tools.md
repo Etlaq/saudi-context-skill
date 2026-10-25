@@ -1,6 +1,6 @@
 # Tools and live data
 
-Tools for retrieving religious text, poetry, dates, statistics, company records and addresses. Each row links to the reference that defines its use.
+Tools for retrieving religious text, poetry, dates, statistics, company records and addresses. Each row links to the reference that defines its use. Vendor SDKs, libraries and fonts: `../localization/developer-resources.md`.
 
 ## Defaults
 
