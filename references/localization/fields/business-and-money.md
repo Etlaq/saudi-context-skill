@@ -14,7 +14,7 @@ Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels a
 
 - Label by what it is: "الرقم الوطني الموحد" / "Unified National Number" for `7…` numbers; "رقم السجل التجاري" / "CR number" otherwise; "السجل التجاري أو الرقم الوطني الموحد" when both are accepted.
 - Unknown bank code in a valid IBAN: accept it and show no bank name. A maintained display-name list alone does not justify rejection; apply an eligibility restriction only where the payment provider documents it.
-- Salary fields: split basic, housing and other allowances, each in halalas. Read any minimum wage or Saudization threshold from configuration: the SAR 4,000 Nitaqat figure for counting a Saudi as a full employee is secondary-only and **not verified** on the Ministry of Human Resources and Social Development (HRSD) site.
+- Salary fields: split basic, housing and other allowances, each in halalas. Read Saudization thresholds from configuration. HRSD confirms SAR 4,000 a month for a Saudi worker to count as one under Nitaqat (**verify**; decision announced 18 November 2020). This is a counting threshold, not a general minimum wage; profession-specific rules may differ (`../../business/operations.md`).
 
 ## Core knowledge
 
@@ -27,7 +27,7 @@ Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels a
 | Saudi IBAN | `SA` + 2 check digits + 2-digit bank code + 18 account characters = 24 (registry `18!c`; digits in practice; validate `^SA\d{4}[A-Z0-9]{18}$`) | Recalculate ISO 13616 check digits (02–98); mod-97 = 1 alone admits noncanonical 00/01/99 aliases | SAMA examples `SA0380000000608010167519` and `SA3915000999103143430001` pass. The layout is from the ISO/SWIFT registry (SWIFT itself unreachable; secondary). |
 
 - The Commercial Register Law came into force on 3 April 2025: one register per establishment, no branch registers, CRs confirmed annually instead of renewed. SAMA Circular 106900951 adopts the UNN "beginning with (7)" as the sole identifier in place of the CR number.
-- Bank codes: SAMA publishes no code-to-bank list. The table below is secondary, corroborated by SAMA's examples for codes 80 (Al Rajhi) and 15 (AlBilad). Legacy codes of merged banks (Samba 40 → SNB; Alawwal 50 → SAB) map to the current bank by public merger history. Codes for digital banks (STC Bank, Saudi Digital Bank, D360, Vision Bank) are **not publicly documented**. Arabic bank names come from SAMA's licensed-banks page, which still shows pre-merger names and has no Emirates NBD row; the current Arabic names for SNB, SAB and Emirates NBD are from general knowledge (**unverified**).
+- Bank codes: SAMA publishes no code-to-bank list. The table below is secondary, corroborated by SAMA's examples for codes 80 (Al Rajhi) and 15 (AlBilad). Legacy codes of merged banks (Samba 40 → SNB; Alawwal 50 → SAB) map to the current bank by public merger history. Codes for digital banks (STC Bank, D360, Vision Bank) are **not publicly documented**. SAMA's current Arabic licensed-banks register lists البنك الأهلي السعودي, البنك السعودي الأول and بنك الإمارات دبي الوطني (checked 25 October 2026; **verify**). This confirms the display names, not the IBAN-code mapping.
 
 | Code | Bank (Arabic) | Bank (English) |
 |---|---|---|
@@ -65,5 +65,7 @@ Re-check the Ministry of Commerce (MoC) and SAMA for UNN details and any publish
 
 - SAMA circular on the Commercial Register Law: https://rulebook.sama.gov.sa/en/node/10428 ; MoC: https://mc.gov.sa/en/mediacenter/News/Pages/06-07-25-03.aspx
 - ZATCA XML Implementation Standard v1.2 (BR-KSA-40, BR-KSA-44; data types 7.3; rounding 10): https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf
-- SAMA IBAN checker and licensed-banks page; SWIFT IBAN registry mirror: https://raw.githubusercontent.com/globalcitizen/php-iban/master/registry.txt
+- HRSD Nitaqat wage-counting decision, announced 18 November 2020: https://www.hrsd.gov.sa/media-center/news/777585 ; decision: https://www.hrsd.gov.sa/sites/default/files/2020-11/61706.pdf
+- SAMA Arabic licensed-banks register (official indexed text checked 25 October 2026; direct fetch timed out): https://www.sama.gov.sa/ar-sa/Supervision/LicenseEntities/Pages/LicensedBanks.aspx
+- SAMA IBAN checker; SWIFT IBAN registry mirror: https://raw.githubusercontent.com/globalcitizen/php-iban/master/registry.txt
 - Inferred: the 10-digit UNN length. Secondary-only: the IBAN layout, the bank-code mapping. Full record: `research/sources-and-research.md`.

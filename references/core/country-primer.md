@@ -42,7 +42,7 @@ Dates are **general knowledge** unless marked; sources to check are listed in So
 | 1937, 11 Mar | King Abdulaziz approves the current flag design; Flag Day marks this (saudiflag.sa) |
 | 1938 | Commercial oil is found at Dammam No. 7, Dhahran |
 | 1992 | The Basic Law of Governance, the Shura Council Law and the Law of Regions are issued (details: `../compliance/legal-system.md`) |
-| 2016, Apr | Vision 2030 launched (**secondary-only**; official site blocked from abroad) |
+| 2016, 25 Apr | Vision 2030 launched (SPA) |
 | 2017–2019 | Social reforms: cinemas, women driving, eased guardianship travel rules (dates and labels: `../business/cultural-differences.md`) |
 
 Kings in order: Abdulaziz (1932–1953), Saud (1953–1964), Faisal (1964–1975), Khalid (1975–1982), Fahd (1982–2005), Abdullah (2005–2015), Salman (2015–, as of Oct 2026). Fahd adopted the title «خادم الحرمين الشريفين» (Custodian of the Two Holy Mosques) in 1986, and it has been used since. Honorifics in letters: `../language/dialects.md`.
@@ -50,7 +50,7 @@ Kings in order: Abdulaziz (1932–1953), Saud (1953–1964), Faisal (1964–1975
 ### Government structure
 
 - **The King** is head of state and the final authority for the executive, the regulatory (legislative) power and the judiciary under the Basic Law. Laws issue by royal decree.
-- **The Crown Prince** («ولي العهد») is the designated successor. Since a royal order of Sept 2022, the Crown Prince is also **Prime Minister** («رئيس مجلس الوزراء») (**unverified**: not fetched; check SPA or Umm al-Qura). Under the Basic Law the King chairs the Council of Ministers, so older texts describe the King as Prime Minister; don't repeat that for current descriptions.
+- **The Crown Prince** («ولي العهد») is the designated successor. Royal Order A/61 of 1/3/1444H (27 Sept 2022) named the Crown Prince **Prime Minister** («رئيس مجلس الوزراء»), as an exception to Basic Law art. 56 and the relevant Cabinet Law provisions. The King chairs Cabinet sessions he attends. Check the current officeholder on SPA (**verify**).
 - **The Council of Ministers** («مجلس الوزراء») sets policy, approves laws article by article and runs the ministries. Two councils sit under it for economy and for security; ministries and authorities: `government-directory.md`.
 - **The Shura Council** («مجلس الشورى») is appointed by the King and consultative: it studies draft laws and proposes amendments, but does not pass laws on its own. There is no elected national legislature (**general knowledge**).
 - **The Basic Law of Governance** («النظام الأساسي للحكم», 1992) serves as the constitutional text, with the Quran and Sunnah as the constitution. Articles and the law-making ladder: `../compliance/legal-system.md`.
@@ -106,7 +106,7 @@ What this means for business (**inferred**):
 | Population | ~35.3M (GASTAT 2024 estimate), ~44% non-Saudi | `../business/cultural-differences.md` |
 | Official language | Arabic; English is common in business and signage; expat communities speak Urdu, Hindi, Bengali, Malayalam, Tagalog and others (**general knowledge**) | `../language/dialects.md` |
 | Religion | Islam is the state religion; citizens are Muslim, mostly Sunni, with a Shia minority; many residents are not Muslim. Keep sect out of content | `../business/business-culture.md` |
-| Currency | Saudi riyal (SAR, «ريال سعودي»), 100 halalas; pegged at 3.75 per US dollar (**verify** on SAMA; sama.gov.sa failed TLS from abroad) | Riyal sign: `../localization/arabic-ui.md` |
+| Currency | Saudi riyal (SAR, «ريال سعودي»), 100 halalas; pegged at 3.75 per US dollar (**verify**; SAMA exchange-rate table, checked 25 Oct 2026) | Riyal sign: `../localization/arabic-ui.md` |
 | Time | Asia/Riyadh, UTC+3, no daylight saving; week starts Sunday, weekend Friday–Saturday | `calendar-time.md` |
 | Calendar | Gregorian for most business; Hijri (Umm al-Qura) in official and religious contexts | `calendar-time.md` |
 | Driving | Right-hand traffic, left-hand-drive cars; speeds in km/h | |
@@ -114,7 +114,7 @@ What this means for business (**inferred**):
 | Measures | Metric; fuel in litres, land in square metres, gold in grams | |
 | Phone | +966; mobiles start 05 locally | `../localization/fields/contact-and-address.md` |
 | Internet | `.sa`, `.com.sa` and `.السعودية` via SaudiNIC | `../localization/search-and-discovery.md` |
-| Emergency | 911 unified number in major regions; 999 police, 997 ambulance, 998 Civil Defence (**verify**: rollout varies by region) | |
+| Emergency | 911 centres in Makkah, Madinah, Riyadh and the Eastern Region (SPA, 18 Jun 2026); 999 police, 997 ambulance, 998 Civil Defence. Do not claim nationwide 911 (**verify**; `../localization/fields/contact-and-address.md`) | |
 
 ### National symbols
 
@@ -134,7 +134,7 @@ What this means for business (**inferred**):
 | "Mecca" and "Medina" in Saudi-facing copy | Makkah and Madinah, the official spellings |
 | Wrong regions: "Mecca Province", "Al-Sharqiya Region", "Riyadh Emirate", counting 14 regions | Names and count from `../localization/fields/lists.md` |
 | Assuming every user is Saudi, Arabic-speaking and Muslim | Name the audience: citizens, Arab expats, South Asian workers, Western professionals |
-| Describing the King as Prime Minister today | Crown Prince is Prime Minister (**unverified**, see above) |
+| Describing the King as Prime Minister today | Crown Prince is Prime Minister (**verify**, see above) |
 | Calling the Shura a parliament that passes laws | Appointed consultative council |
 | "Persian Gulf" on maps or in copy | "Arabian Gulf" (`../business/business-culture.md`) |
 | Treating Founding Day as "the old National Day" | Two separate days and identities |
@@ -165,4 +165,5 @@ Check officeholders and royal orders on SPA (spa.gov.sa, loads from abroad) and 
 - SASO: Gulf low-voltage regulation (230/400 V, 60 Hz; fetched 25 Oct 2026): https://www.saso.gov.sa/en/Laws-And-Regulations/Technical_regulations/Documents/Gulf-Technical-Regulation-for-Low-Voltage-Electrical-Equipment-and-Appliances-BD-142004-01.pdf ; plugs and sockets campaign (Type G, 127 V phase-out): https://www.saso.gov.sa/ar/consumer_awareness/awareness_campaigns/plugs_and_sockets_campaign/Pages/campagine_about.aspx ; SAMA (exchange rate): https://www.sama.gov.sa/
 - Vision 2030: https://www.vision2030.gov.sa (blocked from abroad)
 - To check general-knowledge history (first and second states, 1902, 1932, Dammam No. 7, reign dates): Darah, King Abdulaziz Foundation, https://www.darah.org.sa/ ; Saudi Aramco history, https://www.aramco.com/ ; Saudipedia, https://saudipedia.com/
-- Unverified here: the Sept 2022 royal order naming the Crown Prince Prime Minister; the 911 rollout; Madinah's current entry boundary; the Vision 2030 launch date (secondary-only).
+- Royal Order A/61 (27 Sept 2022): https://www.uqn.gov.sa/details?p=20247 ; SPA English: https://www.spa.gov.sa/2387811 ; Vision 2030 launch: https://www.spa.gov.sa/en/w2089591 ; 911 regions (18 Jun 2026): https://www.spa.gov.sa/fa/N2615201 ; SAMA exchange rates: https://sama.gov.sa/en-US/Currency/FinExc/pages/currency.aspx (checked 25 Oct 2026).
+- Still unverified here: Madinah's current entry boundary.

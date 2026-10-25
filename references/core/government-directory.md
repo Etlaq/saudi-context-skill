@@ -118,19 +118,19 @@ What each platform is for in HR and company workflows: `../business/operations.m
 
 ### Renames and mergers
 
-Dates are **secondary-only** (Wikipedia, Argaam) unless a domain check is cited.
+Dates are **secondary-only** (Wikipedia, Argaam) unless an official source is cited.
 
 - 1 Jun 2018: the Ministry of Culture and Information split into Culture and Media (flagged citation-needed on Wikipedia).
 - 30 Aug 2019: Industry and Mineral Resources split from Energy.
 - 25 Feb 2020: SAGIA became the Ministry of Investment (MISA); the SCTH became the Ministry of Tourism; Sport became a ministry.
-- Civil Service merged into HRSD: sources conflict, 2019 or a Feb 2020 royal decree. mcs.gov.sa has no DNS.
-- 24 Jan 2021: Housing merged into MOMRA, giving MOMRAH; renamed the Ministry of Municipalities and Housing (MOMAH) in Jul 2024 (Argaam, 21 Jul 2024; decree number **unverified**). momrah.gov.sa and momra.gov.sa have no DNS. MOMAH did not come from a 2025 merger.
+- Civil Service merged into HRSD: HRSD's 2020 report dates the merger to 25 Feb 2020. Its current history page instead prints "1441H (2021)" for Royal Order A/455, and secondary accounts had conflicting dates. Both HRSD sources are official; the exact decree date remains **unverified** pending the gazetted order. mcs.gov.sa has no DNS.
+- 24 Jan 2021: Housing merged into MOMRA, giving MOMRAH; renamed the Ministry of Municipalities and Housing (MOMAH) on 21 Jul 2024 (Umm al-Qura; order number **unverified**). momrah.gov.sa and momra.gov.sa have no DNS. MOMAH did not come from a 2025 merger.
 - 29 Jun 2021: Transport renamed Transport and Logistic Services.
 - GAZT and Customs became ZATCA; gazt.gov.sa and customs.gov.sa have no DNS.
 - CITC became CST; citc.gov.sa redirects to cst.gov.sa.
 - Mar 2024: the Insurance Authority took over CHI's health-insurance mandate (`sources.md`).
 - yesser.gov.sa has no DNS.
-- 2026: only officeholder changes found, at Investment (Feb 2026) and Industry (Jul 2026, now held with Energy). Names: verify on SPA.
+- 2026: official publications confirm an Investment appointment on 12 Feb (SPA) and an Industry appointment on 11 Jul, the latter held with Energy under Royal Order A/19 of 26/1/1448H (Umm al-Qura). These are appointments, not evidence of a ministry merger. Current holders: **verify** on SPA.
 
 ### Easy to confuse
 
@@ -163,4 +163,6 @@ Re-check names, domains and platforms against each body's own site, SPA and Umm 
 - Official sites (titles fetched 24 Oct 2026): https://mofa.gov.sa/ ; https://moj.gov.sa/ ; https://momah.gov.sa/ ; https://moenergy.gov.sa/ ; https://energy.gov.sa/ ; https://mot.gov.sa/ ; https://zatca.gov.sa/ ; https://cma.org.sa/ ; https://nca.gov.sa/ ; https://dga.gov.sa/en ; https://cst.gov.sa/ ; https://gmedia.gov.sa/ ; https://saso.gov.sa/ ; https://saip.gov.sa/ ; https://gosi.gov.sa/ ; https://ia.gov.sa/ ; https://stats.gov.sa/ ; https://nazaha.gov.sa/ ; https://monshaat.gov.sa/ ; https://tga.gov.sa/ ; https://gaca.gov.sa/ ; https://bog.gov.sa/ ; https://ncar.gov.sa/ ; https://www.rcjy.gov.sa/ ; https://www.rcrc.gov.sa/ ; https://rcu.gov.sa/ ; https://splonline.com.sa/ ; https://www.uqn.gov.sa/ ; https://www.sbc.gov.sa/ ; https://www.chi.gov.sa/
 - Platforms: https://absher.sa ; https://www.iam.gov.sa (contact: https://www.iam.gov.sa/contact.html) ; https://najiz.sa/applications/landing ; https://qiwa.sa ; https://mudad.com.sa ; https://muqeem.sa ; https://balady.gov.sa ; https://etimad.sa ; https://fatoora.zatca.gov.sa ; https://developer.wathq.sa ; https://www.nusuk.sa ; https://my.gov.sa ; https://ta.sdaia.gov.sa ; https://www.rer.sa ; https://ratification.mofa.gov.sa ; https://istitlaa.ncc.gov.sa/en/Pages/default.aspx
 - Renames (**secondary-only**): Argaam, Housing merger https://www.argaam.com/en/article/articledetail/id/1437954 ; Argaam, MOMAH rename https://www.argaam.com/en/article/articledetail/id/1742111 ; Wikipedia, Council of Ministers https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia ; MISA https://en.wikipedia.org/wiki/Ministry_of_Investment_(Saudi_Arabia) ; MIM https://en.wikipedia.org/wiki/Ministry_of_Industry_and_Mineral_Resources_(Saudi_Arabia) ; MOTLS https://en.wikipedia.org/wiki/Ministry_of_Transport_and_Logistic_Services ; HRSD https://en.wikipedia.org/wiki/Ministry_of_Human_Resources_and_Social_Development ; Media https://en.wikipedia.org/wiki/Ministry_of_Media_(Saudi_Arabia) ; Tourism https://en.wikipedia.org/wiki/Ministry_of_Tourism_(Saudi_Arabia)
-- Unverified: the 199 call centre; decree numbers for the 2024 MOMAH rename and the 2026 appointments; whether any ministry was created in 2025–26; founding dates of the authorities. Full record: `research/reports/Saudi legal system and business law.md`.
+- Official rename and appointment checks (25 Oct 2026): MOMAH, https://www.uqn.gov.sa/details?p=25278 ; 12 Feb 2026 appointments, https://spa.gov.sa/en/N2511150 ; 11 Jul 2026 Industry appointment, https://www.uqn.gov.sa/news/4001364
+- HRSD merger sources conflict: 2020 report, https://www.hrsd.gov.sa/sites/default/files/2020-05/12052020.pdf ; current history, https://www.hrsd.gov.sa/ministry/about-ministry/about-us
+- Unverified: the 199 call centre; order number for the 2024 MOMAH rename; the gazetted date of the HRSD merger; whether any ministry was created in 2025–26; founding dates of the authorities. Full record: `research/reports/Saudi legal system and business law.md`.

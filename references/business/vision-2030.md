@@ -98,7 +98,7 @@ Project budgets, resident counts and opening years quoted in 2017–2022 coverag
 
 ### Mega events
 
-- **AFC Asian Cup Saudi Arabia 2027**: confirmed on the-afc.com. An AFC article of 23 Oct 2026 said kick-off is "slightly over two months" away; take exact dates from the AFC regulations.
+- **AFC Asian Cup Saudi Arabia 2027**: scheduled for 7 Jan–5 Feb 2027, in Riyadh, Jeddah and Al-Khobar (SAFF, AFC match schedule; **verify** dates and any organiser updates).
 - **FIFA World Cup 2034**: host announced 11 December 2024; the bid proposed 15 stadiums in five host cities, Riyadh (8), Jeddah (4), al-Khobar, Abha and NEOM (1 each) (Saudipedia, **secondary-only**). Say "proposed": Reuters reported the NEOM stadium shelved in Oct 2026 (**secondary-only**). Check FIFA.
 - **Expo 2030 Riyadh**: 1 October 2030 to 31 March 2031, theme "Foresight for Tomorrow", delivered by the PIF-owned Expo 2030 Riyadh Company (expo2030riyadh.sa, PIF; **verify**).
 
@@ -147,6 +147,6 @@ Verify on vision2030.gov.sa (programmes and KPIs; Arabic at /ar), pif.gov.sa, ea
 - Savvy Games Group: https://savvygames.com/ ; Saudi Pro League: https://www.spl.com.sa/en
 - Ma'aden: https://www.maaden.com/en ; Ceer: https://www.ceermotors.com/en ; Lucid Saudi: https://www.lucidmotors.com/en-sa
 - GAMI: https://www.gami.gov.sa/en
-- AFC Asian Cup: https://www.the-afc.com/en/national/afc_asian_cup.html
+- AFC Asian Cup dates (checked 25 Oct 2026): https://www.saff.com.sa/en/news.php?id=3440 ; AFC match schedule: https://assets.the-afc.com/2027_AFC_Asian_Cup/Downloads/Match_Schedule/AC27F_MatchSchedule_13may26.pdf
 
 Fetch log (24 Oct 2026): 403 from vision2030.gov.sa (en and ar), pif.gov.sa, qiddiya.com, diriyah.sa and bie-paris.org; Saudipedia 404 on guessed URLs (NEOM, Expo 2030, GAMI, Asian Cup) then 429 rate limit; futuremineralsforum.com.sa did not resolve; maaden.com and ceermotors.com loaded without ownership or production facts. The annual report PDF loaded on 25 Oct 2026; the other rows were applied from research/reports/verification-2026-10-24.md. Still unverified: The Line's revised scope, Saudi Pro League club ownership, renewables and hydrogen projects.

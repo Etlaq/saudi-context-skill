@@ -2,6 +2,12 @@
 
 One entry per change set, newest first. Several agents (Claude, Codex, GPT) work on this repo: run one editing session at a time, read this file and `git log` before starting, and add an entry when you finish.
 
+## 2026-10-25
+
+- Currency review against official sources: recorded closed and upcoming CMA dates, confirmed pending Enforcement and procurement commencement, clarified ZATCA Wave 25 wording, and updated BNPL, Saudization, food-menu and real-estate advertising guidance. Confirmed government-service fees and conditions, officeholder history, event dates and current bank names; updated cloud and airline status. Kept unresolved claims and source conflicts labelled. Evidence, exact changes and remaining gaps: `research/reports/currency-review-2026-10-25.md`. No validator code changed.
+
+- Finished the verification handoff: routed healthcare, education, transport/logistics and media; refreshed README coverage and the verification backlog. Added the Arabic LLM landscape report and dated developer guidance, retaining the frontier-closed preference as inferred maintainer judgement rather than a benchmark conclusion. Applied final-exit eligibility, employer-paid Iqama/work-permit fees, Sakani support and National Address API citations. No validator code changed.
+
 ## 2026-10-24
 
 - **Coverage expansion:** new `references/core/country-primer.md`, `everyday-life.md`, `government-services.md`, `islam-in-practice.md`, `references/business/consumer-apps.md`, `vision-2030.md`, `references/language/glossary.md`, `references/localization/developer-resources.md`; router regrouped into five areas with progressive loading; validation scenarios in `tests/agent-scenarios.md`; gaps and verification backlog in `research/coverage-gaps.md`; regional assortment practice (from a Mukhtalif/Batroli podcast clip).

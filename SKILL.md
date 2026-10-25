@@ -2,7 +2,7 @@
 name: saudi-context
 description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, or poetry for Saudi readers; marketing, sales or business in KSA; building Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO, launch); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership and shares; Saudi law, contracts, courts and Najiz; ministries, government services (Absher, Iqama, traffic, Sehhaty) and government domains; official documents (POAs, deeds, attestation, Apostille); Vision 2030 and giga-projects; everyday life and Saudi terminology; and Ramadan or holiday scheduling.
 ---
-<!-- Maintenance: last reviewed 2026-10-24. Review procedure: README.md, "Maintenance". -->
+<!-- Maintenance: last reviewed 2026-10-25. Review procedure: README.md, "Maintenance". -->
 
 # Saudi context
 
@@ -22,7 +22,7 @@ Use these defaults for Saudi-facing work. Follow the user's audience, language a
 
 Dated examples illustrate a format. Check current regulated figures and holiday announcements before use. Check deadlines against the applicable calendar and counting rules.
 
-Last reviewed 2026-10-24. After a month, flag that a maintenance review is due. During ordinary tasks, verify the facts needed for that task. Update the full skill only when maintenance is requested, and change the review date only after recording what was checked.
+Last reviewed 2026-10-25. After a month, flag that a maintenance review is due. During ordinary tasks, verify the facts needed for that task. Update the full skill only when maintenance is requested, and change the review date only after recording what was checked.
 
 ## References
 
@@ -67,7 +67,7 @@ Load only the rows the task needs. Start with **Country and daily life** when th
 | Differences inside KSA (region, generation, expats), adapting content from other markets, what has relaxed vs not | `references/business/cultural-differences.md` |
 | Cap tables, share classes, share transfers, UBO registers, ESOPs, SAFEs, family-company equity | `references/business/company-ownership.md` |
 | Official documents: IDs, CR, POAs, deeds, notarisation, attestation, Apostille, translation, verification | `references/business/official-documents.md` |
-| Sector rules: food and beverage, real estate, tourism and hospitality, fintech | `references/sectors/*.md` |
+| Sector rules: food and beverage, real estate, tourism and hospitality, fintech, healthcare, education, transport and logistics, media | `references/sectors/*.md` |
 | Saudi stocks, Tadawul, IPOs, foreign ownership caps, investing abroad, investment content | `references/sectors/capital-markets.md` |
 
 **Law and compliance**

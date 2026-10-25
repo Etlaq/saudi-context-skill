@@ -2,7 +2,7 @@
 
 Delivery apps, last-mile fleets, couriers and the drivers who work for them: which licence, which rules. Delivery promises, checkout and return logistics: `../business/sales-ecommerce.md`. Delivery and courier apps by name: `../business/consumer-apps.md`. A restaurant's delivery channel: `food-and-beverage.md`. National Address and short-address fields: `../localization/fields/contact-and-address.md`. Plates: `../localization/license-plates.md`. Summer midday work ban and HR for drivers: `../business/operations.md`. Heat and cold chain: `../core/country-primer.md`. Customs and VAT: `../compliance/tax-einvoicing.md`.
 
-How current is this: the Transport General Authority (TGA, الهيئة العامة للنقل) as the licensing body for order delivery is stable. Licence conditions, driver rules and their regional rollout change by decision, often in phases; re-check them for each deliverable. The TGA regulation PDF is a scanned image that could not be read in this review (25 Oct 2026), so its details below carry weak labels.
+How current is this: the Transport General Authority (TGA, الهيئة العامة للنقل) as the licensing body for order delivery is stable. Licence conditions, driver rules and their regional rollout change by decision, often in phases; re-check them for each deliverable. The TGA regulation PDF is scanned; its licensing provisions were checked visually on 25 Oct 2026. Unconfirmed commencement and rollout details keep their weak labels.
 
 ## Defaults
 
@@ -29,8 +29,8 @@ How current is this: the Transport General Authority (TGA, الهيئة العا
 
 ### TGA order-delivery licence
 - The implementing regulation prohibits the activity without a TGA licence («يُحظر ممارسة النشاط دون الحصول على الترخيص»; verify).
-- Reported conditions, from the research summary of the regulation and **unverified** here because the PDF is scanned: a valid CR for the delivery activity, a registered trademark for the app or technical system, other organisational conditions, and a 3-year licence term.
-- A restricted licence of 60 days is reported to let an applicant complete conditions, not to operate (**unverified**, same source). Don't launch on it.
+- Article 3(2) requires a valid CR including order delivery, a trademark registration certificate for the technical system, and other organisational and technical conditions. Article 3(4) sets a 3-year licence term (**verify**; TGA board decision dated 24 Aug 2025, PDF p. 6).
+- Article 3(3) provides a restricted licence for 60 days after the CR condition is met, to complete the remaining conditions. It expressly prohibits operating under that restricted licence and cancels it when the period ends (**verify**; PDF p. 6). Don't launch on it.
 - The regulation's final commencement date was not certified from the gazette (unverified).
 
 ### Drivers
@@ -69,12 +69,12 @@ How current is this: the Transport General Authority (TGA, الهيئة العا
 - [ ] Delivery windows are measured per region and adjusted for summer and Ramadan.
 - [ ] No integration with TGA, SPL or a carrier is claimed unless it is live (`../core/sources.md`).
 - [ ] Address capture follows `../localization/fields/contact-and-address.md`.
-- [ ] Unverified items (licence term, interim licence, own-fleet and courier licensing) are marked as such in the deliverable.
+- [ ] Licence term and interim-licence restrictions carry **verify**; own-fleet and courier licensing remain **unverified** in the deliverable.
 
 ## Sources
 
-Verify on tga.gov.sa (regulations, licences) and spa.gov.sa (announcements). Ask TGA or a licensed adviser where the regulation text cannot be read.
+Verify on tga.gov.sa (regulations, licences) and spa.gov.sa (announcements). Ask TGA or a licensed adviser about commencement, transition rules and any route not confirmed here.
 
-- TGA, implementing regulation for order delivery (scanned PDF; text not machine-readable on 25 Oct 2026): https://www.tga.gov.sa/WebSiteFile/f1711830-fb1b-4569-a6c1-7f4778f9e02c
+- TGA, implementing regulation for order delivery, board decision dated 24 Aug 2025 (scanned PDF, visually checked 25 Oct 2026; Art. 3 on p. 6 confirms the licensing conditions, 60-day restricted licence and 3-year term): https://www.tga.gov.sa/WebSiteFile/f1711830-fb1b-4569-a6c1-7f4778f9e02c
 - SPA, six regulatory decisions for the delivery sector (Jan 2024; headline only rendered): https://spa.gov.sa/N2034788
-- Unverified: licence term, interim licence, commencement date, regional rollout of driver rules, own-fleet and parcel-courier licensing, freight.
+- Unverified: commencement date, regional rollout of driver rules, own-fleet and parcel-courier licensing, freight.

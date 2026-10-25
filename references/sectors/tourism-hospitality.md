@@ -58,10 +58,10 @@ All unverified (Visit Saudi renders by script; details from search extracts).
 - Nusuk Hajj sells packages to pilgrims from countries without official Hajj missions; serviced-country list at hajj.nusuk.sa (secondary-only).
 
 ### Saudization
-MT and HRSD localise 41 tourism professions in three phases from 22 Apr 2026, 3 Jan 2027 and 2 Jan 2028; hotel receptionist 100% in phase one (Ministerial Decision 137440, 2025; secondary-only, verify on HRSD). General rules: `../business/operations.md`.
+MT and HRSD localise 41 tourism professions in three phases from 22 Apr 2026, 3 Jan 2027 and 2 Jan 2028; phase one is already in effect and includes hotel receptionist at 100% (HRSD tourism-localisation guide, 2025; **verify**). General rules: `../business/operations.md`.
 
 ### Seasons and destinations
-Riyadh Season 2026 opened 21 Oct for about 10 weeks (GEA; secondary-only); other city seasons (Jeddah and others) follow their organisers' announcements. AlUla is run by RCU; Red Sea Global (PIF) develops The Red Sea and AMAALA (redseaglobal.com blocked: unverified). Calendar weight: `../business/marketing.md`.
+Riyadh Season 2026 was announced for 21 Oct for 10 weeks, a start date now passed (GEA via SPA, 26 Sep 2026; **verify** current operating dates); other city seasons (Jeddah and others) follow their organisers' announcements. AlUla is run by RCU; Red Sea Global (PIF) develops The Red Sea and AMAALA (redseaglobal.com blocked: unverified). Calendar weight: `../business/marketing.md`.
 
 ## Check before delivering
 
@@ -83,4 +83,6 @@ Verify licensing and fees on the Ministry of Tourism (mt.gov.sa, TLG portal; its
 - MT, Tour Guide Regulations (EN V013): https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Tour-Guide-Regulations-En-V013.pdf
 - MoHU, Umrah season calendar 1448: https://haj.gov.sa/en/Media-Center/Ministry-News/2026/Ministry-of-Hajj-and-Umrah-Announces-the-Umrah-Season-Calendar-for-1448-AH ; Rawdah permit: https://haj.gov.sa/en/E-Services/Permit-to-Visit-Al-Rawdah-Al-Sharifiyah-for-Men-Women ; home (foreign-pilgrim company licensing notice): https://www.haj.gov.sa/en
 - Royal Commission for AlUla, e-services: https://www.rcu.gov.sa/en/
-- Secondary-only, from search extracts (pages not fetched): Hajj-permit fines (Gulf Business, Business Today, May 2026); tourism Saudization phases (Clyde & Co, May 2025; Gulf News); Riyadh Season 2026 (Gulf News, Arab News); Nusuk Hajj scope (Wego, Gulf News 2023). Unverified: Visit Saudi eVisa and stopover details (search extracts of visitsaudi.com only; the pages render by script).
+- HRSD, tourism-localisation guide (phase dates and hotel receptionist): https://www.hrsd.gov.sa/sites/default/files/2025-04/الدليل%20الاجرائي%20لقرار%20توطين%20القطاع%20السياحي_1.pdf
+- GEA via SPA, Riyadh Season 2026 announcement (26 Sep 2026): https://www.spa.gov.sa/fa/N2686610 ; season guide (19 Oct 2026): https://spa.gov.sa/N2705172
+- Secondary-only, from search extracts (pages not fetched): Hajj-permit fines (Gulf Business, Business Today, May 2026); Nusuk Hajj scope (Wego, Gulf News 2023). Unverified: Visit Saudi eVisa and stopover details (search extracts of visitsaudi.com only; the pages render by script).

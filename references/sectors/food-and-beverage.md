@@ -52,7 +52,7 @@ Restaurants, cafés, cloud kitchens, kiosks and F&B retail: outlet licences, foo
 
 - Allergens: the 14 specified allergens and their protein derivatives, under SFDA.FD GSO 2605 for food served outside the home; packaged food follows GSO 9 and SFDA.FD 5028. Unlabelled prepared food shows allergens on the menu, packaging, display board or ticket, or staff trained to answer (MOMAH requirements, 5.5).
 - Calories: shown for meals and drinks; the outlet keeps a calorie analysis from an accredited lab or an in-house analysis made to SFDA instructions. SFDA announced calorie display in 2018 with enforcement reported from 2019 (secondary-only).
-- Newer layers (caffeine content, high-sodium marker, physical-activity equivalents, sugar and fat levels) are reported effective 1 July 2025 across restaurants, cafés, bakeries, food trucks, caterers and delivery platforms (secondary-only; vendor sources disagree on dates and codes, and the SFDA texts were unreachable). Design menu data to carry these fields; switch them on per the current SFDA text.
+- From 1 July 2025, SFDA requires a high-salt marker, caffeine disclosure for drinks and the activity time needed to burn a meal's calories on food-establishment menus, including paper, electronic and online-ordering menus (SFDA announcement, 18 Jun 2025; **verify**). Sugar and fat indicators were not confirmed by that announcement (**unverified**). Design menu data for the confirmed fields; obtain the technical regulations from SFDA's Mwasfah store for calculation and display rules.
 - Data model: per item and per preparation method, `{ kcal, allergens[14], caffeine_mg?, high_sodium?, activity_minutes? }`, with Arabic labels as the source of truth (inferred).
 
 ### Saudization
@@ -63,7 +63,7 @@ Restaurants, cafés, cloud kitchens, kiosks and F&B retail: outlet licences, foo
 
 ### Tax and pricing notes
 
-- From 1 January 2026, excise on sweetened drinks moved from 50% of price to a volume tier by sugar per 100 ml (reported nil below 5 g, SAR 0.79/L for 5–7.99 g, SAR 1.09/L at 8 g or more; secondary-only, verify with ZATCA). Owner: `../compliance/tax-einvoicing.md`.
+- From the beginning of 2026, ZATCA confirms sugar-content tiers for sweetened-drink excise (**verify**). Rates and the FAQ's conflicting older entry are owned by `../compliance/tax-einvoicing.md`.
 - Menu prices shown to diners include VAT (`../compliance/tax-einvoicing.md`).
 
 ### Ramadan and marketing
@@ -74,7 +74,7 @@ Restaurants, cafés, cloud kitchens, kiosks and F&B retail: outlet licences, foo
 ## Check before delivering
 
 - [ ] Licence stack named for the format: CR, Balady municipal licence, Civil Defense, health certificates, plus 24-hour, tobacco or GEA live-show permits where used.
-- [ ] Every menu surface (print, board, app, delivery listing) shows calories and the 14 allergens in Arabic; newer SFDA fields are configurable and marked secondary-only.
+- [ ] Every menu surface (print, board, app, delivery listing) shows calories and the 14 allergens in Arabic; the July 2025 salt, caffeine and activity fields follow the current SFDA technical regulations (**verify**).
 - [ ] Meat type and origin display, shopfront QR code and electronic-payment sticker are in the fit-out or listing.
 - [ ] Staff records hold health-certificate expiry with reminders; localisation ratios come from the current HRSD guide for the region.
 - [ ] Ramadan hours and copy follow `../core/calendar-time.md` and `../language/copywriting.md`.
@@ -89,5 +89,7 @@ Verify on Balady (licences, health certificates, permits), MOMAH (restaurant req
 - Balady news, MOMAH on health certificates (validity, scope): https://balady.gov.sa/en/about-balady/news/ministry-municipalities-and-housing-emphasizes-importance-health-certificates
 - Monsha'at store operation manual, dine-in restaurants (GEA live-show, 24-hour and tobacco permits): https://monshaat.gov.sa/en/guide/6520/6780/6824
 - HRSD, Medina Province localisation procedural guide: https://www.hrsd.gov.sa/sites/default/files/2023-03/Procedural%20Guide%20on%20the%20Decision%20to%20Localize%20Medina%20Province.pdf
+- SFDA, menu requirements from 1 Jul 2025 (18 Jun 2025): https://www.sfda.gov.sa/ar/news/18680 ; technical regulations: https://mwasfah.sfda.gov.sa/Home
+- ZATCA sweetened-drink tiers (2026): https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?cat=4
 - SFDA news (workshop on menu calorie and activity labelling, Sep 2025): https://oldsfda.sfda.gov.sa/en/news/4714987
-- Secondary-only: Foodics on the July 2025 menu rules: https://www.foodics.com/calorie-counts-on-menus-new-sfda-regulations-for-restaurants/ ; 2021 national restaurant and café localisation (Argaam, Gulf News); TGA delivery rules (Argaam, Gulf News, Zawya); the 2026 sugar-tier excise (KPMG, Argaam).
+- Secondary-only: Foodics on the July 2025 menu rules: https://www.foodics.com/calorie-counts-on-menus-new-sfda-regulations-for-restaurants/ ; 2021 national restaurant and café localisation (Argaam, Gulf News); TGA delivery rules (Argaam, Gulf News, Zawya).

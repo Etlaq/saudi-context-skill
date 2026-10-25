@@ -186,7 +186,7 @@ Ramadan product copy. Describe the plan, schedule or offer, never the person's o
 
 Before launch, re-check the year's official slogans and identities, platform field limits in each ad console, and advertising rules (`../business/marketing.md`). A native Saudi copywriter reviews every line marked **[verify]**.
 
-- National Day identity «عزّنا بطبعنا» (GEA): [Sabq](https://sabq.org/article/u7gw74w), [Communicate Online](https://communicateonline.me/news/saudi-reveals-national-day-2026-brand-identity-built-around-our-pride-is-our-nature/)
+- National Day 2026 identity «عزّنا بطبعنا», announced 27 July 2026 (SPA, official): https://www.spa.gov.sa/N2642350 ; GEA identity files: https://www.gea.gov.sa/nd/ . Earlier secondary coverage: [Sabq](https://sabq.org/article/u7gw74w), [Communicate Online](https://communicateonline.me/news/saudi-reveals-national-day-2026-brand-identity-built-around-our-pride-is-our-nature/)
 - Founding Day identity «يوم بدينا»: [Asharq Al-Awsat](https://aawsat.com/node/3456066); differences between the two days: [Qoyod](https://www.qoyod.com/en/blog/business-knowledge/founding-day-vs-national-day-in-saudi-arabia/)
 - Ban on commercial use of the flag and national/religious symbols: [Gulf News](https://gulfnews.com/world/gulf/saudi/saudi-arabia-bans-commercial-use-of-national-religious-and-sectarian-symbols-1.1731838256178), [Arab News](https://www.arabnews.com/node/2164486/)
 - MoC symbols decision, Nov 2024: [Arabian Business](https://www.arabianbusiness.com/politics-economics/saudi-arabia-bans-commercial-use-of-national-religious-symbols-in-new-decision); GAMR rules, Sept 2025: [Gulf News](https://gulfnews.com/world/gulf/saudi/saudi-arabia-enforces-strict-social-media-rules-to-curb-bullying-and-misinformation-1.500278245)

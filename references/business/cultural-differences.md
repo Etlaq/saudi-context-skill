@@ -60,7 +60,7 @@ Census 2022: 32,175,224 residents, 41.6% non-Saudi (GASTAT via GLMM, **verify**;
 
 - Census 2022: median age 29; Saudi-only average age 25; 63% of Saudis under 30 (outlets disagree whether the share is of Saudis or all residents; secondary-only).
 - Reform dates (all secondary-only): cinema ban lifted Dec 2017 (first screenings Apr–May 2018); women's driving in force Jun 2018 (decree Sept 2017); guardianship eased Aug 2019 (passport and travel without permission over 21; weakened, not abolished); separate "singles" and "families" restaurant entrances dropped 8 Dec 2019.
-- Women's labour-force participation (GASTAT LFS): 20.5% in Q1 2019 (pre-revision series, not directly comparable), 36.3% in Q1 2025, 33.9% in Q1 2026 and 33.7% in Q2 2026 (**verify** on stats.gov.sa; Q2 2026 secondary-only). Describe it as a plateau since 2022, now slipping, **not a surge**. Women are ~41% of Saudis employed in the private sector (Q1 2025, secondary-only).
+- Saudi women's labour-force participation (GASTAT LFS): 20.5% in Q1 2019 (pre-revision series, not directly comparable), 36.3% in Q1 2025, 33.9% in Q1 2026 and 33.7% in Q2 2026 (**verify**; MEP's Economic Pulse confirms the Q2 2026 figure and attributes it to GASTAT). Describe it as a plateau since 2022, now slipping, **not a surge**. Women are ~41% of Saudis employed in the private sector (Q1 2025, secondary-only).
 - Media by age: 18–35s spend 2–6 hours a day on social media against 30 minutes–2 hours for 36–55s (YouGov 2024). AI-tool use falls from 55.7% at 20–29 to 14.8% at 60–74, and women use AI more than men, 52.8% vs 39.4% (CST *Saudi Internet 2025*, **verify**). TV stays cross-generational (BCG, undated, secondary-only).
 - This research did not identify an independent, nationally representative survey of values by age. The Arab Youth Survey is PR-agency-commissioned and asks about leadership in a constrained speech environment, so treat it as indicative at most.
 - Gen Z at work (stability, flexibility): `operations.md`.
@@ -179,6 +179,7 @@ Source access check, 25 October 2026: the cited Arrajol page returned 404, but t
 Re-check population and labour figures on GASTAT (stats.gov.sa), internet figures on CST, heritage lists with the Ministry of Culture commissions and UNESCO, and rules with MoC and GAMR. Many items below are press reports of official data.
 
 - Census 2022 by region (GLMM/GASTAT): https://gulfmigration.grc.net/?p=9681 ; by nationality: https://gulfmigration.grc.net/?p=9655 ; 2024 estimate: https://gulfmigration.grc.net/?p=10629
+- MEP, Economic Pulse (GASTAT Q2 2026: Saudi female labour-force participation 33.7%): https://mep.gov.sa/en/knowledge-base/economic-pulse
 - GASTAT Labour Force Survey series (GLMM): https://gulfmigration.grc.net/?p=11741 ; Q2 2026 (Enterprise): https://enterpriseam.com/ksa/2026/10/01/first-wartime-labor-data-womens-employment-stalls-as-participation-slips/ ; private-sector women (GLMM): https://gulfmigration.grc.net/?p=11164
 - Census age (AGBI): https://www.agbi.com/economy/2023/06/average-age-in-saudi-is-29-as-2022-population-hits-32-2m/ ; (GDN/Reuters): https://www.gdnonline.com/Details/1243165/Saudi-population-at-322-mln,-63-of-Saudis-under-30-years-old--census
 - Regional dishes (Saudipedia): https://saudipedia.com/en/article/2423/society/food-and-drinks/list-of-regional-dishes-in-the-kingdom

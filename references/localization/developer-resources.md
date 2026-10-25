@@ -77,8 +77,18 @@ The ZATCA SDK, validator and sandbox are owned by `../compliance/tax-einvoicing.
 
 - For search, the repo's own normaliser and its order of steps come first (`search-and-discovery.md`; `arabic_search_normalize` in `../../scripts/README.md`). Add an NLP library only for morphology, dialect or entity work.
 - Never write a normalised or stemmed form back to stored text.
-- Arabic generation (copy, chat, translation): default to a frontier closed model such as Claude or ChatGPT. Most open models, including the Arabic ones below, are noticeably weaker; only the very largest open-weight frontier models (for example the biggest Qwen releases) come close (maintainer's judgement, **inferred**; no benchmark checked here). Use an open model only when the brief requires open weights, self-hosting or in-Kingdom processing.
+- Arabic generation (copy, chat, translation): default to a frontier closed model such as Claude or ChatGPT. The maintainer's judgement is that most open models, including Arabic-focused ones, are noticeably weaker and only the largest open-weight frontier models come close (**inferred**, not a demonstrated current Saudi-dialect ranking). Open weights, self-hosting, cost or in-Kingdom processing may change the choice; test the actual Saudi task with native raters.
 - Saudi models and data (licences checked 24 Oct 2026, **verify** before use): HUMAIN's `humain-ai/ALLaM-7B-Instruct-preview` on Hugging Face declares Apache-2.0 in its metadata, but the LICENSE file it points to was not visible, and IBM-hosted ALLaM 1 has its own agreement; check each model's licence separately. SADA (SDAIA/NCAI Saudi speech dataset, ~668 hours, 435 labelled) is on Kaggle with no readable licence; a mirror's CC-BY-NC-SA claim does not clear commercial training (**unverified**).
+
+### Arabic model landscape (25 October 2026)
+
+- Current candidates include Claude Opus 5.5, GPT-6.1 Sol, stable Gemini 3.8 Flash and preview Gemini 3.1 Pro; Grok 4.7 is another current release. Check the vendor's model list and access conditions, not just the brand.
+- Open-weight frontier candidates include Qwen3.8-2.4T-A95B (2.4T total, 95B active parameters) and Kimi K3 (2.8T total, vendor model pages). Their custom licences need review (**verify**); parameter count is not evidence of Saudi quality or easy local deployment.
+- Regional candidates: ALLaM 34B powers HUMAIN Chat; the open ALLaM 7B preview is a different checkpoint. HUMAIN M3 is a research/limited hosted preview. Jais 3, Fanar 2 and Falcon-H1-Arabic are Gulf model families to test, not proven Saudi-dialect winners. Vendor benchmark claims are not independent validation.
+- Published Arabic leaderboards can be stale and are often vendor-run or co-run. A 31-prompt Saudi study tested older versions, not today's whole frontier. MSA knowledge scores do not establish dialect, copy or transcreation quality. Test on your own Saudi tasks with native Saudi raters, record versions and settings, and retest when models change (**inferred**).
+- No closed frontier endpoint processing entirely in KSA was confirmed by this review. A Saudi cloud region or provider name is not proof of model-specific residency. Confirm the service, logs and contractual processing locations; privacy and sector cloud rules: `../compliance/data-protection.md`.
+
+Evidence, provenance and unresolved licence and hosting questions: `../../research/reports/Arabic LLM landscape October 2026.md`.
 
 ### Arabic fonts
 
@@ -164,6 +174,7 @@ All table URLs fetched 24 Oct 2026 with HTTP 200 unless noted. Failures and limi
 - PayTabs portal: client-rendered, so topic pages could not be confirmed.
 
 Others:
+- Arabic models (25 Oct 2026; primary indexed text and research synthesis): `../../research/reports/Arabic LLM landscape October 2026.md`. Vendor model documentation: https://www.anthropic.com/claude/opus ; https://openai.com/index/introducing-gpt-6-1-sol/ ; https://ai.google.dev/gemini-api/docs/models ; https://x.ai/news/grok-4-7 ; https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B ; https://www.kimi.ai/ai-models/kimi-k3 ; https://node.humain.com/ ; https://huggingface.co/inception42/Jais-3-32B ; https://huggingface.co/QCRI/Fanar-2-27B-Instruct ; https://huggingface.co/blog/tiiuae/falcon-h1-arabic
 - libphonenumber metadata: https://github.com/google/libphonenumber (`resources/PhoneNumberMetadata.xml`, release v9.0.41).
 - Batoul Apps Adhan index of implementations: https://github.com/batoulapps/Adhan
 - Saudi models and data: ALLaM model card https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview ; IBM ALLaM 1 licence https://www.ibm.com/docs/en/SSYOK8/wsj/analyze-data/assets/ALLaM_1_License.pdf ; SADA https://www.kaggle.com/datasets/sdaiancai/sada2022

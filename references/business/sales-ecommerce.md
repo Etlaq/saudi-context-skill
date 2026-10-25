@@ -85,7 +85,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 
 ### Government (B2G) sales
 - Public tenders run on Etimad (Ministry of Finance). Registration needs a CR plus valid Zakat/tax, GOSI and Chamber certificates; foreign-owned firms need MISA registration (and any activity-specific approval; `operations.md`).
-- Procurement law is in transition. A new Government Tenders and Procurement Law was approved by Cabinet on 4 Aug 2026 and takes effect 120 days after Gazette publication (reported 4 Sep 2026, so about early January 2027; **verify**), replacing the 2019 law. Check which rules and implementing regulations apply on the tender date.
+- Procurement law is in transition. The new Government Tenders and Procurement Law was published in Umm al-Qura on 4 Sep 2026. Article 101 starts it after 120 days, placing commencement in early January 2027 (**inferred** calculation; **verify** the official commencement date). It is not yet in force on 25 Oct 2026. Article 100 replaces the 2019 law; Cabinet Decision 199 preserves that law for procurement launched while it applied. Check the tender's launch date and transition rules.
 - Expect a bid guarantee with the offer and a performance guarantee after award, as unconditional bank guarantees.
 - Local content rules give price preference to national products and SMEs, enforce a mandatory list of national products, and may score the bidder's local content.
 - Government entities generally can't contract foreign companies without a Saudi regional HQ (MISA's RHQ programme) unless the entity gets an Etimad exception before tendering (Etimad manual, Nov 2025; **verify** current rules). Platform access, tender participation and award eligibility are separate questions.
@@ -165,6 +165,7 @@ E-commerce, consumer and franchise rules: MoC. Procurement: Ministry of Finance 
 - MoC, nine rules for discounts and promotional offers (2022): https://mc.gov.sa/en/mediacenter/News/Pages/26-09-22-01.aspx
 - Etimad, RHQ exception service manual (Nov 2025): https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment
 - E-Commerce Law (English): https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf ; Arabic (BOE, controlling): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/360de590-0286-4fa5-a243-aa9100c31979/1
+- New procurement law, gazetted 4 Sep 2026 (Arts. 100–101): https://www.uqn.gov.sa/decisions-and-regulations/4001762 ; Cabinet Decision 199, transition rules: https://www.uqn.gov.sa/decisions-and-regulations/4001760
 - New procurement law approval: https://www.mof.gov.sa/en/mediacenter/News/Pages/News_05082026.aspx
 - MoC complaints, Q3 2026 (Sabq): https://sabq.org/article/7omswt4 ; (Slaati): https://slaati.com/2026/10/20/p2874618.html
 - SAMA, electronic payments 2025: https://sama.gov.sa/en-US/MediaCenter/News/Pages/news-1139.aspx ; contactless (MEA Tech Watch): https://meatechwatch.com/?p=25062 ; mada e-commerce 2025 (Okaz): https://www.okaz.com.sa/economy/na/2228181

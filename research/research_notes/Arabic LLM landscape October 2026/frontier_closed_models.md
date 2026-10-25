@@ -2,7 +2,9 @@
 
 Research date: 2026-10-25. Labels used on every claim: **[official]** = vendor's own page; **[vendor-reported via press]** = vendor claim relayed by news/aggregator; **[independent eval]** = third-party systematic testing; **[practitioner anecdote]**; **[secondary/aggregator]** = blog/tracker of uncertain reliability; **[inferred]** = my reasoning.
 
-Method caveat: about 20 search/fetch calls. openai.com/news and x.ai/news returned HTTP 403 to the fetch tool, and I found no Google blog primary post for the latest Gemini, so the OpenAI, Google and xAI lineups rest on news outlets and trackers. Anthropic's lineup comes from anthropic.com/news directly. Several search results were SEO or aggregator pages that contradict each other. Those are flagged as such.
+Mapping to the five requested labels: [vendor-reported via press] = **vendor**; [secondary/aggregator] = unverified third-party reporting. Treat it as weaker than vendor, and never as independent eval.
+
+Method caveat: about 28 search/fetch calls. The fetches that succeeded were anthropic.com/news, the arXiv abstract and full PDF for 2608.29990, the presenc.ai Gemini tracker, Wikipedia "2026 in AI", and an aitoolly article. Several fetches failed: openai.com/news and openai.com/ar/index/gpt-6-astra/ returned 403, and the arXiv HTML version returned 404. No system card for any current model was located. openai.com/news and x.ai/news returned HTTP 403 to the fetch tool, and I found no Google blog primary post for the latest Gemini, so the OpenAI, Google and xAI lineups rest on news outlets and trackers. Anthropic's lineup comes from anthropic.com/news directly. Several search results were SEO or aggregator pages that contradict each other. Those are flagged as such.
 
 ## 1. Latest released models per lab (Oct 2026): flagship vs fast tiers
 
@@ -42,7 +44,7 @@ Several frontier tiers (GPT-6 Astra, Gemini 4 Argon, and Claude Mythos/Fable by 
 
   Source: [presenc.ai Gemini lineage](https://presenc.ai/research/google-gemini-model-lineage-2026)
 - [secondary/aggregator] Wikipedia infoboxes conflict on Gemini 4 Argon: one gives 13 Oct 2026, the other 30 Sep 2026. Neither cites Google — [Google Gemini (Wikipedia)](https://en.wikipedia.org/wiki/Google_Gemini); [Gemini (language model)](https://en.wikipedia.org/wiki/Gemini_(language_model)). Gemini 4 Pro has an "October" release target, but only from leaks and rumour — [Geeky Gadgets](https://www.geeky-gadgets.com/gemini-4-delay-fable-5/); [Digg](https://digg.com/tech/grj6d8yz). No official Google launch post was found.
-- [secondary/aggregator] Gemini 2.5 models shut down on 16 Oct 2026 — [aguidetocloud](https://claw.aguidetocloud.com/google/gemini-api/models/).
+- [secondary/aggregator] Gemini 2.5 models were scheduled to shut down on 16 Oct 2026, according to a mid-2026 page describing a planned date — [aguidetocloud](https://claw.aguidetocloud.com/google/gemini-api/models/).
 
 **xAI (Grok)**
 - [vendor-reported via press] Grok 4.7 was released on 21 Sep 2026. It has a 500K context, takes text and image input, and offers low/medium/high/xhigh reasoning. It costs $2/$6 per M tokens, or $4/$12 when a request exceeds 200K tokens. A Fast variant is exclusive to Cursor and Grok Build. — [LetsDataScience](https://letsdatascience.com/news/xai-releases-grok-47-with-500k-context-43aa2021); [AI Weekly (FR)](https://aiweekly.co/fr/alerts/xai-lance-grok-47-2-1m-input-463-sur-cursorbench-40-et-71-sur-deepswe-v11); [Epoch AI](https://epoch.ai/models/grok-4-7)
@@ -81,6 +83,7 @@ I found no vendor-published Arabic-specific figure (such as MMMLU-Arabic) for an
 - [inferred] Vendors have stopped using Arabic as a headline differentiator. Model choice for Saudi work has to rest on independent or in-house testing.
 
 ### Gaps
+- I searched for the GPT-6 Astra and Opus 5.5 system cards and found neither. The openai.com Astra page returned 403. Search snippets of the localized Astra pages list only headline benchmarks (FrontierMath, ARC-AGI-3, ExploitBench) and no MMMLU. The same snippets say rollout covers the API, Azure and AWS Bedrock ([openai.com/ar Astra page, snippet only](https://openai.com/ar/index/gpt-6-astra/)). A third-party summary says the Opus 5.5 system card was published on 22 Sep 2026 ([techjacksolutions](https://techjacksolutions.com/?p=89313)).
 - I did not read the system cards for Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable/Mythos 5.1, GPT-6 Astra, GPT-6.1 Sol, Gemini 3.x or Grok 4.7. Any per-language MMMLU tables in them are unverified. A follow-up should open each card PDF and search for "Arabic" or "MMMLU".
 
 ## 3. Practitioner and independent reports on Saudi dialect, copy, tashkeel, poetry and transcreation
@@ -130,13 +133,19 @@ I found no credible practitioner anecdotes, from Arabic media or X, specific to 
 - [secondary/aggregator] An Arabic LLM leaderboard overview (2026) focuses on Falcon, ALLaM and Fanar. It is useful context for regional open models, not for the closed frontier. — [annota8.ai](https://annota8.ai/blog/arabic-llm-benchmark-landscape-2026.html)
 
 ### Inferences
-- [inferred] For Saudi-dialect copy, the skill should not claim any vendor is clearly best. Every frontier model still needs a native Saudi reviewer for dialect, idiom and cultural framing. The dominant failure, "Ambiguous Framing", suggests prompts should state the register, region (Najdi, Hijazi or general "white" Saudi), audience and intent explicitly.
-- [inferred] Long Arabic documents favour large-context models (Claude 1M, Grok 4.7 500K, Gemini 1M+). I found no Arabic-specific long-context evaluation, so this rests on context length alone.
+- [inferred] For Saudi-dialect copy, the skill should not claim any US vendor is clearly best. On this one small eval, GPT-5.6, Gemini 3.7 and Kimi K3 are tied within noise, and Claude Opus 5 trailed. Every frontier model still needs a native Saudi reviewer for dialect, idiom and cultural framing. The dominant failure, "Ambiguous Framing", suggests prompts should state the register, region (Najdi, Hijazi or general "white" Saudi), audience and intent explicitly.
+- [inferred] The error signatures map to use cases:
+  - **Gemini:** the steadiest choice for bulk dialect drafts.
+  - **GPT:** lowest fabrication risk for factual or cultural Q&A, but check for omissions and formatting.
+  - **Claude:** ask it for terse output and no unrequested additions, and check cultural attributions.
+
+  Whether these signatures carry over to Opus 5.5, GPT-6.x and Gemini 3.8 is untested.
+- [inferred] Long Arabic documents favour large-context models. Grok 4.7's 500K is press-reported. GPT-6 Astra's ~1.05–1.1M comes from third-party listings only ([CometAPI](https://www.cometapi.com/ru/models/openai/gpt-6-astra/); [CloudPrice](https://cloudprice.net/models/gpt-6-astra)). The Claude and Gemini context sizes for current versions were not verified (sources conflict or are leaks). I found no Arabic-specific long-context evaluation.
 
 ### Gaps
 - I found no practitioner reports (X threads, Aitnews, Argaam, Arab News tech) on current-model Saudi dialect, Arabic copy naturalness, tashkeel accuracy, poetry (meter/qafiya) or transcreation. Searches in Arabic surfaced only generic SEO comparisons.
 - I found no independent evaluation of RTL-aware output (mixed bidi, numerals, punctuation in Markdown/HTML).
-- Per-model scores from arXiv 2608.29990 would need a read of the full PDF.
+- I found no Saudi-dialect eval of the current versions (Opus 5.5, Sonnet 5.5, GPT-6 Astra or 6.1 Sol, Gemini 3.8 Flash, Grok 4.7). Grok was not in the arXiv study at all.
 
 ## 4. Data residency: in-Kingdom availability and regulator guidance
 
@@ -179,7 +188,7 @@ Prices are spread widely: Grok 4.7 costs $2/$6 per M tokens, while GPT-6 Astra i
 ### Cited Findings
 - [vendor-reported via press] Grok 4.7: $2/$6 per M tokens, or $4/$12 for requests over 200K tokens, applied to the whole request — [LetsDataScience](https://letsdatascience.com/news/xai-releases-grok-47-with-500k-context-43aa2021)
 - [secondary/aggregator] GPT-6 Astra: $10/$50 per M tokens — [Layer3Labs](https://www.layer3labs.io/guides/openai-astra-release-date)
-- [secondary/aggregator] Opus 5.5 runs about 40% cheaper than Opus 5 at default settings — [gori.me](https://gori.me/?p=170548)
+- [secondary/aggregator] Opus 5.5 runs about 40% cheaper than Opus 5 at default settings — [gori.me](https://gori.me/?p=170548). Anthropic's own webinar page says "about 40% less than Opus 5 on typical workloads" — [claude.com webinar](https://claude.com/es/resources/webinars/opus-5-5-for-work). Per-token prices conflict: $4/$20 vs $2/$10 per M tokens (the latter likely batch pricing) — [haimaker](https://haimaker.ai/models/anthropic/claude-opus-5-5); [cloudprice batch](https://cloudprice.net/models/anthropic-claude-5-5-opus-batch)
 
 ### Inferences
 - [inferred] For high-volume Arabic copy variants, the fast tiers (Haiku 5.5, Gemini Flash, GPT Luna) are the cost-sensible default, with a native-speaker review pass. Flagships are worth it for long documents, legal or formal MSA, and transcreation, where reasoning matters.

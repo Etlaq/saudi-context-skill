@@ -40,7 +40,7 @@ How current is this: geography, climate, housing layouts, meal habits and the we
 
 - Network operators: STC (اس تي سي), Mobily (موبايلي) and Zain (زين) (**general knowledge**). CST's 2025 market report names four virtual operators (MVNOs): Virgin Mobile, Lebara, Salam Mobile and Red Bull Mobile (**verify**).
 - Prepaid (مسبقة الدفع) and postpaid (مفوتر) both exist; prepaid dominates among lower-income expats and second lines (**inferred**). Data bundles sell heavily in summer (`../business/marketing.md`).
-- Every SIM is registered to a National ID, Iqama, visitor visa or passport and verified by fingerprint at the shop or through the operator app (**unverified**; CST sets the rules). A per-ID cap on the number of lines exists; no current CST figure was found (older press figures date from 2017), so don't state one (**unverified**). Users can review lines registered to their ID through CST or Absher services (**unverified**).
+- Every SIM is registered to a National ID, Iqama, visitor visa or passport and verified by fingerprint at the shop or through the operator app (**unverified**; CST sets the rules). A per-ID cap on the number of lines exists; no current CST figure was found (older press figures date from 2017), so don't state one (**unverified**). Users can review active, authenticated telephone numbers and data SIMs registered to their ID through CST's «الاستعلام عن أرقامي» service (**verify**; checked 25 Oct 2026).
 - eSIM: stc, Mobily, Zain, Lebara, Salam and Red Bull Mobile all offer it on their Saudi sites for compatible phones (operator pages, Oct 2026, **secondary-only**); Virgin Mobile's only Saudi evidence found is a 2021 brochure.
 - Home internet: fibre (ألياف بصرية) in most city districts, sold by the operators; 4G/5G home routers fill gaps and serve renters who move often (**general knowledge**). Coverage per district varies; never promise fibre at an address.
 - Phone number format and validation: `../localization/fields/contact-and-address.md`.
@@ -100,7 +100,7 @@ How current is this: geography, climate, housing layouts, meal habits and the we
 
 - Football is the national sport. The top flight is the Saudi Pro League, branded Roshn Saudi League for 2026–27 (spl.com.sa, fetched Oct 2026). The biggest clubs are Al Hilal and Al Nassr (Riyadh) and Al Ittihad and Al Ahli (Jeddah); the Riyadh derby (Al Hilal v Al Nassr) and the Jeddah derby (Al Ittihad v Al Ahli) are the matches people plan evenings around (**general knowledge**).
 - Other sports with Saudi events: combat sports, motorsport, tennis, golf, horse and camel racing, falconry (`../business/marketing.md` calendar).
-- Hosting: Saudi Arabia hosts the AFC Asian Cup 2027 (the-afc.com, fetched Oct 2026); an AFC news item of 23 Oct 2026 puts kick-off slightly over two months away, so around early January 2027 (**verify** dates), and the FIFA World Cup 2034 (`../business/vision-2030.md` Mega events).
+- Hosting: the AFC Asian Cup Saudi Arabia 2027 is scheduled for 7 Jan–5 Feb 2027 (SAFF announcement, AFC match schedule, **verify** dates). FIFA World Cup 2034: `../business/vision-2030.md` Mega events.
 - Cinemas, concerts and seasons: `../business/business-culture.md`, `../business/marketing.md`.
 
 ### Money in daily life
@@ -145,7 +145,8 @@ Verify on the operator or ministry first: Saudi Energy (se.com.sa), NWC (nwc.com
 - Seha Virtual Hospital (fetched 24 Oct 2026): https://www.moh.gov.sa/en/Ministry/Projects/Pages/Seha-Virtual-Hospital.aspx
 - National Water Company services and app (fetched 24 Oct 2026): https://www.nwc.com.sa/
 - Saudi Pro League clubs and 2026–27 branding (fetched 24 Oct 2026): https://www.spl.com.sa/en
-- AFC Asian Cup Saudi Arabia 2027 (fetched 24 Oct 2026): https://www.the-afc.com/en/national/afc_asian_cup/home.html
+- AFC Asian Cup Saudi Arabia 2027 dates (checked 25 Oct 2026): https://www.saff.com.sa/en/news.php?id=3440 ; AFC match schedule: https://assets.the-afc.com/2027_AFC_Asian_Cup/Downloads/Match_Schedule/AC27F_MatchSchedule_13may26.pdf
+- CST registered numbers service (checked 25 Oct 2026): https://www.cst.gov.sa/services/inquire-about-my-numbers
 - Riyadh Metro: RCRC opening schedule: https://www.rcrc.gov.sa/en/rcrc-announces-sequential-operation-schedule-of-riyadh-metro-lines/ ; fares and Darb (fetched 25 Oct 2026): https://www.rcrc.gov.sa/en/faqs/
 - Fuel price ceiling (Umm al-Qura, fetched 25 Oct 2026): https://www.uqn.gov.sa/details?p=17949 ; Aramco monthly prices: https://www.aramco.com/en/what-we-do/energy-products/retail-fuels
 - Saudi Energy rename (fetched 25 Oct 2026): https://www.se.com.sa/ar-SA/News/Shareholders/ArticleFolder/2026/03/3-1-2026-8_00_34-AM ; app: https://www.se.com.sa/Ourservices/ColumnC/Alkahraba-App/Alkahraba-App

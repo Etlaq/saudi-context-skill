@@ -32,7 +32,7 @@ Use this reference to choose invoice types, collect invoice fields and plan Phas
 ### E-invoicing phases
 
 - Phase 1 (Generation), from 4 Dec 2021: invoices are generated and stored electronically, and simplified invoices carry a QR code.
-- Phase 2 (Integration), from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn; Wave 25 (announced 24 Jul 2026) covers VAT-taxable revenue above SAR 187,500 in any of 2022–2025, with integration no later than 1 Feb 2027; ZATCA notifies the targeted taxpayers (**verify**). It is announced, not yet due. No Wave 26 had been announced by 24 Oct 2026; do not guess its threshold from VAT registration rules or earlier waves. Check ZATCA's roll-out page for the business's wave.
+- Phase 2 (Integration), from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn; Wave 25 (announced 24 Jul 2026) covers VAT-taxable revenue above SAR 187,500 in any of 2022–2025, with integration from 1 Feb 2027 in the official Arabic announcement; its English version says "no later than" that date. Confirm the business's notified deadline with ZATCA (**verify**). The date is still future as of 25 Oct 2026. No Wave 26 announcement was found in ZATCA's news search on that date; do not guess its threshold from VAT registration rules or earlier waves. Check ZATCA's roll-out page for the business's wave.
 
 ### Phase 2 technical essentials
 
@@ -76,7 +76,7 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
 - Corporate income tax (20%, **verify**) on the non-Saudi ownership share.
 - Withholding tax on payments to non-residents: 5% on dividends, reducible by treaty with a DTT form and residence certificate (PwC, reviewed Jul 2026; **secondary-only**).
 - Capital gains (non-residents): 20% on gains from Saudi shares, notified and paid within 60 days (**secondary-only**). Exchange-traded shares: the CMA FAQ says non-resident foreign investors' capital gains "are not subject to tax" (**verify**), but ZATCA administers the tax and its sources are narrower. Its capital-gains guide reportedly limits the exemption to securities traded on the Saudi Exchange that were not held from before 30 Jul 2004, and an archived ZATCA FAQ reportedly taxes a non-resident legal entity's gains (Implementing Regulations Art. 1(2)(b)); neither page loaded on 25 Oct 2026 (**unverified**). Leave the conflict open, never extend the exemption to private-company stakes, and confirm with ZATCA. Investor-facing detail: `../sectors/capital-markets.md`.
-- Excise tax applies to tobacco, sweetened drinks and energy drinks. ZATCA confirms sugar-content tiers for sweetened drinks from the beginning of 2026. Check its current product classification and per-litre rates before calculating tax (**verify**).
+- Excise tax applies to tobacco, sweetened drinks and energy drinks. From the beginning of 2026, ZATCA's sweetened-drink tiers are SAR 0/L for artificial-sweetener-only drinks or sugar below 5 g/100 ml, SAR 0.79/L for 5–7.99 g/100 ml and SAR 1.09/L for 8 g/100 ml or more (**verify**). Its FAQ also retains an older 50%-of-retail-price entry. Use the dated tier entry and confirm classification with ZATCA before calculating tax.
 - RETT (Real Estate Transaction Tax), 5% (**verify**), on property disposals (not VAT).
 
 ## Check before delivering
@@ -96,7 +96,7 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
 
 Check rates, wave thresholds and technical specs every time against ZATCA's e-invoicing regulations, the XML and security standards, the roll-out page, the developer portal, the SDK and the sandbox.
 
-- ZATCA e-invoicing (Fatoora): https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx ; roll-out phases: https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx ; Wave 25: https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx
+- ZATCA e-invoicing (Fatoora): https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx ; roll-out phases: https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx ; Wave 25, Arabic (controlling wording): https://zatca.gov.sa/ar/MediaCenter/News/Pages/Wave25-E-invoicing.aspx ; English (deadline wording differs): https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx
 - E-Invoicing Detailed Guidelines: https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf
 - XML Implementation Standard v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf ; Security Features Standards v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_Security_Features_Implementation_Standards_vF.pdf
 - VAT Implementing Regulations (English, unofficial translation): https://zatca.gov.sa/en/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law_EN.pdf ; ZATCA VAT: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
