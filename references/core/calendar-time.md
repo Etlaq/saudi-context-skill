@@ -122,7 +122,7 @@ Points marked **general knowledge** have no source in this skill; treat them as 
 | Isha | العشاء | About 90 minutes after Maghrib | Evening classes, events and late shopping |
 
 - At work: Dhuhr, and often Asr, fall within working hours. People step away for a short prayer, and offices, malls, airports and petrol stations commonly have a prayer room (مصلى) (**general knowledge**). Book meetings around Dhuhr, or leave a gap for it.
-- In shops and services: since 2021 shops are no longer required to close for prayer (a Federation of Saudi Chambers circular, not a law; **secondary-only**), though some still close briefly; service apps keep running and expect short dips in staff responsiveness.
+- In shops and services: since July 2021 shops may stay open during prayer while arranging for staff to pray (a Federation of Saudi Chambers circular «اتحاد الغرف السعودية» as reported in the press, not a law or MoC decree; **secondary-only**; no 2026 reconfirmation or repeal found). It is a permission, not a duty to stay open: some shops still close briefly, so store-hours data should allow a prayer pause (**inferred**). Service apps keep running and expect short dips in staff responsiveness.
 - In the UI: a prayer-times view shows the five prayers plus sunrise, in Arabic and English names, for the user's chosen city and date, with the next prayer highlighted. Label the calculation method (Umm al-Qura) and the city.
 - In copy: refer to prayer neutrally («وقت الصلاة», «استراحة الصلاة») and make prayer-related features opt-in.
 
@@ -143,7 +143,7 @@ Treat each prayer as a soft block: meetings, calls and sessions leave room for i
 - Booking: when a slot the user picks overlaps a prayer, warn and let them choose; keep the slot where they put it. Offer «تضمين استراحة صلاة في الجلسات» as an opt-in setting.
 - Provider calendars: let providers block prayer gaps in their own schedule as their hours, not as computed prayer times. If the app doesn't compute sunset, say so: «هذه أوقاتك أنت، وليست جدول صلاة. المغرب يتغير خلال السنة، فعدّلها حين تختلف.» (a shipped default gap was 17:45–18:45).
 - Calls: offer muting call audio at the adhan («كتم المكالمة وقت الأذان»).
-- Notifications (**product default**): ordinary quiet hours 23:00–07:00; delay reminders that fall within 20 minutes after an adhan to the end of that window; merge session, weather and prayer notices due within 10 minutes of each other into one.
+- Notifications: marketing and awareness pushes stop at 22:00 and resume at 09:00 (01:00–12:00 in Ramadan), following CST's SMS rule (`../language/communication-defaults.md`); transactional notices can go at any time. Product defaults: delay reminders that fall within 20 minutes after an adhan to the end of that window; merge session, weather and prayer notices due within 10 minutes of each other into one.
 - Ramadan sessions: offer timing options rather than prescribing one: before iftar (ending 30–90 minutes before Maghrib), after iftar (1–2 hours after), or late (about 21:30–00:30, after taraweeh). Late-night waitlist offers expire quickly (15 minutes, **product default**) because people are asleep or at prayer.
 - Consent: a personal prayer-break preference can reveal religious practice (**inferred** from the PDPL religious-belief category). Collect it with its own opt-in, separate from other consents, store the preference only, not attendance, and say so in the consent text, e.g. «نحفظ هذا الإعداد لتنظيم المواعيد، ولا نسجل حضورك للصلاة. يمكنك إيقافه في أي وقت.»
 
@@ -170,4 +170,5 @@ Holiday dates and lengths, Ramadan hours and work-hour rules are set every year:
 - Civil Transactions Law, Arts. 2 and 12(2): https://www.uqn.gov.sa/details?p=23125
 - ICU `islamcal.cpp` (Umm al-Qura range): https://github.com/unicode-org/icu ; `hijridate` API (range): https://hijridate.readthedocs.io/en/stable/api.html ; IANA tz database: https://www.iana.org/time-zones
 - Product defaults (quiet hours, Friday closure window, iqama waits, session breaks, Ramadan session timing, religious-date records): a Saudi fitness app's nutrition and scheduling specification (2026), not an official source.
+- Shop opening at prayer times (July 2021, secondary-only): Sabq https://sabq.org/saudia/bpzc4v ; CNN Arabic https://arabic.cnn.com/middle-east/article/2021/07/16/a-decision-to-allow-shops-to-open-during-prayer-times-in-saudi-arabia
 - Secondary-only: the 2013 Royal Order as reported; Gregorian adoption for civil-service pay (2016) and official dealings (2023); the Umm al-Qura prayer angles (praytimes.org, adhan-js); civil-service Ramadan hours and Eid leave (Arts. 11–12, 127) as cited in that specification. Disagreements are recorded in `research/sources-and-research.md`.

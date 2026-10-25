@@ -71,7 +71,7 @@ What MOFA's Apostille search returns: certificate number, issue date, ratificati
 
 - Najiz issues, verifies, registers, and activates or deactivates («تعطيل») POAs (secondary-only). Najiz says deactivation, not revocation (فسخ).
 - A POA for use abroad has its own MOFA request type: «طلب تصديق وكالة إلكترونية».
-- Notarisation (التوثيق) runs through MoJ; the Najiz developer portal lists 49 notarisation API products. MoJ appointed 100 women notaries in Oct 2020 (secondary-only). The private licensed-notary programme is **unverified**, as are e-notarisation fees and steps.
+- Notarisation (التوثيق) runs through MoJ; the Najiz developer portal lists 49 notarisation API products. MoJ appointed 100 women notaries in Oct 2020 (secondary-only). Private notaries licensed by MoJ work through الموثق (Al-Muwathiq, mwathiq.sa), which needs an active national digital identity; MoJ lists property transactions, financial acknowledgments, POAs and company contracts among its services, within each notary's competence (MoJ e-services, **verify**). Fees and steps are **unverified**.
 - POA and deed number formats: **not publicly documented**; store them as trimmed strings (`../localization/fields/sector-records.md`).
 
 ### Title deeds
@@ -99,7 +99,8 @@ First two points and the attestation fee: **verify**.
 
 - Court: foreign-language documents need a certified Arabic translation (Sharia Procedure Law Art. 23). The legal-foundations research read Art. 23 as requiring a translation "from a licensed office" (**verify**); the documents research could not confirm a licensing rule. Treat the licensed-office requirement as unresolved.
 - Commercial agency registration needs a certified Arabic translation, and the Arabic controls there (secondary-only).
-- Open questions, all **unverified**: which body licenses translation offices; whether government bodies outside the courts require a licensed office's stamp; sworn-translator status.
+- Translation offices need an activity licence from the Ministry of Culture's Literature, Publishing and Translation Commission on the Abdea platform, valid one year, with CR activity 749010 and registered translators and languages; a CR alone is not enough (**unverified**: reported from the Abdea and my.gov.sa service pages, which did not render or returned 403 on 25 Oct 2026).
+- No nationwide sworn-translator status, and no rule that a licensed office's translation is accepted by every court or agency, was found. Ask the receiving body what translation and authentication it accepts.
 
 ### Drafting conventions
 
@@ -114,7 +115,7 @@ First two points and the attestation fee: **verify**.
 - [ ] POAs are confirmed active at the time of use.
 - [ ] The cross-border route is named, with the UAE, Qatar and Kuwait on the legalisation chain; fees carry "verify".
 - [ ] Documents bound for attestation have the authorised signature and stamp and no alterations.
-- [ ] A certified Arabic translation is planned for court use; the translation-licensing body stays "unverified".
+- [ ] A certified Arabic translation is planned for court use; the receiving body's translation requirements were asked, not assumed.
 - [ ] No portal lookup is described as an integration.
 
 ## Sources
@@ -128,5 +129,7 @@ Check status with the issuer and fees on MOFA and HCCH before relying on them. M
 - MOFA attestation: https://ratification.mofa.gov.sa/ ; Apostille verification: https://ratification.mofa.gov.sa/ApostilleRatification/Search
 - HCCH status table: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 ; Saudi competent authority: https://www.hcch.net/en/states/authorities/details3/?aid=1173
 - Sharia Procedure Law (Art. 23): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f0eaae46-9f84-40ee-815e-a9a700f268b3/1 ; Personal Status Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4d72d829-947b-45d5-b9b5-ae5800d6bac2/1 ; Electronic Transactions Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/6f509360-2c39-4358-ae2a-a9a700f2ed16/1
+- MoJ private-notary services: https://www.moj.gov.sa/ar/eServices/pages/72679ac6-599e-4d44-8e6d-3aec3f8b29ce.aspx ; الموثق: https://mwathiq.sa/
+- Translation-office licence: https://abdea.moc.gov.sa/literature-publishing-and-translation-authority/practicing-the-translation-profession-license ; https://my.gov.sa/en/services/787914
 - Secondary: ar.wikipedia, ناجز https://ar.wikipedia.org/wiki/ناجز ; Wikipedia, Absher https://en.wikipedia.org/wiki/Absher_(application) ; Wikipedia, MoJ https://en.wikipedia.org/wiki/Ministry_of_Justice_(Saudi_Arabia) ; Vanzbon https://www.vanzbonsa.com/en/saudi-arabia-trade-distribution-guide/
-- Unverified gaps: translation-office licensing; chamber attestation; private licensed notaries; digital-ID equivalence; POA and deed number formats; Ejar as an executive instrument. Full record: `research/reports/Saudi legal system and business law.md`.
+- Unverified gaps: translation-office licence details; chamber attestation; private-notary fees; digital-ID equivalence; POA and deed number formats; Ejar as an executive instrument. Full record: `research/reports/Saudi legal system and business law.md`.

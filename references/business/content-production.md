@@ -47,7 +47,7 @@ Production steps for social posts, short video, creator content and visual asset
 Include, in Arabic and English:
 - Objective and the one message; must-say lines kept to a minimum (creators perform better in their own words).
 - Audience and dialect (neutral Saudi spoken unless the creator's regional voice is the point).
-- Dos and don'ts: imagery and taboos from `business-culture.md`; no competitor disparagement; no unverifiable claims; prices VAT-inclusive with the discount licence number where required; no tribe or lineage praise, no club-rivalry provocation.
+- Dos and don'ts: imagery and taboos from `business-culture.md`; no competitor disparagement; no unverifiable claims; prices VAT-inclusive with the discount licence number where required; no tribe or lineage praise, no club-rivalry provocation. GAMR's Sept 2025 rules, as reported, also bar filming children or workers (العمالة) as daily content, positively or negatively; family privacy and disputes; and showing off money, cars or possessions (**secondary-only**). No consent exception was found, so a parent's or worker's consent does not lift these.
 - Talent vetting: check bios for Israeli military service (`business-culture.md` taboo table, Israel), politically charged associations and past controversy (**inferred**).
 - Disclosure: the platform's paid-partnership tag plus a clear «إعلان» label (**verify** current GAMR rules).
 - Deliverables, formats, dates, approval rounds (script, rough cut, final), and posting windows.
@@ -95,7 +95,8 @@ The annual calendar and its moments are in `marketing.md`; dates in `../core/cal
 ### Arabic voice-over, audio and subtitles
 
 - Cast the voice to the audience: a Saudi voice in neutral Saudi spoken Arabic for consumer ads, MSA for corporate, legal lines and government work (`../language/dialects.md`). A Levantine or Egyptian voice reads as foreign, and "Khaleeji" VO sold as Saudi is often Emirati or Kuwaiti: check by listening (ج, ق, intonation), not only by reading the script (**inferred**).
-- Synthetic voices: cloud TTS offers `ar-SA` voices, but they are mostly MSA in tone; dialect voices vary by vendor. Test with a native listener, and get written consent before cloning any real voice (AI rules below; **verify** current vendor dialect support).
+- Synthetic voices: Azure lists `ar-SA` neural voices, ElevenLabs lists Arabic (Saudi Arabia), and Voho offers voices labelled Najdi and Gulf (vendor documentation, **secondary-only**). Cloud `ar-SA` voices tend to sound MSA (**inferred**), and no independent comparison of Saudi TTS quality was found. Read voice IDs from the vendor's live API, test with a native listener, and get written consent before cloning any real voice (AI rules below).
+- Auto-captions (ASR): `ar-SA` locale support is not dialect accuracy. Vendor figures (Voho Saudi STT Small: 39.2% WER on its own Saudi test set) are not independent; test on your own audio, or on SADA or CARDAMOM splits with matched normalisation, before trusting a draft. Captions still get the native review in Default 3.
 - Read speed: about 2–2.5 Arabic words per second (`../language/copywriting.md`).
 - Subtitles (SRT/WebVTT): Arabic lines with a trailing Latin word, number or punctuation often render with the punctuation on the wrong side. Start each Arabic cue with U+200F (RLM), isolate Latin runs, and test in the actual player (YouTube, TikTok, Snap, Instagram); burned-in captions avoid player bugs. Keep lines under about 42 characters, two lines at most.
 - Music rules: Short-video script template, above.
@@ -113,7 +114,7 @@ The annual calendar and its moments are in `marketing.md`; dates in `../core/cal
 - [ ] Script has a 1–2 s hook in neutral Saudi spoken Arabic and one CTA; captions burned in and native-reviewed; a sound-off cut exists.
 - [ ] Creators: Mawthooq licence checked, ad label and paid-partnership tag in the brief, usage rights agreed; talent vetted for Israeli military service, political associations and controversy history.
 - [ ] Shot list passes `business-culture.md`: casting, wardrobe at the GAMR published-content standard, locations, releases signed; no state, religious or sectarian symbols (MoC Decision 136, **verify**), so Ramadan art has no mosque silhouettes and no crescents (conservative default, **inferred**).
-- [ ] No tribal, regional or sectarian superiority framing and no club-rivalry provocation (GAMR Sept 2025).
+- [ ] No tribal, regional or sectarian superiority framing, no club-rivalry provocation, no children or workers as daily content, no family disputes or wealth display (GAMR Sept 2025, **secondary-only**).
 - [ ] Moderation covers every language the audience writes in; public replies resolve or move to DM within a day (**inferred**), name no customer or employee and carry no legal threats.
 - [ ] Content calendar marks the pre-Ramadan stock-up week, the post-Eid school-return spike and any announced price change (`marketing.md`).
 - [ ] Offers in the content have their discount licence and VAT-inclusive prices (`marketing.md`).
@@ -122,13 +123,14 @@ The annual calendar and its moments are in `marketing.md`; dates in `../core/cal
 
 ## Sources
 
-Influencer licensing and ad labelling: General Authority of Media Regulation (GAMR, formerly GCAM). Synthetic media: SDAIA. Platform specs change often: check each platform's ad-spec page before final export.
+Influencer licensing and ad labelling: General Authority of Media Regulation (GAMR, formerly GCAM). Podcast registration and media licences: `../sectors/media.md`. Synthetic media: SDAIA. Platform specs change often: check each platform's ad-spec page before final export.
 
-- GAMR: https://gmedia.gov.sa
+- GAMR: https://gmedia.gov.sa ; its E'lam platform (منصة إعلام), an official gamr.gov.sa address for registration services such as media professions and podcasts (SPA, 9 Jan 2025): https://elaam.gamr.gov.sa , https://www.spa.gov.sa/N2240143
 - SDAIA Deepfakes Guidelines coverage: https://www.arabnews.com/node/2642878 ; https://www.biometricupdate.com/202608/saudi-arabia-issues-deepfake-guidelines-as-ai-driven-identity-threats-rise
 - Mawthooq licence background: https://www.arabnews.com/node/2176661/media ; https://www.clydeco.com/en/insights/2022/09/new-social-media-requirements-for-saudi-arabia
 - MoC symbols Decision 136 (9/5/1446H), Umm Al-Qura, 15 Nov 2024: https://www.uqn.gov.sa/details?p=26763 ; press: https://gulfnews.com/world/gulf/saudi/saudi-arabia-bans-commercial-use-of-national-religious-and-sectarian-symbols-1.1731838256178 ; https://www.arabianbusiness.com/politics-economics/saudi-arabia-bans-commercial-use-of-national-religious-symbols-in-new-decision
-- GAMR social-media rules, Sept 2025 (secondary-only; rule text not yet fetched): https://gulfnews.com/world/gulf/saudi/saudi-arabia-enforces-strict-social-media-rules-to-curb-bullying-and-misinformation-1.500278245 ; https://www.khaleejtimes.com/world/gulf/no-bullying-misleading-content-saudi-authority-issues-new-media-regulations?amp=1
+- GAMR social-media rules, Sept 2025 (secondary-only; official text not found on GAMR's site): Okaz, 22 Sep 2025 https://www.okaz.com.sa/news/local/2214395 ; https://gulfnews.com/world/gulf/saudi/saudi-arabia-enforces-strict-social-media-rules-to-curb-bullying-and-misinformation-1.500278245 ; https://www.khaleejtimes.com/world/gulf/no-bullying-misleading-content-saudi-authority-issues-new-media-regulations?amp=1
 - Talent and language cases: Adidas Arabia https://www.khaleejtimes.com/lifestyle/adidas-apology-amputee-campaign-israeli-soldier-backlash ; Tamil-comment case https://www.hrw.org/news/2026/10/13/saudi-arabia-death-penalty-for-facebook-comment
 - Saudi Architecture Characters Map: https://saudipedia.com/en/saudi-architecture-characters-map ; Year of AI: https://www.al-jazirah.com/2026/20260311/ln13.htm
 - Podcasts: https://www.arabnews.com/media/saudi-podcast-episode-becomes-most-watched-on-youtube-globally-2569904 ; SCOP eGaming 2025: https://scop.sa/wp-content/uploads/2026/01/eGaming-english-1-1.pdf
+- Speech vendors (fetched 25 Oct 2026): Azure language support https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support ; Voho Saudi STT Small https://voho.ai/models/voho-saudi-stt-small ; Voho speech API https://docs.voho.ai/ ; ElevenLabs voices https://elevenlabs.io/docs/product/voices/overview ; benchmarks: Open Universal Arabic ASR Leaderboard (Interspeech 2025) https://www.isca-archive.org/interspeech_2025/wang25_interspeech.pdf , CARDAMOM (Sept 2026) https://arxiv.org/abs/2609.34481

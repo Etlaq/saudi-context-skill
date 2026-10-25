@@ -30,6 +30,7 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 ### Payments (SAMA)
 - The Law of Payments and Payment Services is Royal Decree M/26, 1443H (verify). Its Implementing Regulations were issued 13 Jun 2023 and replaced the 2020 PSP regulations. Licence types: Micro PI, Major PI, Micro EMI, Major EMI, Payment Initiation Services, Payment Account Information Services.
 - A Micro PI may be an LLC; Major PI, Major EMI and Micro EMI must be joint-stock companies. Issuance fee: SAR 20,000 for micro, PIS and AIS licences, SAR 50,000 for major. Licences run up to 5 years, and the company must be established within 180 days of in-principle approval (all verify; capital figures not read).
+- Digital banks (STC Bank, D360, Vision Bank; EZ Bank is licensed but not yet operating) and the barq wallet: names and status in `../business/consumer-apps.md`.
 
 ### Open banking
 - SAMA's Open Banking Framework released account information (release 1) in Nov 2022. Release 2, payment initiation, was announced Sep 2024 (secondary-only; SAMA news pages failed TLS).
@@ -73,6 +74,7 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 
 ### Sharia governance
 - Banks: Shariah Governance Framework (2020). A committee of 3–5 members approves product contracts and the product manual, marketing ads and brochures (Art. 10(4), verify).
+- Islamic windows of conventional banks: the same framework (Art. 17, enforced from 1 Jan 2023) requires Sharia-compliant assets and funding kept apart from the rest, with separate accounts, monthly separate financial statements and an annual internal audit. This is segregation, not blanket AAOIFI adoption.
 - Finance companies: Shariah Governance Instructions (in force 1 Jan 2022). A committee of 2–5 approves product terms and contracts; marketing materials are not named. Apply this to the lending types the instructions list (verify).
 - **Claim «متوافق مع أحكام الشريعة» only with the committee's approval behind it.** Using the claim without approval is inferred to be misleading under the advertising rules.
 
@@ -96,7 +98,7 @@ Verify on the SAMA Rulebook (rulebook.sama.gov.sa; it loads where sama.gov.sa fa
 - Debt crowdfunding: https://rulebook.sama.gov.sa/en/rules-engaging-debt-based-crowdfunding
 - Nafath biometric circular: https://rulebook.sama.gov.sa/en/biometric-authentication-remote-customer-relationship-initiationestablishment ; Yaqeen: https://rulebook.sama.gov.sa/en/node/6439
 - Cyber Security Framework 3.4.3 Cloud: https://rulebook.sama.gov.sa/en/343-cloud-computing-0
-- Shariah: https://rulebook.sama.gov.sa/en/article-10-responsibilities-shariah-committee ; https://rulebook.sama.gov.sa/en/shariah-governance-instructions-finance-companies
+- Shariah: https://rulebook.sama.gov.sa/en/article-10-responsibilities-shariah-committee ; Islamic windows, Art. 17: https://rulebook.sama.gov.sa/en/entiresection/2274 ; https://rulebook.sama.gov.sa/en/shariah-governance-instructions-finance-companies
 - Open Banking: https://www.openbanking.sama.gov.sa/index-en.html
 - CMA robo-advisory permit (2025): https://cma.gov.sa/en/MediaCenter/NEWS/pages/CMA_N_3732.aspx
 - CMA debt crowdfunding (Sep 2025): https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3862.aspx ; robo framework (secondary-only): https://www.argaam.com/en/article/articledetail/id/1885560

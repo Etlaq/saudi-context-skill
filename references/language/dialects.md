@@ -89,8 +89,8 @@ Four-part name structure: `../localization/fields/identity.md`; title plus name,
 
 ### Neutral Saudi spoken Arabic (educated Najdi base)
 
-For a national conversational brief, start with widely understood urban Saudi wording and avoid imitating a regional accent. Najdi-influenced copy appears in campaigns and service channels, but institutions also use MSA and other registers. "Neutral Saudi spoken Arabic" is a product default rather than a codified linguistic category. Follow the client's voice guide and local reviewer.
-- Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» (pan-Saudi; «أبي/تبي» more Najdi), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك».
+For a national conversational brief, start with widely understood urban Saudi wording and avoid imitating a regional accent. Najdi-influenced copy appears in campaigns and service channels, but institutions also use MSA and other registers. "Neutral Saudi spoken Arabic" is a product default rather than a codified linguistic category. Follow the client's voice guide and local reviewer. Saudi bodies sometimes publish in dialect themselves (NCVC's «دليل الكشتة»), which makes such guides a usable attested corpus, though not a standard.
+- Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» or «أبي/تبي» (both Saudi; a vendor pairs «تبي» with Riyadh and «تبغى» with Jeddah, secondary-only; pick one per brand and keep it), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك».
 - Replace with the forms above: kaskasa spellings («عليتس»), heavy Bedouin or local slang, «گ/ڨ» for ق (write ق), «أنتو» in formal channels.
 - Keep MSA spelling for shared words (ق, ذ, ث, ظ, ـة) and the shadda where it disambiguates («مرّة» very vs «مرة» once).
 
@@ -98,7 +98,7 @@ Examples:
 > حيّاك الله! سجّل برقم جوالك، وبنرسل لك رمز التحقق خلال ثواني.
 > ما وصلك الرمز؟ اضغط «إعادة الإرسال».
 > أبشر، تمّت الموافقة على طلبك، وبنبلغك أول ما يطلع للتوصيل.
-> يعطيك العافية على صبرك، المشكلة انحلّت، ولو احتجت شي ثاني إحنا بالخدمة.
+> شكرًا لصبرك، المشكلة انحلّت، ولو احتجت شي ثاني إحنا بالخدمة.
 - Benchmark for product copy: formal Saudi Arabic with a Najdi feel, as a Riyadh bank, Absher or STC writes it. On that scale «تبغى» reads too dialectal for most app screens (**product default** from a Saudi app's UX review).
 
 ### Regional dialects (orientation only)
@@ -153,4 +153,5 @@ Dialect usage is practice-based, not codified. Confirm official titles against t
 - Wikipedia, House of Saud (royal styles): https://en.wikipedia.org/wiki/House_of_Saud
 - Saudi administrative letter phrasing: https://tryadel.sa/blog/دليل-صياغة-الخطابات-والمكاتبات-الادارية-الاحترافية
 - Ministry of Finance leadership page (title usage example): https://mof.gov.sa/en/about/Ministryleaders/Pages/default.aspx
+- «تبي» / «تبغى» by city (vendor blog, HalaAI): https://halaai.sa/blog/ai-arabic-nlp-saudi ; NCVC camping guide in dialect: https://ncvc.gov.sa/ar/Documents/camping2025/CampingCaravanGuide2025.pdf
 - Census 2022 by region and nationality (GLMM reproducing GASTAT): https://gulfmigration.grc.net/?p=9681 ; https://gulfmigration.grc.net/?p=9655

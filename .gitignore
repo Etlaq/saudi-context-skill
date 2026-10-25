@@ -12,3 +12,6 @@ Thumbs.db
 
 # Claude
 .claude/
+research/review-pdf/fonts/
+research/review-pdf/build/
+research/review-pdf/*.pdf

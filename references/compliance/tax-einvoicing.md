@@ -32,7 +32,7 @@ Use this reference to choose invoice types, collect invoice fields and plan Phas
 ### E-invoicing phases
 
 - Phase 1 (Generation), from 4 Dec 2021: invoices are generated and stored electronically, and simplified invoices carry a QR code.
-- Phase 2 (Integration), from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn; Wave 25 (announced 24 Jul 2026) covers revenue above SAR 187,500 in any of 2022–2025, with integration by 1 Feb 2027 (as of Jul 2026; **verify**). Check ZATCA's roll-out page for the business's wave.
+- Phase 2 (Integration), from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn; Wave 25 (announced 24 Jul 2026) covers VAT-taxable revenue above SAR 187,500 in any of 2022–2025, with integration no later than 1 Feb 2027; ZATCA notifies the targeted taxpayers (**verify**). It is announced, not yet due. No Wave 26 had been announced by 24 Oct 2026; do not guess its threshold from VAT registration rules or earlier waves. Check ZATCA's roll-out page for the business's wave.
 
 ### Phase 2 technical essentials
 
@@ -75,7 +75,7 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
   - Individuals' zakat is voluntary; ZATCA's Zakaty app covers stocks and funds (ZATCA, Mar 2024, **verify**). Companies' foreign investments follow Zakat Bylaws Arts. 44–47 (2024, **secondary-only**). Trading vs investment methods for shares: `../sectors/capital-markets.md`.
 - Corporate income tax (20%, **verify**) on the non-Saudi ownership share.
 - Withholding tax on payments to non-residents: 5% on dividends, reducible by treaty with a DTT form and residence certificate (PwC, reviewed Jul 2026; **secondary-only**).
-- Capital gains (non-residents): 20% on gains from Saudi shares, notified and paid within 60 days; gains on Exchange-traded shares are exempt subject to conditions that conflict across sources (**secondary-only**; **verify** with ZATCA). Investor-facing detail: `../sectors/capital-markets.md`.
+- Capital gains (non-residents): 20% on gains from Saudi shares, notified and paid within 60 days (**secondary-only**). Exchange-traded shares: the CMA FAQ says non-resident foreign investors' capital gains "are not subject to tax" (**verify**), but ZATCA administers the tax and its sources are narrower. Its capital-gains guide reportedly limits the exemption to securities traded on the Saudi Exchange that were not held from before 30 Jul 2004, and an archived ZATCA FAQ reportedly taxes a non-resident legal entity's gains (Implementing Regulations Art. 1(2)(b)); neither page loaded on 25 Oct 2026 (**unverified**). Leave the conflict open, never extend the exemption to private-company stakes, and confirm with ZATCA. Investor-facing detail: `../sectors/capital-markets.md`.
 - Excise tax applies to tobacco, sweetened drinks and energy drinks. ZATCA confirms sugar-content tiers for sweetened drinks from the beginning of 2026. Check its current product classification and per-litre rates before calculating tax (**verify**).
 - RETT (Real Estate Transaction Tax), 5% (**verify**), on property disposals (not VAT).
 
@@ -101,6 +101,7 @@ Check rates, wave thresholds and technical specs every time against ZATCA's e-in
 - XML Implementation Standard v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf ; Security Features Standards v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_Security_Features_Implementation_Standards_vF.pdf
 - VAT Implementing Regulations (English, unofficial translation): https://zatca.gov.sa/en/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law_EN.pdf ; ZATCA VAT: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
 - Developer portal and SDK: https://sandbox.zatca.gov.sa
+- Capital gains: CMA FAQs https://cma.gov.sa/en/RulesRegulations/FAQ/Pages/FAQs.aspx ; ZATCA guide (404 on 25 Oct 2026) https://www.zatca.gov.sa/en/MediaCenter/Publications/Documents/Income%20tax%20on%20capital%20gains%20from%20restructuring%20events.pdf ; archived FAQ 54 (no content returned) https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=Tax-FAQs-54
 - Zakat: ZATCA FAQ archive (day-count rule): https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx ; ZATCA rules and regulations: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
 - ZATCA provider directory and its limitations: https://www.zatca.gov.sa/ar/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx
 - ZATCA excise FAQ, including the 2026 sweetened-drink tiers: https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?cat=4

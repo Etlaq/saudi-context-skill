@@ -91,7 +91,7 @@ Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic 
 
 ### Copyright
 
-Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/1447H (13 Feb 2026); Royal Decree م/169, **secondary-only**), in force 180 days after gazette publication (Art. 61). It replaces the م/41 law of 1424H (Art. 59):
+Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/1447H (13 Feb 2026); Royal Decree م/169 of 14/8/1447H), in force 180 days after gazette publication (Art. 61). It replaces the م/41 law of 1424H (Art. 59):
 - Economic rights last the author's life plus 50 years (Art. 22).
 - Moral rights include attribution (article not retrieved here).
 - Quotation (Art. 27): short passages from a lawfully published work may be quoted into another work without permission, for a lawful purpose, only as far as that purpose needs, per custom, with the source and author named. Advertising is not addressed; keep getting permission for modern verse in ads (cautious default).
@@ -120,5 +120,5 @@ Nabati meter names and mappings vary by source and region; confirm them with the
 - Ashaar paper (meter classification §4.1 Table 2, diacritization §5, generation 64.4% §7.3 Table 7): https://arxiv.org/html/2307.06218v1 ; repository: https://github.com/ARBML/Ashaar ; Fann or Flop (EMNLP 2025): https://aclanthology.org/2025.emnlp-main.1023/ ; instruction-guided Arabic poetry generation (ACL Findings 2026; no comparable meter-breakage rate): https://arxiv.org/abs/2604.27766
 - Nabati scanner (self-reported evaluation): https://elyoxe.com/en/tools/heritage/nabati-meter/
 - Prince-poets: https://saudipedia.com/خالد-الفيصل ; https://saudipedia.com/بدر-بن-عبدالمحسن
-- Copyright Law 2026 (Umm Al-Qura text): https://www.uqn.gov.sa/details?p=28845 ; Council of Ministers decision 560: https://www.uqn.gov.sa/details?p=28844 ; decree number (secondary-only): https://nezams.com/?p=5921
+- Copyright Law 2026 (Umm Al-Qura text): https://www.uqn.gov.sa/details?p=28845 ; Council of Ministers decision 560: https://www.uqn.gov.sa/details?p=28844 ; Royal Decree م/169 on the gazette: https://www.uqn.gov.sa/decisions-and-regulations/4000304
 - Misattribution: https://doaj.org/article/bb28dadfddc443acaf27a42c9695b7bd ; https://www.aljazeera.net/news/2023/3/28/%d8%b4%d8%a7%d8%b9%d8%b1-%d8%b3%d9%88%d8%b1%d9%8a-%d9%8a%d8%aa%d9%87%d9%85-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%a8%d8%b9%d8%b1%d8%b6

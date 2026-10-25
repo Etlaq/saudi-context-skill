@@ -52,6 +52,7 @@ All article references in this subsection: **verify**.
 - Art. 108: ordinary, preferred and redeemable shares; the articles may create classes with rights or restrictions; one class, equal rights.
 - Art. 109: conversion needs the articles plus an EGM, unless the issue resolution sets automatic conversion on conditions or after a time. So a preferred-to-ordinary conversion at IPO is lawful.
 - Shares carry a nominal value and cannot be issued below it (Art. 106). Cap tables need nominal value and premium per issue (**inferred**).
+- MoC's Companies Law Implementing Regulations (dated 25/6/1444H, 18 Jan 2023) cap preferred and redeemable shares combined at 50% of capital at any time, on issue (Art. 51(1)) and after a conversion (Art. 52(1)), and treasury shares at 10% of the class being bought (Art. 34). These are MoC rules for joint stock companies, not only listed ones (**verify**). A VC round with a large preferred class must stay under 50%.
 - Art. 114: a JSC may buy back or pledge its own shares if the articles allow. Bought-back shares do not vote. A pledgee receives profits and exercises share rights unless agreed otherwise, but may not attend or vote at the general assembly. Unlisted buybacks are at fair value (Art. 137).
 - Art. 180: an LLC may buy or pledge its own stakes if the MoA allows; a pledgee may receive profits unless agreed otherwise.
 - How to perfect a share pledge is **inferred**: record it in the shareholders' register (JSC) or with the CR or movables registry (LLC). The Commercial Pledge Law was not researched.
@@ -74,16 +75,15 @@ Register software, all **inferred** from Arts. 25 and 112 and the UBO Rules:
 - Each holder stores the Art. 112 fields, including nationality.
 - Each transfer stores its effective date (registration or register entry) apart from the signing date.
 - A register change opens a 15-day CR filing task.
-- The UBO register is separate. It computes indirect holdings through holding chains, carries control flags, logs changes with 15-day deadlines, and reminds 30 days before the CR anniversary.
+- The UBO register is separate. It computes indirect holdings through holding chains, carries control flags, logs changes and schedules the annual confirmation. Make the change and confirmation deadlines settings: the 15-day and 30-day figures come from the superseded 2025 rules.
 - Entities key on the Unified National Number (prefix 7; `operations.md`).
 
 ### Beneficial ownership (UBO Rules)
-All points below: secondary-only (consistent across law firms; the MoC text was not retrieved).
-- In force 3 Apr 2025, issued under Companies Law Art. 274.
-- Scope: every company registered in KSA except listed JSCs, companies wholly owned by the state, companies in bankruptcy liquidation, and companies exempted by ministerial decision.
-- A UBO is a natural person with ≥25% of capital or votes, directly or indirectly; or the power to appoint or remove a board majority, the manager or the chair; or other control. If no one qualifies, the manager, a board member or the chair is deemed the UBO.
-- The company keeps the register in KSA, files at incorporation, confirms within the 30 days before its registration anniversary, and reports changes within 15 days. Fields: name, ID or passport, address, contact details and the criterion met.
-- Fines up to SAR 500,000. One source applies that to repeat violations.
+- Current rules: Minister of Commerce Decision 99 of 5/6/1447H, announced 8 Dec 2025, replacing the rules in force from 3 Apr 2025 (**unverified**: reported from MoC's announcement, which did not load on 25 Oct 2026; gazette publication and commencement not confirmed). Decision 186 below, which is on the gazette, already penalises missing the annual confirmation.
+- Test, in order: a natural person with at least 25% ownership, direct or indirect; failing that, a person with control by other means; failing that, the relevant senior manager or board member (MoC guide, **unverified**; the 2025 rules used the same 25%-then-control-then-manager sequence, secondary-only). A 25% threshold alone is incomplete.
+- Duties: disclose at incorporation, confirm annually and update changes. The register holds identity, nationality, birth and contact details, and the basis and date of ownership or control (MoC, Feb 2026, **unverified**). Deadlines under Decision 99 were not confirmed: the 15-day update and the confirmation in the 30 days before the registration anniversary come from the 2025 rules (**unverified**).
+- Scope under the 2025 rules: every company registered in KSA except listed JSCs, wholly state-owned companies, companies in bankruptcy liquidation and those exempted by ministerial decision (secondary-only; not re-checked against Decision 99).
+- Penalties (Decision 186 of 24/8/1447H, in force on publication 13 Feb 2026, **verify**): a warning first, with 30 days from the day after notification to disclose or confirm. Uncorrected, the fine runs by capital: SAR 4,000 below SAR 500,000; SAR 20,000 up to SAR 2.5m; SAR 40,000 up to SAR 5m; SAR 80,000 above. Missing the next year's confirmation after a final penalty doubles the fine, up to SAR 500,000.
 
 ### Startup equity
 - The SJSC is the onshore VC vehicle: no minimum capital, articles-driven governance, share classes, lock-ups and compulsory transfer.
@@ -114,9 +114,9 @@ Article references below: **verify**.
 - Property-owning companies: `../sectors/real-estate.md`. Personal data in registers: `../compliance/data-protection.md`.
 
 ### Open questions
-- Preferred and treasury caps: a regulation text relayed by Nova Legal caps preferred plus redeemable shares at 50% of capital and treasury shares at 10% of a class, with buybacks executed within 12 months (secondary-only). These may come from the CMA's regulation for listed companies. Whether they bind unlisted JSCs and SJSCs is unresolved. A VC round with a large preferred class would hit a 50% cap, so send it to Saudi counsel.
+- Buybacks executed within 12 months (Nova Legal, secondary-only); the 50% and 10% caps themselves are under Share classes.
 - Holders of preferred shares typically cannot vote them, so investors also hold ordinary shares (secondary-only; class rules largely untested).
-- UBO Rules: official MoC text and decision number not retrieved. Whether the 2023 regulations required UBO data before April 2025 is unconfirmed.
+- UBO Rules: the full text of Decision 99 and its deadlines not retrieved. Whether the 2023 regulations required UBO data before April 2025 is unconfirmed.
 - SJSC exclusion list in Art. 138: English text garbled.
 - No official SJSC model articles with share classes; no data on offshore holding companies or "flips" for Saudi startups.
 
@@ -125,7 +125,7 @@ Article references below: **verify**.
 - [ ] Stakes and shares modelled per entity; transfer dated from CR registration (LLC) or register entry (JSC, SJSC).
 - [ ] Drag and tag clauses had 90% approval; SJSC lock-up and compulsory-transfer clauses had unanimous consent; protections sit in the articles.
 - [ ] Preferred plus redeemable above 50%, or treasury above 10%, flagged for counsel.
-- [ ] Shareholders' and UBO registers kept in KSA; 15-day change filings and the annual UBO confirmation scheduled.
+- [ ] Shareholders' and UBO registers kept in KSA; 15-day register filings and the annual UBO confirmation scheduled, with UBO deadlines checked against Decision 99.
 - [ ] ESOPs described as allotment promises or treasury pools, not options; convertibles checked for interest; OQAL Note named as the local Sharia-adapted model.
 - [ ] Inheritance transfers cite the court deed and faraid shares; co-heirs of an LLC stake name one holder.
 - [ ] Each article number and figure keeps its label; the Arabic text checked before relying on a translation.
@@ -137,5 +137,7 @@ Verify on the Arabic Companies Law (Bureau of Experts, laws.boe.gov.sa; MoC, mc.
 - Companies Law, English translation: https://gccbdi.org/sites/default/files/content-files/Resources/Governance%20%26%20Director%20Information/KSA/Company%20Law%202022%20-%20(English).pdf ; Bureau of Experts translation (MISA, unreachable): https://misa.gov.sa/app/uploads/2025/07/Companies-Law.pdf
 - MoC entry-into-force notice: https://mc.gov.sa/en/mediacenter/News/Pages/04-01-23-01.aspx ; shareholder e-service: https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=150 ; SJSC incorporation: https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=94
 - CMA debt crowdfunding (Sep 2025): https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3862.aspx ; Offer Rules 11/2025: https://cma.gov.sa/en/RulesRegulations/Regulations/Documents/Rules_on_the_offer_of_securities_and_continuing_obligations_11_2025_EN.pdf
+- Implementing Regulations (Arts. 34, 51, 52): https://www.uqn.gov.sa/details?p=21325
+- UBO: Decision 99 announcement https://mc.gov.sa/ar/mediacenter/News/Pages/08-12-25-01.aspx ; MoC guide https://mc.gov.sa/ar/guides/Documents/BOG.pdf ; MoC workshop, Feb 2026 https://mc.gov.sa/ar/mediacenter/News/Pages/17-02-26-02.aspx ; portal https://mc.gov.sa/ar/about/pages/rb.aspx ; penalties, Decision 186 https://www.uqn.gov.sa/decisions-and-regulations/4000311
 - Secondary-only: Nova Legal on share capital and treasury shares (https://novalegal.sa/en/blog/amending-share-capital-joint-stock-company-treasury-shares-saudi-arabia); Greenberg Traurig on UBO (https://www.gtlaw.com/en/insights/2025/3/ksa-introduces-new-ultimate-beneficial-ownership-rules); Gibson Dunn on UBO (https://www.gibsondunn.com/publication-of-ultimate-beneficial-ownership-rules-in-saudi-arabia/?pdf=display); CMS on family businesses (https://cms.law/en/are/legal-updates/the-legal-framework-for-sustainable-family-businesses-in-the-kingdom); Edaa unlisted-issuer services (https://fi.saudiexchange.sa/wps/portal/edaa/services/unlistedissuersservices?locale=en); OQAL Note (https://oqal.org/en/our-services-and-program/oqal-note/); Wamda (https://www.wamda.com/2021/11/oqal-launches-shariah-compliant-oqal-note-fund-early-stage-startups); VCPEA (https://vcpea.org.sa/en/newsletter/understanding-term-sheets-during-fundraising/); MAGNiTT H1 2026 (https://www.magnitt.com/research/KSA-Venture-Capital-The-H1-2026-Review-51048); Arab News (https://www.arabnews.com/node/2651440/amp ; https://arabnews.com/node/2119721/); TradeArabia on equity crowdfunding (https://www.tradearabia.com/News/298272/Saudi-Arabia-approves-crowdfunding-via-capital-market-institutions-); Batic on faraid (https://baticfirm.com/estate-distribution-saudi-arabia-faraid-law-guide/); SESRIC on waqf companies (https://journal.sesric.org/Article/Detail/ART20120803); Lexology on the transition date.
 - Gaps (unverified until sourced): ZATCA guidance on ESOPs; golden shares and PIF ownership patterns; Commercial Pledge Law mechanics for share pledges; whether the 2023 regulations required UBO data before April 2025.

@@ -36,7 +36,7 @@ Each docs root was fetched; the "What to read" titles come from the provider's o
 | Provider | Docs (checked) | What to read | Not found on 24 Oct 2026 |
 |---|---|---|---|
 | Moyasar | https://docs.moyasar.com | Card payments "Basic Integration" (mada, Visa, Mastercard, Amex, UnionPay); Apple Pay guides ("Web Registration", "Apple Developer Account", "Configure Apple Pay Certificates"); "Configure Webhooks" and "Webhook Reference"; "Payment Operations" (authorize, capture, void, refund); "Test Cards"; "Go-Live Checklist" | – |
-| Tap | https://developers.tap.company | "Apple Pay", "Apple Pay Web SDK", "Apple Pay CSR CER Process"; "Webhook"; "Refund" reference; "Test Cards Numbers" | No mada page in the index: confirm mada support with Tap |
+| Tap | https://developers.tap.company | "Apple Pay", "Apple Pay Web SDK", "Apple Pay CSR CER Process"; "Webhook"; "Refund" reference; "Test Cards Numbers"; "Mada" (https://developers.tap.company/docs/mada: SAR only); "Marketplace overview" | Marketplace onboarding validates Saudi entity data even in test mode, so don't invent company identities to test it |
 | HyperPay | https://hyperpay.docs.oppwa.com (linked from https://www.hyperpay.com/integration-guide) | "Widget Integration Guide" (its demo brand list includes `MADA`); Apple Pay for the widget; "Webhooks"; "Backoffice" (refunds) | No `llms.txt` |
 | PayTabs | https://docs.paytabs.com ("PayTabs Technical Portal") | Integration-type manuals (Hosted Payment Page, Managed Form, Own Form) and the mobile SDK manuals | mada, Apple Pay, refund and IPN pages: the portal renders client-side and a static fetch showed none of them. Browse it yourself |
 | Checkout.com | https://www.checkout.com/docs | "Mada" (web, Unified Payments API); "Apple Pay"; "Refund a payment"; "Webhooks and event notifications"; "Testing" and "Test cards" | – |
@@ -49,9 +49,9 @@ For every provider, read the webhook signature check and retry rules, the sandbo
 
 | Provider | Site and docs (checked) | Channels its docs or site show | Note |
 |---|---|---|---|
-| Unifonic | https://www.unifonic.com ; https://docs.unifonic.com/articles/api-documentation/sms-api | SMS, WhatsApp, voice, authentication | Its WhatsApp docs describe it as a WhatsApp Business Solution Provider (vendor claim, **secondary-only**) |
+| Unifonic | https://www.unifonic.com ; https://docs.unifonic.com/articles/api-documentation/send-message ; getting started https://docs.unifonic.com/articles/products-documentation/sms-02-getting-started/ | SMS, WhatsApp, voice, authentication | Sender IDs are requested in Unifonic Cloud (Channels → SMS → Request Sender ID); KSA-registered companies upload documents there, others go through support. Its WhatsApp docs claim BSP status (vendor claim, **secondary-only**) |
 | Taqnyat «تقنيات» | https://taqnyat.sa ; https://dev.taqnyat.sa/en/doc/sms/ | SMS, WhatsApp, Verify, voice, mail | Its WhatsApp page claims BSP and Meta Partner status (**secondary-only**). Also hosts the SMS compliance guide cited in `../language/communication-defaults.md` |
-| Msegat «مسجات» | https://www.msegat.com ; API docs https://msegat.docs.apiary.io | SMS, WhatsApp Business | No BSP claim seen on its WhatsApp page. The Apiary docs returned 502, then 200 seconds later |
+| Msegat «مسجات» | https://www.msegat.com ; API docs https://msegat.docs.apiary.io (linked from https://www.msegat.com/en/api/) | SMS, WhatsApp Business | No BSP claim seen on its WhatsApp page. A reported 21:00 promotional cut-off in its FAQ is **unverified** (FAQ host did not resolve on 25 Oct 2026). The Apiary docs returned 502, then 200 seconds later |
 
 - Check each provider's CST licence and sender-ID process before launch (**verify**). Sender-ID registration, message types, quiet hours and OTP wording: `../language/communication-defaults.md`.
 - WhatsApp: the platform docs are Meta's (https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform). Confirm a provider's BSP status against Meta's solution-provider pages (https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/overview), not the vendor's own page. Template and opt-in rules: `digital-product-launch.md` (Messaging).
@@ -77,6 +77,8 @@ The ZATCA SDK, validator and sandbox are owned by `../compliance/tax-einvoicing.
 
 - For search, the repo's own normaliser and its order of steps come first (`search-and-discovery.md`; `arabic_search_normalize` in `../../scripts/README.md`). Add an NLP library only for morphology, dialect or entity work.
 - Never write a normalised or stemmed form back to stored text.
+- Arabic generation (copy, chat, translation): default to a frontier closed model such as Claude or ChatGPT. Most open models, including the Arabic ones below, are noticeably weaker; only the very largest open-weight frontier models (for example the biggest Qwen releases) come close (maintainer's judgement, **inferred**; no benchmark checked here). Use an open model only when the brief requires open weights, self-hosting or in-Kingdom processing.
+- Saudi models and data (licences checked 24 Oct 2026, **verify** before use): HUMAIN's `humain-ai/ALLaM-7B-Instruct-preview` on Hugging Face declares Apache-2.0 in its metadata, but the LICENSE file it points to was not visible, and IBM-hosted ALLaM 1 has its own agreement; check each model's licence separately. SADA (SDAIA/NCAI Saudi speech dataset, ~668 hours, 435 labelled) is on Kaggle with no readable licence; a mirror's CC-BY-NC-SA claim does not clear commercial training (**unverified**).
 
 ### Arabic fonts
 
@@ -164,5 +166,7 @@ All table URLs fetched 24 Oct 2026 with HTTP 200 unless noted. Failures and limi
 Others:
 - libphonenumber metadata: https://github.com/google/libphonenumber (`resources/PhoneNumberMetadata.xml`, release v9.0.41).
 - Batoul Apps Adhan index of implementations: https://github.com/batoulapps/Adhan
+- Saudi models and data: ALLaM model card https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview ; IBM ALLaM 1 licence https://www.ibm.com/docs/en/SSYOK8/wsj/analyze-data/assets/ALLaM_1_License.pdf ; SADA https://www.kaggle.com/datasets/sdaiancai/sada2022
+- Tap marketplace onboarding: https://developers.tap.company/docs/marketplace-overview
 - PyPI listings checked: `camel-tools` 1.6.0, `pyarabic` 0.6.15, `hijridate` 2.6.0, `adhanpy` 1.0.5, `adhan` 0.1.1 (LGPL, unrelated to batoulapps).
 - RFC 2606 (reserved example domains): https://www.rfc-editor.org/rfc/rfc2606 ; RFC 6761: https://www.rfc-editor.org/rfc/rfc6761

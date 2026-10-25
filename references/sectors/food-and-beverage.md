@@ -9,7 +9,7 @@ Restaurants, cafés, cloud kitchens, kiosks and F&B retail: outlet licences, foo
 - **Menus carry calories and allergens** in Arabic (another language may sit beside it), on every menu the outlet offers, including screens and delivery listings (verify the digital scope with SFDA).
 - **Accept electronic payment.** Refusing it is prohibited; post the accepted methods at the entrance or inside.
 - Plan iftar and suhoor menus, night trading and staff hours around Ramadan (`../core/calendar-time.md`; copy in `../language/copywriting.md`).
-- Check halal sourcing and claims. Do not assume a supplier's compliance; use approved ingredients and verify any certification claim (`../business/business-culture.md`).
+- Check halal sourcing and claims. Do not assume a supplier's compliance; use approved ingredients and verify any certification claim (`../business/business-culture.md`). SFDA certificate rules for imports and composite foods, and its halal-mark rule applying from 1 Jan 2027 (announced): `../core/islam-in-practice.md`.
 - Mark every fee, ratio and date verify; this is orientation, not a licence opinion.
 
 ## Decision guide
@@ -59,7 +59,7 @@ Restaurants, cafés, cloud kitchens, kiosks and F&B retail: outlet licences, foo
 
 - Restaurant and café outlets carry their own localisation ratios. Madinah Province (HRSD procedural guide): 40% for restaurants with service, banquet kitchens, fast food and juice shops (from 4 workers per shift), 50% for cafés (from 2), excluded occupations aside (verify current text and dates).
 - A 2021 national decision raised ratios in restaurant and café outlets per a procedural guide, reported as 40% and 50% in indoor malls, with restaurant and café manager reserved for Saudis (secondary-only). Read the current guide on HRSD before staffing.
-- Delivery: the Transport General Authority licenses order delivery; freelance app delivery is reported limited to Saudis and apps using unlicensed carriers face penalties (secondary-only). A restaurant's own fleet needs the TGA route checked.
+- Delivery: the Transport General Authority licenses order delivery; driver, carrier and app rules are in `logistics.md`. A restaurant's own fleet needs the TGA route checked.
 
 ### Tax and pricing notes
 

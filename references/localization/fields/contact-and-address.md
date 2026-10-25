@@ -31,7 +31,10 @@ Phone, email, National Address. Rendering LTR values in Arabic: `../arabic-ui.md
 
 - A well-formed number is unverified: only an OTP proves the user controls it, and only at that moment. Keep OTP codes out of logs.
 - Unverified: whether 800 and 9200 numbers can be dialled from abroad.
-- Help numbers to show in health or safety features (as cited by a Saudi app's safety specification from SRCA, 998.gov.sa, MOH and NCMH; **verify** before each release): 997 ambulance nationwide; 911 unified emergency in Makkah, Madinah, Riyadh and the Eastern Region; 937 MOH; 920033360 NCMH mental-health line, 08:00–20:00 and Saturday 13:00–20:00 (not 24 hours).
+- Help numbers to show in health or safety features (**verify** before each release):
+  - 911 unified emergency: SPA (Jun 2026) names operating 911 centres in Makkah, Madinah, Riyadh and the Eastern Region and says expansion continues. Don't claim nationwide 911.
+  - The national platform's emergency directory (my.gov.sa, updated 10 Dec 2024; blocked from abroad) still lists 999 police, 997 ambulance, 998 civil defence and 993 traffic accidents beside 911. Show the specialist number wherever 911 coverage isn't confirmed.
+  - 937 MOH; 920033360 NCMH mental-health line, 08:00–20:00 and Saturday 13:00–20:00, not 24 hours (as cited by a Saudi app's safety specification from SRCA, 998.gov.sa, MOH and NCMH).
 
 ### Email
 
@@ -68,5 +71,6 @@ Trim; lower-case the domain; keep the local part as typed; validate with `z.emai
 CST may merge the geographic ranges into a single `01`: re-check the numbering plan before tightening landline rules, and SPL's current component labels before relabelling fields.
 
 - CST National Numbering Plan RR08, 5th version (February 2024), via https://www.cst.gov.sa/en ; ITU E.129 Saudi plan: https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000B70006PDFE.pdf
+- Emergency numbers: SPA, 911 centres (Jun 2026): https://www.spa.gov.sa/fa/N2615201 ; national directory: https://my.gov.sa/en/emergency-contact
 - SPL National Address: https://splonline.com.sa/en/national-address-1/ ; API overview: https://splonline.com.sa/en/national-address-api/
 - Secondary-only: short-address letter meanings; the postal-code region digits. Full record: `research/sources-and-research.md`.

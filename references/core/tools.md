@@ -21,11 +21,12 @@ Tools for retrieving religious text, poetry, dates, statistics, company records 
 | Prayer times | Adhan libraries (Umm al-Qura method); Aladhan API | Library; open API | `calendar-time.md` |
 | National statistics (population, prices, labour) | GASTAT `stats.gov.sa`, `database.stats.gov.sa` | Web, downloads | `sources.md` |
 | Government open data | National Open Data Portal `open.data.gov.sa` | Web, downloads, some APIs | `sources.md` |
-| Verified company data (CR, Unified Number, owners) | Wathq `developer.wathq.sa` | Paid API, contract | `../business/operations.md` |
+| Verified company data (CR, Unified Number, owners) | Wathq `developer.wathq.sa` | Paid API: free trial, then prepaid packages from SAR 5,000 or an enterprise quote (VAT extra) | `../business/operations.md` |
 | Laws in force, amendments | BOE `laws.boe.gov.sa`; Umm al-Qura `uqn.gov.sa` | Web | `../compliance/legal-system.md` |
 | Lawyer directory, POA and deed verification | Najiz `najiz.sa` | Web; API by agreement | `../business/official-documents.md` |
-| National Address lookup and validation | SPL National Address API `api.address.gov.sa` | API key, contract | `../localization/fields/contact-and-address.md` |
-| Identity login and verification | Nafath (portal inferred at `iam.gov.sa`), Yakeen (via licensed providers) | Contracted integration only | `../localization/digital-product-launch.md` |
+| National Address lookup and validation | SPL National Address API `api.address.gov.sa` | Developer account and API key; production tiers need SPL approval | `../localization/fields/contact-and-address.md` |
+| Public holidays | No official API or machine-readable dataset found (Oct 2026); SAMA's bank-sector schedules are pages. Don't invent an endpoint or treat a third-party calendar as official | Web only | `calendar-time.md` |
+| Identity login and verification | Nafath (`iam.gov.sa`), Yakeen | Commercial integration through Elm (**secondary-only**); no public provider register or open API found | `../localization/digital-product-launch.md` |
 
 ## Core knowledge
 
@@ -38,6 +39,11 @@ Tools for retrieving religious text, poetry, dates, statistics, company records 
 A read-only probe on 24 October 2026 confirmed quran.ai v0.1.9 initialization and `tools/list`. Qafiyah initialization returned HTTP 403 from this environment; its current tool list was not revalidated. That access failure does not establish that the service is unavailable to other clients.
 
 Re-probe an endpoint before relying on it in a deliverable; community servers change or disappear (**verify**).
+
+### Government data APIs: access terms
+
+- Wathq (vendor pricing page, read 25 Oct 2026; **secondary-only**): API products for Commercial Registration, Company Contract, Notarial Agencies, Real Estate Deeds, National Address, Employee Data, Drug Information and MISA Investor. Trial: 100 inquiries over 30 days at 5 a second. Prepaid: SAR 5,000 for 30 days, rising to SAR 150,000 a year with bonus credit; VAT excluded. Per-inquiry prices vary by endpoint and change; quote them from the live page. A product in the catalogue is not proof your account may use it.
+- SPL National Address API: signup is free, but SPL's own pages disagree on quotas (a 100-calls-a-month development tier with approved business tiers, against an older 100-a-week starter plan). Get SPL's written confirmation before promising capacity or price (**unverified**). It is a different service from SPL's shipping and tracking integrations.
 
 ### Adding a server to Claude Code
 
@@ -60,4 +66,7 @@ Each tool's own documentation is the authority for its access terms and limits.
 - GASTAT: https://www.stats.gov.sa
 - National Open Data Portal: https://open.data.gov.sa
 - Wathq developer portal: https://developer.wathq.sa
-- SPL National Address: https://splonline.com.sa/en/national-address-1/
+- SPL National Address: https://splonline.com.sa/en/national-address-1/ ; developer portal: https://api.address.gov.sa/ (products: https://api.address.gov.sa/apis ; terms: https://api.address.gov.sa/termsofuse)
+- Wathq pricing: https://developer.wathq.sa/index.php/en/Pricing
+- Nafath via Elm (Yakeen products): https://elm.sa/ar/media-center/news/Pages/Elm-showcases-its-cutting-edge-fintech-innovations-and-solutions-at-Seamless-Saudi-Arabia-2024.aspx
+- SAMA bank holiday schedules: https://www.sama.gov.sa/ar-sa/Supervision/Pages/holidayschedules.aspx

@@ -53,7 +53,7 @@ Use MSA for notices and obligations, with active or passive voice as the sentenc
 
 ### Social media
 - X: news, announcements, public complaints. Official accounts post MSA with a label («#تنويه») and a link; acknowledge complaints publicly once, then move to DM. X reach is declining; formal consumer complaints go to MoC («بلاغ تجاري», 1900) (**secondary-only**).
-- Snapchat, TikTok: dialect, face-to-camera, fast hooks, native creators; Snapchat leads among women. Instagram: polished visuals, Arabic-first captions, mid-tier reach among Saudis (**secondary-only**). LinkedIn: professional MSA or English. WhatsApp: default messaging; marketing is opt-in only.
+- Snapchat, TikTok: dialect, face-to-camera, fast hooks, native creators; Snapchat reaches more women than men (88% vs 80%). Instagram: polished visuals, Arabic-first captions, used by ~41% of internet users (CST 2025, **verify**; figures in `../business/marketing.md`). LinkedIn: professional MSA or English. WhatsApp: default messaging; marketing is opt-in only.
 - Arabic hashtags use underscores (#اليوم_الوطني_السعودي). Pause promotional content during national mourning.
 
 ### Customer service
@@ -63,7 +63,10 @@ Use MSA for notices and obligations, with active or passive voice as the sentenc
 - Resolve before any regulator escalation, keep disagreement out of public view, compensate discreetly, and leave customers free to use regulator complaint channels (`../business/sales-ecommerce.md` Complaints).
 
 ### Transactional messaging
-- SMS is regulated by the telecom regulator (CST): registered sender IDs by message type, explicit opt-in for promotional SMS, prompt opt-out, and quiet hours for promotional sends (different in Ramadan). OTP/service messages are exempt from quiet hours.
+- SMS is regulated by CST's rules on curbing spam (Oct 2022 version; **verify**). Five message types: promotional «دعائية», service «خدمية», awareness «توعوية», warning «تحذيرية», personal «شخصية». Private companies may send promotional, awareness and service messages; government bodies awareness, service and warning; messages from outside the Kingdom only service or personal.
+- Every promotional sender name carries the suffix `-AD`. Sender names are registered through the SMS provider and operator, not a public CST self-service page; allow lead time.
+- Promotional and awareness messages (and calls) are barred 22:00–09:00 Saudi time; in Ramadan 01:00–12:00 (the text says «الثانية عشر مساءً»; provider guides read it as noon). Some providers stop earlier (Unifonic's guide: 21:45). The hours do not apply to service, warning or OTP messages.
+- A registered sender ID does not replace consent: promotional SMS needs the recipient's explicit opt-in, consent buried in a privacy policy or service contract does not count, and the sender carries the burden of proving consent. Opt-out must work at any time, by traditional and electronic channels.
 - An OTP message carries the purpose, the validity period and a do-not-share warning:
 ```
 رمز دخول [الخدمة]: 482913
@@ -104,15 +107,14 @@ Scheduled maintenance, Sunday 01:00–03:00:
 
 ## Sources
 
-Source access check, 24 October 2026: the cited Arrajol page returned 404. CST figures attributed to it remain secondary evidence pending retrieval of the underlying report.
-
 Before shipping, check advertising, discount, influencer, SMS, e-commerce and government-web rules with the regulator (MoC, GAMR, CST, DGA, SAMA, SFDA, REGA) or a licensed SMS provider's current compliance guide. Confirm leader titles and entity names against official media.
 
 - DGA (Digital Government Authority): https://dga.gov.sa
 - Ministry of Commerce: https://mc.gov.sa
 - CST telecom complaints and regulation: https://www.cst.gov.sa
-- CST-licensed provider SMS compliance guide: https://taqnyat.sa/assets/download/compliance-en.pdf
+- CST, Regulations for Curbing Spam Messages and Calls «تنظيمات الحد من الرسائل والمكالمات الاقتحامية»: https://www.cst.gov.sa/ar/RulesandSystems/RegulatoryDocuments/ReductionofSPAM/Pages/default.aspx ; regulator text hosted by STC (read 25 Oct 2026; sections 4.3.10, 4.4.10, 4.6.6, 4.6.8, 4.6.11, 5.2.4): https://www.stc.com.sa/content/dam/corporatesite/common/business/pdf/RegulationsforCurbingSPAMMessagesCallspdfAR.pdf
+- Provider guides: Taqnyat compliance https://taqnyat.sa/assets/download/compliance-en.pdf ; Unifonic sender ID https://docs.unifonic.com/articles/products-documentation/sms-06-sender-id-registration
 - Mawthooq influencer licence overview: https://saudipedia.com/en/what-is-the-mawthooq-license
 - E-Commerce Law summary: https://www.globalcompliancenews.com/2020/03/16/saudi-arabia-regulates-e-commerce/
 - WhatsApp mode choice (Alsakaker, JLTR 2025): https://doi.org/10.17507/jltr.1603.15
-- CST *Saudi Internet 2025* platform use, via Arrajol: https://www.arrajol.com/content/407416/ ; MoC complaints Q3 2026, via Sabq: https://sabq.org/article/7omswt4
+- CST *Saudi Internet 2025*: https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-25 ; MoC complaints Q3 2026, via Sabq: https://sabq.org/article/7omswt4

@@ -88,6 +88,8 @@ The list of 24 portfolios follows Wikipedia (edited 14 Oct 2026; **secondary-onl
 | NCAR | المركز الوطني للوثائق والمحفوظات | ncar.gov.sa | National archives |
 | Royal Commissions | الهيئة الملكية للجبيل وينبع؛ لمدينة الرياض؛ لمحافظة العلا | rcjy.gov.sa, rcrc.gov.sa, rcu.gov.sa | Standalone bodies |
 | Istitlaa | منصة استطلاع | istitlaa.ncc.gov.sa | Public consultation on drafts |
+| APD | هيئة رعاية الأشخاص ذوي الإعاقة | apd.gov.sa | Authority for the Care of People with Disabilities; disability rights law (`../localization/digital-product-launch.md`) |
+| Premium Residency Center | بوابة الإقامة المميزة | pr.gov.sa (JS only) | Premium Residency; sapr.gov.sa did not connect (`government-services.md`) |
 
 Not confirmed live from abroad: gac.gov.sa, safiu.gov.sa, pp.gov.sa and cpa.org.sa (Consumer Protection Association). Founding dates for SDAIA, NCA, DGA, GAMR, Nazaha, SAIP and SASO were not sourced; treat any year you recall as general knowledge.
 
@@ -96,12 +98,12 @@ Not confirmed live from abroad: gac.gov.sa, safiu.gov.sa, pp.gov.sa and cpa.org.
 | Platform | Run by | Domain | Status, 24 Oct 2026 |
 |---|---|---|---|
 | Absher (Individuals, Business, Government) | MOI | absher.sa → www.absher.sa portal | Redirects |
-| Nafath (النفاذ الوطني) | National single sign-on; site footer: developed and operated by SDAIA | www.iam.gov.sa ("National Single Sign-On") | Loads. That this is Nafath's current home is **inferred**: "Nafath" does not appear on it, and nafath.sa had no DNS. Re-check from a Saudi IP |
+| Nafath (النفاذ الوطني) | National single sign-on; site footer: developed and operated by SDAIA | www.iam.gov.sa ("National Single Sign-On") | Loads. Its contact page names the Nafath call centre, 8001221111, and Support@nic.gov.sa (fetched 25 Oct 2026). nafath.sa had no DNS and no official page endorses it |
 | Najiz | MoJ | najiz.sa | Loads |
 | Qiwa | HRSD | qiwa.sa | Loads |
 | Mudad | HRSD | mudad.com.sa | Loads |
 | Muqeem | MOI | muqeem.sa | Loads |
-| Balady | MOMAH | balady.gov.sa | Loads |
+| Balady | MOMAH | balady.gov.sa | Loads; 940 municipal reports, 199040 Balady support (`government-services.md`) |
 | Etimad | MoF | etimad.sa → login.etimad.sa | Redirects |
 | Fatoora | ZATCA | fatoora.zatca.gov.sa | Loads |
 | Wathq | Data from MoC, MoJ, SPL, GOSI, MISA (Thiqah logo) | developer.wathq.sa | Loads; wathq.sa root returned 400 |
@@ -137,7 +139,7 @@ Dates are **secondary-only** (Wikipedia, Argaam) unless a domain check is cited.
 | mc.gov.sa vs moc.gov.sa | Commerce vs Culture |
 | moenergy.gov.sa vs energy.gov.sa | Ministry of Energy vs KA-CARE (King Abdullah City for Atomic and Renewable Energy) |
 | business.sa vs sbc.gov.sa | Saudi Business Center vs Saudi Building Code Center |
-| nafath.sa vs iam.gov.sa | No DNS from abroad vs the live national single sign-on |
+| nafath.sa vs iam.gov.sa | Not an official domain vs Nafath's official site |
 | chi.gov.sa | Still live; the mandate moved to the Insurance Authority |
 | Supreme Court vs High Administrative Court | Two apex courts, general and administrative |
 
@@ -152,13 +154,13 @@ Arabic name patterns on official sites: «وزارة …» for ministries; «ه�
 - [ ] No 199 call centre is stated; contacts come from the body's own page.
 - [ ] Officeholders are marked "verify on SPA", never fixed.
 - [ ] Domains come from this file or a fresh check; a legacy or unreachable domain is not treated as proof either way.
-- [ ] Nafath links note that iam.gov.sa as its home is **inferred**.
+- [ ] Nafath links point to iam.gov.sa, never nafath.sa.
 
 ## Sources
 
 Re-check names, domains and platforms against each body's own site, SPA and Umm al-Qura. Curl results from outside the Kingdom do not show availability inside it.
 
 - Official sites (titles fetched 24 Oct 2026): https://mofa.gov.sa/ ; https://moj.gov.sa/ ; https://momah.gov.sa/ ; https://moenergy.gov.sa/ ; https://energy.gov.sa/ ; https://mot.gov.sa/ ; https://zatca.gov.sa/ ; https://cma.org.sa/ ; https://nca.gov.sa/ ; https://dga.gov.sa/en ; https://cst.gov.sa/ ; https://gmedia.gov.sa/ ; https://saso.gov.sa/ ; https://saip.gov.sa/ ; https://gosi.gov.sa/ ; https://ia.gov.sa/ ; https://stats.gov.sa/ ; https://nazaha.gov.sa/ ; https://monshaat.gov.sa/ ; https://tga.gov.sa/ ; https://gaca.gov.sa/ ; https://bog.gov.sa/ ; https://ncar.gov.sa/ ; https://www.rcjy.gov.sa/ ; https://www.rcrc.gov.sa/ ; https://rcu.gov.sa/ ; https://splonline.com.sa/ ; https://www.uqn.gov.sa/ ; https://www.sbc.gov.sa/ ; https://www.chi.gov.sa/
-- Platforms: https://absher.sa ; https://www.iam.gov.sa ; https://najiz.sa/applications/landing ; https://qiwa.sa ; https://mudad.com.sa ; https://muqeem.sa ; https://balady.gov.sa ; https://etimad.sa ; https://fatoora.zatca.gov.sa ; https://developer.wathq.sa ; https://www.nusuk.sa ; https://my.gov.sa ; https://ta.sdaia.gov.sa ; https://www.rer.sa ; https://ratification.mofa.gov.sa ; https://istitlaa.ncc.gov.sa/en/Pages/default.aspx
+- Platforms: https://absher.sa ; https://www.iam.gov.sa (contact: https://www.iam.gov.sa/contact.html) ; https://najiz.sa/applications/landing ; https://qiwa.sa ; https://mudad.com.sa ; https://muqeem.sa ; https://balady.gov.sa ; https://etimad.sa ; https://fatoora.zatca.gov.sa ; https://developer.wathq.sa ; https://www.nusuk.sa ; https://my.gov.sa ; https://ta.sdaia.gov.sa ; https://www.rer.sa ; https://ratification.mofa.gov.sa ; https://istitlaa.ncc.gov.sa/en/Pages/default.aspx
 - Renames (**secondary-only**): Argaam, Housing merger https://www.argaam.com/en/article/articledetail/id/1437954 ; Argaam, MOMAH rename https://www.argaam.com/en/article/articledetail/id/1742111 ; Wikipedia, Council of Ministers https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia ; MISA https://en.wikipedia.org/wiki/Ministry_of_Investment_(Saudi_Arabia) ; MIM https://en.wikipedia.org/wiki/Ministry_of_Industry_and_Mineral_Resources_(Saudi_Arabia) ; MOTLS https://en.wikipedia.org/wiki/Ministry_of_Transport_and_Logistic_Services ; HRSD https://en.wikipedia.org/wiki/Ministry_of_Human_Resources_and_Social_Development ; Media https://en.wikipedia.org/wiki/Ministry_of_Media_(Saudi_Arabia) ; Tourism https://en.wikipedia.org/wiki/Ministry_of_Tourism_(Saudi_Arabia)
 - Unverified: the 199 call centre; decree numbers for the 2024 MOMAH rename and the 2026 appointments; whether any ministry was created in 2025–26; founding dates of the authorities. Full record: `research/reports/Saudi legal system and business law.md`.

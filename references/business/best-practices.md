@@ -44,7 +44,7 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 - Local partner. Commercial agents and distributors (Saudi agent, MoC registration, how courts read exclusivity and termination): `sales-ecommerce.md` B2B sales. Get Saudi counsel before signing.
 - Ownership has tax effects. Zakat and corporate income tax split by ownership (`../compliance/tax-einvoicing.md` Other taxes). Keep the shareholders' and UBO registers in KSA (`company-ownership.md`).
 - RHQ. It matters for government contracts. Assess it per entity, tender and date; don't assume a blanket requirement (`sales-ecommerce.md` Government (B2G) sales).
-- Acquisitions. Notify GAC at least 90 days before a concentration (Competition Law Arts. 7, 11, **verify**); merger thresholds were not found (**unverified**).
+- Acquisitions. Notify GAC at least 90 days before a concentration (Competition Law Arts. 7, 11, **verify**); merger thresholds: see the GAC guidelines note in `../compliance/legal-system.md` (**unverified**).
 - Offshore digital platforms. Offshore digital content platforms need a CST authorisation (تصريح), with fines up to SAR 25m and suspension or blocking (Telecom and IT Act, **verify**); which platforms are in scope is **unverified**.
 - Presence and Arabic. Put Arabic-capable people in sales, support and government relations, and use a Government Relations Officer (معقّب) or a provider for platform work (`operations.md` Admin norms). Letterhead, proposals and invoices go out in Arabic, with English alongside where useful.
 - Saudization from day one. The band decides visas, renewals and transfers, and some professions are reserved or carry quotas with wage floors (`operations.md` Saudization). Put the hiring sequence, HRDF support and training in the first-year plan.
@@ -89,7 +89,7 @@ Keep one calendar with an owner per line, and re-check every figure on the named
 | Item | Rhythm | Owner |
 |---|---|---|
 | CR annual confirmation | Yearly; a CR 90 days late is suspended | `operations.md` Company setup |
-| UBO register | Confirm in the 30 days before the registration anniversary; report changes within 15 days (secondary-only) | `company-ownership.md` |
+| UBO register | Annual confirmation and change updates; the 30-day and 15-day deadlines come from the superseded 2025 rules, so check them against MoC Decision 99 (**unverified**) | `company-ownership.md` |
 | Shareholders' register changes | File within 15 days | `company-ownership.md` |
 | VAT returns | Per the business's ZATCA filing period | `../compliance/tax-einvoicing.md` |
 | Zakat | On the Hijri year, pro-rated for other periods | `../compliance/tax-einvoicing.md` |

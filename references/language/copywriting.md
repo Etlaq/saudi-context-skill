@@ -39,7 +39,7 @@ Use this reference to write Arabic ads, app copy, social posts, email, SMS, outd
 ## Core knowledge
 
 ### Principles
-- Saudi warmth. Hospitality words (حيّاك، يا هلا، أبشر، ولا يهمك) suit welcomes, confirmations and service recovery; payment errors stay plain. Coffee in commercial copy is «قهوة سعودية», not «قهوة عربية» (**secondary-only**; `../business/business-culture.md` Coffee).
+- Saudi warmth. Hospitality words (حيّاك، يا هلا، أبشر، ولا يهمك) suit welcomes, confirmations and service recovery; payment errors stay plain. Coffee in commercial copy is «قهوة سعودية», not «قهوة عربية» (MoC direction, 2022; not usable as a trade name: `../business/business-culture.md` Coffee).
 - Rhythm and saj'. Short, parallel, lightly rhymed lines stick. Examples: «وفّر أكثر، وعيش أكثر» (*Save more, live more*); «اطلب بضغطة، ويوصلك بلحظة» (*Tap to order, here in a moment*) **[verify]**. Use one rhyme per line; forced saj' sounds dated.
 - Pride and identity. Local manufacturing, Saudi talent, cities and regions, and Vision 2030 ambition resonate. Celebrate achievement; leave politics out.
 - Family and togetherness. «اللمّة»، «السفرة»، «المجلس»، «الربع» (friends) are emotional anchors.
@@ -190,7 +190,7 @@ Before launch, re-check the year's official slogans and identities, platform fie
 - Founding Day identity «يوم بدينا»: [Asharq Al-Awsat](https://aawsat.com/node/3456066); differences between the two days: [Qoyod](https://www.qoyod.com/en/blog/business-knowledge/founding-day-vs-national-day-in-saudi-arabia/)
 - Ban on commercial use of the flag and national/religious symbols: [Gulf News](https://gulfnews.com/world/gulf/saudi/saudi-arabia-bans-commercial-use-of-national-religious-and-sectarian-symbols-1.1731838256178), [Arab News](https://www.arabnews.com/node/2164486/)
 - MoC symbols decision, Nov 2024: [Arabian Business](https://www.arabianbusiness.com/politics-economics/saudi-arabia-bans-commercial-use-of-national-religious-symbols-in-new-decision); GAMR rules, Sept 2025: [Gulf News](https://gulfnews.com/world/gulf/saudi/saudi-arabia-enforces-strict-social-media-rules-to-curb-bullying-and-misinformation-1.500278245)
-- Saudi coffee renaming: [Gulf News 2022](https://gulfnews.com/world/gulf/saudi/saudi-arabia-arabic-coffee-renamed-saudi-coffee-1.1643662973387), [Gulf News 2024](https://gulfnews.com/world/gulf/saudi/saudi-arabia-mandates-renaming-arabic-coffee-to-saudi-coffee-1.1719565107674)
+- Saudi coffee renaming: [MoC direction, 30 Jan 2022](https://mc.gov.sa/ar/mediacenter/News/Pages/30-01-22-01.aspx), [Gulf News 2022](https://gulfnews.com/world/gulf/saudi/saudi-arabia-arabic-coffee-renamed-saudi-coffee-1.1643662973387), [Gulf News 2024](https://gulfnews.com/world/gulf/saudi/saudi-arabia-mandates-renaming-arabic-coffee-to-saudi-coffee-1.1719565107674)
 - Mother's Day 21 March: [Think with Google](https://www.thinkwithgoogle.com/intl/en-145/consumer-insights/consumer-trends/mothers-day-2022-mena); عيدية by transfer: [Al Jazeera](https://www.aljazeera.net/lifestyle/2026/5/27/بأكثر-من-لغة-العيدية-رسالة-حب-تكتب); condolence formula: [IslamQA](https://islamqa.org/?p=112084)
 - Year of AI (2026): [Al-Jazirah/SPA](https://www.al-jazirah.com/2026/20260311/ln13.htm), [Saudipedia](https://saudipedia.com/en/the-saudi-cultural-years-list)
 - Transcreation for the Gulf: [Campaign ME](https://campaignme.com/how-transcreation-fixes-what-translation-breaks-in-global-campaigns/)

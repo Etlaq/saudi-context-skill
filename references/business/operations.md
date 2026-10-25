@@ -18,6 +18,8 @@ Use this reference for company setup, employment, Saudization, residency workflo
 - HR question (leave, notice, probation, overtime, termination): explain the principle and cite the Labor Law concept (amended, with changes in force from 2025). Point to the Ministry of Human Resources and Social Development (HRSD) or Qiwa for the current entitlement; recommend counsel for terminations.
 - Payroll question: compare Mudad wage-protection records, GOSI contribution records and Qiwa contracts. Reconcile differences before diagnosing the payment issue; this review did not establish how often a mismatch causes payroll failures.
 - Hiring an expat: the steps run Qiwa (visa), then the MOFA visa, entry, Muqeem or Absher Business (Iqama), then Qiwa contract and GOSI registration. The company's Nitaqat band and its compliance status decide whether visas are available.
+- Household employer hiring a domestic worker (driver, housekeeper, nanny): use Musaned, not Qiwa, and the Domestic Workers Regulation, not the Labor Law hours (Domestic workers, below).
+- Outdoor or field work in summer: apply the midday sun ban and the employer's safety duties (Workplace safety and heat, below).
 - Startup or SME: check Monsha'at programmes, Kafalah-guaranteed finance, the Estrdad fee refund (registration closes end-2026) and the audit exemption before budgeting (Small business and startups, below).
 - Company setup: foreign (non-GCC) investors register with MISA. The Investment Law (Royal Decree م/19) replaced the MISA licence with registration from February 2025 (**verify**); activity-specific licences may still apply. The CR (Commercial Registration) is issued through the Saudi Business Center. Then come municipal and safety licences, and registration with ZATCA, GOSI, Qiwa and Mudad. Sector regulators add their own licences (SAMA, SFDA, CST and others).
 - Building software (HRMS, payroll, ERP): model the Unified National Number, Iqama and National ID, Hijri dates, and allowances (basic, housing, transport) as separate fields (employment record fields: `../localization/fields/sector-records.md`). Keep EOSB accruals as a liability. Treat integrations with official platforms as available only where documented APIs exist, such as Wathq for verified CR data.
@@ -64,6 +66,19 @@ Use this reference for company setup, employment, Saudization, residency workflo
 - Absence-from-work report (بلاغ انقطاع عن العمل), for absence without lawful cause of more than 30 days in a contract year or more than 15 consecutive days: it ends the contractual relationship, removes the worker from the employer's records, and cannot be withdrawn. The worker then has 60 days to transfer to a new employer (if in the Kingdom more than 12 months) or take final exit. After that the status becomes absent from work (متغيب عن العمل), both are blocked and the worker is treated as violating the regulations (HRSD 2022 procedure, **verify**). File one only with care.
 - Recurring costs (verify before budgeting): the expat levy, Iqama fees, the dependents fee and medical insurance.
 
+### Domestic workers (Musaned)
+- Musaned (مساند) is HRSD's platform for recruiting and contracting domestic workers. Contracting needs an activated Musaned account and an issued visa; the employer picks a recruitment office, accepts its offer and a CV, then chooses the insurer and books the contract insurance (HRSD service page, updated 10 Sep 2026).
+- The Domestic Workers Regulation (لائحة العمالة المنزلية ومن في حكمها), Ministerial Decision 40676 of 17/03/1445H, published 6 Oct 2023, replaced the 2013 regulation (Council of Ministers Decision 310). It took effect one year after issuance, per the decision.
+- Hours (Arts. 10–11): at most 10 actual working hours a day; no more than 5 consecutive hours without a break of at least 30 minutes, which does not count as work; at least 8 consecutive hours of daily rest; a paid weekly rest day of at least 24 consecutive hours, set in the contract on the ministry's templates. Work on that day earns a substitute day or cash, as agreed.
+- Contract term: fixed-term, and a contract with no stated term is treated as one renewable year; a missing written contract does not remove the worker's rights (HRSD explainer; the page did not load in this review, **unverified**).
+- Contract insurance: since 1 Feb 2024, insurance is included for the first 2 years of the contract for newly recruited workers contracted through Musaned; after that it is the employer's choice. It compensates the employer (recruitment costs if the worker is absent, absconds, dies or cannot work; repatriation on death) and the worker (accident disability; unpaid wages if the employer dies or is disabled). It is not health insurance.
+- Exit/re-entry and final exit for a domestic worker run through Absher Individuals, Labour Services (`../core/government-services.md`). Don't promise quarterly Iqama renewal for domestic workers; the 2021 quarterly scheme excluded them at launch (**verify** the category's live options).
+
+### Workplace safety and heat
+- Summer midday sun ban: work under direct sun is banned in all private-sector establishments from 12:00 to 15:00 (HRSD, 15 Jun–15 Sep 2026). It covers work in direct sun, not indoor work. The 2026 notice lists no exemptions. Dates are set each year: check HRSD's announcement before planning shifts (**verify**).
+- Re-plan field, delivery and construction shifts around the window. Violations are reported on HRSD's 19911 line or app.
+- The ban sits on top of the employer's general duties: safe work methods, protective equipment, heat-risk planning and rest. HRSD's workplace-safety page did not load in this review, so quote those duties from HRSD or the Labor Law, not from here (**unverified** detail).
+
 ### Key government platforms
 
 | Platform | Use it for |
@@ -71,6 +86,7 @@ Use this reference for company setup, employment, Saudization, residency workflo
 | Qiwa (قوى) | Establishment file, Nitaqat band, work visas, contract documentation, transfers |
 | GOSI (التأمينات الاجتماعية) | Registering employees, contributions, wage changes, injury claims |
 | Mudad (مدد) | Payroll and wage-protection (WPS) uploads |
+| Musaned (مساند) | Domestic-worker recruitment, contracts and contract insurance |
 | Muqeem / Absher Business | Expat Iqama issuance and renewal, exit/re-entry, final exit (dependants and individual services: `../core/government-services.md`) |
 | Balady (بلدي) | Municipal licences, signage, health certificates |
 | Etimad (اعتماد) | Government tenders, contracts, supplier payments |
@@ -86,7 +102,7 @@ Also relevant: Nafath (national login), MISA (foreign investment, RHQ), Najiz (l
 - Mixed workplaces are lawful and normal. Provide separate restrooms and prayer areas, an anti-harassment policy and a complaint channel.
 - Communication: WhatsApp is the default for quick coordination. Keep official decisions in email or the HRMS, and personal data out of group chats. Work messages default to text, with decisions in writing (`../language/communication-defaults.md` WhatsApp).
 - Government Relations Officer (GRO, معقّب): most companies have one, or use a provider, for platform work and in-person visits.
-- Summer midday outdoor-work ban: outdoor work in direct sun is banned around midday through the summer months. Re-plan field, delivery and construction shifts, and check each year's announcement for the dates.
+- Summer midday sun ban and shift planning: Workplace safety and heat, above.
 - Shop signs need Arabic, with any foreign-language name secondary. Follow the city's guide on Balady.
 
 ### HR letter outlines
@@ -98,7 +114,7 @@ Follow the company's approved templates where they exist, and the conventions in
 - Written warning (إنذار كتابي): the violation, described precisely, with its date; the date the employee was investigated and heard; the article of the company's approved work regulations that was breached; the consequence of a repeat; the appeal window; the employee's acknowledgement. **The penalty process requires written notice and a hearing.** Act promptly after discovering the violation, and check the statutory window. Recognition can be public; warnings, PIPs, rankings and attendance lists stay private; publish no individual performance league tables (**inferred**).
 
 ### Finance basics
-- Corporate bank accounts need the CR or Unified National Number, the Articles of Association, the MISA registration for foreign-owned companies (some banks still say "licence"), the National Address, signatories' IDs or Iqamas, and beneficial ownership details (UBO Rules in force 3 Apr 2025; `company-ownership.md`). Confirm the bank's KYC steps, signing options and expected processing time.
+- Corporate bank accounts need the CR or Unified National Number, the Articles of Association, the MISA registration for foreign-owned companies (some banks still say "licence"), the National Address, signatories' IDs or Iqamas, and beneficial ownership details (UBO Rules: MoC Decision 99 replaced the 2025 rules, **unverified**; `company-ownership.md`). Confirm the bank's KYC steps, signing options and expected processing time.
 - Payment rails: SARIE handles transfers, with instant payments available; SADAD is the bill-pay rail for most government fees. IBANs start with `SA` (see `../localization/fields/business-and-money.md`).
 - B2B terms are commonly 30 to 60 days, and longer with large corporates and government. Budget working capital for slow government receivables. Submit government claims on Etimad, with invoices cleared on Fatoora.
 - Books and audit: companies generally need a SOCPA-licensed auditor and IFRS as endorsed in KSA, and file financial statements on Qawaem. Keep books in Arabic or bilingual. Zakat and tax filings: `../compliance/tax-einvoicing.md`.
@@ -114,6 +130,8 @@ Follow the company's approved templates where they exist, and the conventions in
 - [ ] Hire plans model the Nitaqat band, with quotas looked up on Qiwa or HRSD.
 - [ ] Deadlines, audits and launches avoid the last ten days of Ramadan and Eid.
 - [ ] Platform integrations rest on documented APIs (such as Wathq); otherwise the portal step is manual.
+- [ ] Domestic workers are handled on Musaned under the Domestic Workers Regulation (10-hour cap, 8 hours' rest, weekly day off), not Qiwa.
+- [ ] Outdoor shifts from 15 Jun to 15 Sep avoid 12:00–15:00 direct sun, with the year's HRSD dates checked.
 - [ ] Corrective feedback, rankings and attendance stay private; work messaging defaults to text with written decisions.
 
 ## Sources
@@ -135,4 +153,6 @@ Check figures on HRSD, Qiwa, GOSI, Mudad, Muqeem, the Ministry of Commerce (MoC)
 - Monsha'at, Estrdad initiative: https://monshaat.gov.sa/en/node/360739 ; progress update (Aug 2026): https://www.monshaat.gov.sa/en/node/507371
 - Kafalah: https://www.kafalah.gov.sa/en/Pages/default.aspx ; SVC: https://svc.com.sa (secondary coverage of fund counts: https://sharikatmubasher.com/media-hub/news/21539897/report-svcs-total-committed-capital-records-sar-45-bn?lang=en)
 - GOSI, GCC nationals: UAE https://www.gosi.gov.sa/GOSIOnline/Emirati_Workers ; Oman https://www.gosi.gov.sa/GOSIOnline/Omani_Workers
+- HRSD, midday sun ban 2026: https://www.hrsd.gov.sa/media-center/news/تطبيق-قرار-حظر-العمل-تحت-أشعة-الشمس ; workplace safety (did not load Oct 2026): https://www.wide.hrsd.gov.sa/care-about-you/health-and-safety
+- Domestic workers: Musaned contracting service https://www.hrsd.gov.sa/ministry-services/services/خدمة-التعاقد-حسب-المواصفات ; regulation adoption decision (Umm al-Qura) https://www.uqn.gov.sa/details?p=23821 ; hours and weekly rest https://www.hrsd.gov.sa/تنظيم-العمل-ساعات-العمل-–-الراحة-الأسبوعية ; contract insurance (Dec 2023) https://www.hrsd.gov.sa/media-center/news/251220231 ; contract-term explainer (did not load Oct 2026) https://prod.hrsd.gov.sa/knowledge-centre/articles/64453
 - Official portals: https://qiwa.sa · https://www.gosi.gov.sa · https://mudad.com.sa · https://muqeem.sa · https://balady.gov.sa · https://business.sa · https://etimad.sa · https://zatca.gov.sa · https://misa.gov.sa · https://mc.gov.sa

@@ -37,7 +37,7 @@ How current is this: word meanings, politeness formulas, abbreviations and false
 | نطاقات | nitaqat | The Saudization banding programme | A proper noun, not "ranges" (`../business/operations.md`) | official, professional |
 | توطين / سعودة | tawtin / sa`wada | Saudization: reserving jobs for Saudis | In Saudi business «توطين» usually means Saudization, not software localisation; «سعودة» is the older everyday word | official / neutral spoken |
 | مقيم / مواطن | muqim / muwatin | Resident (expat) / citizen | Forms and eligibility rules split on this | official |
-| معقّب | mu`aqqib | Licensed agent who follows up government paperwork for a client | Not "follower" or "tracker". Formally works through a general-services office [verify] | neutral spoken |
+| معقّب | mu`aqqib | Agent who follows up government paperwork for a client | Not "follower" or "tracker"; not a lawyer, and signs nothing for the client without a power of attorney (`../business/official-documents.md`). Licensing **unverified** | neutral spoken |
 | تفويض | tafwid | Delegation of a service right on a platform (Absher, Qiwa, Najiz) | Narrower than «وكالة» (power of attorney, `../business/official-documents.md`) | official |
 | خطاب تعريف بالراتب | khitab ta`rif bil-ratib | Salary certificate letter from the employer | Shape: `../business/operations.md` | professional |
 | شهادة الزكاة | shahadat al-zakat | ZATCA zakat (and tax) compliance certificate | Needed for tenders and Etimad (`../business/sales-ecommerce.md`) | official |
@@ -74,22 +74,22 @@ English abbreviations used locally (full names and domains: `../core/government-
 | مشوار | mishwar | An errand or short trip | «عندي مشوار» = I have to run somewhere | neutral spoken |
 | واسطة | wasta | Using connections to get something done | Negative in public talk; never a marketing angle | neutral spoken |
 | بقالة / تموينات | baqala / tamwinat | Neighbourhood grocery shop | «تموينات» is common on shop signs; «بقالة» is pan-Saudi | neutral spoken |
-| مقاضي | maqadi | Grocery or household shopping | «مقاضي البيت»; MSA «مشتريات» | neutral spoken, Najdi-leaning [verify] |
+| مقاضي | maqadi | Grocery or household shopping | «مقاضي البيت»; MSA «مشتريات». MoH titled its 2026 Ramadan shopping guide «مقاضي رمضان»; don't treat it as Najdi only | neutral spoken |
 | مكيّف | mukayyif | Air conditioner | Not «تكييف» in speech | neutral spoken |
 | استراحة | istiraha | A rented or private rest house with a yard for gatherings | Not a highway rest stop | neutral spoken |
-| كشتة | kashta | Outing to the desert or countryside with tent and fire | Central and northern; widely understood [verify] | casual, regional |
+| كشتة | kashta | Outing to the desert or countryside, often a picnic or camp; not necessarily overnight | Current and widely understood; NCVC's 2025 camping guide «دليل الكشتة» uses it. Regional origin [verify] | casual |
 | طلعة | tal`a | An outing; going out with friends | «طلعة بر» = desert outing | casual |
 | سالفة / سواليف | salfa / sawalif | A story, the matter / chatting | «وش السالفة؟» = what's going on? | casual |
 | فزعة | faz`a | Rallying to help someone in need | Positive community value | neutral spoken |
 | مقلب | maqlab | A prank | Not a dump («مكبّ») | casual |
 | هياط | hiyat | Showy boasting, wasteful display | Negative; use only to criticise it | casual |
 | فلّة / شقة / عمارة | filla / shaqqa / `imara | Villa / flat / apartment building | «عمارة» here is a building, not architecture; MSA spells «فيلا» | neutral spoken |
-| عزيمة | `azima | An invitation to a meal, a feast | Hijazi often «عزومة» [verify] | neutral spoken |
+| عزيمة | `azima | An invitation to a meal, a feast | «عزومة» is also attested; a Hijazi/Najdi split is **unverified**. In MSA «عزيمة» also means resolve | neutral spoken |
 | عيدية | `idiyya | Eid money gift, mainly to children | Copy rules: `copywriting.md` (Seasonal copy) | neutral spoken |
 | قطّة | qatta | Pooling money, splitting the bill | «نسوّي قطّة» | casual |
 | جمعية | jam`iyya | (1) Rotating savings circle among friends or colleagues; (2) a registered association or co-op | Context decides; not always a charity | neutral spoken / official |
 | ربع / خوي | rab` / khawi | Friends / a buddy | «ربعك» appears in CTAs (`copywriting.md`) | casual |
-| وايت | wayt | Water tanker truck | Not the colour | neutral spoken [verify] |
+| وايت | wayt | Water tanker truck | Not the colour. GASTAT writes «صهريج (وايت)»; in service copy say «وايت مياه» or «صهريج مياه» | neutral spoken |
 
 ### Politeness and service formulas
 
@@ -150,11 +150,11 @@ Tatweel (ـ) outside these fixed forms: `copywriting.md` (Typography).
 |---|---|---|
 | «يوم بدينا» | Founding Day identity, 22 Feb | Not National Day (`copywriting.md`) |
 | «عزّنا بطبعنا» | National Day identity used in 2025–2026 | Renewed periodically; use GEA's current one (`copywriting.md`) |
-| «همة حتى القمة» | A national slogan tied to Vision-era pride | **unverified**: year and owner not confirmed; don't use as current |
+| «همة حتى القمة» | National Day identity for the 89th National Day (2019, GEA), also used in 2020 | A past identity, not an evergreen or Vision 2030 slogan; don't use as current |
 | صنع في السعودية / Saudi Made | Local-product programme and logo | Members only (`../business/marketing.md`) |
 | «المملكة» | Saudi Arabia, after first mention | Also a brand and tower name in Riyadh; context decides |
 | موسم الرياض / Riyadh Season | GEA's entertainment season, roughly Oct–Mar | Not religious; dates from the organiser (`../sectors/tourism-hospitality.md`) |
-| القهوة السعودية | Saudi coffee: light roast with cardamom, from a dallah | 2022 was the Year of Saudi Coffee (Saudipedia); say «القهوة السعودية» rather than "Arabic coffee". Shaking the cup signals "enough" |
+| القهوة السعودية | Saudi coffee: light roast with cardamom, from a dallah | 2022 was the Year of Saudi Coffee (Saudipedia); say «القهوة السعودية» rather than "Arabic coffee"; MoC directed businesses to use it in product naming since 2022, but not as a trade name (`../business/business-culture.md`). Shaking the cup signals "enough" |
 | الإبل / الصقور | Camels / falcons | Heritage and sport, not props; 2024 was the Year of Camels (Saudipedia). Imagery: `../business/business-culture.md` |
 | البر، المخيّم، الربيع | Desert outings, camps, the spring season | Winter camping is ordinary leisure (see كشتة) |
 | البلد | Historic Jeddah (Al-Balad) | Elsewhere «البلد» means town or country |
@@ -168,10 +168,10 @@ Usage rules (where it is allowed): `copywriting.md`; keyword variants: `../local
 | 2 | ء / أ | so2al (سؤال) | Pan-Arab |
 | 3 | ع | 3ndna (عندنا) | Pan-Arab; 3' = غ in some writers |
 | 5 | خ | 5alas (خلاص) | Gulf and Saudi; Levantine writers use kh |
-| 6 | ط | ta6beeq (تطبيق) | Gulf and Saudi [verify]; 6' = ظ |
+| 6 | ط | ta6beeq (تطبيق) | Gulf and Saudi (secondary-only); 6' = ظ |
 | 7 | ح | 7ayak (حيّاك) | Pan-Arab |
-| 8 | غ | 8ali (غالي) | Gulf [verify] |
-| 9 | ص | 9a7 (صح) | Gulf and Saudi [verify]; 9' = ض |
+| 8 | ق said /g/, or غ | 8al (قال) | Writers differ: a Saudi corpus study records 8 for ق said /g/ and 3' for غ (secondary-only). Accept both readings in search |
+| 9 | ص | 9a7 (صح) | Gulf and Saudi (secondary-only); 9' = ض |
 
 Where it appears: usernames, hashtags, gaming, youth chat and search queries. Never in UI, customer service or official text.
 
@@ -208,7 +208,7 @@ Where it appears: usernames, hashtags, gaming, youth chat and search queries. Ne
 - [ ] Ambiguous abbreviations (م، ص، الرقم الموحد) are read from position and context.
 - [ ] Colloquial words appear only in conversational copy, and regional words only for that region; [verify] rows were reviewed by a native Saudi speaker or listed for review.
 - [ ] كفيل appears only as history or quoted speech; current transfer rules come from `../business/operations.md`.
-- [ ] Slogans and themed years are the current ones from their owner; «همة حتى القمة» stays **unverified**.
+- [ ] Slogans and themed years are the current ones from their owner; «همة حتى القمة» appears only as a past National Day identity.
 - [ ] No offensive or demeaning slang.
 
 ## Sources
@@ -216,5 +216,7 @@ Where it appears: usernames, hashtags, gaming, youth chat and search queries. Ne
 Word meanings are **general knowledge** from Saudi usage; regional and slang rows need native review. Check authority names against `../core/government-directory.md` and statute names against uqn.gov.sa.
 
 - Saudi themed years, including 2022 Year of Saudi Coffee and 2024 Year of Camels (fetched 24 Oct 2026): https://saudipedia.com/en/the-saudi-cultural-years-list
-- National Day slogans: the Saudipedia page returned HTTP 429 on 24 Oct 2026, so «همة حتى القمة» is unconfirmed. Check GEA or SPA.
+- «همة حتى القمة» as the 89th National Day identity (SPA, 2019; read 25 Oct 2026): https://www.spa.gov.sa/1969388 ; 2020 use (HRSD): https://www.hrsd.gov.sa/sites/default/files/2022-09/hrsd61.pdf
+- Attested usage: «مقاضي رمضان» (MoH, 17 Feb 2026; read 25 Oct 2026) https://www.moh.gov.sa/ministry/mediacenter/news/pages/news-2026-02-17-001.aspx ; «دليل الكشتة» (NCVC 2025) https://ncvc.gov.sa/ar/Documents/camping2025/CampingCaravanGuide2025.pdf ; «صهريج (وايت)» (GASTAT Household Environment Survey 2019) https://www.stats.gov.sa/sites/default/files/Household%20Environment%20Survey%202019%20AR.pdf ; «عزومة» (Al-Jazirah, 2010) https://www.al-jazirah.com/2010/20100909/cu12.htm ; معقّب as a paperwork service (vendor) https://www.mueaqib.com.sa/
+- Arabizi in Saudi usage: Al-Ageel (2016), *Requesting Behaviour of Saudi Arabian Women*, table 7.1, https://core.ac.uk/download/pdf/43495175.pdf (not retrievable on 25 Oct 2026)
 - Labour Reform Initiative, Nitaqat and Kafalah: sources in `../business/operations.md`. Procurement terms: `../business/sales-ecommerce.md`.

@@ -53,7 +53,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 
 ### Logistics and imports
 - Set delivery promises from carrier coverage and measured fulfilment times. Publish them by region; use a free-shipping threshold only when the economics support it.
-- Cross-border buying is common: 55% of online buyers (a share of buyers, not spend) also bought from international sites (CST, secondary-only). Compete on delivery time, Arabic support and local returns (**inferred**). Don't state customs de minimis rules without a current ZATCA source.
+- Cross-border buying is common: 55.4% of online shoppers (a share of shoppers, not spend) bought from international sites, against 95.3% from local ones (CST *Saudi Internet 2025*, **verify**). Compete on delivery time, Arabic support and local returns (**inferred**). Don't state customs de minimis rules without a current ZATCA source.
 - Offer carrier pickup for returns and refund quickly; slow refunds become complaints.
 - Imports: clearance through ZATCA customs (VAT applies even on small consignments), conformity certificates via SABER for most consumer products, and SFDA registration for food, cosmetics, supplements and medical goods.
 
@@ -169,6 +169,6 @@ E-commerce, consumer and franchise rules: MoC. Procurement: Ministry of Finance 
 - MoC complaints, Q3 2026 (Sabq): https://sabq.org/article/7omswt4 ; (Slaati): https://slaati.com/2026/10/20/p2874618.html
 - SAMA, electronic payments 2025: https://sama.gov.sa/en-US/MediaCenter/News/Pages/news-1139.aspx ; contactless (MEA Tech Watch): https://meatechwatch.com/?p=25062 ; mada e-commerce 2025 (Okaz): https://www.okaz.com.sa/economy/na/2228181
 - SAMA BNPL rules: https://www.sama.gov.sa/en-US/RulesInstructions/FinanceRules/BNPL_rules_en.pdf ; Sharia-compliant share (AGBI/Fitch): https://www.agbi.com/banking-finance/2026/02/saudi-arabia-to-lead-surge-in-islamic-finance/
-- CST online buying (Zawya): https://www.zawya.com/en/business/local-retailers-account-for-95.3-of-online-purchases-in-saudi-arabia-419409
+- CST online shopping, *Saudi Internet 2025*: https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-25 ; press (Zawya): https://www.zawya.com/en/business/local-retailers-account-for-95.3-of-online-purchases-in-saudi-arabia-419409
 - Delivery orders Q4 2025 (Mubasher): https://sharikatmubasher.com/news/article/21528275/saudi-delivery-sector-tops-124-mn-orders-in-q4-2025?lang=en ; Keeta share (Redseer): https://redseer.com/articles/keeta-has-gained-10-market-share-in-ksa-whats-next/ ; Cenomi Q1 2026 (Tadawul): https://www.saudiexchange.sa/Resources/fsPdf/30893_1381_2026-05-03_07-01-17_en.pdf
 - Souq bargaining and gold pricing (Fox/AP): https://www.foxnews.com/world/swords-incense-and-jewelry-draw-bargain-hunters-and-auction-bidders-to-outdoor-saudi-market

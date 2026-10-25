@@ -21,7 +21,7 @@ How current is this: history, geography, climate patterns and the shape of gover
 | "About Saudi Arabia" page, pitch deck background, explainer | Use the timeline and structure below; cite official sources; keep it short and neutral |
 | A form or dataset with regions or cities | Use the IDs in `../localization/fields/lists.md`; this file only explains what places are |
 | Scheduling outdoor work, events, deliveries or shoots | Check the season and climate notes below and the summer work ban in `../business/operations.md` |
-| Selling hardware or appliances | Treat voltage, frequency and plug type as **unverified** here; check SASO before writing specs |
+| Selling hardware or appliances | 230 V, 60 Hz, Type G plugs (Electricity row below); check the product's SASO conformity rules before writing specs |
 | National Day, Founding Day or Flag Day content | Dates in `calendar-time.md`; framing in `../language/copywriting.md`; flag and emblem rules in `../business/business-culture.md` |
 | Travel, pilgrim or holy-city content | Entry rules and seasons in `../sectors/tourism-hospitality.md` |
 | A question on how laws are made | `../compliance/legal-system.md` |
@@ -110,7 +110,7 @@ What this means for business (**inferred**):
 | Time | Asia/Riyadh, UTC+3, no daylight saving; week starts Sunday, weekend Friday–Saturday | `calendar-time.md` |
 | Calendar | Gregorian for most business; Hijri (Umm al-Qura) in official and religious contexts | `calendar-time.md` |
 | Driving | Right-hand traffic, left-hand-drive cars; speeds in km/h | |
-| Electricity | Type G sockets as the national standard, with older socket types in older buildings; 230 V, 60 Hz (**unverified**: not fetched; check SASO before writing product specs) | saso.gov.sa |
+| Electricity | 230/400 V, 60 Hz (Gulf low-voltage regulation, SASO). National plug: Type G, three rectangular pins, fused 13 A. Older buildings may still have 127/220 V supply and other sockets; the transition has no confirmed end date | saso.gov.sa |
 | Measures | Metric; fuel in litres, land in square metres, gold in grams | |
 | Phone | +966; mobiles start 05 locally | `../localization/fields/contact-and-address.md` |
 | Internet | `.sa`, `.com.sa` and `.السعودية` via SaudiNIC | `../localization/search-and-discovery.md` |
@@ -148,7 +148,7 @@ Example (**inferred**): an "About Saudi Arabia" slide for investors should read 
 - [ ] Region names and spellings match `../localization/fields/lists.md`; 13 regions.
 - [ ] Officeholders described by post, holder checked on SPA; the Crown Prince as Prime Minister checked if stated.
 - [ ] History neutral, dates as above; Founding Day and National Day kept distinct.
-- [ ] Peg rate, electrical specs, emergency numbers and project status carry their labels or were checked.
+- [ ] Peg rate, emergency numbers and project status carry their labels or were checked; electrical specs allow for legacy 127/220 V buildings.
 - [ ] Audience not assumed Saudi or Muslim; holy-city entry stated correctly.
 - [ ] Flag, emblem and anthem use passes `../business/business-culture.md`.
 - [ ] Outdoor plans checked against season, Hajj and the summer work ban.
@@ -162,7 +162,7 @@ Check officeholders and royal orders on SPA (spa.gov.sa, loads from abroad) and 
 - Basic Law, Council of Ministers Law, Shura Council Law: links in `../compliance/legal-system.md` Sources
 - Saudi Press Agency: https://www.spa.gov.sa/ ; Umm al-Qura: https://www.uqn.gov.sa/
 - National Center for Meteorology: https://ncm.gov.sa/
-- SASO (electrical standards): https://saso.gov.sa/ ; SAMA (exchange rate): https://www.sama.gov.sa/
+- SASO: Gulf low-voltage regulation (230/400 V, 60 Hz; fetched 25 Oct 2026): https://www.saso.gov.sa/en/Laws-And-Regulations/Technical_regulations/Documents/Gulf-Technical-Regulation-for-Low-Voltage-Electrical-Equipment-and-Appliances-BD-142004-01.pdf ; plugs and sockets campaign (Type G, 127 V phase-out): https://www.saso.gov.sa/ar/consumer_awareness/awareness_campaigns/plugs_and_sockets_campaign/Pages/campagine_about.aspx ; SAMA (exchange rate): https://www.sama.gov.sa/
 - Vision 2030: https://www.vision2030.gov.sa (blocked from abroad)
 - To check general-knowledge history (first and second states, 1902, 1932, Dammam No. 7, reign dates): Darah, King Abdulaziz Foundation, https://www.darah.org.sa/ ; Saudi Aramco history, https://www.aramco.com/ ; Saudipedia, https://saudipedia.com/
-- Unverified here: the Sept 2022 royal order naming the Crown Prince Prime Minister; voltage, frequency and plug types; the 911 rollout; Madinah's current entry boundary; the Vision 2030 launch date (secondary-only).
+- Unverified here: the Sept 2022 royal order naming the Crown Prince Prime Minister; the 911 rollout; Madinah's current entry boundary; the Vision 2030 launch date (secondary-only).
