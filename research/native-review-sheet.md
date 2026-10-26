@@ -1,0 +1,367 @@
+# Native review sheet
+
+For a native Saudi copywriter or editor. Generated 26 Oct 2026 (line numbers as of that date; search the quoted text if they have moved) from every line the skill marks **[verify]**, plus the glossary terms and sample lines listed for review in `research/coverage-gaps.md`.
+
+**How to fill it in.** For each item, tick the boxes and write a better line if needed. Judge the Arabic only; the English is context. Say which region you are from, since some answers vary by region. When done, send the sheet back; the maintainer updates the line in the named file and removes its [verify] mark, or keeps it with your note.
+
+Reviewer: ______  Region / city: ______  Date: ______
+
+## Questions for each item
+
+1. **Natural?** Would a Saudi say or write this, in this channel?
+2. **Register?** Is the level right (spoken Saudi vs MSA, formal vs casual)?
+3. **Change?** Your version, or "keep".
+
+
+## `business/consumer-apps.md`
+
+### 1. Classifieds and marketplaces (line 43)
+
+> «سوم» = a buyer's offer; «على السوم» = no fixed price, offers invited; «السوم وصل» = the current highest offer (unverified); «السعر عند التواصل»; «حد» = firm price; «حراج السيارات» = the physical used-car market.
+>
+> Question: are these meanings right, and is «السوم وصل» used?
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `business/vision-2030.md`
+
+### 2. Example (line 116)
+
+> Better: «يسهم المشروع في مؤشر [اسم المؤشر] ضمن [اسم البرنامج]، عبر تدريب 120 مواطنًا وتوطين 35٪ من الإنفاق التشغيلي خلال سنتين.»
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `core/everyday-life.md`
+
+### 3. Housing (line 52)
+
+> - Listing shorthand : «شقة ٣ غرف وصالة ومجلس، مطبخ راكب، مكيفات راكبة، مدخل مستقل». «مطبخ راكب» means the kitchen is fitted; unfurnished units often come without kitchen cabinets or air conditioners, so this matters (de facto). Size is given in square metres; prices as annual rent.
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 4. Examples (line 128)
+
+> Rental card : «شقة للإيجار – حي النرجس، الرياض | ٣ غرف وصالة ومجلس مع مدخل مستقل | مطبخ راكب، مكيفات | للعوائل | الإيجار السنوي يُدفع على دفعتين عبر إيجار». Store rooms, majlis, entrance, kitchen and AC, tenant type and payment schedule as structured fields, not just text (inferred).
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `examples/b2g-letter.md`
+
+### 5. Cover email (bilingual, Arabic block first (line 114))
+
+> Notes: send in Riyadh business hours, Sunday to Thursday, outside Ramadan's last ten days and Eid; attach the signed letter as PDF with the Arabic font embedded. The office director's title («سعادة») is an assumption . Follow up by phone or email after about two weeks; a voice note is not a confirmation (`../business/business-culture.md`).
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 6. Slop and register pass (line 120)
+
+> -  «والتوجيه بإحالة المقترح إلى الجهة المختصة» as the request formula; an alternative is «والإيعاز بما يلزم».
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `examples/landing-page.md`
+
+### 7. Checks run (line 118)
+
+> - «اللي» in two benefit headings is spoken Saudi; switch to «الذي» if the brand voice is MSA throughout .
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `examples/ramadan-campaign.md`
+
+### 8. 20 s script (Snap / TikTok, 9:16, sound-on (line 28))
+
+> Problem → turn · 2–6 s · Host (man, thobe) in a parked car in evening traffic, sighs, picks up phone · VO: «الزحمة طويلة، والعزيمة عندك الليلة.» · "Traffic's long, and you're hosting tonight."
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 9. 20 s script (Snap / TikTok, 9:16, sound-on (line 29))
+
+> Product in use · 6–15 s · Thumb opens Zadna (Arabic UI, RTL), taps «سفرة العائلة», then «اطلب»; tracking map; rider at the door hands the bag over with the right hand; host's sister lays dishes and dates on the mat · VO: «افتح زادنا، اختر سفرة العائلة، وتابع طلبك لين يوصل بابك.»  · Text: «تتبّع طلبك لحظة بلحظة» · "Open Zadna, pick the family table, and track it to your door."
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 10. Push (neutral Saudi spoken, marketing opt-in only (line 85))
+
+> 1 · 15:30, days 1–7 · باقي ساعتين على الإفطار… وش ودّك تطلب؟ 🍲 · Two hours to iftar… what are you in the mood for?
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 11. Push (neutral Saudi spoken, marketing opt-in only (line 86))
+
+> 2 · 23:00, days 1–7 · سحورك يوصلك والتوصيل علينا، للطلبات فوق 60 ر.س · Suhoor at your door, delivery on us, orders over SAR 60
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `examples/signup-flow.md`
+
+### 12. Consent text (line 89)
+
+> > بالمتابعة توافق على [الشروط والأحكام]، وتقرّ بأنك اطّلعت على [إشعار الخصوصية].
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 13. Slop and register pass (line 121)
+
+> -  «الاسم كما تحب أن نناديك» (placeholder warmth in MSA; a Saudi reviewer may prefer «وش نناديك؟» for a casual brand).
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `examples/store-policies.md`
+
+### 14. Slop and register pass (line 90)
+
+> -  «ما لا يشمله العدول» as the exclusions heading; a lawyer may prefer «الحالات المستثناة من حق العدول».
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `language/communication-defaults.md`
+
+### 15. Same message, three contexts (line 94)
+
+> - Consumer banner: «الليلة من 1 إلى 3 صباحًا بنوقف التطبيق للصيانة. نرجع الساعة 3.»  Use the full date on the screen, and promise the restart time only when operations can confirm it.
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `language/copywriting.md`
+
+### 16. Principles (line 43)
+
+> - Rhythm and saj'. Short, parallel, lightly rhymed lines stick. Examples: «وفّر أكثر، وعيش أكثر» (*Save more, live more*); «اطلب بضغطة، ويوصلك بلحظة» (*Tap to order, here in a moment*) . One rhyme per line; forced saj' sounds dated.
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 17. Reusable formulas (line 67)
+
+> Question → answer · تبي تدفع على راحتك؟ قسّمها على 4 · هل تفضّل الدفع على مراحل؟ قسّط على 4 دفعات · Pay at your pace? Split it in 4
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 18. Reusable formulas (line 77)
+
+> - Payment pending or outcome unknown (timeout, no provider answer): «نتحقق من حالة الدفع، وسنُعلمك بالنتيجة. لا تُعِد المحاولة الآن» (*We're checking your payment and will let you know; don't retry yet*) . State refund timing only when confirmed by the provider and policy; states: `../business/sales-ecommerce.md`.
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 19. Seasonal copy (line 137)
+
+> Eid al-Fitr / al-Adha · Joyful, greetings first · «عيدكم مبارك، وعساكم من عوّاده» · «عيديتك علينا 🎁» · «تقبّل الله منا ومنكم». Show Adha without slaughter; keep the Day of Arafah free of flash sales. عيدية goes mainly to children and is moving to bank and app transfers (secondary-only): «عيديتك توصل بتحويل» ; never frame عيدية as credit (inferred).
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 20. Seasonal copy (line 145)
+
+> Imported occasions · Reframe, don't import (inferred) · «عروض الشتاء» rather than Christmas; gifting "for someone you love" rather than Valentine's romance; «ليلة رعب»  rather than «هالوين» in Arabic headlines. Tiers: `../business/cultural-differences.md`.
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `language/glossary.md`
+
+### 21. Government and administrative terms (line 40)
+
+> معقّب · mu`aqqib · Agent who follows up government paperwork for a client · Not "follower" or "tracker"; not a lawyer, and signs nothing for the client without a power of attorney (`../business/official-documents.md`). Licensing unverified · neutral spoken
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 22. Everyday words in life and business (line 77)
+
+> مقاضي · maqadi · Grocery or household shopping · «مقاضي البيت»; MSA «مشتريات». MoH titled its 2026 Ramadan shopping guide «مقاضي رمضان»; don't treat it as Najdi only · neutral spoken
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 23. Everyday words in life and business (line 80)
+
+> كشتة · kashta · Outing to the desert or countryside, often a picnic or camp; not necessarily overnight · Current and widely understood; NCVC's 2025 camping guide «دليل الكشتة» uses it. Regional origin · casual
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 24. Everyday words in life and business (line 87)
+
+> عزيمة · `azima · An invitation to a meal, a feast · «عزومة» is also attested; a Hijazi/Najdi split is unverified. In MSA «عزيمة» also means resolve · neutral spoken
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 25. Everyday words in life and business (line 92)
+
+> وايت · wayt · Water tanker truck · Not the colour. GASTAT writes «صهريج (وايت)»; in service copy say «وايت مياه» or «صهريج مياه» · neutral spoken
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 26. False friends and common mistranslations (line 187)
+
+> معاملة · treatment · A government transaction or file being processed  (`transcreation.md`)
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `language/transcreation.md`
+
+### 27. Brand voice guide template (line 73)
+
+> Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bean subscription; sample lines ):
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 28. Brand voice guide template (line 85)
+
+> نتجنب:              «بريميوم»، «تجربة فريدة»، «رحلة القهوة»
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 29. Brand voice guide template (line 86)
+
+> الأرقام:            غربية 0-9
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 30. Brand voice guide template (line 87)
+
+> إعلان:              «قهوتك محمّصة هالأسبوع، وتوصلك قبل ما يخلص كيسك»
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 31. Brand voice guide template (line 88)
+
+> إشعار:              «حصتك من البن طلعت للتوصيل ☕»
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 32. Termbase (line 100)
+
+> Add to cart · إضافة إلى السلة · ضيف للعربة · Button rule is مصدر (`dialects.md`); many Saudi stores ship «أضف إلى السلة»
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 33. Termbase (line 106)
+
+> Promo code · كود الخصم / رمز الخصم · الرمز الترويجي · كوبون also common; pick one per product
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 34. Termbase (line 109)
+
+> Wishlist · المفضلة · قائمة الأمنيات
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 35. Termbase (line 121)
+
+> Plan · الباقة · البلان · خطة in SaaS pricing pages
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 36. Termbase (line 134)
+
+> IBAN · رقم الآيبان · Formal: رقم الحساب الدولي (IBAN)
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 37. Termbase (line 137)
+
+> Transaction · العملية / العمليات · المعاملة · معاملة is a government transaction  (`glossary.md`)
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+### 38. Termbase (line 138)
+
+> Download / upload · تنزيل / رفع · داونلود · «حمّل التطبيق» is the usual store CTA; some style guides use تحميل for upload; pick one pair per product
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+
+## `sectors/capital-markets.md`
+
+### 39. Investment content, finfluencers and apps (line 110)
+
+> «هذا المحتوى لأغراض تعليمية فقط ولا يُعدّ توصية أو استشارة استثمارية. تحقّق من ترخيص أي جهة لدى هيئة السوق المالية قبل التعامل معها.»
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+

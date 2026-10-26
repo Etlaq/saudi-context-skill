@@ -1,6 +1,6 @@
 ---
 name: saudi-context
-description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, or poetry for Saudi readers; marketing, sales or business in KSA; building and launching Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership; Saudi law, contracts, courts and Najiz; ministries, government services (Absher, Iqama, traffic, Sehhaty) and government domains; official documents (POAs, deeds, attestation, Apostille); Vision 2030 and giga-projects; everyday life and Saudi terminology; Ramadan or holiday scheduling.
+description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, voice-over or Arabic speech AI, or poetry for Saudi readers; marketing, sales or business in KSA; building and launching Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership; Saudi law, contracts, courts and Najiz; ministries, government services (Absher, Iqama, traffic, Sehhaty) and government domains; official documents (POAs, deeds, attestation, Apostille); Vision 2030 and giga-projects; everyday life and Saudi terminology; business electricity and water tariffs; Ramadan or holiday scheduling.
 ---
 <!-- Maintenance: last reviewed 2026-10-25. Review procedure: README.md, "Maintenance". -->
 
@@ -44,6 +44,7 @@ Load only what the task needs. For a general or unclear request start with `core
 - `language/poetry.md`: quoting, commissioning or drafting verse
 - `language/religious-text.md`: Quran, tafsir, hadith via MCP, citation, grades
 - `business/content-production.md`: social and video scripts, creator briefs, calendar, community replies, AI media
+- `language/speech-technology.md`: Arabic speech-to-text and text-to-speech vendors, testing for Saudi dialect, voice cloning consent, transcripts and subtitles
 
 **Business and markets**
 - `business/marketing.md`: audiences, channels, campaign calendar, ad licensing, performance marketing, landing pages
@@ -56,6 +57,7 @@ Load only what the task needs. For a general or unclear request start with `core
 - `business/cultural-differences.md`: region, generation, expats, adapting content from other markets
 - `business/company-ownership.md`: cap tables, share classes, transfers, UBO, ESOPs, SAFEs, family companies
 - `business/official-documents.md`: IDs, CR, POAs, deeds, notarisation, attestation, Apostille, verification
+- `business/energy-utilities.md`: business electricity and water tariffs (2027 changes), connection charges, rooftop solar, district cooling
 - `sectors/*.md`: food and beverage, real estate, tourism, fintech, healthcare, education, logistics, media
 - `sectors/capital-markets.md`: Tadawul, IPOs, foreign ownership caps, investing abroad, investment content
 
@@ -74,6 +76,7 @@ Load only what the task needs. For a general or unclear request start with `core
 - `localization/fields/*.md`: one field's shape (ID, contact, address, CR/VAT/IBAN, sector records, lists)
 - `localization/license-plates.md`: reading, entry, storage, ALPR
 - `scripts/README.md` (repo root): tested validators and normalisers
+- `data/README.md` (repo root): CSVs of regions, IBAN bank codes and public holidays 2026–2028 (future Eids provisional)
 - `core/tools.md`: live tools and MCP servers (Quran, hadith, poetry, Hijri, statistics, company and address data)
 
 **Examples** (`examples/*.md`): Ramadan campaign, landing page, sign-up flow, B2G letter, store policies.

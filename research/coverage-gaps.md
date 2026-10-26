@@ -1,6 +1,6 @@
 # Coverage gaps and verification backlog
 
-Maintainers only. What the skill does not yet cover well, what was written without live confirmation, and where to verify it. Updated 25 Oct 2026: the expanded healthcare, education, transport and logistics, and media modules are now routed. Verification is partial; the latest evidence is in `research/reports/verification-2026-10-24.md`, `research/reports/currency-review-2026-10-25.md` and `research/reports/Arabic LLM landscape October 2026.md`.
+Maintainers only. What the skill does not yet cover well, what was written without live confirmation, and where to verify it. Updated 26 Oct 2026: the time-sensitive dates and every backlog area below were checked or attempted. Verification remains partial. See `reports/verification-2026-10-26.md` for changes, current items and source-access failures; earlier evidence remains in `reports/verification-2026-10-24.md`, `reports/currency-review-2026-10-25.md` and `reports/Arabic LLM landscape October 2026.md`.
 
 ## Why some content is unconfirmed
 
@@ -12,19 +12,22 @@ The October 2026 expansion ran after the session's web-search budget was spent. 
 |---|---|---|---|
 | Government services | Family-visit visa entry and stay conditions; the foreign-licence recognition list; dependant-levy changes; Najm accident-attendance scope; current Premium Residency product eligibility beyond the published tiers | absher.sa, saher.gov.sa, pr.gov.sa, moi.gov.sa | Yearly or on policy change |
 | Social support | Remaining Citizen's Account criteria; live product eligibility beyond the verified statutory exceptions and published job-search allowance payment schedule | ca.gov.sa, sbis.hrsd.gov.sa | Yearly |
-| Islam in practice | 2010 royal order on fatwa; any legal penalty for public eating in Ramadan; SFDA halal import scope; AAOIFI adoption by SAMA | alifta.gov.sa, laws.boe.gov.sa, sfda.gov.sa, sama.gov.sa | Rarely |
-| Vision 2030 | The Line's revised scope; club ownership changes; renewables and hydrogen targets | vision2030.gov.sa, pif.gov.sa, spa.gov.sa | Programme changes every few years |
-| Everyday life | SIM-per-ID caps; scholarship programme form | cst.gov.sa, moe.gov.sa | Yearly |
-| Country primer | Madinah entry boundary for non-Muslims | spa.gov.sa, official announcements | Rarely |
+| Islam in practice | Fatwa order number and Hijri date confirmed by SPA; suffix, exception text and current status remain open. Public-eating Ramadan penalty and blanket AAOIFI adoption still unconfirmed; keep checking current SFDA halal scope | alifta.gov.sa, laws.boe.gov.sa, sfda.gov.sa, sama.gov.sa | Rarely |
+| Vision 2030 | The Line's revised scope; other club ownership changes after the Al-Hilal closing announcement (secondary-only) and official five-club offering; current renewables and hydrogen targets and implementation beyond historical announcements | vision2030.gov.sa, pif.gov.sa, spa.gov.sa | Programme changes every few years |
+| Everyday life | SIM-per-ID caps remain open. Scholarship tracks and Qabool/Safeer routing rechecked 26 Oct; recheck each admission cycle | cst.gov.sa, moe.gov.sa | Yearly |
+| Country primer | Madinah's mapped boundary remains open; eVisa terms §12.2 wording confirmed 26 Oct in the owner, core/islam-in-practice.md | visa.visitsaudi.com, spa.gov.sa, official announcements | Rarely |
 | Consumer apps | Periodic refresh of operator status, ownership and Saudi availability; earlier source checks do not establish future status | App stores, company sites | Quarterly |
 | Glossary | Native review of [verify] terms (مقاضي، كشتة، عزومة، وايت، معقّب، Arabizi 6/8/9) | Native Saudi reviewer | Rarely |
 | Capital markets | Final adoption of pending drafts (foreign-market dealing rules, IPO underwriting) and any ownership-cap change; proposed dates stay conditional until adopted | cma.gov.sa | Monthly in 2026 |
 | Legal | Enforcement Law M/237 and procurement-law commencement; final status of consumer-protection and AI law drafts on Istitlaa | laws.boe.gov.sa, uqn.gov.sa, istitlaa.ncc.gov.sa | Monthly |
-| Arabic models | Current BALSAM leaderboard tables, OALL refresh, exact checkpoint licences and actual Saudi endpoint processing locations | benchmarks.ksaa.gov.sa, huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard; research report for access limits | Quarterly |
+| Arabic models | BALSAM and OALL tables accessible 26 Oct; exact evaluation dates, checkpoint licence files and actual Saudi endpoint processing locations still need confirmation | benchmarks.ksaa.gov.sa, huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard; research report for access limits | Quarterly |
 | Tax and excise | Reconcile Arabic/English Wave 25 deadline wording and conflicting sweetened-drink FAQ summaries; retain the owner file's source caveats | zatca.gov.sa | On source update |
-| Research gaps | Arbitration Law details, merger thresholds, AML DNFBP list, translation-office licensing | laws.boe.gov.sa, gac.gov.sa, safiu.gov.sa | Rarely |
+| Research gaps | Arbitration Law already covers core requirements; remaining detailed use cases need article checks. Full AML DNFBP activity list confirmed 26 Oct; commencement and sector-specific supervision/reporting routes remain open. Merger thresholds and translation-office licensing remain unconfirmed | laws.boe.gov.sa, uqn.gov.sa, gac.gov.sa, safiu.gov.sa | Rarely |
 
 ## Covered, but incomplete
+
+- **Energy and utilities** (`references/business/energy-utilities.md`, 26 Oct 2026): pre-2027 NWC non-residential water rate; whether cloud-computing and high-intensity electricity tariffs continue after 1 Jan 2027; in-force solar PV framework text.
+- **Speech technology** (`references/language/speech-technology.md`): no independent Saudi-dialect ranking exists; vendor claims stay secondary-only until an in-house eval is run.
 
 Unresolved areas carried over from each module's own Sources section.
 
@@ -37,10 +40,8 @@ Unresolved areas carried over from each module's own Sources section.
 
 ## Topics not yet covered (candidates for new modules)
 
-- **Energy and utilities for business:** commercial tariffs, solar rooftop rules.
 - **Gulf and cross-border:** GCC customs union, VAT in GCC states (kept minimal by design).
-- **Arabic speech technology:** Saudi-dialect ASR/TTS vendors and quality (partly in content-production).
-- **Datasets:** no machine-readable datasets ship yet beyond the scripts; candidates are a holidays-by-year file (with provisional flags), a regions and cities file with Arabic and English names, and a bank-code map. Each needs an owner and a refresh routine before shipping.
+- **More datasets:** cities beyond the lists file, digital-bank IBAN codes (not publicly documented), and civil-service Eid leave spans per year.
 
 ## Native review still needed
 

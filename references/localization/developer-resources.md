@@ -86,6 +86,7 @@ The ZATCA SDK, validator and sandbox are owned by `../compliance/tax-einvoicing.
 - Open-weight frontier candidates include Qwen3.8-2.4T-A95B (2.4T total, 95B active parameters) and Kimi K3 (2.8T total, vendor model pages). Their custom licences need review (**verify**); parameter count is not evidence of Saudi quality or easy local deployment.
 - Regional candidates: ALLaM 34B powers HUMAIN Chat; the open ALLaM 7B preview is a different checkpoint. HUMAIN M3 is a research/limited hosted preview. Jais 3, Fanar 2 and Falcon-H1-Arabic are Gulf model families to test, not proven Saudi-dialect winners. Vendor benchmark claims are not independent validation.
 - Published Arabic leaderboards can be stale and are often vendor-run or co-run. A 31-prompt Saudi study tested older versions, not today's whole frontier. MSA knowledge scores do not establish dialect, copy or transcreation quality. Test on your own Saudi tasks with native Saudi raters, record versions and settings, and retest when models change (**inferred**).
+- BALSAM's official table and OALL's embedded leaderboard were readable on 26 Oct 2026. They expose different task sets and model inventories; their scores are not interchangeable (**inferred**). Use the live tables for dated benchmark comparisons (**verify**), not as proof of Saudi-dialect quality or checkpoint licence terms.
 - No closed frontier endpoint processing entirely in KSA was confirmed by this review. A Saudi cloud region or provider name is not proof of model-specific residency. Confirm the service, logs and contractual processing locations; privacy and sector cloud rules: `../compliance/data-protection.md`.
 
 Evidence, provenance and unresolved licence and hosting questions: `../../research/reports/Arabic LLM landscape October 2026.md`.
@@ -178,6 +179,7 @@ Others:
 - libphonenumber metadata: https://github.com/google/libphonenumber (`resources/PhoneNumberMetadata.xml`, release v9.0.41).
 - Batoul Apps Adhan index of implementations: https://github.com/batoulapps/Adhan
 - Saudi models and data: ALLaM model card https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview ; IBM ALLaM 1 licence https://www.ibm.com/docs/en/SSYOK8/wsj/analyze-data/assets/ALLaM_1_License.pdf ; SADA https://www.kaggle.com/datasets/sdaiancai/sada2022
+- Leaderboards read 26 Oct 2026: BALSAM https://benchmarks.ksaa.gov.sa/b/balsam/leaderboard/table-view ; OALL https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard and its embedded table https://oall-open-arabic-llm-leaderboard.hf.space/ . Accessibility of a table does not establish its last evaluation date.
 - Tap marketplace onboarding: https://developers.tap.company/docs/marketplace-overview
 - PyPI listings checked: `camel-tools` 1.6.0, `pyarabic` 0.6.15, `hijridate` 2.6.0, `adhanpy` 1.0.5, `adhan` 0.1.1 (LGPL, unrelated to batoulapps).
 - RFC 2606 (reserved example domains): https://www.rfc-editor.org/rfc/rfc2606 ; RFC 6761: https://www.rfc-editor.org/rfc/rfc6761

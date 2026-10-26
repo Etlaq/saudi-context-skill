@@ -81,7 +81,7 @@ The 13 administrative regions («المناطق الإدارية»), with Arabic
 
 About two-thirds of residents live in the Riyadh, Makkah and Eastern regions (`../business/cultural-differences.md` Regions).
 
-Holy cities: non-Muslims may not enter Makkah. In Madinah the restriction covers the central haram area around the Prophet's Mosque, not the whole city (**verify** current signage and rules). Hajj and Umrah permits come through Nusuk, and during Hajj season access to Makkah is controlled for everyone, residents included (`../sectors/tourism-hospitality.md`). Don't plan Makkah shoots, events or deliveries in Hajj season without checking the year's announcements.
+Holy cities: non-Muslims may not enter Makkah. Madinah access wording and the unresolved perimeter are owned by `islam-in-practice.md`, Holy sites. Hajj and Umrah permits come through Nusuk, and during Hajj season access to Makkah is controlled for everyone, residents included (`../sectors/tourism-hospitality.md`). Don't plan Makkah shoots, events or deliveries in Hajj season without checking the year's announcements.
 
 ### Geography and climate
 
@@ -165,4 +165,4 @@ Check officeholders and royal orders on SPA (spa.gov.sa, loads from abroad) and 
 - Vision 2030: https://www.vision2030.gov.sa (blocked from abroad)
 - To check general-knowledge history (first and second states, 1902, 1932, Dammam No. 7, reign dates): Darah, King Abdulaziz Foundation, https://www.darah.org.sa/ ; Saudi Aramco history, https://www.aramco.com/ ; Saudipedia, https://saudipedia.com/
 - Royal Order A/61 (27 Sept 2022): https://www.uqn.gov.sa/details?p=20247 ; SPA English: https://www.spa.gov.sa/2387811 ; Vision 2030 launch, per the booklet's Introduction (indexed text checked 26 Oct 2026): https://www.vision2030.gov.sa/media/irsiefvh/achievements-booklet_en.pdf ; 911 regions (18 Jun 2026): https://www.spa.gov.sa/fa/N2615201 ; SAMA exchange rates: https://sama.gov.sa/en-US/Currency/FinExc/pages/currency.aspx (checked 25 Oct 2026).
-- Still unverified here: Madinah's current entry boundary.
+- Madinah access: `islam-in-practice.md` owns the rule and unresolved mapped boundary. Saudi eVisa terms §12.2, read 26 Oct 2026: https://visa.visitsaudi.com/Home/TermsConditions

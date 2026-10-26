@@ -67,6 +67,8 @@ Typed Hijri parts let the app show the date as the document does, even if a conv
 
 ### Public holidays
 
+Machine-readable dates for 2026–2028, with announced or provisional status: `../../data/holidays.csv`.
+
 | Holiday | Basis | Notes |
 |---|---|---|
 | Founding Day (يوم التأسيس) | 22 February | Since 2022 |

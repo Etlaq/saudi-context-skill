@@ -43,8 +43,8 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 | Path | Contents |
 |---|---|
 | `SKILL.md` | Global defaults and the routing table |
-| `references/language/` | Dialects, glossary, communication defaults, copywriting, transcreation, Arabic slop, poetry, religious text |
-| `references/business/` | Marketing, content production, sales and e-commerce, operations, company ownership, official documents, best practices, business culture, cultural differences, consumer apps, Vision 2030 |
+| `references/language/` | Dialects, glossary, communication defaults, copywriting, transcreation, Arabic slop, poetry, religious text, speech technology |
+| `references/business/` | Marketing, content production, sales and e-commerce, operations, company ownership, official documents, best practices, business culture, cultural differences, consumer apps, Vision 2030, energy and utilities |
 | `references/core/` | Country primer, everyday life, government services, government directory, Islam in practice, calendar and time, sources, tools and MCP servers |
 | `references/localization/` | Arabic UI, digital product launch, search and discovery, forms and fields, license plates, field shapes, developer resources |
 | `references/compliance/` | Tax and e-invoicing, data protection, legal system |
@@ -52,6 +52,7 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 | `references/examples/` | Complete worked examples to adapt |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
 | `scripts/` | Reference validators and normalisers with self-tests |
+| `data/` | Machine-readable regions, IBAN bank codes and public holidays, each with source, as-of date and refresh routine |
 | `tests/agent-scenarios.md` | Manual validation scenarios: prompts, expected routing, pass and fail criteria |
 | `research/coverage-gaps.md` | Maintainers: unconfirmed claims, verification backlog and uncovered topics |
 | `CHANGELOG.md` | Change sets; read before editing |

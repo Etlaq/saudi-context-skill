@@ -1,0 +1,24 @@
+# regions.csv -- Saudi Arabia's 13 administrative regions (al-manatiq al-idariyya)
+# Source: ISO 3166-2:SA (ISO 3166/MA entry; read via the ISO entry mirrored at
+# https://en.wikipedia.org/wiki/ISO_3166-2:SA). Capitals are the administrative
+# seats (emirate headquarters) of each region.
+# As-of: 2026-10-26.
+# Refresh: stable dataset; re-check only on an ISO 3166/MA newsletter or a
+# change in Saudi administrative division.
+# Note: ISO assigns SA-01..SA-14 and skips SA-13 (there is no SA-13; Asir is
+# SA-14). name_en_alt is an alternative English spelling (not ISO's romanised name); name_en_common is common
+# Saudi usage.
+iso_code,name_ar,name_en_alt,name_en_common,capital_ar,capital_en
+SA-01,الرياض,Riyadh,Riyadh,الرياض,Riyadh
+SA-02,مكة المكرمة,Mecca,Makkah,مكة المكرمة,Makkah
+SA-03,المدينة المنورة,Medina,Madinah,المدينة المنورة,Madinah
+SA-04,الشرقية,Eastern,Eastern Province,الدمام,Dammam
+SA-05,القصيم,Qassim,Qassim,بريدة,Buraydah
+SA-06,حائل,Ha'il,Hail,حائل,Hail
+SA-07,تبوك,Tabuk,Tabuk,تبوك,Tabuk
+SA-08,الحدود الشمالية,Northern Borders,Northern Borders,عرعر,Arar
+SA-09,جازان,Jizan,Jazan,جازان,Jazan
+SA-10,نجران,Najran,Najran,نجران,Najran
+SA-11,الباحة,Baha,Al Bahah,الباحة,Al Bahah
+SA-12,الجوف,Jouf,Al Jouf,سكاكا,Sakakah
+SA-14,عسير,Asir,Aseer,أبها,Abha

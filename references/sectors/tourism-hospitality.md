@@ -61,7 +61,7 @@ All unverified (Visit Saudi renders by script; details from search extracts).
 MT and HRSD localise 41 tourism professions in three phases from 22 Apr 2026, 3 Jan 2027 and 2 Jan 2028; phase one is already in effect and includes hotel receptionist at 100% (HRSD tourism-localisation guide, 2025; **verify**). General rules: `../business/operations.md`.
 
 ### Seasons and destinations
-Riyadh Season 2026 was announced for 21 Oct for 10 weeks, a start date now passed (GEA via SPA, 26 Sep 2026; **verify** current operating dates); other city seasons (Jeddah and others) follow their organisers' announcements. AlUla is run by RCU; Red Sea Global (PIF) develops The Red Sea and AMAALA (redseaglobal.com blocked: unverified). Calendar weight: `../business/marketing.md`.
+Riyadh Season 2026 was announced for 21 Oct for 10 weeks, a start date now passed (GEA via SPA, 26 Sep 2026; **verify** current operating dates). Visit Saudi's Arabic season page repeats that narrative but displays 20 Oct 2026 to 28 Feb 2027 in its date fields (official indexed text checked 26 Oct; direct fetch unavailable). The operating calendar remains **unverified** where those sources conflict; confirm each venue's dates before booking. Other city seasons (Jeddah and others) follow their organisers' announcements. AlUla is run by RCU; Red Sea Global (PIF) develops The Red Sea and AMAALA (redseaglobal.com blocked: unverified). Calendar weight: `../business/marketing.md`.
 
 ## Check before delivering
 
@@ -83,4 +83,5 @@ Verify licensing and fees on the Ministry of Tourism (mt.gov.sa, TLG portal; its
 - Royal Commission for AlUla, e-services: https://www.rcu.gov.sa/en/
 - HRSD, tourism-localisation guide (phase dates and hotel receptionist): https://www.hrsd.gov.sa/sites/default/files/2025-04/الدليل%20الاجرائي%20لقرار%20توطين%20القطاع%20السياحي_1.pdf
 - GEA via SPA, Riyadh Season 2026 announcement (26 Sep 2026): https://www.spa.gov.sa/fa/N2686610 ; season guide (19 Oct 2026): https://spa.gov.sa/N2705172
+- Visit Saudi, Riyadh Season (26 Oct 2026 official indexed text; direct web open unavailable): https://www.visitsaudi.com/ar/see-do/destinations/riyadh/riyadh-season . Its narrative and date fields differ; the SPA announcement remains separately cited above.
 - Secondary-only, from search extracts (pages not fetched): Hajj-permit fines (Gulf Business, Business Today, May 2026); Nusuk Hajj scope (Wego, Gulf News 2023). Unverified: Visit Saudi eVisa and stopover details (search extracts of visitsaudi.com only; the pages render by script).
