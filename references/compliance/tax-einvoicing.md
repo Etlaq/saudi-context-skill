@@ -1,6 +1,6 @@
 # Tax and e-invoicing (ZATCA)
 
-Use this reference to choose invoice types, collect invoice fields and plan Phase 2 integration. VAT-number format: `../localization/fields/business-and-money.md`.
+Invoice types, invoice fields, Phase 2 planning. VAT-number format: `../localization/fields/business-and-money.md`.
 
 ## Defaults
 
@@ -86,15 +86,13 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
 - [ ] "ZATCA-compliant" is said only of invoices from a compliant system.
 - [ ] Every tax invoice has Arabic and the correct title (فاتورة ضريبية / فاتورة ضريبية مبسطة).
 - [ ] Standard (B2B) invoices are cleared, with the buyer's VAT number where applicable; simplified (B2C) invoices are reported.
-- [ ] The QR is TLV + Base64; QR and signing come from the SDK, a qualified provider or the backend.
-- [ ] The XML uses Gregorian dates and Western digits.
+- [ ] QR (TLV + Base64) and signing come from the SDK, a qualified provider or the backend; XML uses Gregorian dates and Western digits.
 - [ ] Amounts are 2-decimal (integer halalas fit); unit prices and quantities keep their precision; rounding is half-up at ZATCA's boundaries (document totals, BT-117 per category, then BT-110 as their sum).
-- [ ] Phase 2 wave deadlines and thresholds were checked against ZATCA.
-- [ ] Zakat, VAT and RETT are kept distinct; zakat for a non-Hijri year is pro-rated by days.
+- [ ] Phase 2 wave deadlines and thresholds checked against ZATCA; zakat, VAT and RETT kept distinct; zakat for a non-Hijri year pro-rated by days.
 
 ## Sources
 
-Check rates, wave thresholds and technical specs every time against ZATCA's e-invoicing regulations, the XML and security standards, the roll-out page, the developer portal, the SDK and the sandbox.
+Check rates, wave thresholds and technical specs each time against ZATCA's e-invoicing regulations, XML and security standards, roll-out page, developer portal, SDK and sandbox.
 
 - ZATCA e-invoicing (Fatoora): https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx ; roll-out phases: https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx ; Wave 25, Arabic (controlling wording): https://zatca.gov.sa/ar/MediaCenter/News/Pages/Wave25-E-invoicing.aspx ; English (deadline wording differs): https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx
 - E-Invoicing Detailed Guidelines: https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf

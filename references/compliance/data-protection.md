@@ -1,6 +1,6 @@
 # Data protection and residency
 
-Use this reference to classify personal data, choose a lawful basis, plan transfers and confirm hosting requirements.
+Classify personal data, choose a lawful basis, plan transfers, confirm hosting.
 
 ## Defaults
 
@@ -9,7 +9,7 @@ Use this reference to classify personal data, choose a lawful basis, plan transf
 - Pick the lawful basis per processing purpose (Art. 5–6). Where consent is the basis, make it explicit for sensitive data, credit data and fully automated decisions (Implementing Regulation Art. 11), and opt-in for marketing. The other Art. 6 bases (the subject's actual interest when unreachable, another law or prior agreement, public-entity security/judicial needs) can cover sensitive data; **legitimate interest cannot**. Keep sensitive data out of marketing.
 - National ID/Iqama numbers, passport numbers, IBANs, phones, emails and addresses are personal data under the PDPL, not sensitive data. Minimize them, mask them in UI and logs, and delete on schedule; masking is often a sector or contractual requirement.
 - Provide access, export, correction and deletion request flows. Record requests and meet the 30-day response deadline, subject to the permitted extension below. Self-service is a recommended interface (**inferred**), not a prescribed legal requirement.
-- Keep a breach runbook (see Breach notification).
+- Keep a breach runbook (Breach notification).
 - **Every cross-border transfer needs a legal route:** adequacy, or one of the five Art. 4(2) exemption cases with the safeguard that case names (unmodified SDAIA SCCs, binding common rules or an accreditation certificate). Record the case and its safeguard together; a safeguard with no case is not a route (**inferred** from Art. 4(1)). List every sub-processor and its country.
 - Default to in-Kingdom hosting (storage, backups, logs) for government, critical-infrastructure, finance (SAMA-regulated) or health clients, and have their compliance team confirm data classification.
 - Provide privacy notices and consent text in language the audience understands. Arabic and English are the recommended languages for bilingual products (**inferred**). Cover purpose, legal basis, retention, recipients, transfers and rights.
@@ -112,11 +112,9 @@ As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) an
 ### Engineering checklist
 
 - [ ] Data map: classify each field, flag sensitive and credit data, record the lawful basis per purpose.
-- [ ] Granular consent with stored receipts and one-click withdrawal.
-- [ ] Export, correction and deletion endpoints with a 30-day SLA timer.
+- [ ] Granular consent with stored receipts and one-click withdrawal; export, correction and deletion endpoints with a 30-day SLA timer.
 - [ ] Incident runbook with a 72-hour SDAIA clock and subject notice templates.
-- [ ] Sub-processor list with countries and transfer route; risk assessment kept.
-- [ ] Residency confirmed with the client for regulated sectors, including backups, logs and support access location.
+- [ ] Sub-processor list with countries and transfer route; risk assessment kept; for regulated sectors, residency confirmed with the client, including backups, logs and support access location.
 - [ ] Controller registration and DPO where required; DPIA before launch.
 - [ ] IDs and phones minimized, expired and masked to the last four characters in logs.
 
@@ -127,13 +125,12 @@ As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) an
 - [ ] Exemption transfers carry their Art. 4 safeguard and an Art. 7 risk assessment.
 - [ ] ID document copies are collected only where a law or a competent authority requires them, and destroyed after the purpose.
 - [ ] The sensitive-data list is the 2023 one, without credit or location data (old law-firm summaries still list them).
-- [ ] IDs, IBANs and phones are called personal data; health is the sensitive example.
-- [ ] Each non-adequacy transfer records its Art. 4(2) case and that case's safeguard; SCCs are SDAIA's, unmodified.
+- [ ] Each non-adequacy transfer records its Art. 4(2) case and safeguard; SCCs are SDAIA's, unmodified.
 - [ ] Government, bank and hospital projects default to in-Kingdom hosting, and cloud region availability was checked on the provider's page.
 
 ## Sources
 
-Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud region status. For compliance decisions, confirm with the official texts (SDAIA, NCA, the SAMA Rulebook) and with counsel.
+Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud region status. Confirm compliance decisions with the official texts (SDAIA, NCA, SAMA Rulebook) and counsel.
 
 - PDPL text (SDAIA): https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL
 - Implementing Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2
