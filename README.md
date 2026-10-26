@@ -44,7 +44,7 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 |---|---|
 | `SKILL.md` | Global defaults and the routing table |
 | `references/language/` | Dialects, glossary, communication defaults, copywriting, transcreation, Arabic slop, poetry, religious text, speech technology |
-| `references/business/` | Marketing, content production, sales and e-commerce, operations, company ownership, official documents, best practices, business culture, cultural differences, consumer apps, Vision 2030, energy and utilities |
+| `references/business/` | Marketing, content production, sales and e-commerce, operations, company ownership, official documents, best practices, business culture, cultural differences, consumer apps, Vision 2030, energy and utilities, product research |
 | `references/core/` | Country primer, everyday life, government services, government directory, Islam in practice, calendar and time, sources, tools and MCP servers |
 | `references/localization/` | Arabic UI, digital product launch, search and discovery, forms and fields, license plates, field shapes, developer resources |
 | `references/compliance/` | Tax and e-invoicing, data protection, legal system |
@@ -60,7 +60,7 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 
 ## Conventions
 
-- Reference files use the same sections: Defaults, Decision guide, Core knowledge, Check before delivering, Sources (which opens with where to verify). Facts are as of 2026.
+- Core reference files use the same sections: Defaults, Decision guide, Core knowledge, Check before delivering, Sources (which opens with where to verify); examples and a few short references use a lighter structure. Facts are as of 2026.
 - Each rule has one owner file; other files point to it.
 - Claims keep their label wherever they are repeated. `references/core/sources.md` defines the full set: verify, unverified, secondary-only, inferred, de facto, product default, not publicly documented, general knowledge, and the copy tags [verify] and [verify meter].
 - Sample copy is illustrative; hard legal and format rules are stated as such.

@@ -276,7 +276,7 @@ def unified_number(value: str, accept_legacy_cr: bool = False, relax_length: boo
 
 # Bank codes: SECONDARY, not a SAMA list (SAMA publishes none). Codes 80 and
 # 15 are corroborated by SAMA's IBAN examples; 40 and 50 are legacy codes of
-# merged banks. Arabic names for SNB, SAB and Emirates NBD are UNVERIFIED.
+# merged banks. Current Arabic names match SAMA's licensed-banks register (Oct 2026).
 # Digital-bank codes are not publicly documented. Unknown code -> no name.
 BANKS: dict[str, tuple[str, str]] = {
     "05": ("مصرف الإنماء", "Alinma Bank"),

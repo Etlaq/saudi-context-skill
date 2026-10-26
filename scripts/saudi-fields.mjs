@@ -217,7 +217,7 @@ export function unifiedNumber(value, { acceptLegacyCr = false, relaxLength = fal
 
 // Bank codes: SECONDARY, not a SAMA list (SAMA publishes none). Codes 80 and 15
 // are corroborated by SAMA's IBAN examples; 40 and 50 are legacy codes of merged
-// banks. Arabic names for SNB, SAB and Emirates NBD are UNVERIFIED. Digital-bank
+// banks. Current Arabic names match SAMA's licensed-banks register. Digital-bank
 // codes are not publicly documented. Unknown code -> no name.
 export const BANKS = {
   "05": ["مصرف الإنماء", "Alinma Bank"],

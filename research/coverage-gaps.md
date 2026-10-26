@@ -40,6 +40,8 @@ Unresolved areas carried over from each module's own Sources section.
 
 ## Topics not yet covered (candidates for new modules)
 
+- **Saudi app benchmarks:** `business/product-research.md` gives the method, but no maintained, dated set of inspected Saudi app journeys exists to benchmark against.
+
 - **Gulf and cross-border:** GCC customs union, VAT in GCC states (kept minimal by design).
 - **More datasets:** cities beyond the lists file, digital-bank IBAN codes (not publicly documented), and civil-service Eid leave spans per year.
 

@@ -10,7 +10,8 @@ Launch checks for websites and apps serving Saudi users. Linked references hold 
 4. **Decide data residency before choosing hosting** (`../compliance/data-protection.md`): government, finance, health and critical-infrastructure clients usually need in-Kingdom hosting and NCA controls.
 5. **WhatsApp is a primary support and notification channel;** SMS stays for OTP and critical alerts. Every channel has opt-in and opt-out.
 6. **Prices, payments and invoices are local:** SAR VAT-inclusive with the riyal sign, mada and Apple Pay, ZATCA e-invoices where the seller is in scope (`../business/sales-ecommerce.md`, `../compliance/tax-einvoicing.md`).
-7. **Claim integrations honestly.** "Integrated with Nafath/Absher/ZATCA" only when live; otherwise "designed against" (SKILL.md rule 7).
+7. **Research before building.** Turn the brief into questions, benchmark Saudi products first and apply rules only by activity (`../business/product-research.md`).
+8. **Claim integrations honestly.** "Integrated with Nafath/Absher/ZATCA" only when live; otherwise "designed against" (SKILL.md rule 7).
 
 ## Decision guide
 
@@ -96,12 +97,12 @@ For Arabic-language AI features, answer in Arabic, cite sources and route govern
 
 ## Check before delivering
 
-- [ ] Arabic and English both built and reviewed, with a language toggle on every screen; `arabic-ui.md` checks pass; iOS and Android tested equally.
-- [ ] Profiles, reviews, leaderboards and share cards default to private, pseudonymous or opt-in; AI features answer in Arabic with sources and route government-procedure questions to official services.
+- [ ] Arabic built and reviewed; where the product is bilingual, English built with it and the language switch on every screen; `arabic-ui.md` checks pass; iOS and Android tested equally.
+- [ ] Where present, profiles, reviews, leaderboards and share cards default to private, pseudonymous or opt-in; where present, AI features answer in Arabic with sources and route government-procedure questions to official services.
 - [ ] No analytics, pixels or replay before consent; vendors listed as transfers; no personal data in URLs or events.
 - [ ] Hosting matches the residency decision; NCA control set confirmed for government or critical clients.
-- [ ] WhatsApp, SMS, push and email have opt-in, opt-out, Arabic templates and quiet hours for marketing.
-- [ ] Prices SAR VAT-inclusive with the riyal sign; invoices per `../compliance/tax-einvoicing.md` where in scope. Login: phone OTP to Saudi mobiles, Nafath only if integrated, IDs collected late.
+- [ ] Each enabled channel (WhatsApp, SMS, push, email) has opt-in, opt-out, Arabic templates and quiet hours for marketing.
+- [ ] Consumer prices SAR VAT-inclusive with the riyal sign (B2B ex-VAT only when labelled, per `../business/sales-ecommerce.md`); invoices per `../compliance/tax-einvoicing.md` where in scope. Login: phone OTP to Saudi mobiles, Nafath only if integrated, IDs collected late.
 - [ ] Accessibility tested with Arabic screen readers; government work uses the DGA design system; store listings in Arabic with Arabic support and privacy pages.
 
 ## Sources

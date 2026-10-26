@@ -5,7 +5,8 @@
 # map matches the one in scripts/saudi_fields.py and is corroborated by
 # community/payment-vendor code lists. Codes 80 and 15 are corroborated by
 # SAMA's published IBAN examples. Codes 40 and 50 are legacy codes of merged
-# banks. Arabic names for codes 10, 45, 50 and 95 are UNVERIFIED.
+# banks. Current Arabic names for codes 10, 45 and 95 match SAMA's licensed-banks
+# register (25 Oct 2026); the legacy-code names (40, 50) are by merger history.
 # As-of: 2026-10-26.
 # Refresh: on a bank merger/rebrand or a new digital-bank licence from SAMA;
 # confirm names against the SAMA licensed-banks register. Do not add codes

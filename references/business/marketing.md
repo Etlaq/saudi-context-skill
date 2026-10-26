@@ -141,6 +141,8 @@ Starting structure for Saudi consumer pages; lines follow `../language/copywriti
 
 ### Research with Saudi users
 
+What to research for a new product, and how to turn findings into requirements: `product-research.md`.
+
 - Recruit to the real audience: Saudis and residents, the right nationalities and languages, the right cities; panels skew to Riyadh and Jeddah, so set city quotas. This review did not establish representative values data by settlement type or age: don't assume "rural = conservative"; recruit and test (**inferred**).
 - Moderation: a woman researcher for women participants is the safe default for in-home and one-to-one sessions, and expected by many; mixed groups suit professional B2B topics (**product default**). Offer remote sessions; some women prefer camera off.
 - Language: run sessions in the participant's language (Saudi spoken Arabic for consumers). Transcreate survey items, not literal translation (`../language/transcreation.md`), and pilot with five people first.

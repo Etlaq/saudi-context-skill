@@ -1,6 +1,6 @@
 ---
 name: saudi-context
-description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, voice-over or Arabic speech AI, or poetry for Saudi readers; marketing, sales or business in KSA; building and launching Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership; Saudi law, contracts, courts and Najiz; ministries, government services (Absher, Iqama, traffic, Sehhaty) and government domains; official documents (POAs, deeds, attestation, Apostille); Vision 2030 and giga-projects; everyday life and Saudi terminology; business electricity and water tariffs; Ramadan or holiday scheduling.
+description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, voice-over or Arabic speech AI, or poetry for Saudi readers; marketing, sales or business in KSA; researching or planning a Saudi app or product; building and launching Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership; Saudi law, contracts, courts and Najiz; ministries, government services (Absher, Iqama, traffic, Sehhaty) and government domains; official documents (POAs, deeds, attestation, Apostille); Vision 2030 and giga-projects; everyday life and Saudi terminology; business electricity and water tariffs; Ramadan or holiday scheduling.
 ---
 <!-- Maintenance: last reviewed 2026-10-25. Review procedure: README.md, "Maintenance". -->
 
@@ -47,6 +47,7 @@ Load only what the task needs. For a general or unclear request start with `core
 - `language/speech-technology.md`: Arabic speech-to-text and text-to-speech vendors, testing for Saudi dialect, voice cloning consent, transcripts and subtitles
 
 **Business and markets**
+- `business/product-research.md`: planning a Saudi app or product: brief, question map, Saudi-first benchmarking, rules by activity, traceable requirements
 - `business/marketing.md`: audiences, channels, campaign calendar, ad licensing, performance marketing, landing pages
 - `business/consumer-apps.md`: marketplaces, delivery, mobility, wallets, travel, jobs, loyalty
 - `business/sales-ecommerce.md`: store, payments, delivery, regional assortment, B2B and government sales
@@ -79,7 +80,7 @@ Load only what the task needs. For a general or unclear request start with `core
 - `data/README.md` (repo root): CSVs of regions, IBAN bank codes and public holidays 2026–2028 (future Eids provisional)
 - `core/tools.md`: live tools and MCP servers (Quran, hadith, poetry, Hijri, statistics, company and address data)
 
-**Examples** (`examples/*.md`): Ramadan campaign, landing page, sign-up flow, B2G letter, store policies.
+**Examples** (`examples/*.md`): Ramadan campaign, landing page, sign-up flow, B2G letter, store policies, product brief.
 
 Tasks span files: a Ramadan campaign needs marketing, content-production, copywriting and calendar-time; a sign-up form needs forms-and-fields, arabic-ui and data-protection.
 
@@ -89,6 +90,6 @@ Tasks span files: a Ramadan campaign needs marketing, content-production, copywr
 - Dates: Asia/Riyadh, Saudi week, prayer, Ramadan and Eid respected; announcement-dependent dates marked provisional.
 - Imagery, religious phrases and the flag pass `business/business-culture.md`. Quran, tafsir and hadith came from the MCP server and are cited. Content adapted from another market passes `business/cultural-differences.md`, with audience nationality and region named.
 - Regulated figures carry **verify**; de facto, secondary and unverified rules keep their label. Law: legal information with citations (Arabic title, instrument with Hijri date, article), no lawyer persona (Law Practice Code Arts. 1, 18, 37, **verify**).
-- Software: VAT-inclusive prices with the riyal sign; digit variants accepted; each field matches `fields/*.md`; "not publicly documented" formats stay free text.
+- Software: consumer prices VAT-inclusive with the riyal sign (B2B ex-VAT only when clearly labelled, total shown before payment); digit variants accepted; each field matches `fields/*.md`; "not publicly documented" formats stay free text.
 - Official documents: status checked against the issuer's live record (Wathq, Najiz, MOFA, the CR QR code), each QR checked by its issuer's scheme, names and domains from `core/government-directory.md`.
 - Investing or ownership: CMA licence of any named firm checked; foreign caps and pending CMA drafts dated and **verify**; no buy or sell calls without a licence.

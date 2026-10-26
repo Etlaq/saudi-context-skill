@@ -40,6 +40,7 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 ## Core knowledge
 
 ### Market entry
+- Product fit first. For a new app or digital product, research the brief, Saudi competitors and which rules apply before choosing an entity or channel (`product-research.md`).
 - Route. MISA registration for non-GCC investors, entity types, the CR, the Unified National Number and the post-registration sequence: `operations.md` Company setup and Decision guide. Whether a foreign owner can hold 100% depends on the activity: check MISA and the sector regulator before promising it (**verify**).
 - Local partner. Commercial agents and distributors (Saudi agent, MoC registration, how courts read exclusivity and termination): `sales-ecommerce.md` B2B sales. Get Saudi counsel before signing.
 - Ownership has tax effects. Zakat and corporate income tax split by ownership (`../compliance/tax-einvoicing.md` Other taxes). Keep the shareholders' and UBO registers in KSA (`company-ownership.md`).

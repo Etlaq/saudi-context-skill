@@ -23,6 +23,8 @@ Which regulator and licence for payments, BNPL, consumer and SME finance, open b
 | Equity crowdfunding, robo-advice, investment app | CMA authorisation: arranging (crowdfunding, including debt instruments and sukuk since Sep 2025, CMA_N_3862, verify); Managing Investments or Managing Investments and Operating Funds (robo-advice, CMA announcement of 5 Mar 2026, verify); dealing (brokerage). FinTech Lab permit for models outside these. Stock trading and investing abroad: `capital-markets.md` | Arranging, advising or managing? |
 | Unproven model | SAMA Regulatory Sandbox (on-tap) or CMA FinTech Lab | Which regulator owns the activity? |
 
+Accepting checkout through a licensed PSP is not operating a payment service; confirm which activity the product performs before adding licensing requirements (PSP roles and payment states: `../business/sales-ecommerce.md`, Payment states).
+
 **Ask the user when** the client's licence status is unclear (it changes the copy, onboarding and hosting) or the product is Islamic finance (the Shariah committee approves its terms and, for banks, its ads).
 
 ## Core knowledge

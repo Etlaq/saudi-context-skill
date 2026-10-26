@@ -115,7 +115,7 @@ As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) an
 - [ ] Granular consent with stored receipts and one-click withdrawal; export, correction and deletion endpoints with a 30-day SLA timer.
 - [ ] Incident runbook with a 72-hour SDAIA clock and subject notice templates.
 - [ ] Sub-processor list with countries and transfer route; risk assessment kept; for regulated sectors, residency confirmed with the client, including backups, logs and support access location.
-- [ ] Controller registration and DPO where required; DPIA before launch.
+- [ ] Controller registration and DPO where required; impact-assessment applicability checked against Art. 25 and recorded; DPIA done before launch where a trigger applies.
 - [ ] IDs and phones minimized, expired and masked to the last four characters in logs.
 
 ## Check before delivering

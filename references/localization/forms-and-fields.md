@@ -104,6 +104,14 @@ Adapt fields as the user types (plates: `license-plates.md`).
 - **Place names:** store the official Arabic and English names from the source list as separate fields; a single mixed string («… · Irqah») breaks direction.
 - **User-created content** (a group, a programme, a listing): require a name in either language and make the other optional.
 
+### State and copy inventory per screen
+
+Specify every screen's states and copy, not only its happy path. Per screen, list:
+
+- **States:** empty, loading, success, validation error, service error, permission denied, offline or interrupted, and retry. Only a backend or provider confirmation marks a payment, booking or verification as succeeded (`arabic-ui.md`, Honest states); payment statuses: `../business/sales-ecommerce.md` (Payment states).
+- **Copy:** page title, one-line explanation, the CTA, field labels and hints, validation messages, the empty-state line, the confirmation, the support route and any policy copy that needs review. Write both UI languages where the product is bilingual.
+- Register: labels and buttons as MSA verbal nouns; errors and legal text in MSA; warm lines may use neutral Saudi spoken Arabic where the brand voice is casual (`../language/dialects.md`). Ready error and state lines: `../language/copywriting.md`.
+
 ### Wiring
 
 - **Validators return message keys** (`"id.checksum"`); the UI looks up the text for the current language, so one validator serves both languages and a language switch doesn't re-validate. Write the messages in the brand voice; a validation library's generic Arabic locale names programming types.
@@ -124,6 +132,7 @@ Adapt fields as the user types (plates: `license-plates.md`).
 - [ ] Identifiers use `type="text"`, not `type="number"`; IDs and VAT numbers stay ungrouped.
 - [ ] Phone input accepts 05…, 5…, 966…, +966… and 00966…, with no forced format ("must start with 05"); while typing, valid prefixes show no error, no `maxLength` cuts pastes, and live reformatting keeps the caret in place.
 - [ ] Identifiers stay out of URLs, analytics events, error reports and `localStorage`.
+- [ ] Each screen specifies its states (empty through retry) and copy inventory (title through support route), in both UI languages where bilingual.
 
 ## Sources
 
