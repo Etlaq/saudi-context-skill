@@ -1,6 +1,6 @@
 # Official documents
 
-Use this reference to check a Saudi document's status, pick the attestation route, plan translation and draft documents that will pass the official chain. UNN: Unified National Number. Facts as of 24 Oct 2026. Field formats: `../localization/fields/identity.md`, `../localization/fields/business-and-money.md`, `../localization/fields/sector-records.md`. Entity names and domains: `../core/government-directory.md`. Court language and contract law: `../compliance/legal-system.md`.
+Check a Saudi document's status, pick the attestation route, plan translation, draft documents that will pass the official chain. UNN: Unified National Number. Facts as of 24 Oct 2026. Field formats: `../localization/fields/identity.md`, `../localization/fields/business-and-money.md`, `../localization/fields/sector-records.md`. Entity names and domains: `../core/government-directory.md`. Court language and contract law: `../compliance/legal-system.md`.
 
 ## Defaults
 
@@ -39,7 +39,7 @@ Apostille or legalisation (rows 1, 2 and 4 **inferred**, row 1 from the Conventi
 | Saudi document for a Convention state, including Bahrain and Oman | MOFA Apostille, SAR 30 |
 | Saudi document for a non-party | MOFA attestation, SAR 30, then the destination's embassy |
 
-Ask whether the receiving Saudi body also wants a certified Arabic translation; outside court use: open questions under Certified translation.
+Ask whether the receiving Saudi body also wants a certified Arabic translation (outside court use: Certified translation).
 
 Common requests (routes **inferred** from the rules above):
 - A counterparty sends a CR PDF. Check status by the QR code, an MoC inquiry or Wathq, and match the UNN; the PDF's date proves nothing.
@@ -105,16 +105,16 @@ First two points and the attestation fee: **verify**.
 ### Drafting conventions
 
 - Letter skeleton, formulae and honorifics: `../language/dialects.md`. Dates, Hijri and Gregorian: `../core/calendar-time.md`. Letterhead (UNN, VAT number, National Address) and the stamp check: `operations.md` default 5.
-- MOFA's stamp-and-signature rule gives the stamp an official basis for any document that enters the attestation chain. Sign and stamp such documents from the start and keep them free of handwritten changes (**inferred**).- Bilingual documents state which language prevails. Court language and controlling language are separate questions: `../compliance/legal-system.md`.
+- MOFA's stamp-and-signature rule gives the stamp an official basis for any document that enters the attestation chain. Sign and stamp such documents from the start and keep them free of handwritten changes (**inferred**).
+- Bilingual documents state which language prevails. Court language and controlling language are separate questions: `../compliance/legal-system.md`.
 - Both **unverified**: whether a contract needs a stamp to be valid, and the layout seen in practice (Arabic first or in the right-hand column, «صفحة (x) من (y)», each page initialled, clause numbers in both scripts).
 
 ## Check before delivering
 
 - [ ] Each document's status was checked against its issuer's live record, and the check is named.
-- [ ] QR codes are verified by the issuer's scheme; URL codes open an official domain; the ZATCA QR is decoded, not opened.
-- [ ] POAs are confirmed active at the time of use.
+- [ ] QR codes verified by the issuer's scheme; the ZATCA QR is decoded, not opened.
+- [ ] POAs confirmed active at the time of use.
 - [ ] The cross-border route is named, with the UAE, Qatar and Kuwait on the legalisation chain; fees carry "verify".
-- [ ] Documents bound for attestation have the authorised signature and stamp and no alterations.
 - [ ] A certified Arabic translation is planned for court use; the receiving body's translation requirements were asked, not assumed.
 - [ ] No portal lookup is described as an integration.
 

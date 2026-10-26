@@ -1,6 +1,6 @@
 # Content production
 
-Production steps for social posts, short video, creator content and visual assets: scripts, briefs, shot lists, captions, calendars and community replies. Strategy, channels and the regulatory map: `marketing.md`; copy lines: `../language/copywriting.md`; imagery limits: `business-culture.md`.
+Production steps for social posts, short video, creator content and visual assets: scripts, briefs, shot lists, captions, calendars, community replies. Strategy, channels, regulatory map: `marketing.md`; copy lines: `../language/copywriting.md`; imagery limits: `business-culture.md`.
 
 ## Defaults
 
@@ -47,7 +47,7 @@ Production steps for social posts, short video, creator content and visual asset
 Include, in Arabic and English:
 - Objective and the one message; must-say lines kept to a minimum (creators perform better in their own words).
 - Audience and dialect (neutral Saudi spoken unless the creator's regional voice is the point).
-- Dos and don'ts: imagery and taboos from `business-culture.md`; no competitor disparagement; no unverifiable claims; prices VAT-inclusive with the discount licence number where required; no tribe or lineage praise, no club-rivalry provocation. GAMR's Sept 2025 rules, as reported, also bar filming children or workers (العمالة) as daily content, positively or negatively; family privacy and disputes; and showing off money, cars or possessions (**secondary-only**). No consent exception was found, so a parent's or worker's consent does not lift these.
+- Dos and don'ts: imagery and taboos from `business-culture.md`; no competitor disparagement; no unverifiable claims; prices VAT-inclusive with the discount licence number where required; no tribe or lineage praise, no club-rivalry provocation. GAMR's Sept 2025 rules, as reported, also bar filming children or workers (العمالة) as daily content, positively or negatively; family privacy and disputes; and showing off money, cars or possessions (**secondary-only**). No consent exception was found: a parent's or worker's consent does not lift these.
 - Talent vetting: check bios for Israeli military service (`business-culture.md` taboo table, Israel), politically charged associations and past controversy (**inferred**).
 - Disclosure: the platform's paid-partnership tag plus a clear «إعلان» label (**verify** current GAMR rules).
 - Deliverables, formats, dates, approval rounds (script, rough cut, final), and posting windows.
@@ -66,8 +66,8 @@ Include, in Arabic and English:
 
 ### Brand and visual direction
 
-- Visual direction: choose type, colour, people and locations for the brand and audience. When using heritage, name the reference (Najdi mud-brick geometry, Sadu weave, Al-Qatt Al-Asiri colour blocks, Hijazi roshan screens) and check its regional context; avoid relying on a generic desert or arabesque treatment for every brand. Lanterns are a Ramadan motif, not a year-round look (`cultural-differences.md`).
-- Name the heritage source when using a pattern: Sadu for the North and Najd, Al-Qatt Al-Asiri for Asir, roshan for Hijaz; mixing them reads as a costume. For architecture, name a style from the Saudi Architecture Characters Map (`cultural-differences.md` Regions).
+- Visual direction: choose type, colour, people and locations for the brand and audience. When using heritage, name the reference (Najdi mud-brick geometry, Sadu weave, Al-Qatt Al-Asiri colour blocks, Hijazi roshan screens) and check its regional context; avoid a generic desert or arabesque treatment for every brand. Lanterns are a Ramadan motif, not a year-round look (`cultural-differences.md`).
+- Name the heritage source of a pattern: Sadu for the North and Najd, Al-Qatt Al-Asiri for Asir, roshan for Hijaz; mixing them reads as a costume. For architecture, name a style from the Saudi Architecture Characters Map (`cultural-differences.md` Regions).
 - Arabic logotype first for Saudi-facing brands: design the Arabic wordmark with the Latin one, matched in weight and x-height feel, not a Latin logo with Arabic added later. Commission a custom Arabic logotype for a national brand; a stock font with letter-spacing is the usual tell.
 - Type pairing: one Arabic family with a matching Latin, or a deliberate pair (geometric Kufi display + Naskh text). Mechanics: `../localization/arabic-ui.md` (Typography).
 - Green reads national: it fits national-day work but makes every brand look alike; pick a colour the brand can use consistently for the rest of the year.
@@ -75,10 +75,10 @@ Include, in Arabic and English:
 
 ### Calendar and lead times
 
-The annual calendar and its moments are in `marketing.md`; dates in `../core/calendar-time.md`.
+Annual calendar: `marketing.md`; dates: `../core/calendar-time.md`.
 
 - Ramadan: brief creators and shoot 6–8 weeks before (creators are booked early; filming in Ramadan days is slower). Ramadan dates are provisional until announced, so plan copy that survives a one-day shift.
-- Posting windows in Ramadan: `marketing.md` Default 4. Before iftar, ordering prompts are fine («سفرتك جاهزة قبل الأذان»), but show no one eating or drinking during fasting hours (`marketing.md`).
+- Posting windows in Ramadan: `marketing.md` Default 4. Before iftar, ordering prompts are fine («سفرتك جاهزة قبل الأذان»), but show no one eating or drinking during fasting hours.
 - National Day (23 Sep) and Founding Day (22 Feb): wait for the year's official identity and slogan, then adapt; lead time 4–6 weeks.
 - Salary week: commerce pushes around the government payday (`marketing.md`).
 - Cadence default: Snapchat Stories and TikTok several times a week; feed posts fewer, higher quality; a monthly plan with one main campaign and recurring weekly posts (**product default**). Gaming and youth discovery runs through TikTok (35% of gamers), YouTube and Snapchat creators (SCOP 2025, **verify**).
@@ -99,7 +99,6 @@ The annual calendar and its moments are in `marketing.md`; dates in `../core/cal
 - Auto-captions (ASR): `ar-SA` locale support is not dialect accuracy. Vendor figures (Voho Saudi STT Small: 39.2% WER on its own Saudi test set) are not independent; test on your own audio, or on SADA or CARDAMOM splits with matched normalisation, before trusting a draft. Captions still get the native review in Default 3.
 - Read speed: about 2–2.5 Arabic words per second (`../language/copywriting.md`).
 - Subtitles (SRT/WebVTT): Arabic lines with a trailing Latin word, number or punctuation often render with the punctuation on the wrong side. Start each Arabic cue with U+200F (RLM), isolate Latin runs, and test in the actual player (YouTube, TikTok, Snap, Instagram); burned-in captions avoid player bugs. Keep lines under about 42 characters, two lines at most.
-- Music rules: Short-video script template, above.
 
 ### AI-generated content
 
@@ -111,13 +110,13 @@ The annual calendar and its moments are in `marketing.md`; dates in `../core/cal
 
 ## Check before delivering
 
-- [ ] Script has a 1–2 s hook in neutral Saudi spoken Arabic and one CTA; captions burned in and native-reviewed; a sound-off cut exists.
+- [ ] Script has a 1–2 s hook and one CTA; captions burned in and native-reviewed; a sound-off cut exists.
 - [ ] Creators: Mawthooq licence checked, ad label and paid-partnership tag in the brief, usage rights agreed; talent vetted for Israeli military service, political associations and controversy history.
 - [ ] Shot list passes `business-culture.md`: casting, wardrobe at the GAMR published-content standard, locations, releases signed; no state, religious or sectarian symbols (MoC Decision 136, **verify**), so Ramadan art has no mosque silhouettes and no crescents (conservative default, **inferred**).
 - [ ] No tribal, regional or sectarian superiority framing, no club-rivalry provocation, no children or workers as daily content, no family disputes or wealth display (GAMR Sept 2025, **secondary-only**).
 - [ ] Moderation covers every language the audience writes in; public replies resolve or move to DM within a day (**inferred**), name no customer or employee and carry no legal threats.
 - [ ] Content calendar marks the pre-Ramadan stock-up week, the post-Eid school-return spike and any announced price change (`marketing.md`).
-- [ ] Offers in the content have their discount licence and VAT-inclusive prices (`marketing.md`).
+- [ ] Offers carry their discount licence and VAT-inclusive prices (`marketing.md`).
 - [ ] Ramadan and national-day content follows the lead times and waits for official dates and identity.
 - [ ] AI media: no real person faked without consent; provenance kept; disclosure decided.
 

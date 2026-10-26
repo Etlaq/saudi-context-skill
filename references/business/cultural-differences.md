@@ -1,6 +1,6 @@
 # Differences within Saudi audiences
 
-Differences inside KSA (region, settlement, generation, Saudis and expats), adaptation from other markets, and what has relaxed or held since 2017. The rules themselves (etiquette, taboos, symbols, fines) live in `business-culture.md`; country background (history, government, regions, climate) in `../core/country-primer.md`.
+Differences inside KSA (region, settlement, generation, Saudis and expats), adaptation from other markets, and what has relaxed or held since 2017. Rules (etiquette, taboos, symbols, fines): `business-culture.md`; country background: `../core/country-primer.md`.
 
 ## Defaults
 
@@ -14,7 +14,7 @@ Differences inside KSA (region, settlement, generation, Saudis and expats), adap
 
 ## Decision guide
 
-**Source market → first checks.** The patterns sit in creative assets, not in people.
+**Source market → first checks** (patterns sit in creative assets, not people).
 
 | Content arrives from | Check first |
 |---|---|
@@ -54,7 +54,7 @@ Census 2022: 32,175,224 residents, 41.6% non-Saudi (GASTAT via GLMM, **verify**;
 
 - About 85% urban (World Bank via Statista; varies by definition). Internet use is ~99% (figures and sources: `marketing.md` Market snapshot). Penetration among 60–74-year-olds is 92.8% (CST 2025); the rise from 88.9% a year earlier is secondary-only.
 - This research did not identify a GASTAT or CST cross-tab of behaviour, values or digital use by settlement type. "Rural means more conservative" is an assumption, not a finding. The only adjacent evidence is a 2009 study (n=60 men) in which rural speakers used more indirect refusals.
-- Real differences more likely sit in delivery coverage, retail density and logistics than in device access or taste (**inferred**). Delivery promises per region: `sales-ecommerce.md`.
+- Real differences more likely sit in delivery coverage, retail density and logistics than device access or taste (**inferred**). Delivery promises per region: `sales-ecommerce.md`.
 
 ### Generations and recent reforms
 
@@ -62,7 +62,7 @@ Census 2022: 32,175,224 residents, 41.6% non-Saudi (GASTAT via GLMM, **verify**;
 - Reform dates (all secondary-only): cinema ban lifted Dec 2017 (first screenings Apr–May 2018); women's driving in force Jun 2018 (decree Sept 2017); guardianship eased Aug 2019 (passport and travel without permission over 21; weakened, not abolished); separate "singles" and "families" restaurant entrances dropped 8 Dec 2019.
 - Saudi women's labour-force participation (GASTAT LFS): 20.5% in Q1 2019 (pre-revision series, not directly comparable), 36.3% in Q1 2025, 33.9% in Q1 2026 and 33.7% in Q2 2026 (**verify**; MEP's Economic Pulse confirms the Q2 2026 figure and attributes it to GASTAT). Describe it as a plateau since 2022, now slipping, **not a surge**. Women are ~41% of Saudis employed in the private sector (Q1 2025, secondary-only).
 - Media by age: 18–35s spend 2–6 hours a day on social media against 30 minutes–2 hours for 36–55s (YouGov 2024). AI-tool use falls from 55.7% at 20–29 to 14.8% at 60–74, and women use AI more than men, 52.8% vs 39.4% (CST *Saudi Internet 2025*, **verify**). TV stays cross-generational (BCG, undated, secondary-only).
-- This research did not identify an independent, nationally representative survey of values by age. The Arab Youth Survey is PR-agency-commissioned and asks about leadership in a constrained speech environment, so treat it as indicative at most.
+- This research did not identify an independent, nationally representative survey of values by age. The Arab Youth Survey is PR-agency-commissioned and asks about leadership in a constrained speech environment: indicative at most.
 - Gen Z at work (stability, flexibility): `operations.md`.
 
 ### Saudis and expats: segment by language and household
@@ -85,7 +85,7 @@ All figures in this section: **verify**.
 | United States | 20,485 | |
 | United Kingdom | 17,865 | |
 
-- Consequences (**inferred**): "expat family" creative fits household segments with families in-country. The Bangladeshi (92% male) and Nepali (98% male) groups point to single-worker households, so check the household type before using family creative. Sizing a "Western expat" market from the 44% non-Saudi share is a large error: US + UK residents number ~38,000; those two nationalities do not represent all Western residents.
+- Consequences (**inferred**): "expat family" creative fits households with families in-country. The Bangladeshi (92% male) and Nepali (98% male) groups point to single-worker households, so check household type before using family creative. Sizing a "Western expat" market from the 44% non-Saudi share is a large error: US + UK residents number ~38,000, and those two nationalities do not represent all Western residents.
 - Premium Residency: a record 8,074 permits in 2024, with a professional tier (secondary-only).
 - Expat-language media is real but thin: SRMG's *Urdu News* and *Malayalam News* (digital-only from 19 Jan 2024; secondary-only). Channel rows per nationality: `marketing.md` (labelled **unverified**).
 - Community moderation must cover expat languages, because the cybercrime law reaches posts in any language (`business-culture.md`).
@@ -146,7 +146,7 @@ The thumbs-up "taboo" traces to a 2008 HR newsletter; the emoji is in everyday S
 
 ### Stated versus measured behaviour
 
-Rules for quoting: `marketing.md` Consumer patterns. Evidence (secondary-only unless marked):
+Quoting rules: `marketing.md` Consumer patterns. Evidence (secondary-only unless marked):
 
 | Question | Stated (surveys) | Measured |
 |---|---|---|
@@ -157,26 +157,26 @@ Rules for quoting: `marketing.md` Consumer patterns. Evidence (secondary-only un
 
 ### What cultural-dimension research supports
 
-Rule (no scores in deliverables): `business-culture.md` Business practice. The reasoning, for pushing back when a user cites "PDI 95":
+Rule (no scores in deliverables): `business-culture.md` Business practice. Reasoning, for pushing back when a user cites "PDI 95":
 - Hofstede: the quoted PDI 95 / IDV 25 came from an Arab-world cluster of 141 IBM respondents in seven states (1969–72); IBM destroyed the raw data. The current official tool shows PDI 72, IDV 48, motivation 43, UAI 64, LTO 27, indulgence 14 (**verify**), from 98 Saudi students with no work experience. The authors say the scores "cannot be used as a comparison tool" with the IBM ones. 95 → 72 is not evidence of change, and a no-work-experience sample probably understates workplace hierarchy (**inferred**).
 - GLOBE never sampled KSA: its Middle East cluster was Egypt, Kuwait, Morocco, Qatar and Turkey (secondary-only).
 - What holds: only "hierarchical and relationship-based", as a direction. Individualism, masculinity, uncertainty avoidance and indulgence swing too widely to argue from (**inferred**).
 
 ## Check before delivering
 
-- [ ] Audience nationality and region are named; "expat" segments name language, household type and size source; no Western-expat sizing from the 44% non-Saudi share.
-- [ ] Regional creative cites a designated artefact (regional dish, UNESCO element, architecture style), not a regional temperament; no UNESCO total.
-- [ ] Reforms (cinema, concerts, women driving, mixed venues) are shown as ordinary, not novel; labour figures are current and carry "verify", with no "surging" framing.
-- [ ] Imported occasions are reframed: White Friday, 21 March Mother's Day; no Christmas, Valentine's-romance or "Halloween" theming in mass Saudi creative.
-- [ ] Content adapted from another market has passed the pitfalls table for its source market.
+- [ ] Audience nationality and region named; "expat" segments name language, household type and size source; no Western-expat sizing from the 44% non-Saudi share.
+- [ ] Regional creative cites a designated artefact, not a temperament; no UNESCO total.
+- [ ] Reforms shown as ordinary; labour figures current, carry "verify", no "surging" framing.
+- [ ] Imported occasions reframed: White Friday, 21 March Mother's Day; no Christmas, Valentine's-romance or "Halloween" theming in mass Saudi creative.
+- [ ] Adapted content has passed the pitfalls table for its source market.
 - [ ] No rural/urban or generational value claims without a source; behavioural claims say stated or measured.
 - [ ] No thumbs-up, owl, colour or OK-sign taboos imported from generic guides.
 
 ## Sources
 
-Source access check, 25 October 2026: the cited Arrajol page returned 404, but the CST figures used here (regional and age AI use, 60–74 penetration) were read on the official CST web report.
+Source check, 25 October 2026: the cited Arrajol page returned 404, but the CST figures used here (regional and age AI use, 60–74 penetration) were read on the official CST web report.
 
-Re-check population and labour figures on GASTAT (stats.gov.sa), internet figures on CST, heritage lists with the Ministry of Culture commissions and UNESCO, and rules with MoC and GAMR. Many items below are press reports of official data.
+Re-check population and labour figures on GASTAT (stats.gov.sa), internet figures on CST, heritage lists with the Ministry of Culture commissions and UNESCO, rules with MoC and GAMR. Many items below are press reports of official data.
 
 - Census 2022 by region (GLMM/GASTAT): https://gulfmigration.grc.net/?p=9681 ; by nationality: https://gulfmigration.grc.net/?p=9655 ; 2024 estimate: https://gulfmigration.grc.net/?p=10629
 - MEP, Economic Pulse (GASTAT Q2 2026: Saudi female labour-force participation 33.7%): https://mep.gov.sa/en/knowledge-base/economic-pulse

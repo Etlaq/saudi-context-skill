@@ -1,8 +1,8 @@
 # Business best practices in Saudi Arabia
 
-A practitioner playbook for entering, selling to and running a business in KSA, ordered by the life of the business. Each practice points to the file that owns the rule; this file owns only the sequencing and the few legal points listed under "Contracting and collection" and "Compliance hygiene". Facts as of 24 Oct 2026. Orientation, not legal, tax or immigration advice.
+Practitioner playbook for entering, selling to and running a business in KSA, ordered by the life of the business. Each practice points to the file that owns the rule; this file owns only the sequencing and the few legal points under "Contracting and collection" and "Compliance hygiene". Facts as of 24 Oct 2026. Orientation, not legal, tax or immigration advice.
 
-Labels: practices stated without a source are this file's synthesis and are **inferred**. Practitioner norms with no measured basis are **de facto**. Regulated rules keep the label their owner file gives them.
+Labels: practices stated without a source are this file's synthesis (**inferred**). Practitioner norms with no measured basis are **de facto**. Regulated rules keep the label their owner file gives them.
 
 ## Defaults
 
@@ -46,7 +46,7 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 - RHQ. It matters for government contracts. Assess it per entity, tender and date; don't assume a blanket requirement (`sales-ecommerce.md` Government (B2G) sales).
 - Acquisitions. Notify GAC at least 90 days before a concentration (Competition Law Arts. 7, 11, **verify**); merger thresholds: see the GAC guidelines note in `../compliance/legal-system.md` (**unverified**).
 - Offshore digital platforms. Offshore digital content platforms need a CST authorisation (تصريح), with fines up to SAR 25m and suspension or blocking (Telecom and IT Act, **verify**); which platforms are in scope is **unverified**.
-- Presence and Arabic. Put Arabic-capable people in sales, support and government relations, and use a Government Relations Officer (معقّب) or a provider for platform work (`operations.md` Admin norms). Letterhead, proposals and invoices go out in Arabic, with English alongside where useful.
+- Presence and Arabic. Arabic-capable people in sales, support and government relations; a Government Relations Officer (معقّب) or provider for platform work (`operations.md` Admin norms). Letterhead, proposals and invoices in Arabic, with English alongside where useful.
 - Saudization from day one. The band decides visas, renewals and transfers, and some professions are reserved or carry quotas with wage floors (`operations.md` Saudization). Put the hiring sequence, HRDF support and training in the first-year plan.
 - Cities. Riyadh and the Makkah region are about half non-Saudi, so name whether the target is Saudis, Arab expats or all residents (`cultural-differences.md` Regions). Publish delivery and service coverage by named zone, not "Kingdom-wide" (`sales-ecommerce.md` Buying centre and claims).
 
@@ -58,10 +58,10 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 - B2G discipline. Formal MSA correspondence with both dates (`../examples/b2g-letter.md`), the procurement law in force on the tender date, guarantees and cash flow planned (`sales-ecommerce.md` checklists). PIF and giga-project companies use their own supplier portals.
 
 ### Contracting and collection
-- Meetings. Send a courteous written summary after each meeting («ملخص ما اتفقنا عليه»); a detailed "who agreed to what" recap can read as distrust. Obligations above SAR 100,000 or of undetermined value must be proved in writing (Evidence Law Art. 66, **verify**). Owner: `business-culture.md` Meetings and Contracts.
+- Meetings. Send a courteous written summary after each meeting («ملخص ما اتفقنا عليه»); a detailed "who agreed to what" recap can read as distrust. Obligations above SAR 100,000 or of undetermined value must be proved in writing (Evidence Law Art. 66, **verify**). Owner: `business-culture.md`.
 - Contract drafting. Under the Civil Transactions Law: no interest or late-payment penalty on money, agreed damages for non-money obligations only, no cap for fraud or gross error, no hardship waiver, no change to limitation periods. Articles and labels: `../compliance/legal-system.md`. Protect cash flow with milestones, advances, suspension of performance, bank guarantees or promissory notes.
 - Disputes. Choose courts or SCCA arbitration deliberately and name the seat; thresholds and rules: `../compliance/legal-system.md`.
-- Payment terms. B2B terms, slow government payers and Etimad claims: `operations.md` Finance basics; `sales-ecommerce.md` B2B sales and Government (B2G) sales. Take advances or milestone billing on projects.
+- Payment terms. B2B terms, slow government payers and Etimad claims: `operations.md` Finance basics; `sales-ecommerce.md` B2B and B2G sales. Take advances or milestone billing on projects.
 - Collection instruments. Register promissory notes on the national e-platforms: unregistered notes lose enforceability after the new Enforcement Law's one-year transition (dates: `../compliance/legal-system.md`).
 - E-invoicing. Confirm the ZATCA Phase 2 wave before quoting delivery dates to enterprise buyers; B2B invoices are cleared before they reach the buyer (`../compliance/tax-einvoicing.md`).
 
@@ -81,7 +81,7 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 - Reviews within the law. Answer without legal threats and never name a customer publicly. Factual negative reviews are lawful; false claims and insults are not (`business-culture.md` online content; `content-production.md` Community management).
 - Honest offers. Licence every discount before announcing it, with genuine before prices, the exact percentage and dates. No fake countdowns or scarcity (`marketing.md` Regulatory map; `cultural-differences.md` Adaptation pitfalls).
 - Privacy by default. Private or pseudonymous profiles, opt-in leaderboards, consent before tracking tags (`../localization/digital-product-launch.md` Privacy and social features; `../compliance/data-protection.md`).
-- Close the loop on small complaints. A single comment about a missing product or a slow reply is often a pattern; send it to the person who owns the range or the process, answer the customer by name, and track it by city and region (regional assortment: `sales-ecommerce.md`, **inferred**).
+- Close the loop on small complaints. One comment about a missing product or slow reply is often a pattern: send it to the owner of the range or process, answer the customer by name, track by city and region (regional assortment: `sales-ecommerce.md`, **inferred**).
 
 ### Compliance hygiene
 Keep one calendar with an owner per line, and re-check every figure on the named platform. Day counts in the CR, shareholders' register and PDPL rows: **verify**.
@@ -104,7 +104,7 @@ Keep one calendar with an owner per line, and re-check every figure on the named
 - Keep the verify discipline. Date every regulated figure, name its platform, and never present a portal link or mock as an integration (`../../SKILL.md` default 7; `../core/sources.md`).
 
 ### Common mistakes foreign companies make
-Each comes from the research reports; inline labels give the evidence behind it.
+Each comes from the research reports; inline labels give the evidence.
 - Importing creative from another market: religious symbols in Ramadan art, flag merchandise, Gulf voice-overs passed off as Saudi, revealing wardrobe (`cultural-differences.md` Adaptation pitfalls; secondary-only).
 - Interest or late-payment penalty clauses and "no hardship" waivers copied from home-market templates (CTL Art. 97 **verify**; Art. 178 secondary-only).
 - Assuming a blanket RHQ rule, or ignoring it until a tender (`sales-ecommerce.md`).
@@ -125,16 +125,16 @@ For business plans and market-entry memos:
 - [ ] Entity, ownership, MISA registration and activity licences are named, with 100% foreign ownership checked per activity (**verify**).
 - [ ] Government revenue, if any, has an Etimad, local-content and RHQ assessment per tender, not a blanket assumption.
 - [ ] Year-one headcount models the Nitaqat band and profession quotas, with figures dated and pointed to Qiwa or HRSD.
-- [ ] Arabic capability is staffed in sales, support and government relations; customer-facing material is Arabic first.
+- [ ] Arabic capability is staffed in sales, support and government relations.
 - [ ] Target cities name the audience's nationality mix; coverage claims name zones.
-- [ ] Contracts are bilingual with the prevailing language named, and a certified Arabic translation is planned for court use.
+- [ ] Contracts name the prevailing language, and a certified Arabic translation is planned for court use.
 - [ ] No interest or late-payment penalty clause; agreed damages only on non-money obligations; no hardship waiver; caps carve out fraud and gross error.
 - [ ] Cash-flow plan covers slow government and corporate payment, with advances, milestones or guarantees.
-- [ ] A gifts and hospitality policy covers officials and staff of joint-stock companies and banks; government contact runs through official channels only.
+- [ ] A gifts and hospitality policy covers officials and staff of joint-stock companies and banks.
 - [ ] Launch, deadline and campaign dates avoid the last ten days of Ramadan and Eid; summer field work follows the midday ban.
 - [ ] A compliance calendar lists the CR confirmation, UBO, VAT, zakat, e-invoicing wave, Nitaqat, licences and PDPL records, each with an owner.
-- [ ] Every regulated figure carries its label; drafts from Istitlaa are called drafts; law is given as information, with specific-fact advice referred to a licensed lawyer.
-- [ ] Survey figures are labelled stated; no Hofstede scores; no integration claimed without evidence.
+- [ ] Every regulated figure carries its label; Istitlaa drafts are called drafts; law is given as information, with specific-fact advice referred to a licensed lawyer.
+- [ ] Survey figures labelled stated; no Hofstede scores; no integration claimed without evidence.
 
 ## Sources
 

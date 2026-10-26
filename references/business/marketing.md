@@ -1,17 +1,17 @@
 # Marketing in Saudi Arabia
 
-Audience planning, channels, campaign timing, advertising rules and measurement. Wording: `../language/copywriting.md`.
+Audience, channels, timing, ad rules, measurement. Wording: `../language/copywriting.md`.
 
 ## Defaults
 
-1. Go mobile-first, Arabic-first, vertical video. Arabic is the primary version, English second, plus other languages for expat segments.
-2. Short-form social leads consumer reach. Snapchat and TikTok are the core reach channels for under-35s. Meta and Google carry conversion and intent, X news, sports and public conversation, LinkedIn B2B.
+1. Mobile-first, Arabic-first, vertical video. Arabic primary, English second, other languages for expat segments.
+2. Short-form social leads consumer reach: Snapchat and TikTok for under-35s. Meta and Google carry conversion and intent, X news, sports and public conversation, LinkedIn B2B.
 3. Plan on the Hijri calendar. Ramadan, Eid al-Fitr, Hajj and Eid al-Adha move ~11 days earlier each Gregorian year; recompute each year's dates (`../core/calendar-time.md`) and mark them provisional until the official announcement.
 4. Time for evenings. The measured daily peak is 21:00–23:00, Friday is the busiest day and March the busiest month (CST 2025, **verify**); Thursday night and the weekend are strong; a late tail to ~01:00 is common (**de facto**). Promotional SMS goes out between 09:00 and 22:00, in Ramadan outside 01:00–12:00, and marketing pushes keep the same window (`../language/communication-defaults.md`). In Ramadan, shift weight to after iftar and after taraweeh; the commercial peak runs roughly 22:00–02:00, between taraweeh and suhoor (secondary-only).
 5. Build compliance into the plan: discount and Mawthooq licences, VAT-inclusive prices, consent and opt-out, sector approvals (regulatory map below).
-6. Localise execution and keep the brand core. Use Saudi talent, Saudi dialect (`../language/dialects.md`), and real local settings and occasions; generic "Middle East" or Egyptian/Levantine creative reads as foreign.
+6. Localise execution, keep the brand core: Saudi talent, Saudi dialect (`../language/dialects.md`), real local settings and occasions; generic "Middle East" or Egyptian/Levantine creative reads as foreign.
 7. Show trust signals: Arabic support, local payment methods (mada, Apple Pay, BNPL), clear delivery and returns, verified-seller details.
-8. Use only benchmarks the user supplies or you can cite, and mark every statistic, fee or regulatory detail **verify**.
+8. Use only benchmarks the user supplies or you can cite; mark every statistic, fee or regulatory detail **verify**.
 
 ## Decision guide
 
@@ -26,7 +26,7 @@ Audience planning, channels, campaign timing, advertising rules and measurement.
 | Western residents | Test Instagram, LinkedIn and English against the actual audience | Establish the nationality coverage, income and purchase need; do not size this segment from the total non-Saudi share |
 | B2B / government | LinkedIn, X, events, direct relationships | Long cycles. Arabic proposals, in-Kingdom presence, local-content and Saudization credentials |
 
-CST platform figures below describe the report's sampled internet users. Citizenship coverage and weighting must be checked in the original report before applying those percentages specifically to Saudi citizens or a campaign segment. Ad-audience sex ratios do not establish nationality.
+CST platform figures describe the report's sampled internet users. Check citizenship coverage and weighting in the original report before applying them to Saudi citizens or a campaign segment. Ad-audience sex ratios do not establish nationality.
 
 Expat sizes (census 2022, **verify**): Arab ~4.75M; South Asian ~6.2M (90%+ male in Bangladeshi and Nepali groups); Filipino 0.73M (62% female); US + UK ~38k. Expat channel rows are practitioner observation with no Saudi source (**unverified**). Facebook and Messenger ad audiences are ~76–78% male (DataReportal 2026, **verify**); the data quoted here does not establish their nationality mix. Segmenting expats and differences inside KSA: `cultural-differences.md`.
 
@@ -40,12 +40,12 @@ Expat sizes (census 2022, **verify**): Arab ~4.75M; South Asian ~6.2M (90%+ male
 | F&B / quick commerce | Delivery apps (HungerStation, Jahez, Keeta and others), Snap Map, food creators at openings |
 
 ### Ask the user when
-- Audience is unclear: Saudis, expats (which nationalities), or both? Changes language, channel and price point.
-- Region matters: national, Riyadh, Jeddah/Hijaz, Eastern Province or the South? Changes dialect, events and media.
+- Audience unclear: Saudis, expats (which nationalities), or both? Changes language, channel, price point.
+- Region: national, Riyadh, Jeddah/Hijaz, Eastern Province or the South? Changes dialect, events, media.
 - Category may be regulated: health, food, cosmetics, supplements, finance, real estate, education, or near a banned category.
-- A discount, giveaway or influencer is involved: who obtains the licences?
+- Discount, giveaway or influencer involved: who obtains the licences?
 - Timing overlaps Ramadan, Hajj or a national day: lean in or step back?
-- Budget scale is unknown: mass reach and a niche test need different mixes.
+- Budget scale unknown: mass reach and a niche test need different mixes.
 
 ## Core knowledge
 
@@ -66,7 +66,7 @@ Expat sizes (census 2022, **verify**): Arab ~4.75M; South Asian ~6.2M (90%+ male
 - Ramadan reorganises life around iftar and suhoor. The grocery and home stock-up is measured in the week *before* Ramadan (POS +35%, F&B +75%, 2025); early-Ramadan weeks can run below last year; the last ten days go to Eid fashion, gifts, perfume and electronics (secondary-only). Malls are busy at night. Viewers report ad fatigue, so run fewer, better, story-led spots.
 - Boycotts: surveys report 71–80% "boycotting" (Edelman 2024); filings show a regional, time-limited hit to Western F&B and durable gains for local challengers (Kinza +8.6pp penetration); secondary-only. Quote surveys as stated behaviour, never as sales impact (**inferred**). The trigger is live (Adidas Arabia, Sept 2026; casting rule in `business-culture.md`).
 - Announced price rises pull purchases forward: POS peaked the week before the 2020 VAT rise, then fell 36% (secondary-only). Plan stock and messaging for a spike, then a dip (**inferred**).
-- Regions differ in dialect, media and events, not in a known personality. Eastern Province speech is Gulf-leaning and has Bahrain links; the South has summer tourism; dialect choice per region: `../language/dialects.md`. Regional temperament labels ("status-oriented Najd", "trade-minded Hijaz") are practitioner observations, not research: use no regional psychographic default without the user's own research, and test regional creative instead. Regional heritage references and digital use by region: `cultural-differences.md` Regions.
+- Regions differ in dialect, media and events, not in a known personality. Eastern Province speech is Gulf-leaning with Bahrain links; the South has summer tourism; dialect per region: `../language/dialects.md`. Regional temperament labels ("status-oriented Najd", "trade-minded Hijaz") are practitioner observations, not research: use no regional psychographic default without the user's own research, and test regional creative instead. Regional heritage references and digital use by region: `cultural-differences.md` Regions.
 
 ### Annual calendar (pattern, not dates)
 | Period | Moments | Implication |
@@ -87,14 +87,14 @@ Major events can move venues or dates (the 2026 Esports World Cup moved from Riy
 ### Channel principles
 Production (scripts, creator briefs, captions, community replies): `content-production.md`.
 - Snapchat: full-screen, sound-on, creator-style footage, AR lenses, Snap Map for venues.
-- TikTok: creator-native, trend-aware. Spark-style boosting of creator posts. Heavy late-night use.
-- Meta: Reels plus performance. Test click-to-WhatsApp ads where the sales team can handle inquiries. Validate Facebook reach for the specific resident audience.
+- TikTok: creator-native, trend-aware; Spark-style boosting of creator posts; heavy late-night use.
+- Meta: Reels plus performance. Test click-to-WhatsApp ads where sales can handle inquiries. Validate Facebook reach for the specific resident audience.
 - X: sets the agenda for news, sports, government and finance, but its reach is falling (−6.8%, **verify**). Monitor sentiment on X, Snapchat and TikTok. Formal complaints go to MoC (`sales-ecommerce.md`).
 - Google Search: separate Arabic and English campaigns. Cover Arabic spelling variants and transliterated brand names. F&B and retail need a maintained Google Maps/Business Profile.
-- Influencers: choose creator size and mix from the objective, audience evidence and budget. Test trust and conversion rather than assuming follower count predicts them. Verify licences and audience geography (KSA vs wider GCC).
+- Influencers: choose size and mix from objective, audience evidence and budget; test trust and conversion, since follower count does not predict them. Verify licences and audience geography (KSA vs wider GCC).
 - OOH and malls: concentrated in Riyadh and Jeddah, digital screens growing. Malls suit activations, especially Ramadan nights and summer.
 - SMS/WhatsApp: low frequency and promotional labelling; sender IDs, consent, opt-out and sending hours per `../language/communication-defaults.md`.
-- Marketplaces and delivery apps: Noon, Amazon.sa and others for retail, delivery apps for F&B (app directory: `consumer-apps.md`). Test in-app ads and co-funded promotions against the channel's net margin.
+- Marketplaces and delivery apps: Noon, Amazon.sa and others for retail, delivery apps for F&B (directory: `consumer-apps.md`). Test in-app ads and co-funded promotions against the channel's net margin.
 
 ### Performance marketing
 - Tracking stack (**product default**): Snap Pixel + Conversions API, TikTok Pixel + Events API, Meta Pixel + Conversions API, Google tag with enhanced conversions. Send purchases server-side with a shared event ID for deduplication; split Arabic and English campaigns.
@@ -109,7 +109,7 @@ Production (scripts, creator briefs, captions, community replies): `content-prod
 - Sales cycle, proposals and B2G rules: `sales-ecommerce.md`.
 
 ### Landing pages
-Use this structure as a starting point for Saudi consumer pages; the lines follow `../language/copywriting.md`, layout and RTL `../localization/arabic-ui.md`. Arabic is the default URL, English one tap away.
+Starting structure for Saudi consumer pages; lines follow `../language/copywriting.md`, layout and RTL `../localization/arabic-ui.md`. Arabic is the default URL, English one tap away.
 1. Hero: headline in neutral Saudi spoken Arabic with the concrete benefit, the VAT-inclusive price where a price is shown, one CTA.
 2. Benefits: as many as the product really has, each with proof.
 3. Trust strip: legal name, CR or Unified Number, VAT number, the e-store verification from the Business Platform (business.sa; it replaced Maroof for e-store registration in 2023, **verify** current display), payment logos (mada, Apple Pay, BNPL), Saudi reviews with first name and city. Required disclosures: the store checklist in `sales-ecommerce.md`.
@@ -133,7 +133,7 @@ Use this structure as a starting point for Saudi consumer pages; the lines follo
 - Claims discipline: publish figures («أكثر من 10 آلاف»), ratings and offers only when true and sourced; label illustrative imagery («صورة تعبيرية») and unreleased products («غير متاح للتحميل بعد»).
 
 ### Brand positioning
-- Localise vs global: keep global brand assets; localise people, dialect, settings and occasions. Show contemporary Saudi life (women working and driving, young entrepreneurs, sport and entertainment).
+- Keep global brand assets; localise people, dialect, settings and occasions. Show contemporary Saudi life (women working and driving, young entrepreneurs, sport and entertainment).
 - Saudi Made (صنع في السعودية): a certification for local products, launched 28 Mar 2021, with the logo usable by registered members (secondary-only). «صنع في السعودية» must be true of origin. It carries patriotic and procurement value; recognition data for the logo is absent, and local preference is strongest in food (**inferred**).
 - Vision 2030: align through specific contributions (jobs, local sourcing, tourism, quality of life). Use official logos only with permission. Programmes, KPIs and giga-project status: `vision-2030.md`.
 - CSR: Ramadan giving, community and health causes. Route donations through licensed platforms such as Ehsan. Giving is high and discreet: 79% gave in 2024 (CAF, **verify**); Ehsan raised SAR 4.5bn in 2025 (secondary-only). Name donors or amounts only with opt-in (**inferred**). Peaks: the last ten nights of Ramadan, the first ten days of Dhu al-Hijjah, payday.
@@ -142,47 +142,46 @@ Use this structure as a starting point for Saudi consumer pages; the lines follo
 ### Research with Saudi users
 
 - Recruit to the real audience: Saudis and residents, the right nationalities and languages, the right cities; panels skew to Riyadh and Jeddah, so set city quotas. This review did not establish representative values data by settlement type or age: don't assume "rural = conservative"; recruit and test (**inferred**).
-- Moderation: a woman researcher for women participants is the safe default for in-home and one-to-one sessions, and expected by many participants; mixed groups suit professional B2B topics (**product default**). Offer remote sessions; some women participants prefer camera off.
-- Language: run sessions in the participant's language; Saudi spoken Arabic for consumers. Translate survey items by transcreation, not literally (`../language/transcreation.md`), and pilot them with five people first.
+- Moderation: a woman researcher for women participants is the safe default for in-home and one-to-one sessions, and expected by many; mixed groups suit professional B2B topics (**product default**). Offer remote sessions; some women prefer camera off.
+- Language: run sessions in the participant's language (Saudi spoken Arabic for consumers). Transcreate survey items, not literal translation (`../language/transcreation.md`), and pilot with five people first.
 - Timing: avoid prayer times and Friday midday; in Ramadan, schedule after iftar.
 - Consent and data: a recorded session is personal data, and video is biometric once used to identify someone: written consent, a stated retention period and transfer rules (`../compliance/data-protection.md`). Pay incentives by bank transfer or voucher, recorded.
 - Sensitive topics (religion, politics, royals, tribe, income): avoid them unless the study needs them, and then use anonymous surveys.
 
 ### Measurement principles
 - Tracking setup and its PDPL duties: Performance marketing, above.
-- Split reporting by language, region, and Ramadan vs non-Ramadan. Compare against Hijri-aligned baselines, not the same Gregorian month.
-- Use unique codes or links per influencer, plus brand-lift for awareness.
-- Media costs spike around Ramadan, White Friday and National Day. Give CPM/CPC figures only from the user's account data or a cited, current benchmark, and label them indicative.
+- Split reporting by language, region, and Ramadan vs non-Ramadan; compare against Hijri-aligned baselines, not the same Gregorian month.
+- Unique codes or links per influencer, plus brand-lift for awareness.
+- Media costs spike around Ramadan, White Friday and National Day. Give CPM/CPC only from the user's account data or a cited, current benchmark, labelled indicative.
 
 ### Workflow checklists
 
 **Product launch**
 - [ ] Define audience (Saudi/expat, region) and launch cities (often Riyadh + Jeddah first).
-- [ ] Complete entity, registration and product compliance. Set up local payments, Arabic checkout and local returns.
+- [ ] Complete entity, registration and product compliance; set up local payments, Arabic checkout, local returns.
 - [ ] Launch outside the last 10 days of Ramadan and Hajj week unless relevant; back-to-school, the National Day run-up, White Friday and pre-Ramadan are strong windows.
-- [ ] Produce Arabic-first creative with Saudi talent, plus a Snap/TikTok reach and Meta/Google conversion plan.
-- [ ] Secure licences: discount, competition, influencer (Mawthooq), and sector approvals if needed.
-- [ ] Set up consented CRM lists and registered SMS sender IDs (allow lead time).
+- [ ] Arabic-first creative with Saudi talent; Snap/TikTok reach plus Meta/Google conversion plan.
+- [ ] Secure licences: discount, competition, influencer (Mawthooq), sector approvals if needed.
+- [ ] Consented CRM lists and registered SMS sender IDs (allow lead time).
 - [ ] Seed creators, run Arabic PR, launch an activation; monitor X and Snap sentiment.
 
 **Ramadan campaign**
 - [ ] Book premium TV, streaming and creator inventory months ahead.
 - [ ] Theme: generosity, family or togetherness, with a real CSR element.
 - [ ] Phase it: pre-Ramadan stock-up → early-month brand story → last-10-days gifting/Eid push → Eid celebration.
-- [ ] Daypart toward after iftar through late night, and shift customer-service hours to match.
-- [ ] Creative shows eating and drinking only after iftar, modest styling, seasonal greetings in place of Quranic verses (quoting rules: `../language/religious-text.md`), and respectful symbols.
-- [ ] Cap frequency and rotate creatives. Measure against last Ramadan.
+- [ ] Daypart toward after iftar through late night; shift customer-service hours to match.
+- [ ] Creative: eating and drinking only after iftar, modest styling, seasonal greetings in place of Quranic verses (`../language/religious-text.md`), respectful symbols.
+- [ ] Cap frequency, rotate creatives, measure against last Ramadan.
 
 **Influencer campaign**
 - [ ] Brief: objective, audience, platform, key messages, claims limits, disclosure.
-- [ ] Shortlist a mix of tiers. Verify Mawthooq licences, KSA audience share, authenticity and controversy history.
+- [ ] Shortlist a mix of tiers; verify Mawthooq licences, KSA audience share, authenticity, controversy history.
 - [ ] Contract: deliverables, approvals, usage and boosting rights, exclusivity, takedown and morality clauses.
-- [ ] Compliance: ad label, sector-approved claims, discount codes covered by an MoC licence.
-- [ ] Track with codes or links per creator; monitor daily; prepare an Arabic holding statement.
+- [ ] Compliance: ad label, sector-approved claims, discount codes under an MoC licence.
+- [ ] Codes or links per creator; monitor daily; prepare an Arabic holding statement.
 
 ## Check before delivering
-- [ ] Peaks sit on evenings (21:00–23:00) and Friday, with Thursday night strong; promotional SMS and marketing pushes stop at 22:00; Ramadan and Eid dates are recomputed for the current year.
-- [ ] Calendars mark the pre-Ramadan stock-up week, the post-Eid school-return spike and any announced price change (expect pull-forward).
+- [ ] Timing follows Defaults 3-4 (Ramadan and Eid dates recomputed for the current year); calendars mark the pre-Ramadan stock-up week, the post-Eid school-return spike and any announced price change (expect pull-forward).
 - [ ] "Expat" segments name language, household type and size source; no Western-expat sizing from the 44% non-Saudi share.
 - [ ] Platform figures say whether they are CST use shares or DataReportal ad reach, never mixed; Snapchat is weighted first for Saudi women.
 - [ ] Survey figures (boycott shares, "prefer local", online share of spend, financial-security self-ratings) are labelled stated; market sizes use measured series (SAMA, mada, Worldpanel, GASTAT) with a date.
@@ -192,14 +191,14 @@ Use this structure as a starting point for Saudi consumer pages; the lines follo
 - [ ] Every discount, giveaway or influencer post names its licence; health, finance and real-estate claims follow the sector regulator.
 - [ ] Creative carries no alcohol, gambling, dating or "party" cues, and no daytime eating in Ramadan.
 - [ ] Founding Day (heritage) and National Day (modern state) stay distinct (`../language/copywriting.md`).
-- [ ] Every precise statistic, CPM, fee or market share carries "verify" and a source; reach is reported per platform.
+- [ ] Every precise statistic, CPM, fee or market share carries "verify" and a source.
 - [ ] Vision 2030 and government logos, the flag, leaders' images and religious text follow `business-culture.md`.
 
 ## Sources
 
-CST figures (**verify**) come from the official *Saudi Internet 2025* web report (fifth edition, 2025 data, published 2026), whose page source was read on 25 Oct 2026. The PDF could not be retrieved, so cite the web report, not PDF pages. The Arrajol page once cited for these figures returns 404.
+CST figures (**verify**) come from the official *Saudi Internet 2025* web report (fifth edition, 2025 data, published 2026), page source read 25 Oct 2026. The PDF could not be retrieved, so cite the web report, not PDF pages. The Arrajol page once cited for these figures returns 404.
 
-Re-check regulator names and licence rules with MoC and GAMR, enacted PDPL marketing provisions with SDAIA, and event venues and Hijri dates for the current year. Distinguish draft amendments from the rules in force. Statistics were researched Oct 2026.
+Re-check regulator names and licence rules with MoC and GAMR, enacted PDPL marketing provisions with SDAIA, and event venues and Hijri dates for the current year. Distinguish draft amendments from rules in force. Statistics researched Oct 2026.
 
 - DataReportal, *Digital 2026: Saudi Arabia*: https://datareportal.com/reports/digital-2026-saudi-arabia
 - GASTAT 2024 population estimates (via GLMM): https://gulfmigration.grc.net/saudi-arabia-population-by-nationality-saudi-non-saudi-sex-and-age-group-2024/

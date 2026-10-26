@@ -1,8 +1,8 @@
 # Consumer apps and platforms (KSA)
 
-Which consumer apps Saudis use, by category, and what each one tells an agent about everyday behaviour. Marketing reach and channel figures: `marketing.md`. Store, checkout and PSP rules: `sales-ecommerce.md`. Payment and bank licensing: `../sectors/fintech.md`. Stocks and listed companies: `../sectors/capital-markets.md`. Government platforms: `../core/government-directory.md`.
+Which consumer apps Saudis use, by category, and what each tells an agent about everyday behaviour. Marketing reach and channel figures: `marketing.md`. Store, checkout and PSP rules: `sales-ecommerce.md`. Payment and bank licensing: `../sectors/fintech.md`. Stocks and listed companies: `../sectors/capital-markets.md`. Government platforms: `../core/government-directory.md`.
 
-How current is this: the categories, the government apps and the habits around them (Haraj bargaining, WhatsApp groups, Snap Map) are stable over years. App features, ownership, licence status, which brands still operate and who leads a category change within months. Re-check any named app before recommending it or claiming an integration.
+Currency: categories, government apps and habits (Haraj bargaining, WhatsApp groups, Snap Map) are stable over years. App features, ownership, licence status, which brands still operate and who leads a category change within months. Re-check any named app before recommending it or claiming an integration.
 
 ## Defaults
 
@@ -27,7 +27,7 @@ How current is this: the categories, the government apps and the habits around t
 
 ## Core knowledge
 
-Labels below (as in `../core/sources.md`): **verify** = confirmed on an official page (regulator, gazette, government), but it changes; **secondary-only** = confirmed only on the company's own site, its terms or in news (verification pass, Oct 2026); **unverified** = not confirmed; **general knowledge** = widely known and stable. Every feature, owner and status line can go stale.
+Labels (as in `../core/sources.md`): **verify** = confirmed on an official page (regulator, gazette, government), but it changes; **secondary-only** = confirmed only on the company's own site, its terms or in news (verification pass, Oct 2026); **unverified** = not confirmed; **general knowledge** = widely known and stable. Every feature, owner and status line can go stale.
 
 ### Classifieds and marketplaces
 
@@ -139,17 +139,14 @@ stc (MySTC), Mobily (موبايلي) and Zain (زين) apps handle bills, top-up
 
 ### Common mistakes
 
-- Naming foreign apps that don't operate in Saudi Arabia (DoorDash, Venmo, Zelle, Lyft, Craigslist) as local options.
 - Assuming Venmo, Zelle or PayPal habits: person-to-person money moves by bank transfer and wallet apps (**inferred**). Check any PayPal flow with the PSP.
 - Inventing integrations or APIs: "connects to Haraj", "syncs with Absher", "pays via STC Bank" with no documented partner programme.
 - Outdated names: stc pay is now STC Bank; Saudi Digital Bank is now Vision Bank; Careem's ownership has changed, so state it only from a current source; SAMA is now the Saudi Central Bank under the same acronym.
-- Quoting market share, downloads or rankings from memory.
-- Treating Haraj asking prices as transaction prices.
 - Listing digital banks as live without checking their launch status. Licensed, licensed but not yet operating (EZ Bank on SAMA's register, Oct 2026) and operating are three different states.
 
 ### Mentioning platforms in generated content
 
-- Default to the category: «اطلبها من تطبيقات التوصيل», "available on major marketplaces". Name a brand only when the user asks or the brand is the client's real channel.
+- Default to the category: «اطلبها من تطبيقات التوصيل», "available on major marketplaces". Name a brand only when the user asks or it is the client's real channel.
 - Before writing "order on X" or "pay with Y", confirm the client sells there or accepts it.
 - Logos and names of third-party apps need permission or the platform's brand rules; marketplace badges have their own guidelines (**inferred**).
 - In personas and journeys, a Saudi day touches several of these categories; pick from the tables and keep the label.
@@ -158,9 +155,7 @@ stc (MySTC), Mobily (موبايلي) and Zain (زين) apps handle bills, top-up
 
 - [ ] Each named app is live in KSA, checked against its own site or store listing in the last few months.
 - [ ] No market share, user count or ranking without a cited source; sourced figures point to `marketing.md` or `sales-ecommerce.md`.
-- [ ] No integration claimed without proof; "designed against" used otherwise.
 - [ ] stc pay written as STC Bank, Saudi Digital Bank as Vision Bank; Careem rides (Uber) kept apart from Careem Technologies; digital-bank status checked.
-- [ ] Generated copy names categories unless the user asked for brands.
 - [ ] Payment or banking products route to `../sectors/fintech.md` for licensing.
 
 ## Sources

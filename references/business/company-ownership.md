@@ -1,6 +1,6 @@
 # Company ownership and equity in Saudi Arabia
 
-Equity in unlisted LLCs, joint stock companies (JSCs) and simplified joint stock companies (SJSCs): cap tables, share classes, transfers, registers, beneficial ownership, startup instruments and family firms. Facts as of 24 Oct 2026; orientation, not legal or tax advice. Company setup, MISA registration, the Commercial Register (CR) Law and SVC: `operations.md`. Zakat and corporate income tax by ownership: `../compliance/tax-einvoicing.md`. Listed shares and foreign caps: `../sectors/capital-markets.md`. SAMA and CMA licensing: `../sectors/fintech.md`.
+Equity in unlisted LLCs, joint stock companies (JSCs) and simplified joint stock companies (SJSCs): cap tables, share classes, transfers, registers, beneficial ownership, startup instruments, family firms. Facts as of 24 Oct 2026; orientation, not legal or tax advice. Company setup, MISA registration, the Commercial Register (CR) Law and SVC: `operations.md`. Zakat and corporate income tax by ownership: `../compliance/tax-einvoicing.md`. Listed shares and foreign caps: `../sectors/capital-markets.md`. SAMA and CMA licensing: `../sectors/fintech.md`.
 
 Article numbers come from an English translation of the Companies Law (Royal Decree M/132, in force 19 Jan 2023). The Arabic text governs.
 
@@ -36,7 +36,7 @@ Clause and approval threshold:
 | Varying class rights or issuing shares ranking ahead | Art. 110 | special assembly of affected holders, plus EGM |
 | Convertible debt or sukuk | Art. 117 | EGM resolution setting the maximum conversion shares |
 
-Ask the user when the entity type is unknown; a foreign holder is involved (MISA and income tax, `operations.md`); the company is SAMA- or CMA-regulated, since sector rules on ownership changes prevail; an heir is involved.
+Ask the user when: the entity type is unknown; a foreign holder is involved (MISA and income tax, `operations.md`); the company is SAMA- or CMA-regulated (sector rules on ownership changes prevail); an heir is involved.
 
 ## Core knowledge
 
@@ -116,13 +116,11 @@ Article references below: **verify**.
 ### Open questions
 - Buybacks executed within 12 months (Nova Legal, secondary-only); the 50% and 10% caps themselves are under Share classes.
 - Holders of preferred shares typically cannot vote them, so investors also hold ordinary shares (secondary-only; class rules largely untested).
-- UBO Rules: the full text of Decision 99 and its deadlines not retrieved. Whether the 2023 regulations required UBO data before April 2025 is unconfirmed.
-- SJSC exclusion list in Art. 138: English text garbled.
 - No official SJSC model articles with share classes; no data on offshore holding companies or "flips" for Saudi startups.
 
 ## Check before delivering
 
-- [ ] Stakes and shares modelled per entity; transfer dated from CR registration (LLC) or register entry (JSC, SJSC).
+- [ ] Transfers dated from CR registration (LLC) or register entry (JSC, SJSC).
 - [ ] Drag and tag clauses had 90% approval; SJSC lock-up and compulsory-transfer clauses had unanimous consent; protections sit in the articles.
 - [ ] Preferred plus redeemable above 50%, or treasury above 10%, flagged for counsel.
 - [ ] Shareholders' and UBO registers kept in KSA; 15-day register filings and the annual UBO confirmation scheduled, with UBO deadlines checked against Decision 99.

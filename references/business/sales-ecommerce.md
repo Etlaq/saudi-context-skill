@@ -1,6 +1,6 @@
 # Sales & E-Commerce
 
-Online stores, payments, logistics, retail and F&B, B2B and government (B2G) sales in Saudi Arabia.
+Online stores, payments, logistics, retail and F&B, B2B and government (B2G) sales.
 
 ## Defaults
 
@@ -35,7 +35,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - Consumer rights: **a 7-day withdrawal window from receipt for unused goods** (**verify**), excluding standard cases such as custom-made items, opened media and perishables. Defective goods stay returnable.
 - Late delivery (Art. 14): unless the parties agreed another period, the customer can rescind and recover what they paid, plus costs caused by the delay, when delivery runs more than 15 days from contracting (no agreed date) or more than 15 days past the agreed date. Force majeure is excepted; the seller must also notify any expected delay. The Arabic text controls; the English translation reads "agree to extend" where the Arabic says "another period" (**verify**).
 - Complaints reach MoC fast. The «بلاغ تجاري» app and the 1900 hotline handled ~210,900 reports in Q3 2026 at ~36 hours on average, with online stores the largest category (~101,700) (secondary-only). Resolve delivery and refund issues within a day (**inferred**).
-- Publish terms, returns and privacy information in Arabic. Have counsel confirm any bilingual document's governing-language clause and applicable translation requirements.
+- Publish terms, returns and privacy information in Arabic. Have counsel confirm any bilingual document's governing-language clause and translation requirements.
 
 ### Payments and checkout
 - Card and wallet payments dominate; mada (debit) is essential, usually through Apple Pay. stc pay is now STC Bank, a bank rather than a wallet: check PSP support (**verify**). BNPL is mainstream for mid- and high-ticket items; show installments on the product page.
@@ -62,10 +62,10 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - Shops no longer must close for prayer, but many still pause briefly. Plan staffing around prayer times.
 - Delivery apps (HungerStation, Jahez, Keeta and others) take substantial commissions. Price per channel and encourage direct ordering. Delivery orders reached 124m in Q4 2025 (+60% YoY, Transport General Authority); Keeta took ~10% of volume within months of its Sept 2024 launch. Busiest windows are evenings and, in Ramadan, after taraweeh to suhoor (all secondary-only).
 - Franchising requires a disclosure document before signing and registration with MoC. Master franchises to Saudi family groups are a common entry route.
-- Regional assortment. Shoppers move between regions (Makkah and Jeddah to Riyadh, the Eastern Province to Riyadh) and expect the brands and pack sizes they buy at home; a missing staple reads as a gap in the store, not a regional quirk. Stock region-specific SKUs where the customer base is mixed, track out-of-stock requests by city, offer a named substitute, and route repeated requests to whoever owns the range. A customer's comment that a Makkah shopper couldn't find his usual tomato paste in another city became a leadership discussion on handling shortages ([Mukhtalif, Batroli podcast clip, 24 Oct 2026](https://x.com/MukhtalifCareer/status/2114001786206114284); practice **inferred**).
+- Regional assortment. Shoppers move between regions (Makkah and Jeddah to Riyadh, the Eastern Province to Riyadh) and expect the brands and pack sizes they buy at home; a missing staple reads as a gap in the store, not a regional quirk. Stock region-specific SKUs where the customer base is mixed, track out-of-stock requests by city, offer a named substitute, and route repeated requests to whoever owns the range. A Makkah shopper who couldn't find his usual tomato paste in another city became a leadership discussion on handling shortages ([Mukhtalif, Batroli podcast clip, 24 Oct 2026](https://x.com/MukhtalifCareer/status/2114001786206114284); practice **inferred**).
 
 ### Customer experience and pricing
-- Customers expect fast WhatsApp replies, a named human, polite address, Ramadan night coverage and proactive delay notices. Publish Ramadan support hours in Riyadh time, e.g. «ساعات الرد في رمضان من 21:00 إلى 01:00 بتوقيت الرياض.»
+- Customers expect fast WhatsApp replies, a named human, polite address, Ramadan night coverage, proactive delay notices. Publish Ramadan support hours in Riyadh time, e.g. «ساعات الرد في رمضان من 21:00 إلى 01:00 بتوقيت الرياض.»
 - Ramadan and Eid commerce (`../core/calendar-time.md`): billing and subscriptions stay unchanged; purchase and delivery windows are stated separately in Riyadh time; accepted orders survive a moon-date correction; overnight slots are dated by their start.
 - Reviews matter (Google Maps, marketplace ratings, X). Fake reviews and undisclosed paid endorsements carry legal risk. This research did not establish a representative breakdown of review channels or response-time expectations. Show reviewers as first name and initial, or anonymous; never name a customer in a public reply (**inferred**). What makes a negative review unlawful: `business-culture.md` (online content).
 - State warranty terms on the product page; customers expect a locally honoured warranty.
@@ -74,7 +74,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - BNPL placement: show the instalment split on the product page and at checkout («أو 4 دفعات بقيمة …») with the provider's name. The instalments describe timing, not a discount (`../language/copywriting.md`). BNPL providers are SAMA-licensed, and their own display rules apply (**verify**). SAMA's rules define BNPL as having no term cost to the consumer, and ~85% of Saudi financing is Sharia-compliant (Fitch; secondary-only). Don't write «قرض بدون فوائد» or "interest-free loan"; use the provider's approved wording, e.g. «قسّمها على 4 دفعات» (**inferred**).
 - Charm prices (99, 149, 199) and round premium prices are both common. Shoppers wait for White Friday, National Day, Ramadan/Eid and official sales seasons; discount rules in `marketing.md`.
 - Fixed, transparent pricing is the norm online; keep "make an offer" for used-goods marketplaces (cars, Haraj-style; Haraj culture: `consumer-apps.md`). Bargaining is a souq practice, not a mall, supermarket or pharmacy one (secondary-only; UX **inferred**).
-- Policies where they apply: show refund windows as live dates, renewal and cancellation terms at the point of purchase, and what each tier excludes; enforce the same rules in the backend.
+- Policies where they apply: refund windows as live dates, renewal and cancellation terms at the point of purchase, what each tier excludes; enforce the same rules in the backend.
 - Consumer terms (drafting checklist; **legal review required**): Arabic as the governing text («حُررت هذه الشروط باللغة العربية، وهي النص المعتمد»); Saudi law and a named competent court; a pre-payment summary the buyer confirms; withdrawal rights consistent with the E-Commerce Law; stated refund and complaint timelines with the right to approach the regulator kept; suspension only on listed grounds with written reasons; advance notice of changes, with reductions in rights not applied to packages already bought.
 
 ### B2B sales
@@ -93,7 +93,7 @@ Register: storefront copy can be warm neutral Saudi spoken Arabic; terms, polici
 - Conduct: formal Arabic correspondence, no gifts to officials (anti-bribery law), questions only through the official inquiry channel. Model cash flow conservatively; payment timing varies by contract and entity.
 
 ### Buying centre and claims
-- Classify B2C, B2B, B2G, hybrid or internal before design, and name the end user, the economic buyer, the approvers (procurement, legal, security, IT), the operator, the payer and the regulator dependency. The user is often not the buyer, and a public programme is not a reachable market.
+- Classify B2C, B2B, B2G, hybrid or internal before design; name the end user, economic buyer, approvers (procurement, legal, security, IT), operator, payer and regulator dependency. The user is often not the buyer, and a public programme is not a reachable market.
 - A government portal is discovery, not API rights, endorsement, tender readiness or a sales pipeline.
 - Coverage claims need operational evidence. "Kingdom-wide", "all cities" and "same-day nationwide" need named service zones and exclusions; every SLA names its calendar (calendar days, Saudi business days or provider hours).
 - Market-size claims record the metric, population, geography, date, method and source class. Prefer GASTAT and regulator data; Vision 2030 targets are policy context, not demand.
@@ -137,19 +137,17 @@ B2B proposal outline (follow the buyer's RFP template when there is one):
 
 ## Check before delivering
 - [ ] The return policy states the statutory 7-day window; no "all sales final" wording.
-- [ ] Shipping and COD fees show before the pay button; checkout offers mada, Apple Pay and BNPL, COD secondary.
+- [ ] Shipping and COD fees show before the pay button.
 - [ ] E-store registration is named as the Business Platform (business.sa), not "Maroof".
 - [ ] Exact fees, penalties, guarantee percentages and commissions carry "verify".
 - [ ] The procurement law applied is the one in force on the tender date.
 - [ ] Foreign bidders get an assessment of entity, tender, current RHQ rule and any approved exception, not a blanket RHQ requirement.
 - [ ] Proposals and contracts are bilingual with a prevailing-language clause; Vision 2030 alignment names programmes and KPIs.
 - [ ] Every price reduction or promotional offer has an MoC permit before it is announced, shows original and sale price and the exact %, and uses a genuine "before" price.
-- [ ] Imports are checked against SASO/SABER and SFDA.
-- [ ] Delivery promises are per region.
+- [ ] Imports are checked against SASO/SABER and SFDA; delivery promises are per region.
 - [ ] Sales calendars, staffing and logistics cover Ramadan and Eid.
 - [ ] BNPL copy says instalments, not "interest-free loans"; no Apple Pay share or BNPL demographic figures without a primary source.
 - [ ] Complaint handling resolves within a day and keeps customers' names and details out of public replies.
-- [ ] B2B recaps and signed documents follow `business-culture.md` Meetings and Contracts.
 
 ## Sources
 

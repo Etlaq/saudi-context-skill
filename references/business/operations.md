@@ -1,6 +1,6 @@
 # Business operations in Saudi Arabia
 
-Use this reference for company setup, employment, Saudization, residency workflows and administration. Check current fees, quotas and entitlements on the named official platform.
+Company setup, employment, Saudization, residency workflows, administration. Check current fees, quotas and entitlements on the named official platform.
 
 ## Defaults
 
@@ -16,8 +16,8 @@ Use this reference for company setup, employment, Saudization, residency workflo
 ## Decision guide
 
 - HR question (leave, notice, probation, overtime, termination): explain the principle and cite the Labor Law concept (amended, with changes in force from 2025). Point to the Ministry of Human Resources and Social Development (HRSD) or Qiwa for the current entitlement; recommend counsel for terminations.
-- Payroll question: compare Mudad wage-protection records, GOSI contribution records and Qiwa contracts. Reconcile differences before diagnosing the payment issue; this review did not establish how often a mismatch causes payroll failures.
-- Hiring an expat: the steps run Qiwa (visa), then the MOFA visa, entry, Muqeem or Absher Business (Iqama), then Qiwa contract and GOSI registration. The company's Nitaqat band and its compliance status decide whether visas are available.
+- Payroll question: compare Mudad wage-protection records, GOSI contribution records and Qiwa contracts; reconcile differences before diagnosing the payment issue. This review did not establish how often a mismatch causes payroll failures.
+- Hiring an expat: Qiwa (visa), MOFA visa, entry, Muqeem or Absher Business (Iqama), then Qiwa contract and GOSI registration. The company's Nitaqat band and compliance status decide whether visas are available.
 - Household employer hiring a domestic worker (driver, housekeeper, nanny): use Musaned, not Qiwa, and the Domestic Workers Regulation, not the Labor Law hours (Domestic workers, below).
 - Outdoor or field work in summer: apply the midday sun ban and the employer's safety duties (Workplace safety and heat, below).
 - Startup or SME: check Monsha'at programmes, Kafalah-guaranteed finance, the Estrdad fee refund (registration closes end-2026) and the audit exemption before budgeting (Small business and startups, below).
@@ -50,7 +50,7 @@ Use this reference for company setup, employment, Saudization, residency workflo
 - Wage protection (WPS/Mudad): salaries are paid by bank transfer to a Saudi account, and payroll files are uploaded monthly. Non-compliance blocks Qiwa services such as visas, renewals and transfers.
 - GOSI: Saudis pay pension and unemployment contributions, which are rising in steps for new entrants under the 2024 law. Non-GCC expats are covered only for occupational hazards. GCC nationals are covered for pension (old age, disability, death) under their home state's scheme through the GCC insurance-protection extension, paid via GOSI; occupational hazards follow Saudi rules. Rates follow the home state, all **verify**: UAE nationals, employee 5%, 15% combined, any employer shortfall deducted from the employee; Omani nationals, 7% employee and 9% employer of basic wage; other GCC states per GOSI. Get rates from GOSI.
 - Pay structure: a package is usually basic pay plus housing and transport allowances. Do not assume a standard allowance split; apply the statutory GOSI and EOSB wage bases to the actual package. Health insurance is mandatory for all private-sector employees, Saudi and expat, and their covered family members: spouses, sons to 25, unmarried non-working daughters and fostered orphans. The employer pays the premium (Insurance Authority, which took over CHI's health-insurance mandate in 2024; **verify** scope and exceptions).
-- Remote work: 190,000 registered remote workers at Q2 2025, 85% of them women (HRSD, secondary-only). Offer remote or hybrid as a benefit to all; expect women candidates to weigh it (**inferred**).
+- Remote work: 190,000 registered remote workers at Q2 2025, 85% women (HRSD, secondary-only). Offer remote or hybrid to all; expect women candidates to weigh it (**inferred**).
 - Employer value proposition for Saudi Gen Z: lead with stability, growth, learning and flexibility (LinkedIn 2024, UAE and KSA combined: 74% of Gen Z put a stable, secure career first; secondary-only), and avoid hustle framing (**inferred**).
 
 ### Saudization (Nitaqat)
@@ -79,7 +79,7 @@ Use this reference for company setup, employment, Saudization, residency workflo
 
 ### Workplace safety and heat
 - Summer midday sun ban: work under direct sun is banned in all private-sector establishments from 12:00 to 15:00 (HRSD, 15 Jun–15 Sep 2026). It covers work in direct sun, not indoor work. The 2026 notice lists no exemptions. Dates are set each year: check HRSD's announcement before planning shifts (**verify**).
-- Re-plan field, delivery and construction shifts around the window. Violations are reported on HRSD's 19911 line or app.
+- Re-plan field, delivery and construction shifts around the window. Report violations on HRSD's 19911 line or app.
 - The ban sits on top of the employer's general duties: safe work methods, protective equipment, heat-risk planning and rest. HRSD's workplace-safety page did not load in this review, so quote those duties from HRSD or the Labor Law, not from here (**unverified** detail).
 
 ### Key government platforms
@@ -99,19 +99,18 @@ Use this reference for company setup, employment, Saudization, residency workflo
 Also relevant: Nafath (national login), MISA (foreign investment, RHQ), Najiz (labour cases, powers of attorney), Ejar (leases, needed for Balady), Salamah (Civil Defense certificate) and HRDF (Saudi hiring subsidies).
 
 ### Admin norms
-- Hours: private offices run roughly Sunday to Thursday, 8 or 9 am to 5 or 6 pm; government offices close in the early afternoon; retail stays open late. Replies slow on Thursday afternoon and almost stop on Friday. In Ramadan, many private offices run ~09:00–15:00 and meetings move to the morning (Arab News PK, secondary-only; statutory limits and civil-service hours in `../core/calendar-time.md`). Some staff log back in after taraweeh, but don't expect or chase late-night replies (**inferred**).
+- Hours: private offices roughly Sunday to Thursday, 8 or 9 am to 5 or 6 pm; government offices close early afternoon; retail stays open late. Replies slow on Thursday afternoon and almost stop on Friday. In Ramadan, many private offices run ~09:00–15:00 and meetings move to the morning (Arab News PK, secondary-only; statutory limits and civil-service hours in `../core/calendar-time.md`). Some staff log back in after taraweeh, but don't expect or chase late-night replies (**inferred**).
 - Payroll timing: many employers pay near the end of the Gregorian month. Paying before Eid, when Eid falls late in the month, is appreciated.
 - Prayer: short breaks for the prayers that fall in working hours, a prayer room (مصلى), and Dhuhr clear of meetings; times and scheduling in `../core/calendar-time.md`.
-- Mixed workplaces are lawful and normal. Provide separate restrooms and prayer areas, an anti-harassment policy and a complaint channel.
+- Mixed workplaces are lawful and normal. Provide separate restrooms and prayer areas, an anti-harassment policy, a complaint channel.
 - Communication: WhatsApp is the default for quick coordination. Keep official decisions in email or the HRMS, and personal data out of group chats. Work messages default to text, with decisions in writing (`../language/communication-defaults.md` WhatsApp).
 - Government Relations Officer (GRO, معقّب): most companies have one, or use a provider, for platform work and in-person visits.
-- Summer midday sun ban and shift planning: Workplace safety and heat, above.
 - Shop signs need Arabic, with any foreign-language name secondary. Follow the city's guide on Balady.
 
 ### HR letter outlines
-Follow the company's approved templates where they exist, and the conventions in `../language/dialects.md`. Use bilingual letterhead and include a reference number. Write both dates, for example `التاريخ: 1448/05/08هـ الموافق 2026/10/19م`. Use gendered forms where needed (السيد/السيدة، يعمل/تعمل).
+Follow the company's approved templates where they exist, and `../language/dialects.md`. Bilingual letterhead, reference number, both dates, for example `التاريخ: 1448/05/08هـ الموافق 2026/10/19م`. Use gendered forms where needed (السيد/السيدة، يعمل/تعمل).
 
-- Offer letter (عرض وظيفي): job title, start date, location; contract type (fixed or indefinite) and probation; basic pay, housing and transport allowances, other benefits; hours and annual leave "as per the Labor Law"; a clause that the offer is subject to Qiwa contract documentation and that the Arabic text prevails; the deadline to sign.
+- Offer letter (عرض وظيفي): job title, start date, location; contract type (fixed or indefinite) and probation; basic pay, housing and transport allowances, other benefits; hours and annual leave "as per the Labor Law"; clause that the offer is subject to Qiwa contract documentation and the Arabic text prevails; signing deadline.
 - Salary certificate (تعريف بالراتب): addressed "To whom it may concern" (إلى من يهمه الأمر); the company's Unified National Number; the employee's name, nationality, and ID or Iqama number; job title and start date; total salary in figures and words, with the breakdown; the line "issued at the employee's request without liability"; signature and stamp.
 - Experience certificate (شهادة خبرة): the employee's identity, job title and dates of employment; a neutral or positive conduct line; the "issued at request" line. The employer must provide it free of charge when employment ends.
 - Written warning (إنذار كتابي): the violation, described precisely, with its date; the date the employee was investigated and heard; the article of the company's approved work regulations that was breached; the consequence of a repeat; the appeal window; the employee's acknowledgement. **The penalty process requires written notice and a hearing.** Act promptly after discovering the violation, and check the statutory window. Recognition can be public; warnings, PIPs, rankings and attendance lists stay private; publish no individual performance league tables (**inferred**).
@@ -126,7 +125,7 @@ Follow the company's approved templates where they exist, and the conventions in
 ## Check before delivering
 
 - [ ] GOSI rates, levies, Iqama and visa fees, leave day-counts and Nitaqat thresholds are labelled approximate and dated, with the platform to check.
-- [ ] Private-sector payday follows the contract and Mudad/WPS; the government schedule (Friday → Thursday, Saturday → Sunday) is not applied to it by default.
+- [ ] The government payday schedule (Friday → Thursday, Saturday → Sunday) is not applied to private-sector payroll by default.
 - [ ] Transfers and exits follow the Labour Reform Initiative (2021); kafala-era consent rules appear only as history.
 - [ ] CRs are non-expiring with an annual confirmation; records key on the Unified National Number.
 - [ ] Non-GCC expats get GOSI occupational-hazard cover only, and their EOSB is accrued monthly; GCC nationals get home-state pension cover through GOSI at that state's rates.
@@ -135,7 +134,7 @@ Follow the company's approved templates where they exist, and the conventions in
 - [ ] Platform integrations rest on documented APIs (such as Wathq); otherwise the portal step is manual.
 - [ ] Domestic workers are handled on Musaned under the Domestic Workers Regulation (10-hour cap, 8 hours' rest, weekly day off), not Qiwa.
 - [ ] Outdoor shifts from 15 Jun to 15 Sep avoid 12:00–15:00 direct sun, with the year's HRSD dates checked.
-- [ ] Corrective feedback, rankings and attendance stay private; work messaging defaults to text with written decisions.
+- [ ] Corrective feedback, rankings and attendance stay private.
 
 ## Sources
 

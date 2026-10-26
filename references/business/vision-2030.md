@@ -1,8 +1,8 @@
 # Vision 2030
 
-How Saudi Arabia's national transformation plan is structured, and how to use it accurately in proposals, market sizing, B2G pitches and content. Procurement mechanics (Etimad, RHQ, local content) live in `sales-ecommerce.md`; tourism detail lives in `../sectors/tourism-hospitality.md`.
+How the national transformation plan is structured, and how to use it accurately in proposals, market sizing, B2G pitches and content. Procurement mechanics (Etimad, RHQ, local content): `sales-ecommerce.md`; tourism: `../sectors/tourism-hospitality.md`.
 
-**How current is this.** Stable: the 2016 launch, the three pillars, the existence of Vision Realization Programs (VRPs) under the Council of Economic and Development Affairs (CEDA), and the PIF as the main investment vehicle. Live: the current VRP set (restructured since 2021), KPI targets and baselines, giga-project scope and timelines, company ownership, and event dates. Projects and programmes have changed every year or two since 2016, so re-check status for every deliverable. The VRP list, pillar names and KPIs below come from the Vision 2030 Annual Report 2025 (fetched Oct 2026). Project companies' own sites and news reports stay **secondary-only**.
+**Currency.** Stable: the 2016 launch, the three pillars, Vision Realization Programs (VRPs) under the Council of Economic and Development Affairs (CEDA), the PIF as the main investment vehicle. Live: the current VRP set (restructured since 2021), KPI targets and baselines, giga-project scope and timelines, company ownership, event dates. Projects and programmes have changed every year or two since 2016, so re-check status for every deliverable. The VRP list, pillar names and KPIs below come from the Vision 2030 Annual Report 2025 (fetched Oct 2026). Project companies' own sites and news reports stay **secondary-only**.
 
 ## Defaults
 
@@ -82,7 +82,7 @@ The Public Investment Fund (صندوق الاستثمارات العامة) is t
 | King Salman Park | Large Riyadh park project (launched 2019, Saudipedia, **secondary-only**) | Not open to the public as of Oct 2026; MEED (30 Sep 2026, **secondary-only**) reported a phased soft opening in preparation |
 | New Murabba | Riyadh downtown district; the Mukaab is its centrepiece | Sources conflict: newmurabba.com (Oct 2026) says "The Mukaab is rising"; Reuters (28 Jan 2026, **secondary-only**) reported work beyond groundworks paused pending a financing review. No completion dates; PIF logo in the footer (ownership **inferred**) |
 
-Project budgets, resident counts and opening years quoted in 2017–2022 coverage are mostly out of date. Don't reuse them.
+Project budgets, resident counts and opening years from 2017–2022 coverage are mostly out of date; don't reuse them.
 
 ### Emerging sectors
 
@@ -108,10 +108,7 @@ Project budgets, resident counts and opening years quoted in 2017–2022 coverag
 - Reading "93% of indicators on track" as "93% of Vision 2030 achieved".
 - Writing "NEOM's The Line, a 170 km city for 9 million" as current fact, or calling any giga-project complete.
 - Naming a VRP that was merged or ended (Fiscal Sustainability, Privatization), or calling the first pillar "A Vital Society".
-- Using Vision 2030 slogans as proof of demand in a market-size slide (`sales-ecommerce.md` "Buying centre and claims").
 - Opening every Arabic paragraph with «انطلاقًا من رؤية المملكة 2030» (`../language/arabic-slop.md`).
-- Placing the Vision 2030 logo on marketing material without permission.
-- Assuming a PIF company buys through Etimad.
 
 ### Example
 
@@ -122,7 +119,7 @@ Better (fill from the live programme page, [verify]): «يسهم المشروع 
 
 - [ ] Each programme named is in the latest annual report's list (nine in the 2025 report); Arabic names copied, not translated.
 - [ ] Each KPI has name, baseline, target, year, URL, date checked and **verify**.
-- [ ] Giga-projects described by current published status; no 2017–2022 budgets or populations reused as current.
+- [ ] Giga-projects by current published status; no 2017–2022 budgets or populations reused as current.
 - [ ] The Line's 170 km and 9 million given only as the 2022 masterplan; openings limited to the part that opened (Six Flags, not "Qiddiya is open").
 - [ ] Event dates and venues confirmed with the organiser for this year.
 - [ ] Market-size claims rest on GASTAT or regulator data; Vision targets labelled as policy context.

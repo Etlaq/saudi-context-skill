@@ -20,10 +20,10 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
   - Young consumers: warmer tone, sometimes light Saudi dialect (`../language/communication-defaults.md`).
   - Expats: mixed register. Segment and size them by language and household, never by nationality as personality: `cultural-differences.md` (Saudis and expats).
   - Register unclear, or a regional or conservative audience: ask, or take the more conservative choice.
-- Is it public-facing creative? Run it through the taboo table below, check imagery for modesty and casting, and apply the flag and emblem rule to National Day work and religious occasions.
-- Is it a business plan or a pitch? Build in time for relationships, find the real decision-maker, confirm agreements in writing, and link the pitch to a named Vision 2030 programme or KPI rather than the slogan.
-- Does it touch government? Local presence, Arabic documents and localisation (data residency, Saudization, local content) often decide the outcome; procurement runs formally through Etimad (`sales-ecommerce.md`). Keep dealings with officials formal and free of gifts or benefits (anti-bribery law).
-- Does it state a law, fine, quota or date? Say it may have changed and point to the official source. Take holiday dates from `../core/calendar-time.md`.
+- Public-facing creative? Run the taboo table below, check imagery for modesty and casting, apply the flag and emblem rule to National Day work and religious occasions.
+- Business plan or pitch? Allow time for relationships, find the real decision-maker, confirm agreements in writing, link the pitch to a named Vision 2030 programme or KPI, not the slogan.
+- Touches government? Local presence, Arabic documents and localisation (data residency, Saudization, local content) often decide the outcome; procurement runs formally through Etimad (`sales-ecommerce.md`). Keep dealings with officials formal and free of gifts or benefits (anti-bribery law).
+- States a law, fine, quota or date? Say it may have changed and point to the official source. Holiday dates: `../core/calendar-time.md`.
 
 ## Core knowledge
 
@@ -77,7 +77,7 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
 - The state is the biggest client, investor and regulator, through ministries, authorities and PIF companies. Some giga-projects have been scaled back or delayed, so check their current status before citing them (`vision-2030.md`).
 - Saudization (Nitaqat): employers are banded by their share of Saudi staff, with profession-specific quotas on top. This shapes hiring plans and market entry (`operations.md`). Read percentages and wage thresholds from a current, flagged source.
 - Saudi–expat teams: the documented friction points are pay, promotion criteria and knowledge sharing (secondary-only). Write transparent criteria; never characterise any group's work ethic (**inferred**).
-- Cultural-dimension scores: don't argue from Hofstede or GLOBE scores; the quoted figures rest on samples that don't support them. Only "hierarchical and relationship-based" holds across frameworks, as a direction, not a score (**inferred**). Figures and reasoning: `cultural-differences.md` (cultural-dimension research).
+- Cultural-dimension scores: don't argue from Hofstede or GLOBE scores; the quoted figures rest on samples that don't support them. Only "hierarchical and relationship-based" holds across frameworks, as a direction (**inferred**). Reasoning: `cultural-differences.md` (cultural-dimension research).
 
 ### Taboos and sensitive topics
 
@@ -97,7 +97,7 @@ Individuals and regions differ; treat Saudis as a distinct audience, not "Arabs"
 **Online content carries legal risk.** The Anti-Cyber Crime Law covers content that harms public order, religious values, morals or privacy, including reposts, forwards and reviews that defame named businesses, and it applies fully to residents. Factual negative reviews are lawful; false claims, insults or unproven accusations of fraud are not (Art. 3: up to 1 year / SAR 500,000, **verify**). Posts in any language count (a 2026 case involved a Tamil Facebook comment, secondary-only), so moderate brand channels in expat languages too. Social-media advertisers need a Mawthooq licence (`marketing.md`).
 
 ### Religious calendar in business
-Dates, hours, the working week and scheduling rules are in `../core/calendar-time.md`. Conduct:
+Dates, hours, working week, scheduling: `../core/calendar-time.md`. Conduct:
 - Ramadan: in daylight, eat, drink and smoke only in private (offices count as public). Meetings move to late morning or evening, and decisions slow down.
 - Eid and the last ten days of Ramadan: extended holidays, and little gets decided. Place launches, deadlines and sales calls outside them.
 
@@ -106,16 +106,16 @@ Dates, hours, the working week and scheduling rules are in `../core/calendar-tim
 - [ ] Saudi Arabia is shown as it is after 2016: none of "women can't drive", "everyone must wear an abaya", "no entertainment", religious police on patrol.
 - [ ] No alcohol, public affection or political jokes.
 - [ ] Scheduling uses the Friday–Saturday weekend and clears Friday midday, prayer times, Ramadan and Eid.
-- [ ] Tone with seniors is titled and indirect: refusals softened, corrections in private.
+- [ ] Tone with seniors is titled and indirect.
 - [ ] Commitments are confirmed in writing; "in sha' Allah" or a warm meeting does not count. B2B recaps are framed as documentation; obligations above SAR 100,000 or of undetermined value are in writing (Evidence Law Art. 66, **verify**), with original messages and exports kept; a signed contract there is a prudent choice (**inferred**).
 - [ ] Quotas, wage thresholds, fines and programme rules carry a verify note.
-- [ ] Claims about Saudis rest on cited, current, measured data; survey figures are labelled "stated"; no Hofstede or GLOBE scores; hierarchy is described as a direction, with the decision-maker named.
+- [ ] Claims about Saudis rest on cited, current, measured data; survey figures labelled "stated"; no Hofstede or GLOBE scores; hierarchy described as a direction, with the decision-maker named.
 - [ ] Flag, emblem, leaders' images and Quranic text follow the rules above (quoting rules: `../language/religious-text.md`); maps say "Arabian Gulf".
-- [ ] No state, religious or sectarian symbols in products or promotion (MoC 2022; MoC Decision 136, Nov 2024, **verify**); Ramadan art uses lanterns, pattern, food and family, not mosque silhouettes, and leaves out crescents as a conservative creative default (**inferred**).
+- [ ] No state, religious or sectarian symbols in products or promotion (MoC 2022; MoC Decision 136, Nov 2024, **verify**); Ramadan art uses lanterns, pattern, food and family, and leaves out crescents and mosque silhouettes as a conservative default (**inferred**).
 - [ ] Wardrobe in published content meets GAMR's Sept 2025 standard (shoulders, chest and legs covered, nothing tight or transparent; secondary-only), not street norms alone.
 - [ ] No tribal, regional or sectarian superiority framing and no club-rivalry provocation.
 - [ ] Bereavement: no marketing; private condolence with the standard formula only.
-- [ ] Saudi-sounding copy is native Saudi Arabic (`../language/dialects.md`); imagery is Saudi.
+- [ ] Copy is native Saudi Arabic (`../language/dialects.md`); imagery is Saudi.
 - [ ] Contracts are bilingual with a prevailing-language clause.
 - [ ] Nothing offers gifts or lavish hospitality to officials.
 - [ ] Nothing asks about tribe, sect, salary or marital status; personas include women.
@@ -123,7 +123,7 @@ Dates, hours, the working week and scheduling rules are in `../core/calendar-tim
 
 ## Sources
 
-Saudization quotas and wage thresholds: Ministry of Human Resources and Social Development (HRSD) and Qiwa. Advertising and media rules: GAMR. Flag use: the Ministry of Culture guideline. Also re-check public-decency penalties, visa and alcohol-access rules, and giga-project timelines; take contract questions to a Saudi-licensed adviser.
+Saudization quotas and wage thresholds: HRSD and Qiwa. Advertising and media rules: GAMR. Flag use: the Ministry of Culture guideline. Also re-check public-decency penalties, visa and alcohol-access rules, giga-project timelines; take contract questions to a Saudi-licensed adviser.
 
 - Ministry of Culture, flag guideline (2023): https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf
 - GAMR, Mawthooq licence: https://gmedia.gov.sa/en/services/licensing-for-providing-advertising-content-through-social-media-platforms-trusted
