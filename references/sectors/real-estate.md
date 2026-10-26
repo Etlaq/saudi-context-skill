@@ -1,10 +1,10 @@
 # Sector playbook: Real estate
 
-Listings, brokerage, leasing, off-plan sales and non-Saudi ownership in KSA. The regulator is the Real Estate General Authority (REGA, الهيئة العامة للعقار). Linked files own tax, identity and advertising.
+Listings, brokerage, leasing, off-plan sales and non-Saudi ownership in KSA. Regulator: the Real Estate General Authority (REGA, الهيئة العامة للعقار). Linked files own tax, identity and advertising.
 
 ## Defaults
 
-- **Confirm the REGA advertisement-licence requirement before publishing each property ad.** For broker listings, require the advertisement licence (ترخيص إعلان عقاري), issued under the applicable marketing-rights contract. Confirm the direct-owner route with REGA.
+- **Confirm the REGA advertisement-licence requirement before publishing each property ad.** Broker listings need the advertisement licence (ترخيص إعلان عقاري), issued under the applicable marketing-rights contract. Confirm the direct-owner route with REGA.
 - **Brokerage is a licensed activity.** Brokering, marketing and advertising property for others needs a FAL licence (رخصة فال) from REGA (Real Estate Brokerage Law, Art. 4). Property management, facilities management and auctions are for licensed establishments only.
 - Every ad shows the broker's name and licence number (Law Art. 10(7)) and the ad licence number. Ad-licence status is publicly checkable on REGA's inquiry service; link to it rather than claiming "verified".
 - Leases go through Ejar (إيجار) on the unified lease contract; new residential rent is paid through Ejar's digital channels (below).
@@ -63,12 +63,12 @@ Listings, brokerage, leasing, off-plan sales and non-Saudi ownership in KSA. The
 ### Sakani housing support
 - Sakani offers ready-market housing, off-plan units, self-build and residential-land pathways, subject to product supply and eligibility (**verify**). Non-refundable support packages of SAR 100,000 or 150,000 depend on the housing-support matrix; they are not an unconditional grant for every citizen.
 - The current implementing regulation sets a minimum age of 20 when the applicant is a husband or father; the same age condition does not apply identically to every eligible family representative (**verify**). Check Saudi nationality, residence, suitable-home ownership and prior-support conditions on Sakani, rather than using the older “married Saudi aged 25+” shortcut.
-- No universal Sakani application deadline was established by the checked sources. A particular project or land-booking window is not a programme-wide closing date. Check the live product and eligibility result.
+- No universal Sakani application deadline was established by the checked sources; a project or land-booking window is not a programme-wide closing date. Check the live product and eligibility result.
 
 ## Check before delivering
 
 - [ ] Every listing shows the ad-licence number and broker name/FAL number (or the QR); unlicensed listings are blocked, not just flagged.
-- [ ] Leases route to Ejar; residential rent payments go through Ejar channels; Riyadh rent logic honours the freeze.
+- [ ] Leases route to Ejar, with residential rent paid through Ejar channels; Riyadh rent logic honours the freeze.
 - [ ] Off-plan copy names the Wafi licence; reservations ≤ 5% and into escrow.
 - [ ] Non-Saudi buyer flows check zone, city (Makkah/Madinah) and buyer type, and point to Saudi Properties.
 - [ ] RETT, VAT and the ownership fee are separate and routed to `../compliance/tax-einvoicing.md`; every fee, fine and date carries verify.
@@ -76,7 +76,7 @@ Listings, brokerage, leasing, off-plan sales and non-Saudi ownership in KSA. The
 
 ## Sources
 
-Verify on REGA (rega.gov.sa, laws and decisions; FAL, Ejar, Wafi platforms), the Saudi Properties portal, Umm al-Qura and MOMAH. Legal or investment decisions need a licensed Saudi adviser.
+Verify on REGA (rega.gov.sa laws and decisions; FAL, Ejar, Wafi platforms), the Saudi Properties portal, Umm al-Qura and MOMAH. Legal or investment decisions need a licensed Saudi adviser.
 
 - REGA, Real Estate Brokerage Law: https://rega.gov.sa/en/laws-and-decisions/regulations-and-by-laws/rules/real-estate-brokerage-law/
 - REGA, Implementing Regulations of the Brokerage Law: https://rega.gov.sa/en/rules-regulations-and-guidelines/regulations/implementing-regulations-of-real-estate-brokerage-law/

@@ -1,6 +1,6 @@
 # Sector: Healthcare (KSA)
 
-Clinics, hospitals, telehealth and health apps for Saudi users: who regulates, who provides, which licence. Patient services (Sehhaty, Seha sick leave, 937, Seha Virtual Hospital): `../core/government-services.md` and `../core/everyday-life.md`. Employee health insurance: `../business/operations.md`; the insurance regulator: `../core/sources.md`. Health ads and wellness-app claims: `../business/marketing.md`. Health record fields and the sick-leave code: `../localization/fields/sector-records.md`. Hosting and personal data: `../compliance/data-protection.md`.
+Clinics, hospitals, telehealth and health apps: who regulates, who provides, which licence. Patient services (Sehhaty, Seha sick leave, 937, Seha Virtual Hospital): `../core/government-services.md` and `../core/everyday-life.md`. Employee health insurance: `../business/operations.md`; the insurance regulator: `../core/sources.md`. Health ads and wellness-app claims: `../business/marketing.md`. Health record fields and the sick-leave code: `../localization/fields/sector-records.md`. Hosting and personal data: `../compliance/data-protection.md`.
 
 How current is this: the split between MOH as regulator and Health Holding's clusters as provider, and the rule that a private facility needs an MOH licence, are stable. Licensing annexes, the telecare mechanism, SFDA guidance versions and which hospitals have moved into clusters change; re-check them for each deliverable. The rules below were checked against official pages on 24 Oct 2026.
 
@@ -49,7 +49,7 @@ How current is this: the split between MOH as regulator and Health Holding's clu
 - SFDA Guidance on Digital Health Products, MDS-G027, version 1.0 of 11 Aug 2025, rests on the Medical Devices Law (M/54, 6/7/1442H). Classification "depends on its intended use", as the manufacturer states it.
 - Software for patient-specific diagnosis, treatment or monitoring can be SaMD and need the MDMA pathway.
 - General education, communication and general wellness software is not automatically a medical device. Wellness is not a safe harbour: if the manufacturer knows of medical use, SFDA classification assessment applies, and identified off-label medical use must be reported.
-- A genuine wellness product carries Arabic and English labelling that states its non-medical purpose.
+- A genuine wellness product carries Arabic and English labelling stating its non-medical purpose.
 
 ### Common mistakes
 - Treating a CR, an app-store listing or a cloud contract as a health licence.
@@ -66,10 +66,9 @@ Pharmacy and laboratory annex detail, health-data hosting and NPHIES integration
 
 - [ ] The regulator (MOH, SFDA, Insurance Authority) is named for each part of the product.
 - [ ] Any clinical service names the licensed Saudi institution and SCFHS-classified practitioners behind it; telecare flows show consent and price before the consultation.
-- [ ] The facility licence and practitioner licences are treated as separate checks.
+- [ ] Facility and practitioner licences are separate checks.
 - [ ] The app's intended use is written down and matches its copy; patient-specific diagnosis, treatment or monitoring is routed to SFDA.
-- [ ] Wellness products carry Arabic and English non-medical-purpose labelling.
-- [ ] MOH (regulator) and the cluster (provider) are not confused in copy or sales plans.
+- [ ] Wellness products carry Arabic and English non-medical-purpose labelling; MOH (regulator) and the cluster (provider) are not confused in copy or sales plans.
 - [ ] Licence terms and annex references carry verify and a check date.
 
 ## Sources

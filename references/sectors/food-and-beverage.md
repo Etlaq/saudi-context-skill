@@ -1,6 +1,6 @@
 # Sector playbook: Food and beverage
 
-Restaurants, cafés, cloud kitchens, kiosks and F&B retail: outlet licences, food-handler records and menu disclosures. Linked files own shared business and product rules.
+Restaurants, cafés, cloud kitchens, kiosks and F&B retail: licences, food-handler records, menu disclosures. Linked files own shared business and product rules.
 
 ## Defaults
 
@@ -10,7 +10,7 @@ Restaurants, cafés, cloud kitchens, kiosks and F&B retail: outlet licences, foo
 - **Accept electronic payment.** Refusing it is prohibited; post the accepted methods at the entrance or inside.
 - Plan iftar and suhoor menus, night trading and staff hours around Ramadan (`../core/calendar-time.md`; copy in `../language/copywriting.md`).
 - Check halal sourcing and claims. Do not assume a supplier's compliance; use approved ingredients and verify any certification claim (`../business/business-culture.md`). SFDA certificate rules for imports and composite foods, and its halal-mark rule applying from 1 Jan 2027 (announced): `../core/islam-in-practice.md`.
-- Mark every fee, ratio and date verify; this is orientation, not a licence opinion.
+- Mark every fee, ratio and date verify; orientation, not a licence opinion.
 
 ## Decision guide
 
@@ -63,8 +63,7 @@ Restaurants, cafés, cloud kitchens, kiosks and F&B retail: outlet licences, foo
 
 ### Tax and pricing notes
 
-- From the beginning of 2026, ZATCA confirms sugar-content tiers for sweetened-drink excise (**verify**). Rates and the FAQ's conflicting older entry are owned by `../compliance/tax-einvoicing.md`.
-- Menu prices shown to diners include VAT (`../compliance/tax-einvoicing.md`).
+- From the beginning of 2026, ZATCA confirms sugar-content tiers for sweetened-drink excise (**verify**). Rates and the FAQ's conflicting older entry are owned by `../compliance/tax-einvoicing.md`, which also covers VAT-inclusive menu prices shown to diners.
 
 ### Ramadan and marketing
 
@@ -75,10 +74,8 @@ Restaurants, cafés, cloud kitchens, kiosks and F&B retail: outlet licences, foo
 
 - [ ] Licence stack named for the format: CR, Balady municipal licence, Civil Defense, health certificates, plus 24-hour, tobacco or GEA live-show permits where used.
 - [ ] Every menu surface (print, board, app, delivery listing) shows calories and the 14 allergens in Arabic; the July 2025 salt, caffeine and activity fields follow the current SFDA technical regulations (**verify**).
-- [ ] Meat type and origin display, shopfront QR code and electronic-payment sticker are in the fit-out or listing.
-- [ ] Staff records hold health-certificate expiry with reminders; localisation ratios come from the current HRSD guide for the region.
-- [ ] Ramadan hours and copy follow `../core/calendar-time.md` and `../language/copywriting.md`.
-- [ ] Every fee, ratio and effective date carries verify or its label.
+- [ ] Meat type and origin display, shopfront QR code and electronic-payment sticker are in the fit-out or listing; staff records hold health-certificate expiry with reminders; localisation ratios come from the current HRSD guide for the region.
+- [ ] Ramadan hours and copy follow `../core/calendar-time.md` and `../language/copywriting.md`; every fee, ratio and effective date carries verify or its label.
 
 ## Sources
 

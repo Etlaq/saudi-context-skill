@@ -1,6 +1,6 @@
 # Sector: Education (KSA)
 
-Private schools, e-learning and edtech, testing and university admission for Saudi users: which body licenses what. School calendar, public and private school basics, Madrasati and scholarships: `../core/everyday-life.md`. Back-to-school timing in campaigns: `../business/marketing.md`. Qiyas, Tahsili and grade fields: `../localization/fields/sector-records.md`. Children's data and hosting: `../compliance/data-protection.md`. Saudization for teachers and staff: `../business/operations.md`.
+Private schools, e-learning and edtech, testing and university admission: which body licenses what. School calendar, public and private school basics, Madrasati and scholarships: `../core/everyday-life.md`. Back-to-school timing in campaigns: `../business/marketing.md`. Qiyas, Tahsili and grade fields: `../localization/fields/sector-records.md`. Children's data and hosting: `../compliance/data-protection.md`. Saudization for teachers and staff: `../business/operations.md`.
 
 How current is this: the bodies (MOE for schools and admission, NeLC for e-learning, ETEC for national tests) are stable. Licensing steps, the e-learning regulation's articles, admission cycles and test rules change; re-check them for each deliverable. The rules below were checked against official pages on 24–25 Oct 2026.
 
@@ -64,11 +64,9 @@ How current is this: the bodies (MOE for schools and admission, NeLC for e-learn
 ## Check before delivering
 
 - [ ] MOE, NeLC or ETEC is named for the part of the product it governs.
-- [ ] School projects list all three licences (initial, Civil Defense, educational building) before an opening date.
-- [ ] Online-course products show the NeLC licence route and the FutureX integration plan.
+- [ ] School projects list all three licences (initial, Civil Defense, educational building) before an opening date; online-course products show the NeLC licence route and FutureX integration plan.
 - [ ] No hard-coded admission cutoffs, weights or test fees; each is a setting with a source and date.
-- [ ] Children's data handling follows `../compliance/data-protection.md`.
-- [ ] Term dates and admission windows come from the current year's MOE announcement, labelled with their source.
+- [ ] Children's data handling follows `../compliance/data-protection.md`; term dates and admission windows come from the current year's MOE announcement, labelled with their source.
 
 ## Sources
 

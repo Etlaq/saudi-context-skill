@@ -1,6 +1,6 @@
 # Sector playbook: Tourism and hospitality
 
-Hotels, holiday homes, travel agencies, tour guides, visitor visas, Umrah and Hajj services, seasons and destinations: licences, booking platforms and seasonal services. Copy: `../language/copywriting.md`; imagery and religion: `../business/business-culture.md`; dates: `../core/calendar-time.md`.
+Hotels, holiday homes, travel agencies, tour guides, visas, Umrah and Hajj services, seasons and destinations. Copy: `../language/copywriting.md`; imagery and religion: `../business/business-culture.md`; dates: `../core/calendar-time.md`.
 
 ## Defaults
 
@@ -66,11 +66,9 @@ Riyadh Season 2026 was announced for 21 Oct for 10 weeks, a start date now passe
 ## Check before delivering
 
 - [ ] Every stay, tour, guide or agency in the product holds the right MT licence or permit; the right body (MT, STA, MoHU, RCU, GEA) is named.
-- [ ] Holiday-home listings carry permit data, real photos and capacity; payment runs through a licensed provider.
-- [ ] Check-in verifies the original ID without storing a copy; guest data stays private.
+- [ ] Holiday-home listings carry permit data, real photos and capacity; payment runs through a licensed provider; check-in verifies the original ID without storing a copy; guest data stays private.
 - [ ] Prices and terms are bilingual and include taxes and fees.
-- [ ] Pilgrim copy is service and greeting only, with no Kaaba or Haram imagery; Hajj and Umrah dates are MoHU's, marked provisional.
-- [ ] Nothing sells Hajj on a visit visa or Makkah stays to visit-visa holders in the Hajj window.
+- [ ] Pilgrim copy is service and greeting only, with no Kaaba or Haram imagery; Hajj and Umrah dates are MoHU's, marked provisional; nothing sells Hajj on a visit visa or Makkah stays to visit-visa holders in the Hajj window.
 - [ ] Every fee, guarantee, visa figure, deadline and Saudization quota carries verify.
 
 ## Sources

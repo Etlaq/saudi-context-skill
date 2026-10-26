@@ -1,6 +1,6 @@
 # Sector: Capital markets (KSA)
 
-The Saudi Exchange, foreign access to it, Saudis investing abroad, and investment content and apps. Initial reference dated 24 Oct 2026; selected claims checked 25 Oct 2026. See Sources for checked items and limits. This is orientation, not investment, tax, legal or religious advice. CMA licence types, robo-advice and crowdfunding: `fintech.md`. Tax on shares: `../compliance/tax-einvoicing.md`. Unlisted equity and cap tables: `../business/company-ownership.md`. Property: `real-estate.md`.
+The Saudi Exchange, foreign access, Saudis investing abroad, and investment content and apps. Initial reference dated 24 Oct 2026; selected claims checked 25 Oct 2026 (see Sources). Orientation, not investment, tax, legal or religious advice. CMA licence types, robo-advice, crowdfunding: `fintech.md`. Tax on shares: `../compliance/tax-einvoicing.md`. Unlisted equity and cap tables: `../business/company-ownership.md`. Property: `real-estate.md`.
 
 ## Defaults
 
@@ -23,7 +23,7 @@ Foreign eligibility, from Art. 6 of the amended Rules for Foreign Investment in 
 | Non-resident foreigners, individual or institutional | yes | yes | CMA-licensed broker, direct since 1 Feb 2026 |
 | Foreign strategic investors (FSIs) | no | no | 2-year minimum hold, aim of improving the company |
 
-Model eligibility from two fields: nationality group (Saudi, GCC, other) and residency (KSA, GCC, non-resident). Check broker onboarding separately; legal eligibility does not mean a broker will accept the client (inferred).
+Model eligibility from nationality group (Saudi, GCC, other) and residency (KSA, GCC, non-resident). Legal eligibility does not mean a broker will accept the client, so check onboarding separately (inferred).
 
 Routes abroad for a Saudi resident:
 
@@ -67,7 +67,7 @@ All figures in this table: **verify** (Saudi Exchange notice, 9 Feb 2026).
 - 2024 and 2025 each had about 13–15 Main Market IPOs and 24–28 Nomu offerings (secondary-only). 2025 totals conflict across sources; leave them unresolved.
 - By 30 Sep 2026 only three companies had listed in 2026, raising $144m. Bloomberg data showed 4 of 17 Main Market listings since 2025 trading above issue price (Fortune, 30 Sep 2026, secondary-only). Retail tranches were still oversubscribed (unverified).
 - CMA_N_4123 (consultation 22 Sep–22 Oct 2026, now closed) proposes an underwriting agreement before book-building, underwriting of the whole offering from the start of book-building, funded and binding subscription bids, and at least one year of financial forecasts backed by adviser due diligence. Its 2 Nov 2026 application date applies only if the project is adopted; no adoption notice was found by 25 Oct 2026 (verify).
-- Retail mechanics follow precedent: institutional bookbuilding sets the price, retail subscribes for two or three days, each subscriber gets a fixed minimum and the rest is pro rata, and refunds follow within about a week (secondary-only). The prospectus governs eligibility and allocation.
+- Retail mechanics follow precedent: institutional bookbuilding sets the price, retail subscribes for two or three days, each subscriber gets a fixed minimum and the rest pro rata, refunds within about a week (secondary-only). The prospectus governs eligibility and allocation.
 
 ### Foreign access and ownership caps
 - Resolution 1-2-2026 (16/07/1447H, 5 Jan 2026) took effect on 1 Feb 2026. Art. 5 of the amended Rules: foreign natural and legal persons, "whether residing or not, may invest in all listed securities, debt instruments and units of investment funds" (verify). It ended the swap framework (CMA_N_3974, verify).
@@ -114,7 +114,7 @@ All figures in this table: **verify** (Saudi Exchange notice, 9 Feb 2026).
 
 | Item | Why | Where |
 |---|---|---|
-| 49% aggregate and 10% single caps | Art. 6 still contains both limits in the CMA Arabic PDF checked 25 Oct 2026; no adopted change found | cma.gov.sa decisions and Rules PDF; Exchange Foreign Ownership report |
+| 49% aggregate and 10% single caps | Art. 6 still has both in the CMA Arabic PDF (25 Oct 2026); no adopted change found | cma.gov.sa decisions and Rules PDF; Exchange Foreign Ownership report |
 | CMA_N_4127 foreign-markets draft | Comments close 27 Oct 2026; 1 Nov 2026 only after final approval | cma.gov.sa; Istitlaa |
 | CMA_N_4123 IPO proposals | Consultation closed 22 Oct 2026; 2 Nov 2026 only if adopted | cma.gov.sa |
 | 5% overseas cap for money-market funds | Reported by Reuters 24 Sep 2026; not seen in CMA text | cma.gov.sa consultations |
@@ -129,21 +129,18 @@ MISA's negative list and the Investment Law date: `../business/operations.md`. U
 ## Check before delivering
 
 - [ ] No "QFI" requirement or swap-only access after 1 Feb 2026; the 10% and 49% caps carry verify, and the 2026 review is not described as adopted.
-- [ ] Eligibility modelled from nationality group plus residency; FSIs handled separately; broker onboarding checked apart from legal eligibility.
-- [ ] A company's foreign limit read from the Foreign Ownership report, not assumed to be 49%.
-- [ ] Trading hours, price limits and the 0.155% cap match the current Exchange notice; no Ramadan session change assumed.
-- [ ] Live quotes shown only under a market-data licence.
+- [ ] Eligibility modelled from nationality group plus residency; FSIs handled separately; broker onboarding checked apart from legal eligibility; a company's foreign limit read from the Foreign Ownership report, not assumed to be 49%.
+- [ ] Trading hours, price limits and the 0.155% cap match the current Exchange notice; no Ramadan session change assumed; live quotes only under a market-data licence.
 - [ ] No foreign broker or app called "CMA-licensed" without a same-day register check.
 - [ ] CMA_N_4127 and CMA_N_4123 checked for final adoption; neither presented as in force without it.
 - [ ] Nomu offered only to qualified investors.
-- [ ] US holdings mention 30% dividend withholding and US estate tax above $60,000 where relevant.
-- [ ] Crypto described as not regulated or licensed in KSA.
+- [ ] US holdings mention 30% dividend withholding and US estate tax above $60,000 where relevant; crypto described as not regulated or licensed in KSA.
 - [ ] Sharia labels name the screen and date; purification shown; zakat tools offer both methods.
 - [ ] Unlicensed content is general education only, with the Arabic disclaimer; oversubscription not presented as quality.
 
 ## Sources
 
-Verify on cma.gov.sa (news, rules, the licensed-entities register; consultations on Istitlaa), saudiexchange.sa (market notices, Foreign Ownership report), ZATCA and the IRS. saudiexchange.sa returned 403 to the fetcher on 24 Oct 2026; the CMA Forex page and FAQ 206 failed. Research record: `research/reports/Saudi stocks and company ownership.md`.
+Verify on cma.gov.sa (news, rules, licensed-entities register; consultations on Istitlaa), saudiexchange.sa (market notices, Foreign Ownership report), ZATCA and the IRS. saudiexchange.sa returned 403 to the fetcher on 24 Oct 2026; the CMA Forex page and FAQ 206 failed. Research record: `research/reports/Saudi stocks and company ownership.md`.
 
 - CMA Rules for Foreign Investment in Securities (Arabic, checked 25 Oct 2026): https://cma.gov.sa/RulesRegulations/Regulations/Documents/Rules_for_Foreign_Investment_in_Securities_ar.pdf ; English translation: https://cma.gov.sa/en/RulesRegulations/Regulations/Documents/Rules_for_Foreign_Investment_in_Securities_en.pdf
 - CMA foreign investment and investor categories: https://cma.gov.sa/en/Market/QFI/Pages/default.aspx ; CMA FAQs (T+2, capital gains): https://cma.gov.sa/en/RulesRegulations/FAQ/Pages/FAQs.aspx ; licensed institutions register: https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx ; IPO proposals: https://cma.gov.sa/MediaCenter/NEWS/Pages/CMA_N_4123.aspx

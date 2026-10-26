@@ -1,11 +1,11 @@
 # Sector: Fintech (KSA)
 
-Payments, BNPL, consumer and SME finance, open banking, investment and crowdfunding products for Saudi users: which regulator, which licence. Payment UX and PSP roles: `../business/sales-ecommerce.md`. Ad licensing: `../business/marketing.md`. Hosting: `../compliance/data-protection.md`. Nafath: `../localization/digital-product-launch.md`. Consumer wallets, banks and BNPL brands: `../business/consumer-apps.md`.
+Which regulator and licence for payments, BNPL, consumer and SME finance, open banking, investment and crowdfunding products. Payment UX and PSP roles: `../business/sales-ecommerce.md`. Ad licensing: `../business/marketing.md`. Hosting: `../compliance/data-protection.md`. Nafath: `../localization/digital-product-launch.md`. Consumer wallets, banks and BNPL brands: `../business/consumer-apps.md`.
 
 ## Defaults
 
 - **Name the regulator before designing.** SAMA covers payments, banking, finance companies (consumer, BNPL, SME, debt crowdfunding through lending platforms) and open banking. The CMA covers securities: investment, robo-advice and equity crowdfunding. A product can touch both.
-- Confirm licensing before launch. Holding funds, lending, issuing a wallet, initiating payments and providing account-information services can require distinct SAMA permissions. Accessing bank data with user consent does not itself establish permission to offer a regulated service. Integrating a licensed PSP is not the same (`../business/sales-ecommerce.md`). Say "licensed by SAMA" only when the entity appears on SAMA's licensed-entities list.
+- Confirm licensing before launch. Holding funds, lending, issuing a wallet, initiating payments and providing account-information services can require distinct SAMA permissions. Accessing bank data with user consent does not establish permission to offer a regulated service, and integrating a licensed PSP is not the same (`../business/sales-ecommerce.md`). Say "licensed by SAMA" only when the entity appears on SAMA's licensed-entities list.
 - **Finance ads show the APR** (معدل النسبة السنوي) and finance term where required, never a term-cost rate instead. Arabic is the default ad language, with the non-Arabic-audience exception described below. The ad states that the firm is supervised by SAMA (rules below, verify).
 - Remote onboarding for any SAMA-supervised institution uses Nafath biometric verification at high assurance or above. **SMS OTP alone is not enough** (SAMA circular 44037856, verify).
 - Host in the Kingdom by default. A SAMA-regulated client needs SAMA approval before using a public or hybrid cloud service (private cloud is out of scope), and explicit approval for cloud outside Saudi Arabia (Cyber Security Framework 3.4.3, verify). Detail: `../compliance/data-protection.md`.
@@ -63,7 +63,7 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 - Debt crowdfunding (SAMA), rules of 1 Dec 2021 (verify): capital SAR 5m, lending up to 40× capital and reserves and SAR 7.5m per MSME, no consumer lending, investor money in a segregated collection account, no cash.
 - Equity crowdfunding (CMA): a 2022 amendment to the Capital Market Institutions Regulations lets authorised "arranging" firms run platforms (secondary-only; the CMA announcement URL returned 404).
 - Robo-advice (CMA announcement, 5 Mar 2026): providers need a Managing Investments or Managing Investments and Operating Funds licence; notify strategies and changes to CMA before making them available, test algorithms at least 10 days before client access and show performance net of actual expenses (**verify**).
-- CMA debt crowdfunding: crowdfunding of debt instruments and sukuk moved from the FinTech Lab into the arranging licence in Sep 2025 (CMA_N_3862, verify).
+- Crowdfunding of debt instruments and sukuk moved from the FinTech Lab into the CMA arranging licence in Sep 2025 (CMA_N_3862, verify).
 - CMA FinTech Experimental Permit: the route for models outside the licences above. A permit holder must complete "commencement of business" requirements before going live (CMA announcements, 2025).
 
 ### Identity, AML and KYC
@@ -81,7 +81,7 @@ Payments, BNPL, consumer and SME finance, open banking, investment and crowdfund
 ## Check before delivering
 
 - [ ] Regulator and licence type named; "licensed by SAMA/CMA" appears only for entities on the official list.
-- [ ] Finance ads show the APR and term, in Arabic, with the supervision statement; a term-cost rate does not replace the required APR.
+- [ ] Finance ads: APR and term, in Arabic, with the supervision statement; no term-cost rate in place of the APR.
 - [ ] BNPL copy shows no consumer fee beyond permitted late or collection charges; instalments ≤ 12; consent pop-ups present.
 - [ ] Remote onboarding uses Nafath biometric; SMS OTP is not the only factor; Yaqeen or Nafath described as integrated only when it is live.
 - [ ] Hosting plan noted; public or hybrid cloud use needs SAMA approval (`../compliance/data-protection.md`).
