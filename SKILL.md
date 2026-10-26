@@ -24,7 +24,7 @@ Dated examples show a format; recheck regulated figures, holiday announcements a
 
 ## References
 
-Load only what the task needs. For a general or unclear request start with `core/country-primer.md`. Paths are under `references/`.
+Load only what the task needs. For a general or unclear request start with `core/country-primer.md`. Paths are under `references/`. Each file ends with a `## Sources` section (about 14% of the text): read it only to verify or cite a claim, not for ordinary tasks.
 
 **Country and daily life**
 - `core/country-primer.md`: history, government, regions, climate, symbols, everyday facts
