@@ -2,6 +2,10 @@
 
 One entry per change set, newest first. Several agents (Claude, Codex, GPT) work on this repo: run one editing session at a time, read this file and `git log` before starting, and add an entry when you finish.
 
+## 2026-10-26
+
+- Applied independent-review corrections: added the Gemini 4 Argon follow-up and corrected the legacy Gemini availability record; clarified source-specific freshness and the currency-review report's scope; restored qualified Labour Reform Initiative mobility and exit/re-entry detail; strengthened the Vision 2030 launch citation and Saudization phase attribution. Added unresolved tax-source conflicts to the backlog. Historical research retains its original findings beneath dated follow-ups. No validator code changed.
+
 ## 2026-10-25
 
 - Currency review against official sources: recorded closed and upcoming CMA dates, confirmed pending Enforcement and procurement commencement, clarified ZATCA Wave 25 wording, and updated BNPL, Saudization, food-menu and real-estate advertising guidance. Confirmed government-service fees and conditions, officeholder history, event dates and current bank names; updated cloud and airline status. Kept unresolved claims and source conflicts labelled. Evidence, exact changes and remaining gaps: `research/reports/currency-review-2026-10-25.md`. No validator code changed.

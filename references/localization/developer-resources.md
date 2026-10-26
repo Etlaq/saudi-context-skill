@@ -2,7 +2,7 @@
 
 Vendor docs, libraries, fonts, datasets and test-data rules for building Saudi-facing software. Live tools and MCP servers are in `../core/tools.md`, the launch checklist in `digital-product-launch.md`, field rules in `forms-and-fields.md`, RTL in `arabic-ui.md`, and the validators in `../../scripts/README.md`.
 
-**How current is this.** Stable: library and font licences, the Unicode and CLDR behaviour behind them, and the test-data rules. Live: vendor doc structure, which pages exist, BSP and partner claims, Google Maps coverage, and repository activity. Docs sites reorganise every few months, so re-check a page before linking it in a deliverable. Every URL in the tables and in Sources was fetched on 24 Oct 2026; failures are listed in Sources.
+**How current is this.** Stable: library and font licences, the Unicode and CLDR behaviour behind them, and the test-data rules. Live: vendor doc structure, which pages exist, BSP and partner claims, Google Maps coverage, and repository activity. Docs sites reorganise every few months, so re-check a page before linking it in a deliverable. Provider, library and font URL checks date to 24 Oct 2026; source-specific follow-ups are dated separately in Sources. Not every URL was re-fetched for those follow-ups.
 
 ## Defaults
 
@@ -80,9 +80,9 @@ The ZATCA SDK, validator and sandbox are owned by `../compliance/tax-einvoicing.
 - Arabic generation (copy, chat, translation): default to a frontier closed model such as Claude or ChatGPT. The maintainer's judgement is that most open models, including Arabic-focused ones, are noticeably weaker and only the largest open-weight frontier models come close (**inferred**, not a demonstrated current Saudi-dialect ranking). Open weights, self-hosting, cost or in-Kingdom processing may change the choice; test the actual Saudi task with native raters.
 - Saudi models and data (licences checked 24 Oct 2026, **verify** before use): HUMAIN's `humain-ai/ALLaM-7B-Instruct-preview` on Hugging Face declares Apache-2.0 in its metadata, but the LICENSE file it points to was not visible, and IBM-hosted ALLaM 1 has its own agreement; check each model's licence separately. SADA (SDAIA/NCAI Saudi speech dataset, ~668 hours, 435 labelled) is on Kaggle with no readable licence; a mirror's CC-BY-NC-SA claim does not clear commercial training (**unverified**).
 
-### Arabic model landscape (25 October 2026)
+### Arabic model landscape (26 October 2026)
 
-- Current candidates include Claude Opus 5.5, GPT-6.1 Sol, stable Gemini 3.8 Flash and preview Gemini 3.1 Pro; Grok 4.7 is another current release. Check the vendor's model list and access conditions, not just the brand.
+- Current candidates include Claude Opus 5.5, GPT-6.1 Sol, stable Gemini 4 Argon and Gemini 3.8 Flash, and preview Gemini 3.1 Pro; Grok 4.7 is another current release. Google lists `gemini-4-argon` as its stable flagship reasoning model. Check the vendor's model list and access conditions, not just the brand.
 - Open-weight frontier candidates include Qwen3.8-2.4T-A95B (2.4T total, 95B active parameters) and Kimi K3 (2.8T total, vendor model pages). Their custom licences need review (**verify**); parameter count is not evidence of Saudi quality or easy local deployment.
 - Regional candidates: ALLaM 34B powers HUMAIN Chat; the open ALLaM 7B preview is a different checkpoint. HUMAIN M3 is a research/limited hosted preview. Jais 3, Fanar 2 and Falcon-H1-Arabic are Gulf model families to test, not proven Saudi-dialect winners. Vendor benchmark claims are not independent validation.
 - Published Arabic leaderboards can be stale and are often vendor-run or co-run. A 31-prompt Saudi study tested older versions, not today's whole frontier. MSA knowledge scores do not establish dialect, copy or transcreation quality. Test on your own Saudi tasks with native Saudi raters, record versions and settings, and retest when models change (**inferred**).
@@ -175,6 +175,7 @@ All table URLs fetched 24 Oct 2026 with HTTP 200 unless noted. Failures and limi
 
 Others:
 - Arabic models (25 Oct 2026; primary indexed text and research synthesis): `../../research/reports/Arabic LLM landscape October 2026.md`. Vendor model documentation: https://www.anthropic.com/claude/opus ; https://openai.com/index/introducing-gpt-6-1-sol/ ; https://ai.google.dev/gemini-api/docs/models ; https://x.ai/news/grok-4-7 ; https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B ; https://www.kimi.ai/ai-models/kimi-k3 ; https://node.humain.com/ ; https://huggingface.co/inception42/Jais-3-32B ; https://huggingface.co/QCRI/Fanar-2-27B-Instruct ; https://huggingface.co/blog/tiiuae/falcon-h1-arabic
+- Follow-up, 26 Oct 2026: Google lists stable Gemini 4 Argon at https://ai.google.dev/gemini-api/docs/models/gemini-4-argon ; legacy 2.5 availability: https://ai.google.dev/gemini-api/docs/models . Both checked through indexed vendor text.
 - libphonenumber metadata: https://github.com/google/libphonenumber (`resources/PhoneNumberMetadata.xml`, release v9.0.41).
 - Batoul Apps Adhan index of implementations: https://github.com/batoulapps/Adhan
 - Saudi models and data: ALLaM model card https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview ; IBM ALLaM 1 licence https://www.ibm.com/docs/en/SSYOK8/wsj/analyze-data/assets/ALLaM_1_License.pdf ; SADA https://www.kaggle.com/datasets/sdaiancai/sada2022

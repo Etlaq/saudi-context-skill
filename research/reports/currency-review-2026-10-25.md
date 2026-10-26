@@ -14,7 +14,9 @@ Changes retain the existing headings and rule owners. Time-varying facts keep **
 
 ## Every change
 
-The table records every changed block against the baseline, including repeated claims, checklist and Sources updates, and maintenance metadata. Old and new columns contain the exact changed text; line breaks are shown within cells. Publication dates, effective dates and check dates are distinguished. “Commencement unconfirmed” is deliberate.
+The table records every changed block made by the currency-review pass against the baseline, including repeated claims, checklist and Sources updates, and maintenance metadata. Old and new columns contain the exact changed text; line breaks are shown within cells. Publication dates, effective dates and check dates are distinguished. “Commencement unconfirmed” is deliberate.
+
+Scope clarification added 26 October 2026: the table and inventory describe this currency-review pass only, not the later verification-handoff edits bundled into commit `633f7a6`. Inventory statuses such as “Screened” refer to that pass. The later employment, Sakani, address-API, routing and Arabic-model updates are recorded separately in `../../CHANGELOG.md`, `verification-2026-10-24.md` and `Arabic LLM landscape October 2026.md`. This report is not an exhaustive audit of that combined commit.
 
 | File | Old text | New text | Source URL | Source type | Effective date |
 |---|---|---|---|---|---|

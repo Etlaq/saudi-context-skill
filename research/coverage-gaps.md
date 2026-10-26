@@ -11,7 +11,7 @@ The October 2026 expansion ran after the session's web-search budget was spent. 
 | Area | What to confirm | Where | Changes |
 |---|---|---|---|
 | Government services | Family-visit visa entry and stay conditions; the foreign-licence recognition list; dependant-levy changes; Najm accident-attendance scope; current Premium Residency product eligibility beyond the published tiers | absher.sa, saher.gov.sa, pr.gov.sa, moi.gov.sa | Yearly or on policy change |
-| Social support | Remaining Citizen's Account criteria; live product eligibility beyond the verified statutory exceptions and allowance ladder | ca.gov.sa, sbis.hrsd.gov.sa | Yearly |
+| Social support | Remaining Citizen's Account criteria; live product eligibility beyond the verified statutory exceptions and published job-search allowance payment schedule | ca.gov.sa, sbis.hrsd.gov.sa | Yearly |
 | Islam in practice | 2010 royal order on fatwa; any legal penalty for public eating in Ramadan; SFDA halal import scope; AAOIFI adoption by SAMA | alifta.gov.sa, laws.boe.gov.sa, sfda.gov.sa, sama.gov.sa | Rarely |
 | Vision 2030 | The Line's revised scope; club ownership changes; renewables and hydrogen targets | vision2030.gov.sa, pif.gov.sa, spa.gov.sa | Programme changes every few years |
 | Everyday life | SIM-per-ID caps; scholarship programme form | cst.gov.sa, moe.gov.sa | Yearly |
@@ -20,7 +20,8 @@ The October 2026 expansion ran after the session's web-search budget was spent. 
 | Glossary | Native review of [verify] terms (مقاضي، كشتة، عزومة، وايت، معقّب، Arabizi 6/8/9) | Native Saudi reviewer | Rarely |
 | Capital markets | Final adoption of pending drafts (foreign-market dealing rules, IPO underwriting) and any ownership-cap change; proposed dates stay conditional until adopted | cma.gov.sa | Monthly in 2026 |
 | Legal | Enforcement Law M/237 and procurement-law commencement; final status of consumer-protection and AI law drafts on Istitlaa | laws.boe.gov.sa, uqn.gov.sa, istitlaa.ncc.gov.sa | Monthly |
-| Arabic models | Current BALSAM leaderboard tables, OALL refresh, exact checkpoint licences and actual Saudi endpoint processing locations | research/reports/Arabic LLM landscape October 2026.md | Quarterly |
+| Arabic models | Current BALSAM leaderboard tables, OALL refresh, exact checkpoint licences and actual Saudi endpoint processing locations | benchmarks.ksaa.gov.sa, huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard; research report for access limits | Quarterly |
+| Tax and excise | Reconcile Arabic/English Wave 25 deadline wording and conflicting sweetened-drink FAQ summaries; retain the owner file's source caveats | zatca.gov.sa | On source update |
 | Research gaps | Arbitration Law details, merger thresholds, AML DNFBP list, translation-office licensing | laws.boe.gov.sa, gac.gov.sa, safiu.gov.sa | Rarely |
 
 ## Covered, but incomplete

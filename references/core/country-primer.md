@@ -42,7 +42,7 @@ Dates are **general knowledge** unless marked; sources to check are listed in So
 | 1937, 11 Mar | King Abdulaziz approves the current flag design; Flag Day marks this (saudiflag.sa) |
 | 1938 | Commercial oil is found at Dammam No. 7, Dhahran |
 | 1992 | The Basic Law of Governance, the Shura Council Law and the Law of Regions are issued (details: `../compliance/legal-system.md`) |
-| 2016, 25 Apr | Vision 2030 launched (SPA) |
+| 2016, 25 Apr | Vision 2030 launched (official Vision achievements booklet) |
 | 2017–2019 | Social reforms: cinemas, women driving, eased guardianship travel rules (dates and labels: `../business/cultural-differences.md`) |
 
 Kings in order: Abdulaziz (1932–1953), Saud (1953–1964), Faisal (1964–1975), Khalid (1975–1982), Fahd (1982–2005), Abdullah (2005–2015), Salman (2015–, as of Oct 2026). Fahd adopted the title «خادم الحرمين الشريفين» (Custodian of the Two Holy Mosques) in 1986, and it has been used since. Honorifics in letters: `../language/dialects.md`.
@@ -165,5 +165,5 @@ Check officeholders and royal orders on SPA (spa.gov.sa, loads from abroad) and 
 - SASO: Gulf low-voltage regulation (230/400 V, 60 Hz; fetched 25 Oct 2026): https://www.saso.gov.sa/en/Laws-And-Regulations/Technical_regulations/Documents/Gulf-Technical-Regulation-for-Low-Voltage-Electrical-Equipment-and-Appliances-BD-142004-01.pdf ; plugs and sockets campaign (Type G, 127 V phase-out): https://www.saso.gov.sa/ar/consumer_awareness/awareness_campaigns/plugs_and_sockets_campaign/Pages/campagine_about.aspx ; SAMA (exchange rate): https://www.sama.gov.sa/
 - Vision 2030: https://www.vision2030.gov.sa (blocked from abroad)
 - To check general-knowledge history (first and second states, 1902, 1932, Dammam No. 7, reign dates): Darah, King Abdulaziz Foundation, https://www.darah.org.sa/ ; Saudi Aramco history, https://www.aramco.com/ ; Saudipedia, https://saudipedia.com/
-- Royal Order A/61 (27 Sept 2022): https://www.uqn.gov.sa/details?p=20247 ; SPA English: https://www.spa.gov.sa/2387811 ; Vision 2030 launch: https://www.spa.gov.sa/en/w2089591 ; 911 regions (18 Jun 2026): https://www.spa.gov.sa/fa/N2615201 ; SAMA exchange rates: https://sama.gov.sa/en-US/Currency/FinExc/pages/currency.aspx (checked 25 Oct 2026).
+- Royal Order A/61 (27 Sept 2022): https://www.uqn.gov.sa/details?p=20247 ; SPA English: https://www.spa.gov.sa/2387811 ; Vision 2030 launch, per the booklet's Introduction (indexed text checked 26 Oct 2026): https://www.vision2030.gov.sa/media/irsiefvh/achievements-booklet_en.pdf ; 911 regions (18 Jun 2026): https://www.spa.gov.sa/fa/N2615201 ; SAMA exchange rates: https://sama.gov.sa/en-US/Currency/FinExc/pages/currency.aspx (checked 25 Oct 2026).
 - Still unverified here: Madinah's current entry boundary.

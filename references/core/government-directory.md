@@ -1,6 +1,6 @@
 # Government directory
 
-Names, domains, platforms and renames of Saudi ministries and authorities, as of 24 Oct 2026. Which authority regulates a topic: `sources.md`. Honorifics and letter formulae: `../language/dialects.md`. Laws and courts: `../compliance/legal-system.md`.
+Names, domains, platforms and renames of Saudi ministries and authorities, initially dated 24 Oct 2026, with selected entries checked 25 Oct 2026 (see Sources for limits). Which authority regulates a topic: `sources.md`. Honorifics and letter formulae: `../language/dialects.md`. Laws and courts: `../compliance/legal-system.md`.
 
 ## Defaults
 

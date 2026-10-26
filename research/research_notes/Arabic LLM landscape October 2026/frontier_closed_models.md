@@ -1,5 +1,7 @@
 # Frontier closed AI models and Arabic / Saudi-dialect ability (as of 25 October 2026)
 
+Follow-up, 26 October 2026: the official Google model documentation now establishes stable Gemini 4 Argon and continued, access-limited Gemini 2.5 service. This supersedes this note's Argon restriction and completed-shutdown claims. See `../../reports/Arabic LLM landscape October 2026.md`, “Follow-up correction”. Original research findings and access limits are retained below.
+
 Research date: 2026-10-25. Labels used on every claim: **[official]** = vendor's own page; **[vendor-reported via press]** = vendor claim relayed by news/aggregator; **[independent eval]** = third-party systematic testing; **[practitioner anecdote]**; **[secondary/aggregator]** = blog/tracker of uncertain reliability; **[inferred]** = my reasoning.
 
 Mapping to the five requested labels: [vendor-reported via press] = **vendor**; [secondary/aggregator] = unverified third-party reporting. Treat it as weaker than vendor, and never as independent eval.

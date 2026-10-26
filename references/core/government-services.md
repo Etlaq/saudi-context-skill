@@ -1,6 +1,6 @@
 # Government services for individuals
 
-Everyday public services for citizens, residents and visitors: which platform, who can use it, the usual steps and what not to promise. Entity names and domains: `government-directory.md`. Employer-side HR and Iqama work: `../business/operations.md`. Document checks, POAs and deeds: `../business/official-documents.md`. Facts as of 24 Oct 2026.
+Everyday public services for citizens, residents and visitors: which platform, who can use it, the usual steps and what not to promise. Entity names and domains: `government-directory.md`. Employer-side HR and Iqama work: `../business/operations.md`. Document checks, POAs and deeds: `../business/official-documents.md`. Initial reference dated 24 Oct 2026; selected claims checked 25 Oct 2026. See Sources for checked items and limits.
 
 How current is this: the map of which platform handles which service is fairly stable and changes over years. Fees, eligibility rules, document lists, app features and programme status change often, sometimes several times a year, and need a live check on the platform every time. Most platforms block traffic from outside the Kingdom, so much of the detail below could not be fetched and is labelled.
 

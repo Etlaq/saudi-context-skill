@@ -1,6 +1,6 @@
 # Sector: Capital markets (KSA)
 
-The Saudi Exchange, foreign access to it, Saudis investing abroad, and investment content and apps. Facts as of 24 Oct 2026. This is orientation, not investment, tax, legal or religious advice. CMA licence types, robo-advice and crowdfunding: `fintech.md`. Tax on shares: `../compliance/tax-einvoicing.md`. Unlisted equity and cap tables: `../business/company-ownership.md`. Property: `real-estate.md`.
+The Saudi Exchange, foreign access to it, Saudis investing abroad, and investment content and apps. Initial reference dated 24 Oct 2026; selected claims checked 25 Oct 2026. See Sources for checked items and limits. This is orientation, not investment, tax, legal or religious advice. CMA licence types, robo-advice and crowdfunding: `fintech.md`. Tax on shares: `../compliance/tax-einvoicing.md`. Unlisted equity and cap tables: `../business/company-ownership.md`. Property: `real-estate.md`.
 
 ## Defaults
 
@@ -110,7 +110,7 @@ All figures in this table: **verify** (Saudi Exchange notice, 9 Feb 2026).
   «هذا المحتوى لأغراض تعليمية فقط ولا يُعدّ توصية أو استشارة استثمارية. تحقّق من ترخيص أي جهة لدى هيئة السوق المالية قبل التعامل معها.» [verify]
   Where a licensed firm is involved, name it and its CMA licence number. **A disclaimer does not cure an activity that needs a licence**; the Telegram case turned on paid advice.
 
-### Re-check before relying on this (as of 24 Oct 2026)
+### Re-check before relying on this (initial list 24 Oct 2026; selected checks 25 Oct 2026)
 
 | Item | Why | Where |
 |---|---|---|

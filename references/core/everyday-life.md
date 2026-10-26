@@ -2,7 +2,7 @@
 
 The practical details that make answers, apps and designs about life in KSA realistic: bills, phones, homes, getting around, clinics, schools, the weekly rhythm, food, football and money. Rules owned elsewhere are linked, not repeated.
 
-How current is this: geography, climate, housing layouts, meal habits and the weekly rhythm are stable. Transport openings, fuel prices, telecom operators and SIM rules, health and education platforms, and event hosting change every few months to years; re-check them before any consequential use. Live facts carry their label; several were confirmed on official pages in a verification pass (cut-off 24 Oct 2026), the rest stay **unverified**.
+How current is this: geography, climate, housing layouts, meal habits and the weekly rhythm are stable. Transport openings, fuel prices, telecom operators and SIM rules, health and education platforms, and event hosting change every few months to years; re-check them before any consequential use. Live facts carry their label; several were confirmed on official pages in a verification pass (24–25 Oct 2026; see Sources for the checked items and limits), the rest stay **unverified**.
 
 ## Defaults
 

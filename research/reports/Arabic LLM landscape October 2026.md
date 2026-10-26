@@ -2,6 +2,10 @@
 
 Review date: 25 October 2026. For maintainers choosing models for Saudi copy, customer service, translation and software. This is an evidence synthesis, not a benchmark run or a certification of Arabic quality.
 
+## Follow-up correction, 26 October 2026
+
+Google's current model documentation lists `gemini-4-argon` as a stable flagship reasoning model, updated October 2026: https://ai.google.dev/gemini-api/docs/models/gemini-4-argon . The model list also says Gemini 2.5 models are not deprecated and will continue to be served until further notice, with access limited to users who previously used them: https://ai.google.dev/gemini-api/docs/models . These vendor pages were checked through indexed text on 26 October. They supersede the older research note's restricted-Argon and completed-2.5-shutdown claims and correct the incomplete Gemini candidate list below. They do not establish a Saudi-generation ranking or Saudi processing location. The original 25 October synthesis is retained below as a historical record.
+
 ## Recommendation and its limits
 
 Default to a frontier closed model for Arabic generation. The maintainer's judgement is that most open models, including Arabic-focused models, are noticeably weaker and only the largest open-weight frontier models come close (**inferred**). This is a starting preference, not a demonstrated ranking of current models on Saudi dialect. Test competing models on the team's own Saudi tasks with native Saudi raters before committing to one.
