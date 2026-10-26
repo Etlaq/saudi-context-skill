@@ -81,13 +81,9 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 
 ## Check before delivering
 
-- [ ] Luhn is called de facto, and a Luhn failure leaves an override.
-- [ ] Visitors and GCC citizens have a path past the 1/2-prefix check.
-- [ ] Passports are checked only against `^[A-Z0-9]{1,9}$`.
+- [ ] Luhn is called de facto and a failure leaves an override; visitors and GCC citizens have a path past the 1/2-prefix check; passports are checked only against `^[A-Z0-9]{1,9}$`.
 - [ ] Legal names follow the document's structure (four bilingual parts only where the issuer requires them; mononyms accepted), with `بن` only where the document has it and `آل` kept.
-- [ ] Transliterations are stored as user-supplied, not official.
-- [ ] No ID or passport copy is collected without a law or authority request.
-- [ ] IDs are strings, masked in lists.
+- [ ] Transliterations are stored as user-supplied, not official; no ID or passport copy is collected without a law or authority request; IDs are strings, masked in lists.
 
 ## Sources
 

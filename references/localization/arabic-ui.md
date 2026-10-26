@@ -5,7 +5,7 @@ Arabic-first, bilingual (`ar-SA` / `en-SA`) interfaces: direction, bidi, digits,
 ## Defaults
 
 - **Support RTL from the first screen.**
-- **Set `lang` and `dir` on `<html>` before first paint.** Arabic: `lang="ar-SA" dir="rtl"`; English: `lang="en-SA" dir="ltr"`. For a bilingual app, apply a saved choice in a tiny blocking `<script>` in `<head>` before the bundle loads, so the first render already has its final direction (setting it later, for example in a client-side effect, flashes the wrong layout). Persist the user's choice and take the language from it, not from IP or country.
+- **Set `lang` and `dir` on `<html>` before first paint.** Arabic: `lang="ar-SA" dir="rtl"`; English: `lang="en-SA" dir="ltr"`. For a bilingual app, apply a saved choice in a tiny blocking `<script>` in `<head>` before the bundle loads (setting it later, for example in a client-side effect, flashes the wrong layout). Persist the user's choice and take the language from it, not from IP or country.
 - **Lay out with logical properties only**: `margin-inline-start`, `inset-inline-end`; in utility-class frameworks such as Tailwind, `ms- me- ps- pe- start- end- text-start text-end border-s border-e rounded-s rounded-e`. Keep the DOM in reading order and let `dir` reverse it, rather than "fixing" RTL with `flex-row-reverse`.
 - **Western digits `0-9` in Arabic UI** by default, via `ar-SA-u-nu-latn`. Arabic-Indic digits are a deliberate product choice (more common in formal or government print); if chosen, use `nu-arab` everywhere, including charts. One digit system per product or asset. Always pin `-u-nu-` and `-u-ca-` explicitly.
 - **Accept every digit set on input**: Western, Arabic-Indic `٠-٩` (U+0660–0669) and Persian `۰-۹` (U+06F0–06F9). Normalize to `0-9` in the parser or schema, before validation, not by regex over rendered text.
@@ -93,7 +93,7 @@ Tone and register: `../language/dialects.md`, `../language/communication-default
 - Validation says what is wrong and how to fix it: `رقم الجوال غير صحيح. مثال: 0501234567`, not a bare `خطأ!` or `إدخال غير صالح`.
 - Arabic punctuation: `،` U+060C, `؛` U+061B, `؟` U+061F. Buttons, labels and titles end without a full stop.
 - Saudi UI vocabulary, as common usage: رقم الجوال (not المحمول or الموبايل), رمز التحقق (OTP), تسجيل الدخول, السلة, إتمام الطلب, العنوان الوطني, الرقم الضريبي.
-- **Plurals:** Arabic has six CLDR categories: `zero` (0), `one` (1), `two` (2), `few` (n % 100 in 3–10: 3–10, 103–110…), `many` (n % 100 in 11–99: 11–99, 111…), `other` (100–102, 200–202…, and decimals). Worked ICU example: `../language/transcreation.md`. Use CLDR plural rules (`Intl.PluralRules("ar")` in JS, or your i18n library's ICU plural support) with a full message per form, rather than one `${n} منتج` for every n.
+- **Plurals:** Arabic has six CLDR categories: `zero` (0), `one` (1), `two` (2), `few` (n % 100 in 3–10: 3–10, 103–110…), `many` (n % 100 in 11–99: 11–99, 111…), `other` (100–102, 200–202…, and decimals). Worked ICU example: `../language/transcreation.md`. Use CLDR plural rules (`Intl.PluralRules("ar")` in JS, or your i18n library's ICU plurals) with a full message per form, not one `${n} منتج` for every n.
 - **One catalog key per sentence**, with placeholders, instead of concatenated fragments: gender and agreement change. Same keys in `ar` and `en`, parity checked in a test.
 - Turn off native form validation (the `novalidate` attribute; `noValidate` in JSX) and render your own messages; native bubbles follow the browser language, not the page.
 - **Units:** metric throughout. Arabic labels: كم، م، سم، كجم، جم، لتر، °م، م². Put the number, isolated, before the unit: `<bdi>120</bdi> م²`.
@@ -112,7 +112,7 @@ Only a backend or provider confirmation marks a payment, booking, OTP or identit
 
 ### Mobile apps and websites
 
-- **Native language switch:** a switch that restarts the app into a blank spinner reads as a crash. Restart into a branded splash, or switch language in place.
+- **Native language switch:** a restart into a blank spinner reads as a crash. Restart into a branded splash, or switch in place.
 - **On-device `Intl`:** some mobile JS engines ship partial `Intl` data. Probe the numbering system, calendar and hour cycle on real devices, especially Android, before relying on them.
 - **Bilingual websites:** Arabic at `/` and English at `/en/` (or the reverse, chosen deliberately); reciprocal hreflang for each language plus `x-default` in the head and the sitemap; `og:locale` `ar_SA` for Arabic; an Arabic `alternateName` in structured data; a bilingual 404 marked `noindex`.
 
@@ -121,21 +121,21 @@ Only a backend or provider confirmation marks a payment, booking, OTP or identit
 Test in a real browser, not by reading the source: Arabic RTL at 320, 375, 768 and 1440 px, English LTR at 390 and 1440 px, keyboard-only and at 200% zoom.
 
 - [ ] First paint: reloaded with a saved English choice and the cache disabled, the first paint is already LTR. A language switch changes `lang`, `dir`, `<title>`, meta description, every string, formats and accessible names, and keeps route and form state.
-- [ ] Layout uses logical properties only: no physical `left`/`right`, `ml-`/`mr-` or `text-left`, and no `flex-row-reverse` hacks.
-- [ ] Back and next arrows mirror; logos, the riyal sign, play buttons, clocks, checkmarks and charts stay unmirrored. Overlay components (in component-library terms: Dialog, DropdownMenu, Select, Popover, Sheet and Toast) open on the correct side and arrow keys move the right way.
+- [ ] Logical properties only: no physical `left`/`right`, `ml-`/`mr-` or `text-left`, no `flex-row-reverse` hacks.
+- [ ] Mirroring follows the Decision guide list (back and next arrows mirror; logos, riyal sign, play buttons, clocks, checkmarks and charts do not). Overlay components (Dialog, DropdownMenu, Select, Popover, Sheet, Toast) open on the correct side and arrow keys move the right way.
 - [ ] Digits and calendar come from pinned `-u-nu-` and `-u-ca-` tags, not bare `ar-SA`; the UI uses one digit system.
 - [ ] Bidi fixtures read correctly in RTL: `+966 50 123 4567`, `name.surname@example.sa`, `INV-2026-0042`, `SA03 8000 0000 6080 1016 7519`, `300000000000003`, a Latin name in an Arabic list and the reverse, negative and zero amounts, `15%`, `10–20`.
 - [ ] Forms: text inputs, not `type="number"` (`forms-and-fields.md`). `٠٥٠١٢٣٤٥٦٧`, `0501234567`, `+966501234567` and `501234567` all store as `+966501234567`; the first invalid field takes focus; errors are in the page language and announced.
 - [ ] Riyal: the SAMA shape (never U+FDFC `﷼`) sits left of the number with a space in both languages, stays on one line with the number, and reads as `ريال سعودي` / `Saudi riyals`; `style:'currency'` output is reformatted, not pasted into the UI. In glyph mode, confirm which font painted the sign (Chromium DevTools Protocol `CSS.getPlatformFontsForNode`) and that blocking the font file falls back to the SVG or text, not tofu.
 - [ ] Arabic has zero letter spacing, no uppercase, italic or faux bold; body line height 1.6–1.8 and headings 1.3–1.4, never `leading-none` or `leading-tight`; headings show complete dots and marks.
 - [ ] Ranges are written in words or isolated as one run; no Arabic-Indic digit leaks into a Western-digit product.
-- [ ] Plurals use every CLDR form (no `${n} items`), and each sentence is one catalog key.
+- [ ] Plurals use every CLDR form (no `${n} items`); each sentence is one catalog key.
 - [ ] Arabic screens are fully Arabic: custom validation messages instead of native bubbles, no raw catalog keys, every error state translated. The console and network are clean.
 - [ ] Print preview of an invoice keeps RTL, the Arabic font, the chosen digits and the riyal sign.
 
 ## Sources
 
-Re-read SAMA's guidelines PDF before a brand-sensitive release and check the bundled SVG against SAMA's current file before any release. Re-check U+20C1 support in the fonts users get, and re-probe the `Intl` table after runtime or CLDR upgrades. Accessed 2026-10-19 unless noted.
+Before a release, re-read SAMA's guidelines PDF and check the bundled SVG against SAMA's current file. Re-check U+20C1 support in the fonts users get, and re-probe the `Intl` table after runtime or CLDR upgrades. Accessed 2026-10-19 unless noted.
 
 - SAMA, riyal symbol: https://www.sama.gov.sa/en-US/Currency/SRS/Pages/default.aspx ; guidelines PDF: https://www.sama.gov.sa/ar-sa/Currency/SRS/Documents/Guidelines.pdf ; SVG: https://www.sama.gov.sa/ar-sa/Currency/Documents/Saudi_Riyal_Symbol-2.svg
 - Unicode 17.0 UnicodeData (U+20C1, U+FDFC): https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt ; riyal announcement: https://blog.unicode.org/2025/03/support-for-new-saudi-riyal-currency.html ; UAX #9: https://www.unicode.org/reports/tr9/

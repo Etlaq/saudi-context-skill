@@ -1,12 +1,12 @@
 # Developer resources
 
-Vendor docs, libraries, fonts, datasets and test-data rules for building Saudi-facing software. Live tools and MCP servers are in `../core/tools.md`, the launch checklist in `digital-product-launch.md`, field rules in `forms-and-fields.md`, RTL in `arabic-ui.md`, and the validators in `../../scripts/README.md`.
+Vendor docs, libraries, fonts, datasets and test-data rules. Live tools and MCP servers: `../core/tools.md`; launch checklist: `digital-product-launch.md`; field rules: `forms-and-fields.md`; RTL: `arabic-ui.md`; validators: `../../scripts/README.md`.
 
-**How current is this.** Stable: library and font licences, the Unicode and CLDR behaviour behind them, and the test-data rules. Live: vendor doc structure, which pages exist, BSP and partner claims, Google Maps coverage, and repository activity. Docs sites reorganise every few months, so re-check a page before linking it in a deliverable. Provider, library and font URL checks date to 24 Oct 2026; source-specific follow-ups are dated separately in Sources. Not every URL was re-fetched for those follow-ups.
+**How current is this.** Stable: library and font licences, the Unicode and CLDR behaviour behind them, and the test-data rules. Live: vendor doc structure, which pages exist, BSP and partner claims, Google Maps coverage, and repository activity. Re-check a docs page before linking it in a deliverable. Provider, library and font URL checks date to 24 Oct 2026; source-specific follow-ups are dated separately in Sources. Not every URL was re-fetched for those follow-ups.
 
 ## Defaults
 
-1. **Read the provider's own docs for anything provider-specific.** This file lists where to look and what to read, never endpoints or payloads. Payment state handling is owned by `../business/sales-ecommerce.md` (Payment states).
+1. **Read the provider's own docs for anything provider-specific.** This file lists where to look, never endpoints or payloads. Payment states: `../business/sales-ecommerce.md` (Payment states).
 2. **Confirm licensing before you design around a provider.** PSP and BNPL licence status: `../sectors/fintech.md`. SMS sender IDs and CST rules: `../language/communication-defaults.md`.
 3. **Check the licence before adding a library.** GPL-3.0 (PyArabic) and research-only terms (Farasa) can rule a library out of a commercial product.
 4. **Use no real personal data in non-production environments.** Fakes must be shape-valid and obviously patterned, and staging never sends real SMS, WhatsApp or OTP traffic (**inferred**).
@@ -31,7 +31,7 @@ Vendor docs, libraries, fonts, datasets and test-data rules for building Saudi-f
 
 ### Payment providers
 
-Each docs root was fetched; the "What to read" titles come from the provider's own index or page. Moyasar, Tap, Checkout.com, Tabby and Tamara publish an `llms.txt` page index at their docs root, which is the fastest way for an agent to find a page. HyperPay and PayTabs returned 404 for it.
+Each docs root was fetched; "What to read" titles come from the provider's own index or page. Moyasar, Tap, Checkout.com, Tabby and Tamara publish an `llms.txt` page index at their docs root (fastest way to find a page). HyperPay and PayTabs returned 404 for it.
 
 | Provider | Docs (checked) | What to read | Not found on 24 Oct 2026 |
 |---|---|---|---|
@@ -133,7 +133,7 @@ There is no `adhan-python` from batoulapps. `pip install adhan` installs a diffe
 
 ### Localisation QA checklist for Saudi apps
 
-Pseudo-localisation is the only part not owned elsewhere: before translation, run a build that swaps strings for padded RTL text (for example Arabic letters wrapped in markers, or the English string reversed inside RLI…PDI) to expose hard-coded strings, physical `left`/`right` CSS and truncation (**inferred**). Then check:
+Pseudo-localisation is the only part not owned elsewhere: before translation, run a build that swaps strings for padded RTL text (for example Arabic letters wrapped in markers, or the English string reversed inside RLI…PDI) to expose hard-coded strings, physical `left`/`right` CSS and truncation (**inferred**). Then:
 
 - RTL layout, mirroring, overlays: `arabic-ui.md` checklist.
 - Arabic plurals, all six forms with the test values listed there: `../language/transcreation.md`.
@@ -147,20 +147,19 @@ Pseudo-localisation is the only part not owned elsewhere: before translation, ru
 ### Common mistakes
 
 - Inventing a ZATCA, Absher, Nafath or Yakeen endpoint or SDK call. Nafath and Yakeen are contracted integrations (`../core/tools.md`); ZATCA publishes its SDK and sandbox (`../compliance/tax-einvoicing.md`).
-- Assuming a public Nafath SDK or npm package exists. Third-party packages are not the issuer.
+- Assuming a public Nafath SDK or npm package exists (third-party packages are not the issuer).
 - Trusting libphonenumber metadata over the CST plan. Its SA mobile pattern (v9.0.41, checked 24 Oct 2026) is `579[0-8]\d{5}|5(?:[013-689]\d|7[0-8])\d{6}`, which rejects the `052` contingency range and `05799…`. The owner rule is `5` + 8 digits (`fields/contact-and-address.md`). Pin the library version and update it.
-- Storing Arabic-Indic digits or formatted strings. Normalise first (`forms-and-fields.md` Defaults 3).
+- Storing Arabic-Indic digits or formatted strings (normalise first: `forms-and-fields.md` Defaults 3).
 - A Gregorian-only date picker for documents issued in Hijri (`../core/calendar-time.md`).
 - Marking an order paid from a redirect parameter (`../business/sales-ecommerce.md`).
-- Shipping Farasa or PyArabic in a commercial product without reading their terms.
 
 ## Check before delivering
 
 - [ ] Every vendor link points to the provider's own docs root, re-checked within the month; no endpoint or payload is invented.
 - [ ] PSP or BNPL licence checked (`../sectors/fintech.md`); SMS provider and sender ID per `../language/communication-defaults.md`.
 - [ ] Payment success comes from a webhook or server fetch; refunds follow the provider's documented rules.
-- [ ] Library licences fit the product (no research-only or GPL code in a closed product without approval).
-- [ ] Fixtures contain no real personal data; staging messaging goes to a sink; Luhn and mod-97 failures are tested.
+- [ ] Library licences fit the product.
+- [ ] Fixtures hold no real personal data; staging messaging goes to a sink; Luhn and mod-97 failures are tested.
 - [ ] Hijri, prayer and phone libraries are pinned, with their known disagreements noted.
 - [ ] Localisation QA checklist above run on real devices in both languages.
 

@@ -1,6 +1,6 @@
 # Digital product launch
 
-Launch checks for websites and apps serving Saudi users: login, messaging, tracking, hosting, accessibility and app stores. Linked references hold the detailed rules.
+Launch checks for websites and apps serving Saudi users. Linked references hold the detailed rules.
 
 ## Defaults
 
@@ -92,24 +92,21 @@ For Arabic-language AI features, answer in Arabic, cite sources and route govern
 
 - Most traffic is mobile; mobile traffic is about iOS 51.6% / Android 48.4% (StatCounter, Sep 2026, **verify**): test both equally, on 4G and 5G.
 - Subset and preload Arabic fonts; check that Arabic text doesn't flash or reflow on load.
-- Probe `Intl` on real devices before relying on it (`arabic-ui.md`).
+- Probe `Intl` on real devices (`arabic-ui.md`).
 
 ## Check before delivering
 
-- [ ] Arabic and English both built and reviewed, with a language toggle on every screen; RTL layout and mirroring pass `arabic-ui.md`; iOS and Android tested equally.
-- [ ] Profiles, reviews, leaderboards and share cards default to private, pseudonymous or opt-in.
-- [ ] AI features answer in Arabic with sources and route government-procedure questions to official services.
-- [ ] Login: phone OTP to Saudi mobiles; Nafath only if integrated; IDs collected late and verified with the issuer.
+- [ ] Arabic and English both built and reviewed, with a language toggle on every screen; `arabic-ui.md` checks pass; iOS and Android tested equally.
+- [ ] Profiles, reviews, leaderboards and share cards default to private, pseudonymous or opt-in; AI features answer in Arabic with sources and route government-procedure questions to official services.
 - [ ] No analytics, pixels or replay before consent; vendors listed as transfers; no personal data in URLs or events.
 - [ ] Hosting matches the residency decision; NCA control set confirmed for government or critical clients.
 - [ ] WhatsApp, SMS, push and email have opt-in, opt-out, Arabic templates and quiet hours for marketing.
-- [ ] Prices SAR VAT-inclusive with the riyal sign; invoices per `../compliance/tax-einvoicing.md` where in scope.
-- [ ] Accessibility tested with Arabic screen readers; government work uses the DGA design system.
-- [ ] Store listings in Arabic with Arabic support and privacy pages.
+- [ ] Prices SAR VAT-inclusive with the riyal sign; invoices per `../compliance/tax-einvoicing.md` where in scope. Login: phone OTP to Saudi mobiles, Nafath only if integrated, IDs collected late.
+- [ ] Accessibility tested with Arabic screen readers; government work uses the DGA design system; store listings in Arabic with Arabic support and privacy pages.
 
 ## Sources
 
-Telecom and messaging: CST. Cybersecurity: NCA. Government digital standards: DGA. Data protection: SDAIA. App-store billing: Apple and Google policy pages, which change often.
+Owners: CST (telecom, messaging), NCA (cybersecurity), DGA (government digital standards), SDAIA (data protection); app-store billing: Apple and Google policy pages, which change often.
 
 - NCA (ECC, CCC): https://nca.gov.sa
 - DGA: https://dga.gov.sa ; Platforms Code design system: https://design.dga.gov.sa

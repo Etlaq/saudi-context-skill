@@ -1,6 +1,6 @@
 # Forms and fields
 
-Rules for collecting, validating, storing and displaying Saudi form data. Field formats are in `fields/`.
+Collecting, validating, storing and displaying Saudi form data. Field formats: `fields/`.
 
 ## Defaults
 
@@ -89,7 +89,7 @@ Labels stay in the UI language; only the input's direction changes. Aligning an 
 
 ### Dynamic inputs
 
-Adapt fields as the user types. Plate-specific rules are in `license-plates.md`.
+Adapt fields as the user types (plates: `license-plates.md`).
 
 - **Three states:** *partial* (a valid start such as `+`, `0`, `00`, `9`, `96` or `05`), *complete*, and *invalid* (can no longer become valid, e.g. `95…` for a mobile, a foreign country code, too many digits). Hold any error for a partial value until blur.
 - **Keep the user's style while typing** (`+966 5X XXX XXXX` stays international, `05X XXX XXXX` stays local), group digits as they type, and switch to the product's display form on blur.
@@ -117,19 +117,17 @@ Adapt fields as the user types. Plate-specific rules are in `license-plates.md`.
 - [ ] Legal names follow the document's structure; a second script is required only where the document or issuer API has it; a user-confirmed transliteration is stored as such, not as the official name.
 - [ ] Amounts are 2-decimal; unit prices and quantities keep ZATCA's precision.
 - [ ] Hijri conversion uses one pinned converter/table or service on frontend and backend, with matching bounds.
-- [ ] List fields store ids, not labels.
-- [ ] Digits, bidi marks and spaces are normalized before validating.
+- [ ] List fields store ids, not labels; digits, bidi marks and spaces are normalized before validating.
 - [ ] Luhn on an ID is presented as de facto, and a failure leaves an override path.
 - [ ] CR, VAT, GOSI, Qiwa, Ejar and policy numbers carry only published formats and check digits.
 - [ ] A valid shape is reported as shape only, not as verified identity, account ownership or registration.
-- [ ] Identifiers use `type="text"`, not `type="number"`; IDs and VAT numbers stay ungrouped, unlike amounts.
-- [ ] Phone input accepts 05…, 5…, 966…, +966… and 00966…, with no forced format ("must start with 05").
-- [ ] While typing, valid prefixes show no error, no `maxLength` cuts pastes, and live reformatting keeps the caret in place.
+- [ ] Identifiers use `type="text"`, not `type="number"`; IDs and VAT numbers stay ungrouped.
+- [ ] Phone input accepts 05…, 5…, 966…, +966… and 00966…, with no forced format ("must start with 05"); while typing, valid prefixes show no error, no `maxLength` cuts pastes, and live reformatting keeps the caret in place.
 - [ ] Identifiers stay out of URLs, analytics events, error reports and `localStorage`.
 
 ## Sources
 
-Before relying on a newly published format, confirm it with the issuer; until then the "not publicly documented" list stands.
+Confirm any newly published format with the issuer; until then the "not publicly documented" list stands.
 
 - SAMA Account Opening Rules (ID structure; check-digit formula not public): https://rulebook.sama.gov.sa/en/node/2420
 - ICAO Doc 9303 (MRZ; Part 4 4.2.3.1 names, including a primary identifier only); ISO 13616 (IBAN); 49 CFR 565 and EU Regulation 2021/535 (VIN).
