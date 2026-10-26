@@ -1,111 +1,91 @@
 ---
 name: saudi-context
-description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, or poetry for Saudi readers; marketing, sales or business in KSA; building Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO, launch); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership and shares; Saudi law, contracts, courts and Najiz; ministries, government services (Absher, Iqama, traffic, Sehhaty) and government domains; official documents (POAs, deeds, attestation, Apostille); Vision 2030 and giga-projects; everyday life and Saudi terminology; and Ramadan or holiday scheduling.
+description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, or poetry for Saudi readers; marketing, sales or business in KSA; building and launching Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership; Saudi law, contracts, courts and Najiz; ministries, government services (Absher, Iqama, traffic, Sehhaty) and government domains; official documents (POAs, deeds, attestation, Apostille); Vision 2030 and giga-projects; everyday life and Saudi terminology; Ramadan or holiday scheduling.
 ---
 <!-- Maintenance: last reviewed 2026-10-25. Review procedure: README.md, "Maintenance". -->
 
 # Saudi context
 
-Use these defaults for Saudi-facing work. Follow the user's audience, language and format choices. Open only the references the task needs.
+Defaults for Saudi-facing work. Follow the user's audience, language and format. Open only the references the task needs.
 
 ## Defaults
 
 1. Name the audience first: government, B2B, consumer, or staff/expats. Register follows it.
-2. Write Arabic first, natively. Use MSA in Saudi administrative style for official and legal text and neutral Saudi spoken Arabic for conversational copy (`references/language/dialects.md`). Run the `references/language/arabic-slop.md` pass on every Arabic deliverable. For bilingual audiences, provide Arabic and English. If the language is unspecified, state the language you chose.
-3. Match the relationship. Use appropriate titles in formal correspondence. Keep refusals courteous and clear.
-4. Write for Saudi Arabia today. Tourism, entertainment, mixed workplaces and women driving are ordinary. Keep religion, royals, politics and the flag serious and out of jokes and casual use.
-5. Use Saudi time: Asia/Riyadh (UTC+3), week starts Sunday, weekend Friday–Saturday, Friday midday for Jumu'ah. Plan around prayer, Ramadan and the two Eids; Future Ramadan, Eid and Hajj observance dates stay provisional until announced (`references/core/calendar-time.md`).
-6. Use local formats: VAT-inclusive consumer prices in SAR, +966 phones, and RTL for Arabic layouts. Accept ASCII, Arabic-Indic and Persian digits in numeric fields, then normalize them for storage. State the calendar for dates (`references/core/calendar-time.md`).
-7. Mark regulated facts **verify**. Rates, fees, licences and data rules change, so treat them as orientation, never legal advice, and name the official source. **Claim an Absher, Nafath, ZATCA or SPL integration only when shown**; otherwise write "designed against" or "tested against". For legal questions, give legal information with citations and refer advice on specific facts to a licensed lawyer (`references/compliance/legal-system.md`).
-8. Ask when the answer changes the output: dialect, B2C vs B2G, a regulated client whose hosting requirements need checking. Otherwise pick the default and say which.
+2. Write Arabic natively, not translated. Official and legal text: MSA in Saudi administrative style. Conversational copy: neutral Saudi spoken Arabic (`references/language/dialects.md`). Run `references/language/arabic-slop.md` on every Arabic deliverable. Bilingual audience: Arabic and English. Language unspecified: state your choice.
+3. Match the relationship: proper titles in formal letters, courteous but clear refusals.
+4. Write for Saudi Arabia today: tourism, entertainment, mixed workplaces and women driving are ordinary. Keep religion, royals, politics and the flag serious and out of jokes.
+5. Time is Asia/Riyadh (UTC+3), week starts Sunday, weekend Friday–Saturday, Jumu'ah at Friday midday. Plan around prayer, Ramadan and the Eids. Future Ramadan, Eid and Hajj dates stay provisional until announced (`references/core/calendar-time.md`).
+6. Formats: VAT-inclusive consumer prices in SAR, +966 phones, RTL for Arabic layouts. Accept ASCII, Arabic-Indic and Persian digits, normalize for storage. State the calendar (Gregorian or Hijri) on every date.
+7. Mark regulated facts **verify**: rates, fees, licences and data rules change, so give orientation, not legal advice, and name the official source. **Claim an Absher, Nafath, ZATCA or SPL integration only when shown**; otherwise write "designed against" or "tested against". On legal questions give legal information with citations and refer fact-specific advice to a licensed lawyer (`references/compliance/legal-system.md`).
+8. Ask only when the answer changes the output (dialect, B2C vs B2G, hosting for a regulated client). Otherwise pick a default and say which.
 9. Adapt sample copy to the brand and audience. Apply legal and format rules within the scope and evidence labels stated in their reference file. A pattern check does not verify an identity, account or integration.
 
-Dated examples illustrate a format. Check current regulated figures and holiday announcements before use. Check deadlines against the applicable calendar and counting rules.
-
-Last reviewed 2026-10-25. After a month, flag that a maintenance review is due. During ordinary tasks, verify the facts needed for that task. Update the full skill only when maintenance is requested, and change the review date only after recording what was checked.
+Dated examples show a format; recheck regulated figures, holiday announcements and deadline counting before use. Review is due a month after the date above: flag it, but during ordinary tasks only verify the facts the task needs. Run the full review and change the date only when maintenance is requested.
 
 ## References
 
-Load only the rows the task needs. Start with **Country and daily life** when the request is general or you are unsure what Saudi practice is.
+Load only what the task needs. For a general or unclear request start with `core/country-primer.md`. Paths are under `references/`.
 
 **Country and daily life**
-
-| Task | Read |
-|---|---|
-| History, government structure, regions and cities, climate, national symbols, everyday facts | `references/core/country-primer.md` |
-| Utilities, telecom, housing, transport, healthcare, schools, meals, leisure, football, everyday money | `references/core/everyday-life.md` |
-| Government services for individuals: Absher, Iqama, exit/re-entry, family visas, traffic and Saher, Sehhaty, social support, Balady, Tawakkalna | `references/core/government-services.md` |
-| Ministry or authority names, domains, platforms, renames | `references/core/government-directory.md` |
-| Islam in daily life and products: ruling vs custom vs law, fatwa authority, Islamic finance terms, holy sites | `references/core/islam-in-practice.md` |
-| Hijri, holidays, Ramadan, prayer times, scheduling | `references/core/calendar-time.md` |
+- `core/country-primer.md`: history, government, regions, climate, symbols, everyday facts
+- `core/everyday-life.md`: utilities, telecom, housing, transport, healthcare, schools, meals, leisure, money
+- `core/government-services.md`: Absher, Iqama, exit/re-entry, family visas, traffic, Sehhaty, Balady, Tawakkalna
+- `core/government-directory.md`: ministry and authority names, domains, platforms, renames
+- `core/islam-in-practice.md`: ruling vs custom vs law, fatwa authority, Islamic finance terms, holy sites
+- `core/calendar-time.md`: Hijri, holidays, Ramadan, prayer times, scheduling
 
 **Language and content**
-
-| Task | Read |
-|---|---|
-| Register, dialect, official letters, honorifics | `references/language/dialects.md` |
-| Saudi terms, slang, abbreviations, false friends | `references/language/glossary.md` |
-| Tone per channel: government, B2B, consumer, social, service, SMS, email | `references/language/communication-defaults.md` |
-| Headlines, CTAs, ads, app and seasonal copy | `references/language/copywriting.md` |
-| Transcreating from English, brand voice, termbase, UI strings and Arabic plurals | `references/language/transcreation.md` |
-| Arabic that reads as AI-written or translated | `references/language/arabic-slop.md` |
-| Quoting, commissioning or drafting verse | `references/language/poetry.md` |
-| Quran, tafsir or hadith: quoting via MCP, citation, grades | `references/language/religious-text.md` |
-| Social and video scripts, creator briefs, shot lists, content calendar, community replies, AI media | `references/business/content-production.md` |
+- `language/dialects.md`: register, dialect, official letters, honorifics
+- `language/glossary.md`: Saudi terms, slang, abbreviations, false friends
+- `language/communication-defaults.md`: tone per channel (government, B2B, consumer, social, SMS, email)
+- `language/copywriting.md`: headlines, CTAs, ads, app and seasonal copy
+- `language/transcreation.md`: English to Arabic, brand voice, termbase, UI strings, plurals
+- `language/arabic-slop.md`: Arabic that reads as AI-written or translated
+- `language/poetry.md`: quoting, commissioning or drafting verse
+- `language/religious-text.md`: Quran, tafsir, hadith via MCP, citation, grades
+- `business/content-production.md`: social and video scripts, creator briefs, calendar, community replies, AI media
 
 **Business and markets**
-
-| Task | Read |
-|---|---|
-| Audiences, channels, campaign calendar, ad and discount licensing, performance marketing, landing pages | `references/business/marketing.md` |
-| Consumer apps by category: marketplaces, delivery, mobility, wallets and banks, travel, jobs, loyalty | `references/business/consumer-apps.md` |
-| Store, payments, delivery, regional assortment, B2B and government sales | `references/business/sales-ecommerce.md` |
-| Company setup, HR, Saudization, government platforms, SMEs and startups | `references/business/operations.md` |
-| Business best practices: market entry, government relations, contracting and collection, compliance calendar, common mistakes | `references/business/best-practices.md` |
-| Vision 2030 programmes, PIF and giga-projects, emerging sectors, mega events | `references/business/vision-2030.md` |
-| Etiquette, taboos, imagery, flag rules | `references/business/business-culture.md` |
-| Differences inside KSA (region, generation, expats), adapting content from other markets, what has relaxed vs not | `references/business/cultural-differences.md` |
-| Cap tables, share classes, share transfers, UBO registers, ESOPs, SAFEs, family-company equity | `references/business/company-ownership.md` |
-| Official documents: IDs, CR, POAs, deeds, notarisation, attestation, Apostille, translation, verification | `references/business/official-documents.md` |
-| Sector rules: food and beverage, real estate, tourism and hospitality, fintech, healthcare, education, transport and logistics, media | `references/sectors/*.md` |
-| Saudi stocks, Tadawul, IPOs, foreign ownership caps, investing abroad, investment content | `references/sectors/capital-markets.md` |
+- `business/marketing.md`: audiences, channels, campaign calendar, ad licensing, performance marketing, landing pages
+- `business/consumer-apps.md`: marketplaces, delivery, mobility, wallets, travel, jobs, loyalty
+- `business/sales-ecommerce.md`: store, payments, delivery, regional assortment, B2B and government sales
+- `business/operations.md`: company setup, HR, Saudization, government platforms, SMEs, startups
+- `business/best-practices.md`: market entry, government relations, contracting, collection, compliance calendar, common mistakes
+- `business/vision-2030.md`: programmes, PIF, giga-projects, emerging sectors, mega events
+- `business/business-culture.md`: etiquette, taboos, imagery, flag rules
+- `business/cultural-differences.md`: region, generation, expats, adapting content from other markets
+- `business/company-ownership.md`: cap tables, share classes, transfers, UBO, ESOPs, SAFEs, family companies
+- `business/official-documents.md`: IDs, CR, POAs, deeds, notarisation, attestation, Apostille, verification
+- `sectors/*.md`: food and beverage, real estate, tourism, fintech, healthcare, education, logistics, media
+- `sectors/capital-markets.md`: Tadawul, IPOs, foreign ownership caps, investing abroad, investment content
 
 **Law and compliance**
-
-| Task | Read |
-|---|---|
-| Saudi law: sources, in-force status, courts, Najiz, contracts (CTL), arbitration, bribery, AML, product safety, cyber, competition, copyright | `references/compliance/legal-system.md` |
-| VAT, invoices, ZATCA e-invoicing | `references/compliance/tax-einvoicing.md` |
-| PDPL, field privacy classes, data residency | `references/compliance/data-protection.md` |
-| Source precedence, claim labels, which authority to check | `references/core/sources.md` |
+- `compliance/legal-system.md`: sources, in-force status, courts, Najiz, contracts, arbitration, AML, cyber, competition, copyright
+- `compliance/tax-einvoicing.md`: VAT, invoices, ZATCA e-invoicing
+- `compliance/data-protection.md`: PDPL, field privacy classes, data residency
+- `core/sources.md`: source precedence, claim labels, which authority to check
 
 **Software**
+- `localization/digital-product-launch.md`: login, messaging, tracking consent, hosting, accessibility, app stores (read first for a new app)
+- `localization/developer-resources.md`: provider docs, Arabic NLP and models, fonts, test data, QA
+- `localization/arabic-ui.md`: RTL, bidi, digits, riyal sign, typography
+- `localization/search-and-discovery.md`: Arabic SEO, site search, app-store discovery, domains
+- `localization/forms-and-fields.md`: cross-field entry, validation, storage, masking
+- `localization/fields/*.md`: one field's shape (ID, contact, address, CR/VAT/IBAN, sector records, lists)
+- `localization/license-plates.md`: reading, entry, storage, ALPR
+- `scripts/README.md` (repo root): tested validators and normalisers
+- `core/tools.md`: live tools and MCP servers (Quran, hadith, poetry, Hijri, statistics, company and address data)
 
-| Task | Read |
-|---|---|
-| Launching a website or app: login, messaging, tracking consent, hosting, accessibility, app stores | `references/localization/digital-product-launch.md` |
-| Developer resources: payment and SMS provider docs, Arabic NLP, fonts, test data, localisation QA | `references/localization/developer-resources.md` |
-| RTL, bidi, digits, riyal sign, typography | `references/localization/arabic-ui.md` |
-| Arabic SEO, keywords, site search, app-store discovery, domains | `references/localization/search-and-discovery.md` |
-| Cross-field form rules: entry, validation, storage, masking | `references/localization/forms-and-fields.md` |
-| One field's shape: ID, contact, address, CR/VAT/IBAN, sector records, lists | `references/localization/fields/*.md` |
-| Vehicle plates: reading, entry, storage, ALPR | `references/localization/license-plates.md` |
-| Tested validators and normalisers (IDs, phone, VAT, IBAN, amounts, Arabic search, Hijri) | `scripts/README.md` |
-| Live tools and MCP servers (Quran, hadith, poetry, Hijri, statistics, company and address data) | `references/core/tools.md` |
+**Examples** (`examples/*.md`): Ramadan campaign, landing page, sign-up flow, B2G letter, store policies.
 
-**Examples:** complete deliverables to adapt (Ramadan campaign, landing page, sign-up flow, B2G letter, store policies): `references/examples/*.md`.
-
-Tasks often span files: a Ramadan campaign needs `references/business/marketing.md`, `references/business/content-production.md`, `references/language/copywriting.md` and `references/core/calendar-time.md`; a new app needs `references/localization/digital-product-launch.md` first; a sign-up form needs `references/localization/forms-and-fields.md`, `references/localization/arabic-ui.md` and `references/compliance/data-protection.md`.
+Tasks span files: a Ramadan campaign needs marketing, content-production, copywriting and calendar-time; a sign-up form needs forms-and-fields, arabic-ui and data-protection.
 
 ## Before delivering
 
-- [ ] Audience named and register matched; Arabic deliverables passed `references/language/arabic-slop.md`.
-- [ ] Titles, honorifics and entity names checked against a current source, or flagged.
-- [ ] If the work has dates: Asia/Riyadh, the Saudi week, prayer, Ramadan and Eid respected; future announcement-dependent observance dates marked provisional.
-- [ ] If it has imagery, religious phrases or the flag: they pass `references/business/business-culture.md`. Any Quran, tafsir or hadith was fetched through its MCP server and cited (`references/language/religious-text.md`).
-- [ ] If content was adapted from another market: it passes `references/business/cultural-differences.md`, with audience nationality and region named.
-- [ ] If it states regulated figures: each carries **verify**, and every de facto, secondary or unverified rule keeps its label.
-- [ ] If it is software: VAT-inclusive consumer prices with the riyal sign (`references/localization/arabic-ui.md`); ASCII, Arabic-Indic and Persian digits accepted; each field matches its `references/localization/fields/*.md` shape; "not publicly documented" formats stay free text.
-- [ ] If it touches law: legal information with citations (Arabic title, instrument with Hijri date, article), no lawyer persona, and specific-fact questions referred to a licensed lawyer (Law Practice Code Arts. 1, 18, 37, **verify**).
-- [ ] If it relies on an official document: status checked against the issuer's live record (Wathq, Najiz, MOFA, the CR QR code), each QR checked by its issuer's scheme; entity names and domains from `references/core/government-directory.md`.
-- [ ] If it involves investing or ownership: CMA licence status of any named firm checked; foreign caps and pending CMA drafts carry **verify** with their date; no buy or sell calls without a licence.
+- Audience named, register matched, Arabic passed `language/arabic-slop.md`; titles and entity names checked or flagged.
+- Dates: Asia/Riyadh, Saudi week, prayer, Ramadan and Eid respected; announcement-dependent dates marked provisional.
+- Imagery, religious phrases and the flag pass `business/business-culture.md`. Quran, tafsir and hadith came from the MCP server and are cited. Content adapted from another market passes `business/cultural-differences.md`, with audience nationality and region named.
+- Regulated figures carry **verify**; de facto, secondary and unverified rules keep their label. Law: legal information with citations (Arabic title, instrument with Hijri date, article), no lawyer persona (Law Practice Code Arts. 1, 18, 37, **verify**).
+- Software: VAT-inclusive prices with the riyal sign; digit variants accepted; each field matches `fields/*.md`; "not publicly documented" formats stay free text.
+- Official documents: status checked against the issuer's live record (Wathq, Najiz, MOFA, the CR QR code), each QR checked by its issuer's scheme, names and domains from `core/government-directory.md`.
+- Investing or ownership: CMA licence of any named firm checked; foreign caps and pending CMA drafts dated and **verify**; no buy or sell calls without a licence.

@@ -4,6 +4,8 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 
 ## 2026-10-26
 
+- Compaction pass: `SKILL.md` cut 11.4 KB to 8.9 KB (routing as one-line entries, shorter checklist, trigger terms and scope qualifiers kept); references trimmed of intro prose, repeated Defaults and duplicate bullets, about 1% overall (806 KB to 795 KB across changed files). Labels, figures, citations, URLs, Arabic strings and H2 headings were checked against `HEAD` with a guard script; every flagged drop was restored or confirmed to survive elsewhere. Deeper cuts would need content removal and were not made. Not a maintenance review; review date unchanged. PDF build was not verified (headless Chromium failed in the sandbox).
+
 - Applied independent-review corrections: added the Gemini 4 Argon follow-up and corrected the legacy Gemini availability record; clarified source-specific freshness and the currency-review report's scope; restored qualified Labour Reform Initiative mobility and exit/re-entry detail; strengthened the Vision 2030 launch citation and Saudization phase attribution. Added unresolved tax-source conflicts to the backlog. Historical research retains its original findings beneath dated follow-ups. No validator code changed.
 
 ## 2026-10-25
