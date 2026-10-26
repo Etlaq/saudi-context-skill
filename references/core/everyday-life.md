@@ -1,8 +1,8 @@
 # Everyday life
 
-The practical details that make answers, apps and designs about life in KSA realistic: bills, phones, homes, getting around, clinics, schools, the weekly rhythm, food, football and money. Rules owned elsewhere are linked, not repeated.
+Practical details for realistic answers, apps and designs about life in KSA. Rules owned elsewhere are linked, not repeated.
 
-How current is this: geography, climate, housing layouts, meal habits and the weekly rhythm are stable. Transport openings, fuel prices, telecom operators and SIM rules, health and education platforms, and event hosting change every few months to years; re-check them before any consequential use. Live facts carry their label; several were confirmed on official pages in a verification pass (24–25 Oct 2026; see Sources for the checked items and limits), the rest stay **unverified**.
+Currency: geography, climate, housing layouts, meal habits and the weekly rhythm are stable. Transport openings, fuel prices, telecom operators and SIM rules, health and education platforms, and event hosting change every few months to years; re-check before consequential use. Live facts carry their label; several were confirmed on official pages in a verification pass (24–25 Oct 2026; see Sources), the rest stay **unverified**.
 
 ## Defaults
 
@@ -123,19 +123,18 @@ How current is this: geography, climate, housing layouts, meal habits and the we
 
 ### Examples
 
-Persona weekday, wrong: «يمشي إلى المكتب صباحًا، يتغدى ساندويتش الساعة 12، ويتعشى مع زوجته 6:30». Right (**inferred**): drives or takes the metro to work, prays Dhuhr at the office, has the family lunch at home after work, goes out after Maghrib to the mall or a café, and on Thursday night joins friends at the istiraha for the Hilal–Nassr match.
+Persona, wrong: «يمشي إلى المكتب صباحًا، يتغدى ساندويتش الساعة 12، ويتعشى مع زوجته 6:30». Right (**inferred**): drives or takes the metro to work, prays Dhuhr at the office, has the family lunch at home after work, goes out after Maghrib to the mall or a café, and on Thursday night joins friends at the istiraha for the Hilal–Nassr match.
 
 Rental card [verify]: «شقة للإيجار – حي النرجس، الرياض | ٣ غرف وصالة ومجلس مع مدخل مستقل | مطبخ راكب، مكيفات | للعوائل | الإيجار السنوي يُدفع على دفعتين عبر إيجار». Store rooms, majlis, entrance, kitchen and AC, tenant type and payment schedule as structured fields, not just text (**inferred**).
 
 ## Check before delivering
 
-- [ ] No walking, cycling or open-air commute in summer; transport assumes a car, ride-hailing, or a named metro or rail line.
-- [ ] Public transport is not described as dense or European-style; metro fares given as time passes, re-checked with RCRC.
+- [ ] Transport assumes a car, ride-hailing, or a named metro or rail line; no summer walking or cycling commutes; metro fares given as time passes, re-checked with RCRC.
 - [ ] Meal and outing times follow Saudi habits: late lunch, late dinner, evening shopping, weekend istiraha or desert trips in season.
 - [ ] Utility, telecom and health fields use the provider's term and stay free text; no invented SIM caps, fuel prices or fees.
 - [ ] Listings use Saudi room conventions and flag furnished, families or singles, and the Ejar route.
 - [ ] Football content names one club only with permission, or stays neutral; no rivalry taunts.
-- [ ] Apps, payments, delivery and calendar facts point to their owner files rather than being restated.
+- [ ] Apps, payments, delivery and calendar facts point to their owner files.
 
 ## Sources
 

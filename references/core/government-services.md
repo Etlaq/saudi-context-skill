@@ -1,12 +1,12 @@
 # Government services for individuals
 
-Everyday public services for citizens, residents and visitors: which platform, who can use it, the usual steps and what not to promise. Entity names and domains: `government-directory.md`. Employer-side HR and Iqama work: `../business/operations.md`. Document checks, POAs and deeds: `../business/official-documents.md`. Initial reference dated 24 Oct 2026; selected claims checked 25 Oct 2026. See Sources for checked items and limits.
+Which platform, who can use it, usual steps, what not to promise. Entity names and domains: `government-directory.md`. Employer-side HR and Iqama work: `../business/operations.md`. Document checks, POAs and deeds: `../business/official-documents.md`. Dated 24 Oct 2026; selected claims checked 25 Oct 2026 (see Sources).
 
-How current is this: the map of which platform handles which service is fairly stable and changes over years. Fees, eligibility rules, document lists, app features and programme status change often, sometimes several times a year, and need a live check on the platform every time. Most platforms block traffic from outside the Kingdom, so much of the detail below could not be fetched and is labelled.
+Currency: the platform-to-service map is stable over years. Fees, eligibility, document lists, app features and programme status change often, sometimes several times a year, and need a live check every time. Most platforms block traffic from outside the Kingdom, so much detail could not be fetched and is labelled.
 
 ## Defaults
 
-- Name the platform and send the user there for the current fee, eligibility and steps. Describe a procedure in outline only; the platform's own screens are the authority.
+- Name the platform and send the user there for the current fee, eligibility and steps. Outline procedures only; the platform's screens are the authority.
 - **Never state a fee, fine amount, discount or processing time from memory.** Write "shown on [platform] before payment". If the user needs a number, it gets **verify** and a date.
 - Ask who the person is before answering: Saudi citizen, resident with an Iqama («مقيم»), visitor, or GCC national. Most answers change with it.
 - Assume a login through Nafath (النفاذ الوطني) or an Absher digital identity, and a mobile number registered in Absher. Absher's exit and re-entry card asks for an Absher digital identity, not a separate Nafath approval, so don't tell users Nafath is legally required for every service. Residents also need a valid Iqama for most transactions (Absher service cards).
@@ -89,7 +89,7 @@ Don't promise: a clinic slot, free treatment for a resident, or that an insurer 
 
 ### Social support (Saudis, with listed exceptions)
 
-These programmes are means-tested and mostly for Saudis. "Citizens only" is not exact: the Social Security Law (art. 10) exempts from the nationality condition a non-Saudi wife of a Saudi, a non-Saudi widow or divorcee with Saudi children, the children of a Saudi widow or divorcee by a non-Saudi husband, and disabled people, orphans and widows with orphans who hold mobility cards («بطاقات تنقل»). Check the platform's criteria for any such case rather than asserting or denying it.
+Means-tested and mostly for Saudis, but "citizens only" is not exact: the Social Security Law (art. 10) exempts from the nationality condition a non-Saudi wife of a Saudi, a non-Saudi widow or divorcee with Saudi children, the children of a Saudi widow or divorcee by a non-Saudi husband, and disabled people, orphans and widows with orphans who hold mobility cards («بطاقات تنقل»). Check the platform's criteria for such a case; neither assert nor deny.
 
 - Citizen's Account («حساب المواطن»), portal.ca.gov.sa: means-tested support for low- and limited-income households, not a payment to every citizen. Eligibility depends on household income, size and financial capacity, with nationality exceptions like those above (**secondary-only** in detail; the portal's FAQ did not load). Payments normally land on the 10th of each Gregorian month, moved to Thursday the 9th when the 10th is a Friday and to Sunday the 11th when it is a Saturday (**secondary-only**, the programme as quoted by Ajel, Jul 2026).
 - Developed social security («الضمان الاجتماعي المطوّر»): HRSD, on «منصة الدعم والحماية الاجتماعية» at sbis.hrsd.gov.sa, login through Nafath; registration opened 20 Nov 2021. Conditions include permanent residence in the Kingdom, income below the calculated minimum, wealth limits and set health, education or rehabilitation duties. Per HRSD (Oct 2026), the application lists everyone living in the home, linked to a verified National Address, with proof of housing: an Ejar-documented lease, a title deed or a government housing certificate. Eligibility results come out on the 27th of each Gregorian month and the pension is paid on the 1st. Amounts: **verify** on the platform.
@@ -116,18 +116,15 @@ Don't promise: eligibility, a payment amount, or that a resident married to a Sa
 
 ## Check before delivering
 
-- [ ] The person's status is named (citizen, resident, visitor, GCC) and every service offered fits it.
+- [ ] The person's status is named and every service offered fits it, including the Saudi-only programmes and their written nationality exceptions.
 - [ ] No fee, fine, discount or processing time appears without **verify**, a date and the platform to check.
-- [ ] Saudi-only programmes say so; none is offered to a resident or visitor outside the written nationality exceptions.
 - [ ] Worker Iqama, exit and transfer questions go to `../business/operations.md`, not Absher Individuals.
 - [ ] Login (Nafath or Absher digital identity) and, for residents, a valid Iqama are stated as prerequisites where the service card says so.
-- [ ] Unverified procedure details keep their label; no office visit or call centre was invented.
-- [ ] Help numbers come from `../localization/fields/contact-and-address.md`; no "199" line.
+- [ ] Unverified details keep their label; help numbers come from `../localization/fields/contact-and-address.md` (no "199" line, no invented office or call centre).
 
 Common mistakes AI agents make here:
 - Inventing or misreading fees ("SAR 200 per crossing on a multiple exit re-entry visa") or promising times ("issued within 24 hours").
-- Mixing citizen and resident services: offering Citizen's Account or Sakani to a resident outside the exceptions, or Saudi passport services to an expat.
-- Telling a worker to renew their own Iqama in Absher, when the employer does it.
+- Offering Citizen's Account, Sakani or Saudi passport services to a resident outside the exceptions; telling a worker to renew their own Iqama in Absher (the employer does it).
 - Assuming a visitor has Nafath (Tawakkalna registers visitors by passport and an SMS code), or that a resident can use a service while their Iqama is expired.
 - Treating Najm as the police, calling a Najm case "no-fault", or treating 937 as an emergency number.
 
@@ -135,7 +132,7 @@ Example. User: "My Iqama is fine but my wife's expires next month and we travel 
 
 ## Sources
 
-Re-check every fee and eligibility rule on the platform itself, from inside the Kingdom where possible. Fetch results below are from 24 Oct 2026, from abroad.
+Re-check fees and eligibility on the platform, from inside the Kingdom where possible. Fetches below: 24 Oct 2026, from abroad.
 
 - Tawakkalna: https://ta.sdaia.gov.sa/ (registration paths, services) ; Sehhaty: https://sehhaty.sa/ ; Seha: https://www.seha.sa/ (JS app, no text) ; Balady: https://balady.gov.sa/ar ; MVPI periodic inspection: https://www.mvpi.com.sa/ar
 - Insurance Authority FAQ (employer mandate, visitor cover, Premium Residency insurance): https://www.ia.gov.sa/en/help-and-supports/faqs

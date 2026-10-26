@@ -1,6 +1,6 @@
 # Government directory
 
-Names, domains, platforms and renames of Saudi ministries and authorities, initially dated 24 Oct 2026, with selected entries checked 25 Oct 2026 (see Sources for limits). Which authority regulates a topic: `sources.md`. Honorifics and letter formulae: `../language/dialects.md`. Laws and courts: `../compliance/legal-system.md`.
+Names, domains, platforms and renames of Saudi ministries and authorities. Dated 24 Oct 2026; selected entries checked 25 Oct 2026 (see Sources). Which authority regulates a topic: `sources.md`. Honorifics and letter formulae: `../language/dialects.md`. Laws and courts: `../compliance/legal-system.md`.
 
 ## Defaults
 
@@ -149,16 +149,14 @@ Arabic name patterns on official sites: «وزارة …» for ministries; «ه�
 
 ## Check before delivering
 
-- [ ] Each entity appears once in full Arabic with its English name and acronym; later mentions use the acronym.
-- [ ] "MoC" is only ever Commerce; Culture is written in full; domains mc.gov.sa and moc.gov.sa not swapped.
-- [ ] No 199 call centre is stated; contacts come from the body's own page.
-- [ ] Officeholders are marked "verify on SPA", never fixed.
+- [ ] Entities introduced per Defaults; "MoC" only ever Commerce, mc.gov.sa and moc.gov.sa not swapped.
+- [ ] No 199 call centre; contacts come from the body's own page; officeholders marked "verify on SPA".
 - [ ] Domains come from this file or a fresh check; a legacy or unreachable domain is not treated as proof either way.
 - [ ] Nafath links point to iam.gov.sa, never nafath.sa.
 
 ## Sources
 
-Re-check names, domains and platforms against each body's own site, SPA and Umm al-Qura. Curl results from outside the Kingdom do not show availability inside it.
+Re-check against each body's own site, SPA and Umm al-Qura. Curl results from outside the Kingdom do not show availability inside it.
 
 - Official sites (titles fetched 24 Oct 2026): https://mofa.gov.sa/ ; https://moj.gov.sa/ ; https://momah.gov.sa/ ; https://moenergy.gov.sa/ ; https://energy.gov.sa/ ; https://mot.gov.sa/ ; https://zatca.gov.sa/ ; https://cma.org.sa/ ; https://nca.gov.sa/ ; https://dga.gov.sa/en ; https://cst.gov.sa/ ; https://gmedia.gov.sa/ ; https://saso.gov.sa/ ; https://saip.gov.sa/ ; https://gosi.gov.sa/ ; https://ia.gov.sa/ ; https://stats.gov.sa/ ; https://nazaha.gov.sa/ ; https://monshaat.gov.sa/ ; https://tga.gov.sa/ ; https://gaca.gov.sa/ ; https://bog.gov.sa/ ; https://ncar.gov.sa/ ; https://www.rcjy.gov.sa/ ; https://www.rcrc.gov.sa/ ; https://rcu.gov.sa/ ; https://splonline.com.sa/ ; https://www.uqn.gov.sa/ ; https://www.sbc.gov.sa/ ; https://www.chi.gov.sa/
 - Platforms: https://absher.sa ; https://www.iam.gov.sa (contact: https://www.iam.gov.sa/contact.html) ; https://najiz.sa/applications/landing ; https://qiwa.sa ; https://mudad.com.sa ; https://muqeem.sa ; https://balady.gov.sa ; https://etimad.sa ; https://fatoora.zatca.gov.sa ; https://developer.wathq.sa ; https://www.nusuk.sa ; https://my.gov.sa ; https://ta.sdaia.gov.sa ; https://www.rer.sa ; https://ratification.mofa.gov.sa ; https://istitlaa.ncc.gov.sa/en/Pages/default.aspx

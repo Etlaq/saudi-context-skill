@@ -1,8 +1,8 @@
 # Islam in practice
 
-How Islam shapes daily life, work and products in Saudi Arabia, and how to tell a religious ruling from a custom and from a law. Quoting the Quran, tafsir or hadith: `../language/religious-text.md`. Etiquette and taboos: `../business/business-culture.md`. Dates and prayer times: `calendar-time.md`. The legal hierarchy: `../compliance/legal-system.md`.
+How Islam shapes daily life, work and products in Saudi Arabia; telling a ruling from a custom and from a law. Quoting the Quran, tafsir or hadith: `../language/religious-text.md`. Etiquette and taboos: `../business/business-culture.md`. Dates and prayer times: `calendar-time.md`. The legal hierarchy: `../compliance/legal-system.md`.
 
-How current is this: the structure of religious authority, the meaning of finance terms, the religious calendar and the holy-sites rules are stable over years. Enforcement practice (shop hours at prayer, Ramadan conduct, dress fines) has shifted several times since 2016 and can change by circular, so re-check those before stating them as rules. Holiday dates change every year (`calendar-time.md`).
+Currency: religious authority structure, finance terms, the religious calendar and holy-sites rules are stable over years. Enforcement practice (shop hours at prayer, Ramadan conduct, dress fines) has shifted several times since 2016 and can change by circular; re-check before stating as rules. Holiday dates change yearly (`calendar-time.md`).
 
 ## Defaults
 
@@ -59,7 +59,7 @@ Saudi law does not sit outside religion. The Basic Law makes the Quran and Sunna
 - The General Presidency of Scholarly Research and Ifta («الرئاسة العامة للبحوث العلمية والإفتاء») is the official ifta body; its site is alifta.gov.sa. The Grand Mufti heads it and the Council of Senior Scholars («هيئة كبار العلماء»). Its Permanent Committee for Scholarly Research and Ifta («اللجنة الدائمة للبحوث العلمية والإفتاء») issues collected fatwas (**general knowledge**). Don't name current officeholders; check the site.
 - A royal order of August 2010 restricted fatwa to members of the Council of Senior Scholars; other qualified scholars are put forward for royal permission (SPA Cabinet report, 16 Aug 2010; current status not checked). The order's number (13876/ب, 12 Aug 2010) and its exception for private, individual, unpublished fatwas on worship, transactions and personal status come from a press reproduction (**secondary-only**). It is not a ban on all religious advice.
 - The official religious establishment follows the Hanbali school in the main (**general knowledge**). Individuals may follow other schools or scholars.
-- This skill explains structure and points to sources. It never states what is halal or haram for a person. Reporting what a named body has ruled is fine when you cite it, with its date, and say it is a fatwa, not a statute.
+- Never state what is halal or haram for a person. Reporting what a named body has ruled is fine when cited with its date and called a fatwa, not a statute.
 - Avoid labels such as "Wahhabi" for the establishment or for Saudis; they are contested and read as hostile.
 
 ### Daily practice at work and in products
@@ -68,7 +68,7 @@ Saudi law does not sit outside religion. The Basic Law makes the Quran and Sunna
 - Friday: weekend day with Jumu'ah at midday; no meetings, launches or notifications then (`calendar-time.md`, Fridays).
 - Ramadan: shorter working hours for Muslim employees, evening-shifted demand and conduct norms (`calendar-time.md`, Working hours and Ramadan; `../business/business-culture.md`).
 - Greetings: «السلام عليكم» and seasonal greetings (`../business/business-culture.md`, Etiquette; `../language/copywriting.md`).
-- Observance is private. Infer nothing about faith from name, nationality or dress. Prayer and fasting features are opt-in; religion is sensitive data under the PDPL (`../compliance/data-protection.md`).
+- Observance is private: infer nothing from name, nationality or dress; prayer and fasting features are opt-in (Defaults 4).
 - Don't design for the observant majority only: non-Muslim residents and visitors, and Muslims who don't fast for health, travel or other reasons, use the same products. Keep religious features switchable and copy about the plan, not the person.
 
 ### Islamic finance terms for product work
@@ -119,10 +119,10 @@ Dates come from announcements and one anchor per Hijri month (`calendar-time.md`
 
 ### Common mistakes
 
-- Quoting a verse or hadith from memory, or paraphrasing one as if quoting it. Fetch it (`../language/religious-text.md`).
+- Quoting or paraphrasing-as-quoting a verse or hadith from memory. Fetch it (`../language/religious-text.md`).
 - Treating a fatwa as law ("this is illegal because scholars say it is haram"), or a law as a fatwa.
 - Calling custom religion: "Islam forbids women from X" when X is a family or regional custom, or a pre-2016 rule that no longer applies.
-- Assuming everyone fasts, prays or wears hijab, or inferring it from a name or nationality.
+- Assuming or inferring anyone's observance.
 - Sectarian generalisations, sect-based targeting, or describing Shia citizens as foreign or uniform.
 - Religious phrases as decoration: «ما شاء الله» on your own product, «بإذن الله» as a hedge on a refund date, a Basmala on packaging (`../language/copywriting.md`).
 - Stating outdated enforcement as current, such as compulsory shop closure at prayer or mandatory abaya for foreign women.
@@ -138,7 +138,7 @@ Response (**inferred**): halal is the baseline, so a badge adds little and needs
 - [ ] No religious ruling issued; ruling questions point to alifta.gov.sa or a scholar.
 - [ ] Each religious claim is labelled as ruling, custom or law, and laws carry citations (`../compliance/legal-system.md`).
 - [ ] Any verse, tafsir or hadith was fetched and cited per `../language/religious-text.md`.
-- [ ] Nothing assumes or infers an individual's observance; prayer and fasting features are opt-in, and religious data is treated as sensitive.
+- [ ] Nothing assumes an individual's observance; prayer and fasting features are opt-in; religious data is sensitive.
 - [ ] No sect-based targeting, figures or generalisations; no "Wahhabi" label; no officeholder named without a current source.
 - [ ] Finance copy uses the product's contract names and leaves compliance claims to its Sharia committee.
 - [ ] Holy-site content keeps non-Muslim access rules, permits and imagery rules intact.

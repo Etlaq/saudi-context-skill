@@ -1,8 +1,8 @@
 # Country primer
 
-Stable background on Saudi Arabia: history, how the state is organised, regions and cities, climate, everyday facts and national symbols. Read it before writing anything that describes the country, so the output doesn't fall back on generic "Gulf" or pre-2017 assumptions.
+Stable background: history, state organisation, regions and cities, climate, everyday facts, national symbols. Read before describing the country, to avoid generic "Gulf" or pre-2017 assumptions.
 
-How current is this: history, geography, climate patterns and the shape of government change rarely; a yearly review is enough. Officeholders, the currency peg, electrical standards, emergency numbers and giga-project status can change; check them each time they matter. Population figures live in the culture files and move with each GASTAT release.
+Currency: history, geography, climate and the shape of government change rarely; a yearly review is enough. Officeholders, the currency peg, electrical standards, emergency numbers and giga-project status can change; check each time they matter. Population figures live in the culture files and move with each GASTAT release.
 
 ## Defaults
 
@@ -134,7 +134,7 @@ What this means for business (**inferred**):
 | "Mecca" and "Medina" in Saudi-facing copy | Makkah and Madinah, the official spellings |
 | Wrong regions: "Mecca Province", "Al-Sharqiya Region", "Riyadh Emirate", counting 14 regions | Names and count from `../localization/fields/lists.md` |
 | Assuming every user is Saudi, Arabic-speaking and Muslim | Name the audience: citizens, Arab expats, South Asian workers, Western professionals |
-| Describing the King as Prime Minister today | Crown Prince is Prime Minister (**verify**, see above) |
+| Describing the King as Prime Minister today | Crown Prince is Prime Minister (**verify**) |
 | Calling the Shura a parliament that passes laws | Appointed consultative council |
 | "Persian Gulf" on maps or in copy | "Arabian Gulf" (`../business/business-culture.md`) |
 | Treating Founding Day as "the old National Day" | Two separate days and identities |
@@ -144,10 +144,9 @@ Example (**inferred**): an "About Saudi Arabia" slide for investors should read 
 
 ## Check before delivering
 
-- [ ] Riyadh named as capital; no UAE or generic Gulf facts.
-- [ ] Region names and spellings match `../localization/fields/lists.md`; 13 regions.
+- [ ] Riyadh named as capital; no UAE or generic Gulf facts; region names match `../localization/fields/lists.md`, 13 regions.
 - [ ] Officeholders described by post, holder checked on SPA; the Crown Prince as Prime Minister checked if stated.
-- [ ] History neutral, dates as above; Founding Day and National Day kept distinct.
+- [ ] History neutral; Founding Day and National Day kept distinct.
 - [ ] Peg rate, emergency numbers and project status carry their labels or were checked; electrical specs allow for legacy 127/220 V buildings.
 - [ ] Audience not assumed Saudi or Muslim; holy-city entry stated correctly.
 - [ ] Flag, emblem and anthem use passes `../business/business-culture.md`.

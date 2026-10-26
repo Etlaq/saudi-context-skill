@@ -1,6 +1,6 @@
 # Calendar and time
 
-Saudi time zones, calendars, holidays and scheduling. **Product default** values come from one Saudi app specification. Treat them as configurable examples, not national scheduling rules. Claim labels are defined in `sources.md`.
+Time zones, calendars, holidays, scheduling. **Product default** values come from one Saudi app specification: configurable examples, not national scheduling rules. Labels: `sources.md`.
 
 ## Defaults
 
@@ -36,7 +36,7 @@ Saudi time zones, calendars, holidays and scheduling. **Product default** values
 | A calendar date (birth, expiry, invoice date) | Gregorian `YYYY-MM-DD` as the canonical key, plus `{ calendar: "hijri", hijri: {year, month, day} }` when the source document is Hijri |
 | A duration or age | computed at read time |
 
-Keeping the typed Hijri parts lets the app show the date exactly as the document does, even if a conversion table is revised. Compute "today" in `Asia/Riyadh`, not in the device's zone.
+Typed Hijri parts let the app show the date as the document does, even if a conversion table is revised. Compute "today" in `Asia/Riyadh`, not the device zone.
 
 ### Hijri implementation
 
@@ -101,7 +101,7 @@ Flag Day (11 March) is a commemoration, not a day off. A public holiday leaves p
 
 ### Prayer times
 
-- Five daily prayers: Fajr, Dhuhr, Asr, Maghrib, Isha (table below).
+- Five daily prayers: Fajr, Dhuhr, Asr, Maghrib, Isha.
 - Umm al-Qura method: Fajr at 18.5° below the horizon; Isha 90 minutes after Maghrib, or 120 minutes in Ramadan (angles as published by praytimes.org and adhan-js; **secondary-only**). Older libraries use 18° or 19°, so check the version.
 - Adhan JS `CalculationMethod.UmmAlQura()` uses a 90-minute Isha interval; its upstream guide requires a +30-minute adjustment during Ramadan. Check each language port's API and behavior separately before applying the same adjustment.
 - Compute prayer times for each city and date. Seasonal change differs by prayer and location, so derive breaks from the calculated times rather than a national timetable or a fixed daily gap.
@@ -110,7 +110,7 @@ Flag Day (11 March) is a commemoration, not a day off. A public holiday leaves p
 
 ### Prayer in daily life (all year)
 
-Points marked **general knowledge** have no source in this skill; treat them as orientation.
+**general knowledge** points have no source in this skill; orientation only.
 
 | Prayer | Arabic | When | What it touches |
 |---|---|---|---|
@@ -150,19 +150,17 @@ Treat each prayer as a soft block: meetings, calls and sessions leave room for i
 ## Check before delivering
 
 - [ ] Canonical Hijri conversion uses one pinned converter/table on frontend and backend, or one conversion service. Bounds match that converter; matching bounds alone do not guarantee matching dates. ICU covers 1300–1600 AH; `hijridate` covers 1343–1500 AH.
-- [ ] Periods and deadlines use the governing contract or statutory calendar; Gregorian is only the storage key.
 - [ ] Ramadan and Eid dates and Eid holiday lengths come from configuration and are labelled provisional until announced; corrections leave bookings and orders unchanged.
-- [ ] Legal majority is counted in Hijri years.
 - [ ] Isha includes the Ramadan +30 minutes.
 - [ ] Prayer times are computed per city and date with a pinned Umm al-Qura library; prayer gaps, iqama waits and session breaks are settings, and breaks keep billed minutes and price.
 - [ ] Friday midday and Eid are clear of meetings, launches, sessions and notifications; Ramadan quiet hours apply.
 - [ ] After-midnight Ramadan times carry the weekday and Gregorian date.
 - [ ] Fasting and prayer preferences stay on the device or behind their own consent, and nothing infers them.
-- [ ] Payroll, fiscal years, invoices and permit deadlines are stored as Gregorian keys.
+- [ ] Business dates are Gregorian keys; periods and deadlines use the governing calendar; legal majority is counted in Hijri years.
 
 ## Sources
 
-Holiday dates and lengths, Ramadan hours and work-hour rules are set every year: confirm them against Ministry of Human Resources and Social Development (HRSD) and Saudi Press Agency announcements and the Umm al-Qura calendar before hard-coding them.
+Holiday dates and lengths, Ramadan hours and work-hour rules are set yearly: confirm against Ministry of Human Resources and Social Development (HRSD) and Saudi Press Agency announcements and the Umm al-Qura calendar before hard-coding.
 
 - HRSD, Labor Law Art. 98 and Ramadan hours: https://hrsd.gov.sa/en/knowledge-centre/articles/312
 - Royal Order on the government working week, 23 June 2013, effective 29 June 2013 (SPA): https://www.spa.gov.sa/7e453de27d ; private-sector scope clarification: https://www.spa.gov.sa/1123097
