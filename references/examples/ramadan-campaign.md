@@ -1,6 +1,6 @@
 # Example: Ramadan campaign for a food-delivery app
 
-This Ramadan 1448 (2027) food-delivery campaign includes a brief, a 20-second social video, captions, a creator brief, posting dates, push notifications and SMS.
+Ramadan 1448 (2027) food-delivery campaign: brief, 20-second social video, captions, creator brief, posting dates, push notifications and SMS.
 
 > **Pattern: adapt, don't copy.** The brand «زادنا» (Zadna) is invented; check any real name for trademarks. Lines show register and structure, not finished copy. Every number marked `[fill]` comes from the brand's own data or is deleted; dates are **provisional** until the official announcement.
 
@@ -20,7 +20,7 @@ Zadna delivers restaurant food in Riyadh, Jeddah and Dammam. For Ramadan 1448 (�
 
 ## 20 s script (Snap / TikTok, 9:16, sound-on)
 
-Beats follow the template in `../business/content-production.md`, compressed from a 15–30 s cut to 20 s.
+Beats follow `../business/content-production.md`, compressed from a 15–30 s cut to 20 s.
 
 | Beat · time | Picture | Arabic VO / on-screen | English gloss |
 |---|---|---|---|

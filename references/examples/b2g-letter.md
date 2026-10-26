@@ -1,6 +1,6 @@
 # Example: proposal letter from a company to a minister
 
-This example submits an unsolicited proposal to a minister, copies the relevant deputy minister and includes a bilingual cover email.
+An unsolicited proposal to a minister, copied to the relevant deputy minister, with a bilingual cover email.
 
 > **Pattern: adapt, don't copy.** «شركة مرقاة للحلول الرقمية» (Mirqat), its identifiers and the domain `mirqat.example` are invented; the ministry, programme and deputy ministry are placeholders, because entity names and titles change. Confirm each against the ministry's own site or the Saudi Press Agency before sending, and follow the ministry's own template or correspondence portal where it has one.
 
@@ -116,5 +116,5 @@ Notes: send in Riyadh business hours, Sunday to Thursday, outside Ramadan's last
 ## Slop and register pass
 
 - Formulae are the `../language/dialects.md` set («يسرّ… أن تتقدّم»، «نأمل التكرم بالاطلاع»، «وعليه»، «يُرفق طيّه»); no «يتم + مصدر» chains, no «بشكل», no «قام بـ».
-- No sales superlatives, slang or emoji; evidence before the request; the list has four items because the proposal has four.
+- No sales superlatives, slang or emoji; evidence before the request.
 - [verify] «والتوجيه بإحالة المقترح إلى الجهة المختصة» as the request formula; an alternative is «والإيعاز بما يلزم».

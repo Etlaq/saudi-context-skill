@@ -1,6 +1,6 @@
 # Example: sign-up flow (mobile + OTP first)
 
-This home-services sign-up example asks for a phone number first, an address when a visit is booked and an ID when a provider needs verification. It includes labels, errors, OTP text, consent choices and an Arabic privacy-notice summary.
+Home-services sign-up: phone number first, address when a visit is booked, ID when a provider needs verification. Includes labels, errors, OTP text, consent choices and an Arabic privacy-notice summary.
 
 > **Pattern: adapt, don't copy.** «دبّرها» (Dabbirha), the domain `dabbirha.example` and every identifier are invented. Basis, retention and transfer rows are product decisions to confirm with counsel. Nafath, Yakeen and SPL are written as "designed against"; claim an integration only when it is live.
 

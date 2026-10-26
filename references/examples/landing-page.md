@@ -1,6 +1,6 @@
 # Example: Arabic-first landing page for a grocery app
 
-This grocery-delivery example includes Arabic and English page copy and metadata. Its section order follows `../business/marketing.md`.
+Arabic and English page copy and metadata for a grocery-delivery app; section order follows `../business/marketing.md`.
 
 > Pattern: adapt, don't copy. «رفّ» (Raff) and every identifier below are invented placeholders. Each `[fill]` is a real figure from the business or the line is cut; reviews are real, attributed customers or nothing. Legal text needs a lawyer's review.
 
@@ -84,7 +84,7 @@ Map the statutory window and exclusions to the current E-Commerce Law text (**ve
 
 ## Page (English)
 
-Transcreated for English readers, not a word-for-word copy; same facts, same `[fill]` slots.
+Transcreated, not word-for-word; same facts, same `[fill]` slots.
 
 | Tag | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # Example: store policies (returns, delivery, consumer terms)
 
-This home-goods example includes Arabic and English returns policies, delivery terms by region and an outline of consumer terms.
+Home-goods store: Arabic and English returns policies, delivery terms by region and an outline of consumer terms.
 
 > Pattern: adapt, don't copy. «نَسَق للأدوات المنزلية» (Nasaq) and every identifier are invented. This is a drafting starting point, not legal advice: the statutory figures are marked **verify** against the current E-Commerce Law and its Implementing Regulation (MoC), and the final text needs review by a Saudi-licensed lawyer. `[fill]` slots are business decisions.
 
