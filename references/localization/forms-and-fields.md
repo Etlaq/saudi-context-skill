@@ -108,9 +108,9 @@ Adapt fields as the user types (plates: `license-plates.md`).
 
 Specify every screen's states and copy, not only its happy path. Per screen, list:
 
-- **States:** empty, loading, success, validation error, service error, permission denied, offline or interrupted, and retry. Only a backend or provider confirmation marks a payment, booking or verification as succeeded (`arabic-ui.md`, Honest states); payment statuses: `../business/sales-ecommerce.md` (Payment states).
+- **States:** empty, loading, success, validation error, service error, permission denied, offline or interrupted, and retry. Success needs backend or provider confirmation (`arabic-ui.md`, Honest states; `../business/sales-ecommerce.md`, Payment states).
 - **Copy:** page title, one-line explanation, the CTA, field labels and hints, validation messages, the empty-state line, the confirmation, the support route and any policy copy that needs review. Write both UI languages where the product is bilingual.
-- Register: labels and buttons as MSA verbal nouns; errors and legal text in MSA; warm lines may use neutral Saudi spoken Arabic where the brand voice is casual (`../language/dialects.md`). Ready error and state lines: `../language/copywriting.md`.
+- Register: `../language/dialects.md`; ready error and state lines: `../language/copywriting.md`.
 
 ### Wiring
 

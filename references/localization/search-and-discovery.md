@@ -17,7 +17,7 @@ How Saudi users find things: Arabic search behaviour, SEO for Saudi sites, app-s
 |---|---|
 | Keyword list for a site, ad group or store listing | Seed in MSA, Saudi spoken, English and Arabizi; expand with spelling variants; check volumes in Google Keyword Planner set to Saudi Arabia |
 | URL slugs for Arabic pages | Default: Latin, readable slugs (`/ar/delivery-riyadh`), stable across languages (**product default**). Arabic slugs are valid but percent-encode in shared links |
-| Bilingual site structure | Subfolders `/ar/` and `/en/` on one domain, `hreflang="ar-SA"` / `en-SA` plus `x-default`, `<html lang="ar" dir="rtl">` |
+| Bilingual site structure | Subfolders `/ar/` and `/en/` on one domain (or Arabic at `/` and English at `/en/`, chosen deliberately), `hreflang="ar-SA"` / `en-SA` plus `x-default`, `<html lang="ar" dir="rtl">` |
 | In-app or site search | Arabic normaliser below on index and query; synonyms for dialect words; typo tolerance |
 | App Store / Google Play listing | Saudi storefront, Arabic listing first; keyword research as above; RTL screenshots with Arabic captions (`../language/copywriting.md` for limits) |
 | Physical stores, restaurants, clinics | Google Business Profile with Arabic and English names, Saudi short address and pin; Snap Map listing; delivery-app listings (`../business/sales-ecommerce.md`) |
@@ -47,9 +47,9 @@ Most search engines ship an Arabic analyser that does steps 2–3 (for example E
 
 ### Web SEO
 
-- `<html lang="ar" dir="rtl">`; `hreflang` pairs on both pages and in the sitemap; canonical per language.
+- `<html lang="ar" dir="rtl">`; reciprocal `hreflang` for each language plus `x-default`, in the head and the sitemap; canonical per language; `og:locale` `ar_SA` for Arabic; a bilingual 404 marked `noindex`.
 - Title and meta description written in Arabic for the Arabic page, not translated from English; put the main keyword early (the right side of the title in RTL is the start).
-- Structured data (`Organization`, `LocalBusiness`, `Product`, `FAQPage`) with Arabic `name` and `description`, SAR prices with VAT, Saudi address.
+- Structured data (`Organization`, `LocalBusiness`, `Product`, `FAQPage`) with Arabic `name` and `description` (or an Arabic `alternateName`), SAR prices with VAT, Saudi address.
 - Arabic web fonts subset and preloaded so text renders fast on mobile (`arabic-ui.md` typography).
 - Check competition for each Arabic query before planning guides or FAQs. A general claim about Arabic content volume does not establish ranking difficulty.
 

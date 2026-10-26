@@ -2,7 +2,7 @@
 
 Licensing for private schools, e-learning, edtech, testing and university admission. School calendar, public and private school basics, Madrasati and scholarships: `../core/everyday-life.md`. Back-to-school timing in campaigns: `../business/marketing.md`. Qiyas, Tahsili and grade fields: `../localization/fields/sector-records.md`. Children's data and hosting: `../compliance/data-protection.md`. Saudization for teachers and staff: `../business/operations.md`.
 
-Official pages checked 24–25 Oct 2026. Re-check licensing steps, e-learning articles, admission cycles and test rules for each deliverable.
+Re-check licensing steps, e-learning articles, admission cycles and test rules for each deliverable.
 
 ## Defaults
 
@@ -67,7 +67,7 @@ Ask whether the product mixes courses and software or serves public and private 
 
 ## Sources
 
-Verify on moe.gov.sa (licences, admission), nelc.gov.sa (regulation text) and etec.gov.sa (tests). MOE service pages and the NeLC regulation page were re-read on 25 Oct 2026; ETEC was checked on 24 Oct 2026.
+Verify on moe.gov.sa (licences, admission), nelc.gov.sa (regulation text) and etec.gov.sa (tests).
 
 - MOE, private-school operating licences: https://www.moe.gov.sa/ar/knowledgecenter/eservices/Pages/tarakhees.aspx
 - MOE, unified admission: https://www.moe.gov.sa/ar/knowledgecenter/eservices/pages/unified-admission.aspx

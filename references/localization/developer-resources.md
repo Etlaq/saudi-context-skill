@@ -2,7 +2,7 @@
 
 Vendor docs, libraries, fonts, datasets and test-data rules. Live tools and MCP servers: `../core/tools.md`; launch checklist: `digital-product-launch.md`; field rules: `forms-and-fields.md`; RTL: `arabic-ui.md`; validators: `../../scripts/README.md`.
 
-**How current is this.** Stable: library and font licences, the Unicode and CLDR behaviour behind them, and the test-data rules. Live: vendor doc structure, which pages exist, BSP and partner claims, Google Maps coverage, repository activity. Re-check a docs page before linking it in a deliverable. Provider, library and font URL checks date to 24 Oct 2026; source-specific follow-ups are dated in Sources, and not every URL was re-fetched.
+**How current is this.** Stable: library and font licences, the Unicode and CLDR behaviour behind them, and the test-data rules. Live: vendor doc structure, which pages exist, BSP and partner claims, Google Maps coverage, repository activity. Re-check a docs page before linking it in a deliverable. Provider, library and font links date to 24 Oct 2026 unless noted.
 
 ## Defaults
 
@@ -31,14 +31,14 @@ Vendor docs, libraries, fonts, datasets and test-data rules. Live tools and MCP 
 
 ### Payment providers
 
-Each docs root was fetched; "What to read" titles come from the provider's own index or page. Moyasar, Tap, Checkout.com, Tabby and Tamara publish an `llms.txt` page index at their docs root (fastest way to find a page). HyperPay and PayTabs returned 404 for it.
+"What to read" titles come from the provider's own index or page. Moyasar, Tap, Checkout.com, Tabby and Tamara publish an `llms.txt` page index at their docs root (fastest way to find a page); HyperPay and PayTabs don't.
 
 | Provider | Docs (checked) | What to read | Not found on 24 Oct 2026 |
 |---|---|---|---|
 | Moyasar | https://docs.moyasar.com | Card payments "Basic Integration" (mada, Visa, Mastercard, Amex, UnionPay); Apple Pay guides ("Web Registration", "Apple Developer Account", "Configure Apple Pay Certificates"); "Configure Webhooks" and "Webhook Reference"; "Payment Operations" (authorize, capture, void, refund); "Test Cards"; "Go-Live Checklist" | – |
 | Tap | https://developers.tap.company | "Apple Pay", "Apple Pay Web SDK", "Apple Pay CSR CER Process"; "Webhook"; "Refund" reference; "Test Cards Numbers"; "Mada" (https://developers.tap.company/docs/mada: SAR only); "Marketplace overview" | Marketplace onboarding validates Saudi entity data even in test mode, so don't invent company identities to test it |
 | HyperPay | https://hyperpay.docs.oppwa.com (linked from https://www.hyperpay.com/integration-guide) | "Widget Integration Guide" (its demo brand list includes `MADA`); Apple Pay for the widget; "Webhooks"; "Backoffice" (refunds) | No `llms.txt` |
-| PayTabs | https://docs.paytabs.com ("PayTabs Technical Portal") | Integration-type manuals (Hosted Payment Page, Managed Form, Own Form) and the mobile SDK manuals | mada, Apple Pay, refund and IPN pages: the portal renders client-side and a static fetch showed none of them. Browse it yourself |
+| PayTabs | https://docs.paytabs.com ("PayTabs Technical Portal") | Integration-type manuals (Hosted Payment Page, Managed Form, Own Form) and the mobile SDK manuals | mada, Apple Pay, refund and IPN pages: the portal renders client-side; browse it yourself |
 | Checkout.com | https://www.checkout.com/docs | "Mada" (web, Unified Payments API); "Apple Pay"; "Refund a payment"; "Webhooks and event notifications"; "Testing" and "Test cards" | – |
 | Tabby (BNPL) | https://docs.tabby.ai | "Payment Processing" (verify, capture); "Payment webhooks" and "Dispute webhooks"; "Refund a payment" (only a payment in Closed status); "Testing Credentials"; "Full Testing Checklist" | No mada or Apple Pay setup: Tabby is the payment method, not a card acquirer |
 | Tamara (BNPL) | https://docs.tamara.co | "Webhook Registration"; "KSA Testing Guide"; "Testing Cards" (lists mada); "Online Go-Live Testing Checklist"; "Simplified Refund", "Cancel an order" | – |
@@ -51,14 +51,14 @@ For every provider, read the webhook signature check and retry rules, the sandbo
 |---|---|---|---|
 | Unifonic | https://www.unifonic.com ; https://docs.unifonic.com/articles/api-documentation/send-message ; getting started https://docs.unifonic.com/articles/products-documentation/sms-02-getting-started/ | SMS, WhatsApp, voice, authentication | Sender IDs are requested in Unifonic Cloud (Channels → SMS → Request Sender ID); KSA-registered companies upload documents there, others go through support. Its WhatsApp docs claim BSP status (vendor claim, **secondary-only**) |
 | Taqnyat «تقنيات» | https://taqnyat.sa ; https://dev.taqnyat.sa/en/doc/sms/ | SMS, WhatsApp, Verify, voice, mail | Its WhatsApp page claims BSP and Meta Partner status (**secondary-only**). Also hosts the SMS compliance guide cited in `../language/communication-defaults.md` |
-| Msegat «مسجات» | https://www.msegat.com ; API docs https://msegat.docs.apiary.io (linked from https://www.msegat.com/en/api/) | SMS, WhatsApp Business | No BSP claim seen on its WhatsApp page. A reported 21:00 promotional cut-off in its FAQ is **unverified** (FAQ host did not resolve on 25 Oct 2026). The Apiary docs returned 502, then 200 seconds later |
+| Msegat «مسجات» | https://www.msegat.com ; API docs https://msegat.docs.apiary.io (linked from https://www.msegat.com/en/api/) | SMS, WhatsApp Business | No BSP claim seen on its WhatsApp page. A reported 21:00 promotional cut-off in its FAQ is **unverified**. The Apiary docs can be intermittently down |
 
 - Check each provider's CST licence and sender-ID process before launch (**verify**). Sender-ID registration, message types, quiet hours and OTP wording: `../language/communication-defaults.md`.
 - WhatsApp: the platform docs are Meta's (https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform). Confirm a provider's BSP status against Meta's solution-provider pages (https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/overview), not the vendor's own page. Template and opt-in rules: `digital-product-launch.md` (Messaging).
 
 ### Maps and addresses
 
-- Google Maps Platform coverage for Saudi Arabia (https://developers.google.com/maps/coverage, fetched 24 Oct 2026, **verify**): map tiles, geocoding, traffic layer, driving directions and walking directions are listed; Maps JavaScript 3D, biking directions and speed limits are not.
+- Google Maps Platform coverage for Saudi Arabia (https://developers.google.com/maps/coverage, **verify**): map tiles, geocoding, traffic layer, driving directions and walking directions are listed; Maps JavaScript 3D, biking directions and speed limits are not.
 - Geocoding parameters (https://developers.google.com/maps/documentation/geocoding/guides-v3/requests-geocoding): `language=ar` sets the language of the results, `region=sa` only biases them, and `components=country:SA` restricts them. Arabic address quality is untested here: test with real Saudi addresses in both scripts before relying on it.
 - Geocode free text only as a suggestion, and confirm the result with a map pin. Store the pin, the structured National Address and the typed text separately (**inferred**). Search folding for Arabic place names: `search-and-discovery.md`.
 - The authoritative source for National Address lookup and validation is SPL's National Address API (`../core/tools.md`); short address shape and handling are in `fields/contact-and-address.md`. Its letter table is **not publicly documented**, so don't decode a short address locally.
@@ -86,7 +86,7 @@ The ZATCA SDK, validator and sandbox are owned by `../compliance/tax-einvoicing.
 - Open-weight frontier candidates include Qwen3.8-2.4T-A95B (2.4T total, 95B active parameters) and Kimi K3 (2.8T total, vendor model pages). Their custom licences need review (**verify**); parameter count is not evidence of Saudi quality or easy local deployment.
 - Regional candidates: ALLaM 34B powers HUMAIN Chat; the open ALLaM 7B preview is a different checkpoint. HUMAIN M3 is a research/limited hosted preview. Jais 3, Fanar 2 and Falcon-H1-Arabic are Gulf model families to test, not proven Saudi-dialect winners. Vendor benchmark claims are not independent validation.
 - Published Arabic leaderboards can be stale and are often vendor-run or co-run. A 31-prompt Saudi study tested older versions, not today's whole frontier. MSA knowledge scores do not establish dialect, copy or transcreation quality. Test on your own Saudi tasks with native Saudi raters, record versions and settings, and retest when models change (**inferred**).
-- BALSAM's official table and OALL's embedded leaderboard were readable on 26 Oct 2026. They expose different task sets and model inventories; their scores are not interchangeable (**inferred**). Use the live tables for dated benchmark comparisons (**verify**), not as proof of Saudi-dialect quality or checkpoint licence terms.
+- BALSAM's official table and OALL's embedded leaderboard expose different task sets and model inventories; their scores are not interchangeable (**inferred**). Use the live tables for dated benchmark comparisons (**verify**), not as proof of Saudi-dialect quality or checkpoint licence terms.
 - No closed frontier endpoint was confirmed to process entirely in KSA. A Saudi cloud region or provider name is not proof of model-specific residency. Confirm the service, logs and contractual processing locations; privacy and sector cloud rules: `../compliance/data-protection.md`.
 
 Evidence, provenance and unresolved licence and hosting questions: `../../research/reports/Arabic LLM landscape October 2026.md`.
@@ -101,7 +101,7 @@ Licences below come from each family's `METADATA.pb` and `OFL.txt` in https://gi
 | Noto Naskh Arabic, Noto Sans Arabic, Noto Kufi Arabic | SIL OFL 1.1 | Naskh for long reading |
 | Tajawal, Almarai | SIL OFL 1.1 | Boutros Fonts designs |
 | Cairo | SIL OFL 1.1 | |
-| 29LT families | Commercial foundry licence | 29lt.com returned a Cloudflare 403; licence terms **unverified**. Buy per use (web, app, embedding) |
+| 29LT families | Commercial foundry licence | Licence terms **unverified**. Buy per use (web, app, embedding) |
 
 Typography rules, Latin pairing and U+20C1 riyal-sign coverage: `arabic-ui.md` (Typography; Saudi riyal sign). Use the SAMA SVG in `../assets/saudi-riyal-symbol.svg` rather than hoping a font has the glyph.
 
@@ -118,7 +118,7 @@ There is no `adhan-python` from batoulapps. `pip install adhan` installs a diffe
 
 ### Datasets
 
-- Statistics and open data (GASTAT, National Open Data Portal): `../core/tools.md`. `open.data.gov.sa` returned "Request Rejected" from outside KSA on 24 Oct 2026.
+- Statistics and open data (GASTAT, National Open Data Portal): `../core/tools.md`. `open.data.gov.sa` rejects requests from outside KSA.
 - Regions, cities, nationalities: `fields/lists.md`. Bank codes (no official SAMA list): `fields/business-and-money.md`.
 - Holidays: no official holiday API was found. Keep your own record per Hijri year, seeded provisionally and updated from announcements (`../core/calendar-time.md`, Religious dates as data).
 
@@ -166,16 +166,11 @@ Pseudo-localisation is the only part not owned elsewhere: before translation, ru
 
 ## Sources
 
-All table URLs fetched 24 Oct 2026 with HTTP 200 unless noted. Failures and limits:
-- `open.data.gov.sa`: "Request Rejected" (WAF) from outside KSA.
-- 29lt.com: Cloudflare 403; 29LT licence terms unverified.
-- msegat.docs.apiary.io: 502, then 200.
-- ZATCA SDK download page (https://zatca.gov.sa/en/E-Invoicing/SystemsDevelopers/ComplianceEnablementToolbox/Pages/DownloadSDK.aspx): 200, but its content could not be extracted; details are owned by `../compliance/tax-einvoicing.md`.
-- PayTabs portal: client-rendered, so topic pages could not be confirmed.
+Table URLs as listed above. Access notes: `../../research/reports/source-access-log-F.md`.
 
-Others:
+- ZATCA SDK download page (details owned by `../compliance/tax-einvoicing.md`): https://zatca.gov.sa/en/E-Invoicing/SystemsDevelopers/ComplianceEnablementToolbox/Pages/DownloadSDK.aspx
 - Arabic models (25 Oct 2026; primary indexed text and research synthesis): `../../research/reports/Arabic LLM landscape October 2026.md`. Vendor model documentation: https://www.anthropic.com/claude/opus ; https://openai.com/index/introducing-gpt-6-1-sol/ ; https://ai.google.dev/gemini-api/docs/models ; https://x.ai/news/grok-4-7 ; https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B ; https://www.kimi.ai/ai-models/kimi-k3 ; https://node.humain.com/ ; https://huggingface.co/inception42/Jais-3-32B ; https://huggingface.co/QCRI/Fanar-2-27B-Instruct ; https://huggingface.co/blog/tiiuae/falcon-h1-arabic
-- Follow-up, 26 Oct 2026: Google lists stable Gemini 4 Argon at https://ai.google.dev/gemini-api/docs/models/gemini-4-argon ; legacy 2.5 availability: https://ai.google.dev/gemini-api/docs/models . Both checked through indexed vendor text.
+- Follow-up, 26 Oct 2026: Google lists stable Gemini 4 Argon at https://ai.google.dev/gemini-api/docs/models/gemini-4-argon ; legacy 2.5 availability: https://ai.google.dev/gemini-api/docs/models .
 - libphonenumber metadata: https://github.com/google/libphonenumber (`resources/PhoneNumberMetadata.xml`, release v9.0.41).
 - Batoul Apps Adhan index of implementations: https://github.com/batoulapps/Adhan
 - Saudi models and data: ALLaM model card https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview ; IBM ALLaM 1 licence https://www.ibm.com/docs/en/SSYOK8/wsj/analyze-data/assets/ALLaM_1_License.pdf ; SADA https://www.kaggle.com/datasets/sdaiancai/sada2022

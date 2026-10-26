@@ -42,7 +42,7 @@ Preserve typed Hijri parts to match the document after conversion-table revision
 
 - JS: `Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-latn', …)` or `en-SA-u-ca-islamic-umalqura`. Gregorian Arabic: `ar-SA-u-ca-gregory-nu-latn` (months `يناير … ديسمبر`).
 - Gregorian → Hijri: format at 12:00 UTC using ICU/CLDR `islamic-umalqura` in UTC to avoid midnight errors. Hijri → Gregorian: most formatters cannot parse Hijri. Estimate days since 19 July 622 (12:00 UTC): (year − 1) × 354.36667 + (month − 1) × 29.530588 + (day − 1). Search outward up to ±20 days for matching Hijri parts. No match means invalid input, such as the 30th of a 29-day month.
-- Pin one canonical converter and table version. Matching year bounds do not make ICU and `hijridate` interchangeable. A local check on 24 October 2026 found 758 differences in 1,931 sampled dates between Node 26.7.0 / ICU 78.3 and `hijridate` 2.6.0 across their overlapping range. For example, 17 August 2029 maps to 6 Rabi al-Thani 1451 in ICU and 7 Rabi al-Thani 1451 in `hijridate`. Use one service or identical versioned tables at both ends; preserve original document parts.
+- Pin one canonical converter and table version. Matching year bounds do not make ICU and `hijridate` interchangeable: they disagree on many dates in their overlapping range (test record: `research/reports/source-access-log-D.md`). For example, 17 August 2029 maps to 6 Rabi al-Thani 1451 in ICU and 7 Rabi al-Thani 1451 in `hijridate`. Use one service or identical versioned tables at both ends; preserve original document parts.
 - Share the chosen converter's bounds across frontend and backend validation. ICU's Umm al-Qura table covers 1300–1600 AH; outside it ICU silently falls back to the arithmetic calendar (older ICU builds covered 1318–1480). Python `hijridate` covers 1343-01-01 to 1500-12-30 AH (1924-08-01 to 2077-11-16). Reject years outside the narrowest converter in the pipeline.
 - Java: `HijrahDate` (check its bundled range). Python: `hijridate` (the successor to `hijri-converter`). ICU: `islamic-umalqura`.
 - Umm al-Qura is the civil calendar prepared by KACST. The Supreme Court sets Ramadan, Eid and Hajj dates from moon sighting, and they can differ from it by a day.
@@ -147,11 +147,11 @@ Treat each prayer as a soft block: meetings, calls and sessions leave room for i
 - Calls: offer muting call audio at the adhan («كتم المكالمة وقت الأذان»).
 - Notifications: marketing and awareness pushes stop at 22:00 and resume at 09:00 (01:00–12:00 in Ramadan), following CST's SMS rule (`../language/communication-defaults.md`); transactional notices can go at any time. Product defaults: delay reminders that fall within 20 minutes after an adhan to the end of that window; merge session, weather and prayer notices due within 10 minutes of each other into one.
 - Ramadan sessions: offer timing options rather than prescribing one: before iftar (ending 30–90 minutes before Maghrib), after iftar (1–2 hours after), or late (about 21:30–00:30, after taraweeh). Late-night waitlist offers expire quickly (15 minutes, **product default**) because people are asleep or at prayer.
-- A prayer-break preference can reveal religious practice (**inferred** from PDPL's religious-belief category). Get separate opt-in. Store only the preference, not attendance, and say so in the consent text, e.g. «نحفظ هذا الإعداد لتنظيم المواعيد، ولا نسجل حضورك للصلاة. يمكنك إيقافه في أي وقت.»
+- A prayer-break preference is sensitive like fasting data (**inferred**, Defaults). Get separate opt-in. Store only the preference, not attendance, and say so in the consent text, e.g. «نحفظ هذا الإعداد لتنظيم المواعيد، ولا نسجل حضورك للصلاة. يمكنك إيقافه في أي وقت.»
 
 ## Check before delivering
 
-- [ ] One pinned Hijri converter/table or service spans frontend and backend; bounds match it. Bounds alone cannot guarantee dates: ICU 1300–1600 AH; `hijridate` 1343–1500 AH.
+- [ ] One pinned Hijri converter/table or service spans frontend and backend; bounds match it.
 - [ ] Ramadan/Eid dates and Eid leave are configured, provisional until announced; corrections preserve bookings and orders.
 - [ ] Isha includes the Ramadan +30 minutes.
 - [ ] Prayer times use a pinned Umm al-Qura library per city/date; gaps, iqama waits and breaks are configurable, preserving billed minutes and price.

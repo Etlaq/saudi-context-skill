@@ -35,9 +35,9 @@ Ask the client's licence status before writing copy or designing onboarding and 
 - Digital banks (STC Bank, D360, Vision Bank; EZ Bank is licensed but not yet operating) and the barq wallet: names and status in `../business/consumer-apps.md`.
 
 ### Open banking
-- SAMA's Open Banking Framework released account information (release 1) in Nov 2022. Release 2, payment initiation, was announced 2 Sep 2024 (SAMA's official Arabic announcement was available in the search index on 25 Oct 2026; direct fetch timed out; **verify**).
+- SAMA's Open Banking Framework released account information (release 1) in Nov 2022. Release 2, payment initiation, was announced 2 Sep 2024 (**verify**).
 - An Open Banking Lab offers conformance testing (openbanking.sama.gov.sa).
-- SAMA announced account-information-service licences for Lean and Neotek on 26 Mar 2026 after sandbox testing (**verify**; official Arabic announcement available in the search index). Tatbiq Darahem/Drahim (May) and Malaa (Jul, AIS) remain secondary-only here. Live PIS was not confirmed (**unverified**). Don't promise "pay from your bank account" until the provider's licence covers PIS.
+- SAMA announced account-information-service licences for Lean and Neotek on 26 Mar 2026 after sandbox testing (**verify**). Tatbiq Darahem/Drahim (May) and Malaa (Jul, AIS) remain secondary-only here. Live PIS was not confirmed (**unverified**). Don't promise "pay from your bank account" until the provider's licence covers PIS.
 
 ### BNPL (SAMA)
 - Rules Regulating BNPL Companies (circular 17 Dec 2023, in force). BNPL means financing with no term cost to the consumer. The provider is a SAMA-licensed joint-stock company.
@@ -63,7 +63,7 @@ Ask the client's licence status before writing copy or designing onboarding and 
 
 ### Crowdfunding and investment
 - Debt crowdfunding (SAMA), rules of 1 Dec 2021 (verify): capital SAR 5m, lending up to 40× capital and reserves and SAR 7.5m per MSME, no consumer lending, investor money in a segregated collection account, no cash.
-- Equity crowdfunding (CMA): a 2022 amendment to the Capital Market Institutions Regulations lets authorised "arranging" firms run platforms (secondary-only; the CMA announcement URL returned 404).
+- Equity crowdfunding (CMA): a 2022 amendment to the Capital Market Institutions Regulations lets authorised "arranging" firms run platforms (secondary-only).
 - Robo-advice (CMA announcement, 5 Mar 2026): providers need a Managing Investments or Managing Investments and Operating Funds licence; notify strategies and changes to CMA before making them available, test algorithms at least 10 days before client access and show performance net of actual expenses (**verify**).
 - Crowdfunding of debt instruments and sukuk moved from the FinTech Lab into the CMA arranging licence in Sep 2025 (CMA_N_3862, verify).
 - CMA FinTech Experimental Permit: the route for models outside the licences above. A permit holder must complete "commencement of business" requirements before going live (CMA announcements, 2025).
@@ -92,7 +92,7 @@ Ask the client's licence status before writing copy or designing onboarding and 
 
 ## Sources
 
-Verify on the SAMA Rulebook (rulebook.sama.gov.sa; it loads where sama.gov.sa failed TLS on 24 Oct 2026), SAMA's licensed-entities list, cma.gov.sa and openbanking.sama.gov.sa. Fintech Saudi (fintechsaudi.sa, the SAMA–CMA initiative launched 2018) publishes the Fintech Access Guide; its site failed TLS (unverified).
+Verify on the SAMA Rulebook (rulebook.sama.gov.sa), SAMA's licensed-entities list, cma.gov.sa and openbanking.sama.gov.sa. Fintech Saudi (fintechsaudi.sa, the SAMA–CMA initiative launched 2018) publishes the Fintech Access Guide (unverified).
 
 - Implementing Regulations, Law of Payments and Payment Services: https://rulebook.sama.gov.sa/en/node/1430
 - BNPL rules: https://rulebook.sama.gov.sa/en/rules-regulating-buy-now-pay-later-bnpl-companies-0 ; cap circular, Arabic: https://rulebook.sama.gov.sa/ar/تعميم-بشأن-رفع-الحد-الأعلى-الوارد-في-الفقرة-1-من-المادة-الثانية-والعشرون-من-قواعد-تنظيم-شركات-الدفع ; English (prior-cap error): https://rulebook.sama.gov.sa/en/circular-re-increase-maximum-limit-stipulated-paragraph-1-article-twenty-second-rules-regulating
@@ -102,7 +102,7 @@ Verify on the SAMA Rulebook (rulebook.sama.gov.sa; it loads where sama.gov.sa fa
 - Cyber Security Framework 3.4.3 Cloud: https://rulebook.sama.gov.sa/en/343-cloud-computing-0
 - Shariah: https://rulebook.sama.gov.sa/en/article-10-responsibilities-shariah-committee ; Islamic windows, Art. 17: https://rulebook.sama.gov.sa/en/entiresection/2274 ; https://rulebook.sama.gov.sa/en/shariah-governance-instructions-finance-companies
 - Lean and Neotek account-information-service licences, SAMA (26 Mar 2026): https://sama.gov.sa/ar-sa/MediaCenter/News/Pages/news-1136.aspx
-- Open Banking: https://www.openbanking.sama.gov.sa/index-en.html ; release 2, SAMA (2 Sep 2024; indexed text, direct fetch timed out): https://www.sama.gov.sa/ar-sa/MediaCenter/News/Pages/news-1036.aspx
+- Open Banking: https://www.openbanking.sama.gov.sa/index-en.html ; release 2, SAMA (2 Sep 2024): https://www.sama.gov.sa/ar-sa/MediaCenter/News/Pages/news-1036.aspx
 - CMA robo-advisory permit (2025): https://cma.gov.sa/en/MediaCenter/NEWS/pages/CMA_N_3732.aspx
 - CMA debt crowdfunding (Sep 2025): https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3862.aspx ; robo framework (CMA, 5 Mar 2026): https://cma.gov.sa/MediaCenter/NEWS/Pages/CMA_N_3994.aspx
-- Secondary-only: 2026 Drahim and Malaa open-banking licences (Zawya, Argaam, Sharikat Mubasher); Tabby and Tamara licence dates; the equity-crowdfunding framework (Lexis Middle East, 2022). Unreachable: sama.gov.sa news pages and the BNPL PDF (TLS), fintechsaudi.sa (TLS), CMA_N_3164 (404).
+- Secondary-only: 2026 Drahim and Malaa open-banking licences (Zawya, Argaam, Sharikat Mubasher); Tabby and Tamara licence dates; the equity-crowdfunding framework (Lexis Middle East, 2022; CMA announcement CMA_N_3164 not confirmed).

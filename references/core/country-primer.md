@@ -154,15 +154,15 @@ Example (**inferred**): an investor slide could read "Capital: Riyadh. 13 region
 
 ## Sources
 
-Check officeholders and royal orders on SPA (spa.gov.sa, loads from abroad) and Umm al-Qura (uqn.gov.sa); laws on the Bureau of Experts; population on GASTAT; weather on NCM. Fetches on 24 Oct 2026, from outside the Kingdom: my.gov.sa and vision2030.gov.sa returned 403; sama.gov.sa failed TLS; iec.ch world-plugs returned 403; Saudipedia pages rendered without article content.
+Check officeholders and royal orders on SPA (spa.gov.sa) and Umm al-Qura (uqn.gov.sa); laws on the Bureau of Experts; population on GASTAT; weather on NCM. Access notes: `research/reports/source-access-log-D.md`.
 
-- Saudi flag (Ministry of Culture): https://www.saudiflag.sa/ (design, proportions, 11 March 1937 approval, Flag Day; fetched) ; guideline PDF: https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf
-- GASTAT: https://www.stats.gov.sa/en/home (2024 estimate 35,300,280; fetched)
+- Saudi flag (Ministry of Culture): https://www.saudiflag.sa/ (design, proportions, 11 March 1937 approval, Flag Day) ; guideline PDF: https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf
+- GASTAT: https://www.stats.gov.sa/en/home (2024 estimate 35,300,280)
 - Basic Law, Council of Ministers Law, Shura Council Law: links in `../compliance/legal-system.md` Sources
 - Saudi Press Agency: https://www.spa.gov.sa/ ; Umm al-Qura: https://www.uqn.gov.sa/
 - National Center for Meteorology: https://ncm.gov.sa/
-- SASO: Gulf low-voltage regulation (230/400 V, 60 Hz; fetched 25 Oct 2026): https://www.saso.gov.sa/en/Laws-And-Regulations/Technical_regulations/Documents/Gulf-Technical-Regulation-for-Low-Voltage-Electrical-Equipment-and-Appliances-BD-142004-01.pdf ; plugs and sockets campaign (Type G, 127 V phase-out): https://www.saso.gov.sa/ar/consumer_awareness/awareness_campaigns/plugs_and_sockets_campaign/Pages/campagine_about.aspx ; SAMA (exchange rate): https://www.sama.gov.sa/
-- Vision 2030: https://www.vision2030.gov.sa (blocked from abroad)
+- SASO: Gulf low-voltage regulation (230/400 V, 60 Hz): https://www.saso.gov.sa/en/Laws-And-Regulations/Technical_regulations/Documents/Gulf-Technical-Regulation-for-Low-Voltage-Electrical-Equipment-and-Appliances-BD-142004-01.pdf ; plugs and sockets campaign (Type G, 127 V phase-out): https://www.saso.gov.sa/ar/consumer_awareness/awareness_campaigns/plugs_and_sockets_campaign/Pages/campagine_about.aspx ; SAMA (exchange rate): https://www.sama.gov.sa/
+- Vision 2030: https://www.vision2030.gov.sa
 - To check general-knowledge history (first and second states, 1902, 1932, Dammam No. 7, reign dates): Darah, King Abdulaziz Foundation, https://www.darah.org.sa/ ; Saudi Aramco history, https://www.aramco.com/ ; Saudipedia, https://saudipedia.com/
-- Royal Order A/61 (27 Sept 2022): https://www.uqn.gov.sa/details?p=20247 ; SPA English: https://www.spa.gov.sa/2387811 ; Vision 2030 launch, per the booklet's Introduction (indexed text checked 26 Oct 2026): https://www.vision2030.gov.sa/media/irsiefvh/achievements-booklet_en.pdf ; 911 regions (18 Jun 2026): https://www.spa.gov.sa/fa/N2615201 ; SAMA exchange rates: https://sama.gov.sa/en-US/Currency/FinExc/pages/currency.aspx (checked 25 Oct 2026).
+- Royal Order A/61 (27 Sept 2022): https://www.uqn.gov.sa/details?p=20247 ; SPA English: https://www.spa.gov.sa/2387811 ; Vision 2030 launch, per the booklet's Introduction: https://www.vision2030.gov.sa/media/irsiefvh/achievements-booklet_en.pdf ; 911 regions (18 Jun 2026): https://www.spa.gov.sa/fa/N2615201 ; SAMA exchange rates: https://sama.gov.sa/en-US/Currency/FinExc/pages/currency.aspx (checked 25 Oct 2026).
 - Madinah access: `islam-in-practice.md` owns the rule and unresolved mapped boundary. Saudi eVisa terms §12.2, read 26 Oct 2026: https://visa.visitsaudi.com/Home/TermsConditions

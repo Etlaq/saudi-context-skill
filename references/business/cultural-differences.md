@@ -129,7 +129,7 @@ Public life relaxed at scale; speech, religion, sexuality and symbols held or ti
 | Jan 2024 | Diplomatic Quarter alcohol store; no public outlet | Narrow, de facto |
 | Apr 2024 | Four influencers fined SAR 400,000 in total, Mawthooq suspended | Enforced |
 | May 2024 | Teacher sentenced to 20 years for tweets | Held |
-| 15 Nov 2024 | MoC Decision 136 (9/5/1446H) published: bans commercial use of state, religious and sectarian symbols, in force 90 days later, about 13 Feb 2025 by calculation (**verify**) | Tightened |
+| 15 Nov 2024 | MoC Decision 136 published: bans commercial use of state, religious and sectarian symbols (**verify**; dates and scope: `business-culture.md` Religious symbols) | Tightened |
 | 26 May 2025 | Official denies "alcohol licensing by 2026" rumour | Held |
 | Sept 2025 | GAMR social-media rules as reported by Okaz: dress, divisive tribal/regional/sectarian content, family disputes, wealth display, no children or workers as daily content (secondary-only; official text not found) | Tightened (written) |
 | Sept–Oct 2025 | Riyadh Comedy Festival: contracts bar degrading state, royals, religion | Format relaxed, content held |
@@ -138,11 +138,11 @@ Public life relaxed at scale; speech, religion, sexuality and symbols held or ti
 | Jul–Oct 2026 | Facebook comment in Tamil: 5 years, then death on appeal, set aside 14 Oct | Held, at the extreme |
 | Sept 2026 | Adidas Arabia casting backlash | Held |
 
-Conflicting and unresolved: men's shorts rules (**unverified**). Published content has a stricter written dress standard than the street: `business-culture.md` Dress.
+Dress, including the stricter published-content standard and the unresolved men's shorts rules: `business-culture.md` Dress.
 
 ### Culture-guide claims not to import
 
-The thumbs-up "taboo" traces to a 2008 HR newsletter; the emoji is in everyday Saudi use, so treat the gesture as allowed (**inferred**). No Saudi source supports owl, colour or OK-sign taboos: keep them out.
+Thumbs-up (allowed), owl, colour and OK-sign "taboos" from generic guides: `business-culture.md` Imagery (Gestures).
 
 ### Stated versus measured behaviour
 
@@ -174,8 +174,6 @@ Rule (no scores in deliverables): `business-culture.md` Business practice. Reaso
 
 ## Sources
 
-Source check, 25 October 2026: the cited Arrajol page returned 404, but the CST figures used here (regional and age AI use, 60–74 penetration) were read on the official CST web report.
-
 Re-check population and labour figures on GASTAT (stats.gov.sa), internet figures on CST, heritage lists with the Ministry of Culture commissions and UNESCO, rules with MoC and GAMR. Many items below are press reports of official data.
 
 - Census 2022 by region (GLMM/GASTAT): https://gulfmigration.grc.net/?p=9681 ; by nationality: https://gulfmigration.grc.net/?p=9655 ; 2024 estimate: https://gulfmigration.grc.net/?p=10629
@@ -196,4 +194,4 @@ Re-check population and labour figures on GASTAT (stats.gov.sa), internet figure
 - Thumbs-up origin (Proskauer 2008): https://www.proskauer.com/newsletter/international-hr-best-practices-tip-of-month-december-2008 ; pets: https://www.petfoodindustry.com/regions/central-western-southern-asia/article/15746497/saudi-arabian-pet-food-market-shifts-as-pet-dogs-rise
 - Stated vs measured: Worldpanel 2026 https://worldpanelbynumerator.com/insights/saudi-arabia-brand-footprint-2026-local-fmcg-brands-kinza-growth ; YouGov local preference https://www.arabnews.pk/node/2618305 ; PwC 2025 https://www.pwc.com/m1/en/media-centre/2025/cost-technology-and-local-food-trends-reshape-consumer-choices-in-saudi-arabia.html ; Edelman (AGBI) https://www.agbi.com/retail/2024/06/saudi-brands-cash-in-on-gaza-boycott-as-food-market-grows ; Americana https://www.newarab.com/news/kfc-pizza-huts-mideast-franchisee-reports-sharp-losses ; NielsenIQ https://theweek.com/business/western-brands-under-pressure-from-middle-east-boycotts ; mada e-commerce https://www.okaz.com.sa/economy/na/2228181 ; Oliver Wyman https://www.oliverwyman.com/middle-east/our-expertise/insights/2025/may/successfully-adapt-to-saudi-evolving-retail-consumer-trends.html
 - Cultural dimensions: The Culture Factor https://www.theculturefactor.com/country-comparison-tool?countries=saudi+arabia ; AlMutairi, Heller & Yen https://bura.brunel.ac.uk/bitstream/2438/21344/2/FullText.pdf ; GLOBE MENA (Kabasakal et al. 2012) https://ideas.repec.org/a/eee/worbus/v47y2012i4p519-529.html
-- Unverified or unknown (gaps, not rules): regional wedding and hospitality customs, and bukhoor as an end-of-visit signal; عيدية amounts, birth and graduation norms; punctuality and humour norms; regional platform shares; 2024–26 rules on dating apps, gambling, energy drinks and supplements; when cinema family sections ended; whether the crescent or religious calligraphy counts under the Nov 2024 decision (it names no symbol; interpretation, not exemption); a contested, reportedly circulated 2024 map directive (kept out under the politics rule); regional attributions of kabsa, mandi, masoob and areeka; values by age or settlement type; the GAMR Sept 2025 rule text (not found on GAMR's site; press reports only).
+- Unverified or unknown (gaps, not rules): regional wedding and hospitality customs, and bukhoor as an end-of-visit signal; عيدية amounts, birth and graduation norms; punctuality and humour norms; regional platform shares; 2024–26 rules on dating apps, gambling, energy drinks and supplements; when cinema family sections ended; whether the crescent or religious calligraphy counts under the Nov 2024 decision (it names no symbol; interpretation, not exemption); a contested, reportedly circulated 2024 map directive (kept out under the politics rule); regional attributions of kabsa, mandi, masoob and areeka; values by age or settlement type; the GAMR Sept 2025 rule text (press reports only).

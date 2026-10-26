@@ -65,7 +65,7 @@ What MOFA's Apostille search returns: certificate number, issue date, ratificati
 - The CR rules (no expiry, annual confirmation, the UNN starting with 7) are owned by `operations.md`. A PDF says nothing about current status; use the QR code, an MoC inquiry or Wathq.
 - Wathq (developer.wathq.sa) sells self-serve API packages, 24 APIs in all: Commercial Register and Company Contracts (MoC), Judicial Powers of Attorney and Real Estate Deeds (MoJ), National Address (SPL), employee data (GOSI), foreign-investing entities (MISA). Prices are not on the landing page.
 - Other company certificates, general knowledge and unsourced: VAT and zakat certificates from ZATCA, the GOSI certificate from GOSI, the Nitaqat certificate from Qiwa, chamber membership from the regional chamber, the municipal licence from Balady. Which of these Etimad bids and bank KYC require is **unverified**.
-- MOFA attests commercial documents, including MoC registrations. Chamber attestation before MOFA is reported as common practice (**unverified**; the Federation of Saudi Chambers' site was unreachable).
+- MOFA attests commercial documents, including MoC registrations. Chamber attestation before MOFA is reported as common practice (**unverified**).
 
 ### Powers of attorney and notarisation
 
@@ -97,9 +97,9 @@ First two points and the attestation fee: **verify**.
 
 ### Certified translation
 
-- Court: foreign-language documents need a certified Arabic translation (Sharia Procedure Law Art. 23). The legal-foundations research read Art. 23 as requiring a translation "from a licensed office" (**verify**); the documents research could not confirm a licensing rule, so treat it as unresolved.
+- Court: the certified Arabic translation rule (Sharia Procedure Law Art. 23) is owned by `../compliance/legal-system.md`. One reading of Art. 23 requires a translation "from a licensed office" (**verify**); no licensing rule was confirmed, so treat it as unresolved.
 - Commercial agency registration needs a certified Arabic translation, and the Arabic controls there (secondary-only).
-- Translation offices need an activity licence from the Ministry of Culture's Literature, Publishing and Translation Commission on the Abdea platform, valid one year, with CR activity 749010 and registered translators and languages; a CR alone is not enough (**unverified**: reported from the Abdea and my.gov.sa service pages, which did not render or returned 403 on 25 Oct 2026).
+- Translation offices need an activity licence from the Ministry of Culture's Literature, Publishing and Translation Commission on the Abdea platform, valid one year, with CR activity 749010 and registered translators and languages; a CR alone is not enough (**unverified**: reported from the Abdea and my.gov.sa service pages).
 - No nationwide sworn-translator status was found, nor any rule that a licensed office's translation is accepted by every court or agency. Ask the receiving body what translation and authentication it accepts.
 
 ### Drafting conventions

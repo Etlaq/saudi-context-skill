@@ -79,7 +79,7 @@ Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packa
 
 ## Sources
 
-Verify on Balady (licences, health certificates, permits), MOMAH (restaurant requirements), SFDA (menu and labelling standards; its English pages returned 404 during research), HRSD (localisation guides), GEA (Tarfeeh permits), TGA (delivery) and ZATCA (excise).
+Verify on Balady (licences, health certificates, permits), MOMAH (restaurant requirements), SFDA (menu and labelling standards), HRSD (localisation guides), GEA (Tarfeeh permits), TGA (delivery) and ZATCA (excise).
 
 - MOMAH, اشتراطات المطاعم (decision 4600653138/1, 1446H/2025): https://momah.gov.sa/sites/default/files/2025-04/ashtratat%20almta%60m.pdf
 - Balady, issuance of health certificate: https://balady.gov.sa/en/services/issuance-health-certificate

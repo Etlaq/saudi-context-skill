@@ -55,11 +55,11 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 - Sponsors and patience. A working-level yes is not final; route approvals to a named senior owner and expect several meetings (`business-culture.md` Business practice). Relationship-first selling and the senior sponsor deciding are **de facto**.
 - Official channels only. Tender questions go through the official inquiry channel; never contact an evaluation committee directly (`sales-ecommerce.md` Government (B2G) sales).
 - Anti-bribery and gifts. The law covers private-sector bribery in both directions, with company fines, a bar from government contracts and mandatory publication; articles and penalties: `../compliance/legal-system.md`. Keep a written gifts and hospitality policy and a register: nothing to officials, nothing to staff of joint-stock companies or banks, and modest, customary gifts elsewhere (dates, sweets, oud; `business-culture.md` Etiquette). The policy and register are **inferred**.
-- Wasta. A warm introduction is legitimate; influence that bypasses rules can be bribery and carries public stigma. Call referrals «تعريف» or «توصية» (`business-culture.md` Values).
+- Wasta. Introductions are legitimate; influence that bypasses rules can be bribery (`business-culture.md` Values).
 - B2G discipline. Formal MSA correspondence with both dates (`../examples/b2g-letter.md`), the procurement law in force on the tender date, guarantees and cash flow planned (`sales-ecommerce.md` checklists). PIF and giga-project companies use their own supplier portals.
 
 ### Contracting and collection
-- Meetings. Send a courteous written summary after each meeting («ملخص ما اتفقنا عليه»); a detailed "who agreed to what" recap can read as distrust. Obligations above SAR 100,000 or of undetermined value must be proved in writing (Evidence Law Art. 66, **verify**). Owner: `business-culture.md`.
+- Meetings. Courteous written summaries, and the Evidence Law writing threshold for obligations above SAR 100,000: `business-culture.md` Business practice (Meetings, Contracts).
 - Contract drafting. Under the Civil Transactions Law: no interest or late-payment penalty on money, agreed damages for non-money obligations only, no cap for fraud or gross error, no hardship waiver, no change to limitation periods. Articles and labels: `../compliance/legal-system.md`. Protect cash flow with milestones, advances, suspension of performance, bank guarantees or promissory notes.
 - Disputes. Choose courts or SCCA arbitration deliberately and name the seat; thresholds and rules: `../compliance/legal-system.md`.
 - Payment terms. B2B terms, slow government payers and Etimad claims: `operations.md` Finance basics; `sales-ecommerce.md` B2B and B2G sales. Take advances or milestone billing on projects.
@@ -114,7 +114,7 @@ In these seven, applying the evidence to the mistake is **inferred**:
 - Fake strike-through prices, resetting countdowns and unlicensed discounts (MoC licensing, **verify**).
 - Sizing a "Western expat" market from the ~44% non-Saudi share; Western residents are a small headcount (census, **verify**).
 - Presenting women driving, cinema or mixed venues as novel, or citing a "surging" participation rate the latest series does not support.
-- Arguing from Hofstede or GLOBE scores; only "hierarchical and relationship-based" holds, as a direction (`cultural-differences.md`).
+- Arguing from Hofstede or GLOBE scores (`cultural-differences.md` cultural-dimension research).
 - Quoting stated survey answers (boycott shares, "prefer Saudi-made") as sales impact (secondary-only).
 - Treating «إن شاء الله» or a warm meeting as a commitment, or sending a recap that reads as distrust (secondary-only).
 - Treating gifts to bank or listed-company staff as private-sector hospitality (Anti-Bribery Law Art. 8, **verify**).
@@ -138,7 +138,7 @@ For business plans and market-entry memos:
 
 ## Sources
 
-Verify on MISA (misa.gov.sa), the Ministry of Commerce and Saudi Business Center (mc.gov.sa, business.sa), Qiwa, GOSI, Mudad, Etimad, ZATCA, SDAIA, the Bureau of Experts (laws.boe.gov.sa, intermittently unreachable from abroad in Oct 2026) and the Umm al-Qura gazette (uqn.gov.sa). Take contract and dispute questions to Saudi-licensed counsel (Najiz lawyer directory: najiz.sa).
+Verify on MISA (misa.gov.sa), the Ministry of Commerce and Saudi Business Center (mc.gov.sa, business.sa), Qiwa, GOSI, Mudad, Etimad, ZATCA, SDAIA, the Bureau of Experts (laws.boe.gov.sa) and the Umm al-Qura gazette (uqn.gov.sa). Take contract and dispute questions to Saudi-licensed counsel (Najiz lawyer directory: najiz.sa).
 
 - Research reports: `research/reports/Saudi legal system and business law.md`; `research/reports/Saudi culture and differences 2026.md`; `research/reports/Saudi cultural behaviour patterns.md`; `research/reports/Saudi stocks and company ownership.md`.
 - Anti-Bribery Law (BOE): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/75e963c8-9ff3-4d10-88a4-a9a700f17f21/1

@@ -2,6 +2,10 @@
 
 One entry per change set, newest first. Several agents (Claude, Codex, GPT) work on this repo: run one editing session at a time, read this file and `git log` before starting, and add an entry when you finish.
 
+## 2026-10-27
+
+- Content cut (Claude sub-agents): repeated rules across files replaced by pointers to their owner (details moved to the owner first), padding and repeated caveats removed, and source-fetch narration (HTTP errors, blocked-from-abroad notes, check dates) moved from Sources sections to `research/reports/source-access-log-A..G.md`; every citation and URL stays. A repo-wide guard confirmed no URL, Arabic string, heading or number left the repo, and each dropped label copy still labels its claim in the owner file (one exception: a sick-leave line replaced by a pointer to the more precise Seha rule). Fixed a ksavisa.sa conflict between government-directory and government-services.
+
 ## 2026-10-26
 
 - Simplify and humanize pass over `SKILL.md` and all references (Codex, Devin, then Claude sub-agents): shorter sentences, plainer wording, padding and repeated rules cut, AI-style phrasing removed. About 3% fewer words (128.0k to 124.1k); earlier passes had already removed most padding. A guard script confirmed no claim label, figure, URL, Arabic string, path or H1/H2 was lost.

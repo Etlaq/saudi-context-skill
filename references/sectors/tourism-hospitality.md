@@ -4,7 +4,7 @@ Licensing, visas and operations for stays, travel, tours, Umrah and Hajj, season
 
 ## Defaults
 
-- The Ministry of Tourism (وزارة السياحة, MT) licenses through its Tourism Activities Licensing portal (TLG). The Saudi Tourism Authority (الهيئة السعودية للسياحة, STA) promotes tourism and runs Visit Saudi (visitsaudi.com), not licensing (inferred from MT regulations; STA pages did not render). Name the right body.
+- The Ministry of Tourism (وزارة السياحة, MT) licenses through its Tourism Activities Licensing portal (TLG). The Saudi Tourism Authority (الهيئة السعودية للسياحة, STA) promotes tourism and runs Visit Saudi (visitsaudi.com), not licensing (inferred from MT regulations). Name the right body.
 - Paid stays need a licence or permit. Furnished private tourist units need an MT permit; operating without one, after expiry or during suspension is barred (Private Tourist Accommodation Facility Regulations, Art. 3).
 - Hajj and Umrah fall under a separate Ministry of Hajj and Umrah (MoHU) and Nusuk regime. A tourism licence does not cover pilgrim services.
 - Holiday homes offer the tourist's choice of Arabic or English and Hijri or Gregorian for official dealings and publications. Price lists use Arabic and English and include fees and taxes (Art. 11.8, 13). Treat this as the sector baseline for all stays (inferred). VAT-inclusive display: `../business/marketing.md`.
@@ -45,7 +45,7 @@ Source: Private Tourist Accommodation Facility Regulations.
 MT categories: General Travel and Tourism Services, Tour Operations, Travel and Tourism Agencies, Accommodation Unit Booking. Bank guarantee SAR 800,000 (General) or SAR 50,000 (Tour Operations) (verify). Only General licensees arrange inbound visas or market Saudi destinations to visitors. Tourism programmes need MT approval.
 
 ### Tourist visas
-All unverified: search extracts only; Visit Saudi renders by script.
+All unverified (search extracts only).
 - The eVisa is one-year multiple-entry, with stays up to 90 days. The eligible-country count differs between pages (49 vs 66–68, verify). Fees differ by route: SAR 535 for the standard eVisa (Saudi embassy page) and SAR 300 plus insurance on the GCC-resident route (verify).
 - Umrah is allowed on the tourist visa outside Hajj season; Hajj is not.
 - Stopover (transit) visa up to 96 hours with partner airlines; Umrah or Ziyarah needs a Nusuk booking first (verify).
@@ -61,7 +61,7 @@ All unverified: search extracts only; Visit Saudi renders by script.
 MT and HRSD localise 41 tourism professions in three phases from 22 Apr 2026, 3 Jan 2027 and 2 Jan 2028; phase one is already in effect and includes hotel receptionist at 100% (HRSD tourism-localisation guide, 2025; **verify**). General rules: `../business/operations.md`.
 
 ### Seasons and destinations
-Riyadh Season 2026 was announced to start 21 Oct for 10 weeks (GEA via SPA, 26 Sep 2026; **verify** current operating dates). Visit Saudi's Arabic page repeats this but displays 20 Oct 2026 to 28 Feb 2027 in its date fields (official indexed text checked 26 Oct; direct fetch unavailable). The conflicting operating calendar remains **unverified**; confirm venue dates before booking. Other city seasons (Jeddah and others) follow their organisers' announcements. AlUla is run by RCU; Red Sea Global (PIF) develops The Red Sea and AMAALA (redseaglobal.com blocked: unverified). Calendar weight: `../business/marketing.md`.
+Riyadh Season 2026 was announced to start 21 Oct for 10 weeks (GEA via SPA, 26 Sep 2026; **verify** current operating dates). Visit Saudi's Arabic page repeats this but displays 20 Oct 2026 to 28 Feb 2027 in its date fields. The conflicting operating calendar remains **unverified**; confirm venue dates before booking. Other city seasons (Jeddah and others) follow their organisers' announcements. AlUla is run by RCU; Red Sea Global (PIF) develops The Red Sea and AMAALA (unverified). Calendar weight: `../business/marketing.md`.
 
 ## Check before delivering
 
@@ -73,7 +73,7 @@ Riyadh Season 2026 was announced to start 21 Oct for 10 weeks (GEA via SPA, 26 S
 
 ## Sources
 
-Verify licensing and fees on the Ministry of Tourism (mt.gov.sa, TLG portal; its HTML pages returned 403/500 to automated fetches, the CDN PDFs loaded), Umrah and Hajj rules on haj.gov.sa and nusuk.sa (nusuk.sa returned 406), visas on visa.visitsaudi.com (403), quotas on HRSD.
+Verify licensing and fees on the Ministry of Tourism (mt.gov.sa, TLG portal; the regulations are CDN PDFs), Umrah and Hajj rules on haj.gov.sa and nusuk.sa, visas on visa.visitsaudi.com, quotas on HRSD.
 
 - MT, Regulations for Private Tourist Accommodation Facility (EN V012): https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Private-Hospitality-Facility-Regulations-En-V012.pdf
 - MT, Tourism Accommodation Facility Regulations services guide (EN V015): https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/services-directory/Hospitality-Facilities-Regulations-service-directory-En-V015.pdf
@@ -83,5 +83,5 @@ Verify licensing and fees on the Ministry of Tourism (mt.gov.sa, TLG portal; its
 - Royal Commission for AlUla, e-services: https://www.rcu.gov.sa/en/
 - HRSD, tourism-localisation guide (phase dates and hotel receptionist): https://www.hrsd.gov.sa/sites/default/files/2025-04/الدليل%20الاجرائي%20لقرار%20توطين%20القطاع%20السياحي_1.pdf
 - GEA via SPA, Riyadh Season 2026 announcement (26 Sep 2026): https://www.spa.gov.sa/fa/N2686610 ; season guide (19 Oct 2026): https://spa.gov.sa/N2705172
-- Visit Saudi, Riyadh Season (26 Oct 2026 official indexed text; direct web open unavailable): https://www.visitsaudi.com/ar/see-do/destinations/riyadh/riyadh-season . Its narrative and date fields differ; the SPA announcement remains separately cited above.
-- Secondary-only, from search extracts (pages not fetched): Hajj-permit fines (Gulf Business, Business Today, May 2026); Nusuk Hajj scope (Wego, Gulf News 2023). Unverified: Visit Saudi eVisa and stopover details (search extracts of visitsaudi.com only; the pages render by script).
+- Visit Saudi, Riyadh Season (26 Oct 2026): https://www.visitsaudi.com/ar/see-do/destinations/riyadh/riyadh-season . Its narrative and date fields differ; the SPA announcement remains separately cited above.
+- Secondary-only, from search extracts: Hajj-permit fines (Gulf Business, Business Today, May 2026); Nusuk Hajj scope (Wego, Gulf News 2023). Unverified: Visit Saudi eVisa and stopover details (search extracts of visitsaudi.com only).

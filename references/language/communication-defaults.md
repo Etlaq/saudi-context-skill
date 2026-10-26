@@ -36,7 +36,7 @@ Use MSA for notices and obligations (active or passive as the sentence needs); c
 - Expected elements on registered portals: a `gov.sa` domain, the Digital Government Authority (DGA) registration banner or badge, accessibility tools, a skip link, privacy and personal-data-rights pages, contact and complaints channels, and a cookie banner with a reject option.
 - Label external links that leave `gov.sa`; use one digit system per page, Western or Arabic-Indic (`../localization/arabic-ui.md`).
 - Prefer the DGA national design system (Platforms Code, كود المنصات) for government work; target at least WCAG 2.1 AA with RTL screen-reader testing.
-- Name the state in full on first mention («المملكة العربية السعودية» / "the Kingdom of Saudi Arabia"), then «المملكة» / "the Kingdom". Use current official entity names; entities get renamed. Leader titles: `dialects.md`.
+- State name on first mention: `dialects.md` (Saudi official written style). Use current official entity names; entities get renamed. Leader titles: `dialects.md`.
 
 ### Corporate and B2B
 - Arabic-first for consumer-facing firms and government bidders.
@@ -111,7 +111,7 @@ Before shipping, check advertising, discount, influencer, SMS, e-commerce and go
 - DGA (Digital Government Authority): https://dga.gov.sa
 - Ministry of Commerce: https://mc.gov.sa
 - CST telecom complaints and regulation: https://www.cst.gov.sa
-- CST, Regulations for Curbing Spam Messages and Calls «تنظيمات الحد من الرسائل والمكالمات الاقتحامية»: https://www.cst.gov.sa/ar/RulesandSystems/RegulatoryDocuments/ReductionofSPAM/Pages/default.aspx ; regulator text hosted by STC (read 25 Oct 2026; sections 4.3.10, 4.4.10, 4.6.6, 4.6.8, 4.6.11, 5.2.4): https://www.stc.com.sa/content/dam/corporatesite/common/business/pdf/RegulationsforCurbingSPAMMessagesCallspdfAR.pdf
+- CST, Regulations for Curbing Spam Messages and Calls «تنظيمات الحد من الرسائل والمكالمات الاقتحامية»: https://www.cst.gov.sa/ar/RulesandSystems/RegulatoryDocuments/ReductionofSPAM/Pages/default.aspx ; regulator text hosted by STC (sections 4.3.10, 4.4.10, 4.6.6, 4.6.8, 4.6.11, 5.2.4): https://www.stc.com.sa/content/dam/corporatesite/common/business/pdf/RegulationsforCurbingSPAMMessagesCallspdfAR.pdf
 - Provider guides: Taqnyat compliance https://taqnyat.sa/assets/download/compliance-en.pdf ; Unifonic sender ID https://docs.unifonic.com/articles/products-documentation/sms-06-sender-id-registration
 - Mawthooq influencer licence overview: https://saudipedia.com/en/what-is-the-mawthooq-license
 - E-Commerce Law summary: https://www.globalcompliancenews.com/2020/03/16/saudi-arabia-regulates-e-commerce/

@@ -2,7 +2,7 @@
 
 Use these details for answers, apps and designs about life in KSA.
 
-Geography, climate, housing layouts, meal habits and weekly rhythms are stable. Re-check transport openings, fuel prices, telecom operators, SIM rules, health and education platforms, and event hosting before consequential use. Some live facts were checked on official pages on 24–25 Oct 2026 (Sources); the rest stay **unverified**.
+Geography, climate, housing layouts, meal habits and weekly rhythms are stable. Re-check transport openings, fuel prices, telecom operators, SIM rules, health and education platforms, and event hosting before consequential use. Live facts without an official source in Sources stay **unverified**.
 
 ## Defaults
 
@@ -31,7 +31,7 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 ### Utilities
 
 - Electricity: Saudi Energy Company (الشركة السعودية للطاقة, brand "Saudi Energy", se.com.sa) supplies homes nationwide. Formerly Saudi Electricity Company (الشركة السعودية للكهرباء). The legal rename was approved on 25 Feb 2026 and completed on 1 Mar 2026 (company notice). Use the new name in copy. Its app shows the account and takes payment by mada, credit card or Apple Pay. Bills are monthly and tied to an account number (رقم الحساب) and a meter number (رقم العداد); smart meters are widespread (**general knowledge**).
-- Water and sewerage: National Water Company (شركة المياه الوطنية, nwc.com.sa). Its site offers property connection and account opening, a «حساب لا يخصني» service to report an account in someone else's name, and the «تطبيق المياه الوطنية» app (fetched Oct 2026).
+- Water and sewerage: National Water Company (شركة المياه الوطنية, nwc.com.sa). Its site offers property connection and account opening, a «حساب لا يخصني» service to report an account in someone else's name, and the «تطبيق المياه الوطنية» app.
 - Payment: enter the biller and account or subscription number in any bank app to pay through SADAD (سداد), the national bill-pay rail. Rail details: `../business/operations.md`. Ejar rent also runs on SADAD (`../sectors/real-estate.md`).
 - Electricity accounts often stay in the landlord's name with the tenant paying, or transfer to the tenant. Ejar records who pays (**inferred**, check the contract).
 - Use the provider's field label, free text and bill scanning or pasting (**inferred**).
@@ -40,7 +40,7 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 
 - Network operators: STC (اس تي سي), Mobily (موبايلي) and Zain (زين) (**general knowledge**). CST's 2025 market report names four virtual operators (MVNOs): Virgin Mobile, Lebara, Salam Mobile and Red Bull Mobile (**verify**).
 - Prepaid (مسبقة الدفع) and postpaid (مفوتر) both exist; prepaid dominates among lower-income expats and second lines (**inferred**). Data bundles sell heavily in summer (`../business/marketing.md`).
-- Every SIM is registered to a National ID, Iqama, visitor visa or passport and verified by fingerprint at the shop or through the operator app (**unverified**; CST sets the rules). A per-ID line cap exists, but no current CST figure was found; press figures date from 2017. Don't quote a cap (**unverified**). Users can review active, authenticated phone numbers and data SIMs on their ID through CST's «الاستعلام عن أرقامي» service (**verify**; checked 25 Oct 2026).
+- Every SIM is registered to a National ID, Iqama, visitor visa or passport and verified by fingerprint at the shop or through the operator app (**unverified**; CST sets the rules). A per-ID line cap exists, but no current CST figure was found; press figures date from 2017. Don't quote a cap (**unverified**). Users can review active, authenticated phone numbers and data SIMs on their ID through CST's «الاستعلام عن أرقامي» service (**verify**).
 - eSIM: stc, Mobily, Zain, Lebara, Salam and Red Bull Mobile all offer it on their Saudi sites for compatible phones (operator pages, Oct 2026, **secondary-only**); Virgin Mobile's only Saudi evidence found is a 2021 brochure.
 - Home internet: fibre (ألياف بصرية) in most city districts, sold by the operators; 4G/5G home routers fill gaps and serve renters who move often (**general knowledge**). Check coverage; don't promise fibre at an address.
 - Phone number format and validation: `../localization/fields/contact-and-address.md`.
@@ -59,7 +59,7 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 
 - Car dependence: spread-out cities, summer heat and most households owning one or more cars (**general knowledge**). Women drive (reform dates: `../business/cultural-differences.md` Generations and recent reforms); many families also employ a private driver.
 - Riyadh Metro: all six lines run. Blue, Yellow and Purple opened 1 Dec 2024, Red and Green 15 Dec 2024, Orange 5 Jan 2025 (RCRC). Regular tickets are time passes, not per-ride fares: SAR 4 for 2 hours, 20 for 3 days, 40 for 7 days, 140 for 30 days; first class costs more (RCRC FAQ, Oct 2026, **verify**). Tickets and the Darb card (درب) are sold in the Darb app and at stations. A bus network runs alongside (**general knowledge**). Allow for driving or ride-hailing to stations; don't assume door-to-door coverage.
-- Intercity rail, operated by Saudi Arabia Railways (SAR, sar.com.sa; fetched Oct 2026): the East Line (Riyadh to Dammam), the North Line (Riyadh to Qurayyat), the Haramain High-Speed Railway (Makkah to Madinah, calling at Jeddah and King Abdulaziz International Airport; intermediate stops are **general knowledge**) and the Mashair train inside Makkah's holy sites for Hajj.
+- Intercity rail, operated by Saudi Arabia Railways (SAR, sar.com.sa): the East Line (Riyadh to Dammam), the North Line (Riyadh to Qurayyat), the Haramain High-Speed Railway (Makkah to Madinah, calling at Jeddah and King Abdulaziz International Airport; intermediate stops are **general knowledge**) and the Mashair train inside Makkah's holy sites for Hajj.
 - Ride-hailing and taxis: the apps are in `../business/consumer-apps.md`. At airports, use licensed taxis or app pick-up zones rather than street-hailing (**inferred**).
 - Fuel: Aramco reviews petrol prices monthly, but a 2021 royal directive caps 91 at SAR 2.18 and 95 at SAR 2.33 a litre, with the state bearing any increase above that (Umm al-Qura, 10 Jul 2021, **verify**). Aramco's October 2026 list sat at those ceilings, with diesel at SAR 1.79 (Aramco, **secondary-only**). Check Aramco's monthly list; the diesel review cycle is not documented. Petrol stations are mostly attended, and big ones have a prayer room, shop and food (**general knowledge**).
 - Driving culture: fast highways, speed and red-light cameras (Saher, ساهر) and fines through Absher (**general knowledge**). Road safety is a public-campaign theme; never show speeding, phone use or drifting as fun in ads (**inferred**). Plates: `../localization/license-plates.md`.
@@ -68,10 +68,10 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 ### Healthcare
 
 - Primary health centres (مراكز الرعاية الصحية الأولية) are the public first stop for citizens; booking runs through the Sehhaty app (sehhaty.sa, MOH).
-- Seha Virtual Hospital (مستشفى صحة الافتراضي, MOH): remote specialist care linked to more than 242 hospitals, with virtual ICU rounds, telestroke, specialty clinics and home monitoring; instant consultations go through 937, the Sehhaty app and X (MOH page, fetched Oct 2026, **verify** figures). 937 is MOH's 24-hour line for medical advice, poison guidance and complaints, not ambulance dispatch (997 or 911).
+- Seha Virtual Hospital (مستشفى صحة الافتراضي, MOH): remote specialist care linked to more than 242 hospitals, with virtual ICU rounds, telestroke, specialty clinics and home monitoring; instant consultations go through 937, the Sehhaty app and X (MOH page, Oct 2026, **verify** figures). 937 is MOH's 24-hour line for medical advice, poison guidance and complaints, not ambulance dispatch (`government-services.md` Health).
 - Private hospitals and clinics serve most insured expats and many Saudis. Private-sector employers insure staff and usually dependants; patients show an insurance card or, increasingly, just the ID or Iqama number at reception (**unverified**). Regulator: Insurance Authority (`sources.md`).
 - Pharmacies are everywhere, many open 24 hours, and the big chains run delivery apps (**general knowledge**). SFDA scope for health products sold online: `../business/sales-ecommerce.md`.
-- Sick-leave certificates are issued and checked electronically (Sehhaty) (**unverified**).
+- Sick-leave certificates: `government-services.md` Health (Seha).
 
 ### Education
 
@@ -98,7 +98,7 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 
 ### Sports and entertainment
 
-- Football is the national sport. The top flight is the Saudi Pro League, branded Roshn Saudi League for 2026–27 (spl.com.sa, fetched Oct 2026). The biggest clubs are Al Hilal and Al Nassr (Riyadh) and Al Ittihad and Al Ahli (Jeddah); people plan evenings around the Riyadh derby (Al Hilal v Al Nassr) and Jeddah derby (Al Ittihad v Al Ahli) (**general knowledge**).
+- Football is the national sport. The top flight is the Saudi Pro League, branded Roshn Saudi League for 2026–27 (spl.com.sa). The biggest clubs are Al Hilal and Al Nassr (Riyadh) and Al Ittihad and Al Ahli (Jeddah); people plan evenings around the Riyadh derby (Al Hilal v Al Nassr) and Jeddah derby (Al Ittihad v Al Ahli) (**general knowledge**).
 - Other sports with Saudi events: combat sports, motorsport, tennis, golf, horse and camel racing, falconry (`../business/marketing.md` calendar).
 - Hosting: the AFC Asian Cup Saudi Arabia 2027 is scheduled for 7 Jan–5 Feb 2027 (SAFF announcement, AFC match schedule, **verify** dates). FIFA World Cup 2034: `../business/vision-2030.md` Mega events.
 - Cinemas, concerts and seasons: `../business/business-culture.md`, `../business/marketing.md`.
@@ -153,4 +153,4 @@ Verify on the operator or ministry first: Saudi Energy (se.com.sa), NWC (nwc.com
 - MoE two semesters: https://sites.moe.gov.sa/Riyadh/news/news-165/ ; 2026–27 return, Riyadh: https://sites.moe.gov.sa/Riyadh/news/news-216/ ; Eastern Province: https://www.sharqiah.gov.sa/media-center/announcements/official-school-hours ; RCJY: https://rcjy.gov.sa/ar/eventes-calendar/
 - Scholarship tracks: https://sites.moe.gov.sa/scholarship-program/paths/ ; Safeer notice on Qabool: https://safeer2.moe.gov.sa/Portal/?s=08
 - MOH services guide (937): https://www.moh.gov.sa/Documents/The-Guide.pdf
-- Still **unverified**: the per-ID SIM cap, the diesel review cycle, full national school term dates (MoE event pages need login), riyadhmetro.sa (no DNS in Oct 2026).
+- Still **unverified**: the per-ID SIM cap, the diesel review cycle, full national school term dates, riyadhmetro.sa as a metro domain. Access notes: `research/reports/source-access-log-D.md`.

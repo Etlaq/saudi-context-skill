@@ -53,7 +53,7 @@ Expat sizes (census 2022, **verify**): Arab ~4.75M; South Asian ~6.2M (90%+ male
 - Population is ~35.3M (GASTAT 2024), 55.6% Saudi / 44.4% non-Saudi. Non-Saudis are ~77% male. Saudi citizens are young: 63% under 30 (Census 2022; secondary-only, scope disputed: `cultural-differences.md` Generations).
 - About two-thirds of people live in the Riyadh, Makkah (Jeddah) and Eastern regions. Expat share by region ranges from ~48% (Riyadh, Makkah) to ~26% (Al-Baha, Al-Jouf).
 - Internet use is ~99%: CST 2025 gives 99.6% penetration (men 99.8%, women 99.4%; **verify**); DataReportal 2026 gives 99.0% of the population, its cap (**verify**). 99.6% go online by mobile, a separate device measure; 61.3% of users are online 7+ hours a day (CST 2025).
-- Most retail payments are electronic (SAMA: ~85% in 2025); checkout mix in `sales-ecommerce.md`.
+- Electronic share of retail payments and the checkout mix: `sales-ecommerce.md` Payments and checkout.
 - Platform use (CST 2025, share of internet users, **verify**): WhatsApp 92.7%, Snapchat 83.6%, TikTok 77%, YouTube 75.8% (men 81.1%, women 68.8%), Instagram 40.8%, X 34.9%, Telegram 24.3%, Facebook 18.8%. CST gives no LinkedIn or Discord figure; don't fill the gap with ad-reach estimates.
 - By age (same table): Snapchat peaks at 10–19 (89.3%) and falls to 55% at 60–74; Instagram peaks at 20–29 (51.2%); WhatsApp stays above 90% from 20 to 74.
 - AI tools: 45.2% of internet users (CST 2025, **verify**). The top Google searches are Arabic-script utility terms, led by «مترجم»، «ابشر»، «نور», with the Saudi spelling «قوقل» in sixth place (CST 2025).
@@ -151,7 +151,6 @@ What to research for a new product, and how to turn findings into requirements: 
 - Sensitive topics (religion, politics, royals, tribe, income): avoid unless the study needs them, then use anonymous surveys.
 
 ### Measurement principles
-- Tracking setup and its PDPL duties: Performance marketing, above.
 - Split reporting by language, region, and Ramadan vs non-Ramadan; compare against Hijri-aligned baselines, not the same Gregorian month.
 - Unique codes or links per influencer, plus brand-lift for awareness.
 - Media costs spike around Ramadan, White Friday and National Day. Give CPM/CPC only from the user's account data or a cited, current benchmark, labelled indicative.
@@ -198,9 +197,9 @@ What to research for a new product, and how to turn findings into requirements: 
 
 ## Sources
 
-CST figures (**verify**) come from the official *Saudi Internet 2025* web report (fifth edition, 2025 data, published 2026), read 25 Oct 2026. Cite the web report, not PDF pages (the PDF could not be retrieved). The Arrajol page once cited returns 404.
+CST figures (**verify**) come from the official *Saudi Internet 2025* web report (fifth edition, 2025 data, published 2026). Cite the web report, not PDF pages.
 
-Re-check regulator names and licence rules with MoC and GAMR, enacted PDPL marketing provisions with SDAIA, and the current year's event venues and Hijri dates. Keep draft amendments apart from rules in force. Statistics researched Oct 2026.
+Re-check regulator names and licence rules with MoC and GAMR, enacted PDPL marketing provisions with SDAIA, and the current year's event venues and Hijri dates. Keep draft amendments apart from rules in force.
 
 - DataReportal, *Digital 2026: Saudi Arabia*: https://datareportal.com/reports/digital-2026-saudi-arabia
 - GASTAT 2024 population estimates (via GLMM): https://gulfmigration.grc.net/saudi-arabia-population-by-nationality-saudi-non-saudi-sex-and-age-group-2024/

@@ -59,7 +59,7 @@ Launch checks for websites and apps serving Saudi users. Linked references hold 
 
 ### Accessibility
 
-- Law: the Rights of Persons with Disabilities Law («نظام حقوق الأشخاص ذوي الإعاقة») replaced the older disability-care law. It covers accessibility, non-discrimination and reasonable accommodation; art. 14 protects access to readable, visual and audible content. Issued 27 Aug 2023, published 8 Sep 2023, in force 120 days after publication: about 6 Jan 2024 (calculated, **inferred**, not an announced Gregorian date). Authority: «هيئة رعاية الأشخاص ذوي الإعاقة» (Authority for the Care of People with Disabilities, APD). The text is confirmed in HRSD's official copy and the gazette (checked 25 October 2026; **verify**). The implementing regulation took effect on publication, 17 May 2024.
+- Law: the Rights of Persons with Disabilities Law («نظام حقوق الأشخاص ذوي الإعاقة») replaced the older disability-care law. It covers accessibility, non-discrimination and reasonable accommodation; art. 14 protects access to readable, visual and audible content. Issued 27 Aug 2023, published 8 Sep 2023, in force 120 days after publication: about 6 Jan 2024 (calculated, **inferred**, not an announced Gregorian date). Authority: «هيئة رعاية الأشخاص ذوي الإعاقة» (Authority for the Care of People with Disabilities, APD). The text is confirmed in HRSD's official copy and the gazette (**verify**). The implementing regulation took effect on publication, 17 May 2024.
 - No mandated WCAG level for private apps was found. DGA's guide for digital channels (v2.0) covers disabled and older users, and agencies set their own levels: CST's policy commits its own services to WCAG 2.1 AAA, which binds CST, not the market. Target WCAG 2.1 AA (or 2.2) as a start (**inferred**) in both languages; test with VoiceOver and TalkBack in Arabic, where RTL reading order, mirrored icons and Arabic accessible names often fail.
 - Government work follows DGA's standards and the national design system (`../language/communication-defaults.md`).
 - Don't rely on colour alone (green/red) for state; Arabic fonts need larger sizes and line height than Latin (`arabic-ui.md` typography).
@@ -92,8 +92,7 @@ For Arabic-language AI features, answer in Arabic, cite sources and route govern
 ### Performance and devices
 
 - Most traffic is mobile; mobile traffic is about iOS 51.6% / Android 48.4% (StatCounter, Sep 2026, **verify**): test both equally, on 4G and 5G.
-- Subset and preload Arabic fonts; check that Arabic text doesn't flash or reflow on load.
-- Probe `Intl` on real devices (`arabic-ui.md`).
+- Subset and preload Arabic fonts, check that Arabic text doesn't flash or reflow on load, and probe `Intl` on real devices (`arabic-ui.md`).
 
 ## Check before delivering
 

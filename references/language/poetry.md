@@ -93,7 +93,7 @@ Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic 
 
 Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/1447H (13 Feb 2026); Royal Decree م/169 of 14/8/1447H), in force 180 days after gazette publication (Art. 61). It replaces the م/41 law of 1424H (Art. 59):
 - Economic rights last the author's life plus 50 years (Art. 22).
-- Moral rights include attribution (article not retrieved here).
+- Moral rights include attribution (article number unverified).
 - Quotation (Art. 27): short passages from a lawfully published work may be quoted into another work without permission, for a lawful purpose, only as far as needed, per custom, with source and author named. Advertising is not addressed; keep getting permission for modern verse in ads (cautious default).
 - Penalties (Art. 47): up to one year's prison and/or a fine up to SAR 1 million for the listed violations; doubled for a repeat within three years (Art. 48).
 
@@ -104,8 +104,6 @@ Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/144
 - [ ] One form per poem, and its checks (above) pass; verse on religion, the King, the state or tribes is serious in tone.
 
 ## Sources
-
-Source access check, 24 October 2026: the Asian Ethnology download and Shaqra University page returned 404. Their earlier evidence remains cited, but the meter-mapping and شيلة-definition claims were not reverified from those pages.
 
 Nabati meter names and mappings vary by source and region; confirm with the poet. Confirm competition names and seasons before citing them, and read Article 27 of the 2026 Copyright Law before relying on the quotation exception. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
 

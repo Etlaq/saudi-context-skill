@@ -9,7 +9,7 @@ National ID, Iqama, visitor, border, passport, GCC numbers; names, gender, natio
 - **Luhn over the 10 digits is de facto, not official.** Use it to catch typos with a calm message and keep an operator override.
 - Visitors take a separate path (passport, optionally border number) that skips the citizen or resident check.
 - **Identity-grade records take the legal name exactly as the document or issuer holds it.** Four parts in both scripts only where the issuer or its API requires them (Saudi ID data; the four-part convention is secondary-only). A foreign passport keeps its own structure: primary and secondary identifiers, or a primary identifier only (mononym), and possibly no Arabic name. Everything else takes one name in the script the user prefers.
-- **Don't photograph or copy ID documents by default:** collect the number and verify it with the issuer. A copy needs a law or a competent authority's request (PDPL Art. 28; `../../compliance/data-protection.md`).
+- **Don't photograph or copy ID documents by default:** collect the number and verify it with the issuer. Copying gate (PDPL Art. 28): Passport below.
 - Ask for gender and nationality only when the service needs them.
 
 ## Decision guide

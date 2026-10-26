@@ -2,7 +2,7 @@
 
 Regulators, providers and licences for clinics, hospitals, telehealth and health apps. Patient services (Sehhaty, Seha sick leave, 937, Seha Virtual Hospital): `../core/government-services.md` and `../core/everyday-life.md`. Employee health insurance: `../business/operations.md`; the insurance regulator: `../core/sources.md`. Health ads and wellness-app claims: `../business/marketing.md`. Health record fields and the sick-leave code: `../localization/fields/sector-records.md`. Hosting and personal data: `../compliance/data-protection.md`.
 
-Official pages checked 24 Oct 2026. Re-check licensing annexes, telecare rules, SFDA guidance versions and hospital transfers for each deliverable.
+Re-check licensing annexes, telecare rules, SFDA guidance versions and hospital transfers for each deliverable.
 
 ## Defaults
 
@@ -69,7 +69,7 @@ Pharmacy and laboratory annexes, health-data hosting, NPHIES integration, health
 
 ## Sources
 
-Verify on moh.gov.sa (licensing annexes, telecare), sfda.gov.sa (digital health guidance) and health.sa (clusters). Annex 30 and MDS-G027 were re-read on 25 Oct 2026; the other links were checked on 24 Oct 2026.
+Verify on moh.gov.sa (licensing annexes, telecare), sfda.gov.sa (digital health guidance) and health.sa (clusters).
 
 - MOH corporatisation: https://www.moh.gov.sa/ministry/vro/corporatization/pages/default.aspx ; Health Holding clusters (company site): https://www.health.sa/ar/clusters
 - MOH private health institutions law and regulations (PDF, 2019): https://www.moh.gov.sa/Documents/2019-09-30-002.pdf ; licensing annexes: https://www.moh.gov.sa/eservices/licences/pages/regulations-annexes.aspx

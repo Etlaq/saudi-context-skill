@@ -83,7 +83,7 @@ Register software, all **inferred** from Arts. 25 and 112 and the UBO Rules:
 - Entities key on the Unified National Number (prefix 7; `operations.md`).
 
 ### Beneficial ownership (UBO Rules)
-- Current rules: Minister of Commerce Decision 99 of 5/6/1447H, announced 8 Dec 2025, replacing the rules in force from 3 Apr 2025 (**unverified**: reported from MoC's announcement, which did not load on 25 Oct 2026; gazette publication and commencement not confirmed). Decision 186 below, which is on the gazette, already penalises missing the annual confirmation.
+- Current rules: Minister of Commerce Decision 99 of 5/6/1447H, announced 8 Dec 2025, replacing the rules in force from 3 Apr 2025 (**unverified**: reported from MoC's announcement; gazette publication and commencement not confirmed). Decision 186 below, which is on the gazette, already penalises missing the annual confirmation.
 - Test, in order: a natural person with at least 25% ownership, direct or indirect; failing that, a person with control by other means; failing that, the relevant senior manager or board member (MoC guide, **unverified**; the 2025 rules used the same 25%-then-control-then-manager sequence, secondary-only). A 25% threshold alone is incomplete.
 - Duties: disclose at incorporation, confirm annually and update changes. The register holds identity, nationality, birth and contact details, and the basis and date of ownership or control (MoC, Feb 2026, **unverified**). Deadlines under Decision 99 were not confirmed: the 15-day update and the confirmation in the 30 days before the registration anniversary come from the 2025 rules (**unverified**).
 - Scope under the 2025 rules: every company registered in KSA except listed JSCs, wholly state-owned companies, companies in bankruptcy liquidation and those exempted by ministerial decision (secondary-only; not re-checked against Decision 99).
@@ -134,9 +134,9 @@ Article references below: **verify**.
 
 ## Sources
 
-Verify on the Arabic Companies Law (Bureau of Experts, laws.boe.gov.sa; MoC, mc.gov.sa), MoC e-services and cma.gov.sa. The MISA-hosted English translation and the MoC regulation pages returned HTML or errors on 24 Oct 2026. Research record: `research/reports/Saudi stocks and company ownership.md`.
+Verify on the Arabic Companies Law (Bureau of Experts, laws.boe.gov.sa; MoC, mc.gov.sa), MoC e-services and cma.gov.sa. Research record: `research/reports/Saudi stocks and company ownership.md`.
 
-- Companies Law, English translation: https://gccbdi.org/sites/default/files/content-files/Resources/Governance%20%26%20Director%20Information/KSA/Company%20Law%202022%20-%20(English).pdf ; Bureau of Experts translation (MISA, unreachable): https://misa.gov.sa/app/uploads/2025/07/Companies-Law.pdf
+- Companies Law, English translation: https://gccbdi.org/sites/default/files/content-files/Resources/Governance%20%26%20Director%20Information/KSA/Company%20Law%202022%20-%20(English).pdf ; Bureau of Experts translation (MISA): https://misa.gov.sa/app/uploads/2025/07/Companies-Law.pdf
 - MoC entry-into-force notice: https://mc.gov.sa/en/mediacenter/News/Pages/04-01-23-01.aspx ; shareholder e-service: https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=150 ; SJSC incorporation: https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=94
 - CMA debt crowdfunding (Sep 2025): https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3862.aspx ; Offer Rules 11/2025: https://cma.gov.sa/en/RulesRegulations/Regulations/Documents/Rules_on_the_offer_of_securities_and_continuing_obligations_11_2025_EN.pdf
 - Implementing Regulations (Arts. 34, 51, 52): https://www.uqn.gov.sa/details?p=21325

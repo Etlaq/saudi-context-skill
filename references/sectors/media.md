@@ -2,7 +2,7 @@
 
 Licences and permits for media outlets, audiovisual production, podcasts, filming, films and games. Advertising content and the Mawthooq influencer licence: `../business/marketing.md`. Creator briefs, disclosure, shot lists and community moderation: `../business/content-production.md`. Dress, symbols, sect and tribe in published content (GAMR's Sept 2025 rules): `../business/business-culture.md`. Filming members of the public: `../business/business-culture.md` (Public Decency). Authority names and domains: `../core/government-directory.md`.
 
-The General Authority for Media Regulation (GAMR, الهيئة العامة لتنظيم الإعلام) regulates media; the Ministry of Culture's Abdea platform (أبدع) handles cultural licences. Re-check service conditions and fees for each deliverable. JavaScript pages exposed only titles on 25 Oct 2026; details below retain the 24 Oct 2026 check and **verify** label.
+The General Authority for Media Regulation (GAMR, الهيئة العامة لتنظيم الإعلام) regulates media; the Ministry of Culture's Abdea platform (أبدع) handles cultural licences. Re-check service conditions and fees for each deliverable; details below carry **verify**.
 
 ## Defaults
 
@@ -57,7 +57,6 @@ Ask whether content mixes editorial and paid promotion or filming covers several
 
 ### Common mistakes
 - Treating a social-media account as a media licence or calling podcasts "unregulated".
-- Skipping separate ad, location and Saudi-rating checks above.
 - Calling every gamr.gov.sa address unofficial; E'lam is official.
 
 ## Check before delivering

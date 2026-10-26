@@ -98,7 +98,7 @@ Tone and register: `../language/dialects.md`, `../language/communication-default
 - Turn off native form validation (the `novalidate` attribute; `noValidate` in JSX) and render your own messages; native bubbles follow the browser language, not the page.
 - **Units:** metric throughout. Arabic labels: كم، م، سم، كجم، جم، لتر، °م، م². Put the number, isolated, before the unit: `<bdi>120</bdi> م²`.
 - Sort with an Arabic collator (`Intl.Collator('ar')` in JS, or ICU collation for `ar` elsewhere), not code-point order.
-- **Review** (`../language/dialects.md`): without a fluent Saudi reviewer, say so, list the strings that most need one (legal, payment, error, dialect) and label machine-translated Arabic unreviewed.
+- **Review** per `../language/dialects.md`; list the strings that most need it (legal, payment, error, dialect) and label machine-translated Arabic unreviewed.
 - **Status and dialog patterns** (**product default** from a Saudi app's specification or UX review): confirmation «تم + verbal noun» (e.g. «تم الحفظ»), progress «جارٍ + verbal noun» (e.g. «جارٍ الحفظ»), dialog titles as a verbal noun with «؟» («إيقاف التجديد؟»). Buttons on sensitive confirmations name the exact effect («أوقف تذكيرات هذا الجهاز») rather than «موافق». Errors say what happened, what didn't change and what to do: «لم يُحفظ. لم يتغير شيء. أعد المحاولة.»
 - **Gender in UI strings** (**product default** from a Saudi app's specification or UX review): generic masculine is acceptable for second-person address only. First-person strings are written neutrally; strings about a named third person carry masculine and feminine variants (يأكل / تأكل، انضمّ / انضمّت) chosen by that person's declared gender.
 - **Separators:** in Arabic running text, use «،» and words; "·" and dash-separated lists read as untranslated layout.
@@ -114,7 +114,7 @@ Only a backend or provider confirmation marks a payment, booking, OTP or identit
 
 - **Native language switch:** a restart into a blank spinner reads as a crash. Restart into a branded splash, or switch in place.
 - **On-device `Intl`:** some mobile JS engines ship partial `Intl` data. Probe the numbering system, calendar and hour cycle on real devices, especially Android, before relying on them.
-- **Bilingual websites:** Arabic at `/` and English at `/en/` (or the reverse, chosen deliberately); reciprocal hreflang for each language plus `x-default` in the head and the sitemap; `og:locale` `ar_SA` for Arabic; an Arabic `alternateName` in structured data; a bilingual 404 marked `noindex`.
+- **Bilingual websites:** URL structure, hreflang and structured data: `search-and-discovery.md` (Web SEO).
 
 ## Check before delivering
 

@@ -9,7 +9,7 @@ Turn an app or product brief into researched, traceable requirements. This file 
 3. **Never invent proof.** No invented competitors, customers, testimonials, market sizes, prices, partners or compliance claims. Use placeholders for facts the product owner must supply and flag them as unresolved.
 4. **Keep unknowns as gates, not silent assumptions.** An unanswered question that changes the product stays a labelled conditional requirement, not a quietly picked default.
 5. **Preserve the user's intent.** The output is a proposed build specification for review. Flag every change to the business model; keep the original brief recoverable.
-6. **Search Arabic and English.** Translate the brief into query families in both languages; strip secrets, personal data, internal URLs and unpublished identifiers before public search. Record failed and blocked retrievals; many government sites block automated fetching (`../core/sources.md`, blocked sources).
+6. **Search Arabic and English.** Translate the brief into query families in both languages; strip secrets, personal data, internal URLs and unpublished identifiers before public search. Record failed and blocked retrievals; many government sites block automated fetching (`../core/sources.md`, Decision guide).
 
 ## Decision guide
 

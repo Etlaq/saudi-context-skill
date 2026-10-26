@@ -2,7 +2,7 @@
 
 Licensing and driver rules for delivery apps, last-mile fleets and couriers. Delivery promises, checkout and return logistics: `../business/sales-ecommerce.md`. Delivery and courier apps by name: `../business/consumer-apps.md`. A restaurant's delivery channel: `food-and-beverage.md`. National Address and short-address fields: `../localization/fields/contact-and-address.md`. Plates: `../localization/license-plates.md`. Summer midday work ban and HR for drivers: `../business/operations.md`. Heat and cold chain: `../core/country-primer.md`. Customs and VAT: `../compliance/tax-einvoicing.md`.
 
-The Transport General Authority (TGA, الهيئة العامة للنقل) licenses order delivery. Re-check licence conditions and phased regional driver rules for each deliverable. Licensing provisions in the scanned TGA PDF were checked visually on 25 Oct 2026; commencement and rollout remain unconfirmed.
+The Transport General Authority (TGA, الهيئة العامة للنقل) licenses order delivery. Re-check licence conditions and phased regional driver rules for each deliverable. Commencement and rollout remain unconfirmed.
 
 ## Defaults
 
@@ -34,7 +34,7 @@ Ask whether the business runs its own drivers or mixes Saudi freelancers with co
 - Gazetted commencement remains unverified.
 
 ### Drivers
-- TGA announced six delivery-sector decisions in January 2024 (SPA headline confirmed): non-Saudi drivers to work through light-transport companies, driver uniforms, face verification and motorcycle controls, phased over about 14 months. SPA did not display the decision text; these details are **secondary-only**.
+- TGA announced six delivery-sector decisions in January 2024 (SPA headline confirmed): non-Saudi drivers to work through light-transport companies, driver uniforms, face verification and motorcycle controls, phased over about 14 months. Only the headline is on SPA; these details are **secondary-only**.
 - Regional rollout by 2026 is **unverified**; confirm with the client or TGA.
 - Build driver onboarding so identity checks, uniform and vehicle type are configurable per region and date (inferred).
 
@@ -55,7 +55,6 @@ Ask whether the business runs its own drivers or mixes Saudi freelancers with co
 - Delivery volumes and app share: `../business/sales-ecommerce.md` and `../business/consumer-apps.md`.
 
 ### Common mistakes
-- Skipping the licence or regional driver checks above.
 - Promising same-hour delivery at summer midday or breaching the outdoor-work ban (`../business/operations.md`).
 - Collecting addresses without a short address or map pin.
 
@@ -73,6 +72,6 @@ Ask whether the business runs its own drivers or mixes Saudi freelancers with co
 
 Verify on tga.gov.sa (regulations, licences) and spa.gov.sa (announcements). Ask TGA or a licensed adviser about commencement, transition rules and any route not confirmed here.
 
-- TGA, implementing regulation for order delivery, board decision dated 24 Aug 2025 (scanned PDF, visually checked 25 Oct 2026; Art. 3 on p. 6 confirms the licensing conditions, 60-day restricted licence and 3-year term): https://www.tga.gov.sa/WebSiteFile/f1711830-fb1b-4569-a6c1-7f4778f9e02c
-- SPA, six regulatory decisions for the delivery sector (Jan 2024; headline only rendered): https://spa.gov.sa/N2034788
+- TGA, implementing regulation for order delivery, board decision dated 24 Aug 2025 (scanned PDF; Art. 3 on p. 6: licensing conditions, 60-day restricted licence and 3-year term): https://www.tga.gov.sa/WebSiteFile/f1711830-fb1b-4569-a6c1-7f4778f9e02c
+- SPA, six regulatory decisions for the delivery sector (Jan 2024): https://spa.gov.sa/N2034788
 - Unverified: commencement date, regional rollout of driver rules, own-fleet and parcel-courier licensing, freight.

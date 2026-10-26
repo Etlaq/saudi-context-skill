@@ -158,7 +158,7 @@ Plurals. One key, all six branches, one register (plain MSA for UI). Examples ar
 }"
 ```
 
-- Test values: 0 zero, 1 one, 2 two, 3 and 10 few, 11 and 99 many, 100–102 other, **103 few, 111 many**, 1.5 other. Few and many follow `n % 100`, not a ceiling at 99 (CLDR; checked with `Intl.PluralRules("ar")`, Bun, 2026-10-24).
+- Test values: 0 zero, 1 one, 2 two, 3 and 10 few, 11 and 99 many, 100–102 other, **103 few, 111 many**, 1.5 other. Few and many follow `n % 100`, not a ceiling at 99 (CLDR).
 - Prefer «منتج واحد» and «منتجان» in full sentences. Compact numeric labels need their own grammar and screen review. Don't use one number-plus-singular template for every count.
 - An explicit `=0 {…}` branch overrides `zero`; use one or the other.
 - `#` formats with the locale's numbering system: bare `ar` or `ar-SA` prints ٣. Construct the formatter with `ar-SA-u-nu-latn` or pass a preformatted string (digit default: `../localization/arabic-ui.md`).
@@ -216,6 +216,6 @@ Re-check the CLDR plural chart after runtime or CLDR upgrades and your i18n libr
 - CLDR language plural rules (Arabic): https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html
 - ICU User Guide, Formatting Messages: https://unicode-org.github.io/icu/userguide/format_parse/messages/
 - FormatJS, ICU message syntax: https://formatjs.github.io/docs/core-concepts/icu-syntax/
-- ISO 17100:2015, translation services (revision by a second linguist): https://www.iso.org/standard/59149.html (blocked automated fetch on 2026-10-24)
+- ISO 17100:2015, translation services (revision by a second linguist): https://www.iso.org/standard/59149.html
 - Transcreation for the Gulf: [Campaign ME](https://campaignme.com/how-transcreation-fixes-what-translation-breaks-in-global-campaigns/)
 - Microsoft Arabic (Saudi Arabia) Style Guide (terminology conventions): https://download.microsoft.com/download/5/6/d/56d1774f-ac3f-4ad9-80af-a6dfd5df419d/ara-sau-StyleGuide.pdf

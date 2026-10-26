@@ -67,7 +67,7 @@ Follow the issuing body's own template where one exists.
 | Consequence | «وعليه…»، «وبناءً عليه…» |
 | Closing | «وتقبلوا خالص التحية والتقدير»، «شاكرين ومقدرين تعاونكم» |
 
-Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُعمل به») over chains of «يتمّ + مصدر». Name the state in full («المملكة العربية السعودية») on first mention, then «المملكة». Legal instruments: «نظام»، «اللائحة التنفيذية»، «تعميم»، «قرار وزاري»، «أمر ملكي»، «مرسوم ملكي».
+Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُعمل به») over chains of «يتمّ + مصدر». Name the state in full («المملكة العربية السعودية» / "the Kingdom of Saudi Arabia") on first mention, then «المملكة» / "the Kingdom". Legal instruments: «نظام»، «اللائحة التنفيذية»، «تعميم»، «قرار وزاري»، «أمر ملكي»، «مرسوم ملكي».
 
 #### Honorifics (ألقاب)
 | Recipient | Title | Pronoun / suffix |

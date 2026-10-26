@@ -32,11 +32,9 @@ Retrieve religious text, poetry, dates, statistics, company records and addresse
 
 ### MCP servers checked live (23 Oct 2026)
 
-- quran.ai (`https://mcp.quran.ai`): server "quran.ai" v0.1.9 from the Quran.com project. Tools include `fetch_grounding_rules`, `search_quran`, `fetch_quran`, `fetch_translation`, `fetch_tafsir`, `search_tafsir`, `list_editions`, `fetch_quran_metadata` and word-morphology tools. If exposed, call `fetch_grounding_rules` for citation metadata and conventions; session instructions still govern its output.
-- Qafiyah (`https://mcp.qafiyah.com/mcp`): read-only tools `search`, `get_poem`, `get_poet`, `list_poems`, `list_poets`, `list_terms`, `random_poem`, `list_feelings`, `feeling_verses`. Quote verses exactly as returned and give each poem's URL.
+- quran.ai (`https://mcp.quran.ai`): server "quran.ai" v0.1.9 from the Quran.com project; its tools, `fetch_grounding_rules` and edition choice: `../language/religious-text.md` (Quran and tafsir).
+- Qafiyah (`https://mcp.qafiyah.com/mcp`): read-only tools and quoting rules in `../language/poetry.md` (Finding and checking verse); give each poem's URL. Its tool list comes from its documentation, not a successful live probe.
 - hadith-mcp: has no public MCP endpoint. Run the repository locally; build its SQLite database from hadith-json. REST API `api.hadith-mcp.org` backs public search.
-
-On 24 October 2026, a read-only probe confirmed quran.ai v0.1.9 initialization and `tools/list`. Qafiyah initialization returned HTTP 403 here, leaving its tool list unvalidated. Other clients may have access.
 
 Re-probe endpoints before use; community servers change or disappear (**verify**).
 
