@@ -1,6 +1,6 @@
 # Communication by channel
 
-Tone and conventions per channel: government, B2B, consumer, social, service, transactional, one-to-one.
+Tone and conventions per channel.
 
 ## Defaults
 
@@ -9,7 +9,7 @@ Tone and conventions per channel: government, B2B, consumer, social, service, tr
 - Consumer tone: use familiar language and situations that fit the audience; keep humour light.
 - Service tone: return greetings («وعليكم السلام»), explain the next step and respond promptly. Mirror the customer's language and register; use their name and title when known.
 - Transactional messages: short neutral MSA (or bilingual), state the purpose, Western digits for codes.
-- Humour stays observational, aimed at everyday life, and national feeling comes from green and heritage cues. Off-limits topics, plus the flag, emblem and leaders' images: `../business/business-culture.md`. Humour mechanics: `copywriting.md`.
+- Humour stays observational, aimed at everyday life; national feeling comes from green and heritage cues. Off-limits topics, flag, emblem and leaders' images: `../business/business-culture.md`. Humour mechanics: `copywriting.md`.
 - Respect the rhythm (`../core/calendar-time.md`): send outside Friday midday prayer and Maghrib/iftar; shift sends later in Ramadan.
 
 ## Decision guide
@@ -23,7 +23,7 @@ Tone and conventions per channel: government, B2B, consumer, social, service, tr
 | Transactional SMS / OTP / push | Arabic or bilingual | Short MSA | Neutral, explicit | Gregorian |
 | Marketing push / SMS | Arabic first | Neutral Saudi spoken (`copywriting.md`) | Warm, brief | Gregorian; occasions by name |
 
-Use MSA for notices and obligations, with active or passive voice as the sentence needs. Conversational campaigns can use dialect. In service recovery, acknowledge the problem, act and confirm the outcome in writing.
+Use MSA for notices and obligations (active or passive as the sentence needs); conversational campaigns can use dialect. In service recovery, acknowledge the problem, act and confirm the outcome in writing.
 
 **Ask the user when:** brand voice is unknown; audience region, gender or nationality mix is unknown; the piece is for a government entity; content involves a promotion, influencer, health/financial/property claim, or SMS marketing; leaders, state symbols or official entities would appear.
 
@@ -75,7 +75,7 @@ Use MSA for notices and obligations, with active or passive voice as the sentenc
 Keep the Arabic message within one UCS-2 segment (70 characters; `copywriting.md`); send the English version separately to English-language users rather than both in one message.
 - Payment OTPs name the amount and merchant. Emails: Arabic block first (`dir="rtl"`), subject in the user's language. Apply SMS-style quiet hours to marketing pushes too.
 - OTP (**product default** from a Saudi app's specification or UX review): 6 digits, stored hashed, 5-minute expiry, 5 attempts, 3 sends per 15 minutes, through a Saudi SMS provider with the sender name registered before launch.
-- Errors from the backend carry a code; the app renders the message in the user's language.
+- Backend errors carry a code; the app renders the message in the user's language.
 
 ### One-to-one business communication
 - Email: open «السلام عليكم ورحمة الله وبركاته،» then «أرجو أن تكونوا بخير.»; use titles and the respectful plural; ask softly («نأمل التكرم بـ…»); close «وتقبلوا خالص التحية والتقدير». In English, "Dear Eng. Khalid," and "Kindly…" are common conventions.
@@ -96,14 +96,13 @@ Scheduled maintenance, Sunday 01:00–03:00:
 
 ## Check before delivering
 
-- [ ] Arabic-first, natively written; conversational vocabulary passes the `dialects.md` checks.
-- [ ] Each channel matches its Defaults tone: ads warm, government and legal text free of dialect, emoji and jokes.
+- [ ] Arabic-first, natively written; conversational vocabulary passes the `dialects.md` checks; each channel matches its Defaults tone (government and legal text free of dialect, emoji and jokes).
 - [ ] Idioms recreated in Arabic; openers are full greetings, not "Hi [Name]!"; the November sale is «الجمعة البيضاء», not "Black Friday".
 - [ ] Honorifics, acronyms and entity names are real and current.
 - [ ] Every discount, influencer post and promotional SMS notes its licence or consent requirement.
 - [ ] Every printed fee, hotline number and URL is checked against its source.
 - [ ] Marketing sends miss Friday prayer and iftar and follow Ramadan quiet hours.
-- [ ] Decisions are confirmed in writing; a voice note is hard to authenticate and quote, so it isn't the confirmation (threshold for signed documents: `../business/business-culture.md` Contracts).
+- [ ] Decisions are confirmed in writing, not by voice note (threshold for signed documents: `../business/business-culture.md` Contracts).
 
 ## Sources
 

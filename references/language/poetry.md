@@ -1,6 +1,6 @@
 # Poetry (شعر)
 
-Saudi verse forms, quoting and display, and the limits of generated verse. Poetry appears in official speeches, competitions and popular performance. Check meter and attribution before publication.
+Saudi verse forms, quoting and display, and the limits of generated verse. Check meter and attribution before publication.
 
 ## Defaults
 
@@ -34,7 +34,7 @@ Saudi verse forms, quoting and display, and the limits of generated verse. Poetr
   - الصخري and other named meters: no reliable mapping. الوافر، الكامل، المضارع، المنسرح and الخفيف are reported absent from modern Najdi verse.
   - المروبع is a stanza form, not a meter.
 - Rhyme in Nabati: each بيت usually carries two rhymes (القافيتين): the صدر has one rhyme and the عجز another, both held through the poem. محسن الهزاني is credited with popularising it.
-- الشيلة: Nabati verse chanted without instruments (دون معازف) by a منشد with a chorus. Studio layering is the modern commercial style. The منشد is often better known than the poet. The sound of weddings, sport, National Day and social video; it needs a poet and a منشد.
+- الشيلة: Nabati verse chanted without instruments (دون معازف) by a منشد with a chorus. Studio layering is the modern commercial style. The منشد is often better known than the poet. The sound of weddings, sport, National Day and social video; needs a poet and a منشد.
 - المحاورة / القلطة: improvised duelling verse between two poets, each answering in the same meter and rhyme, usually within minutes. Leave it to performers.
 - العرضة النجدية: the sword dance of two facing rows of men with chanted poetry and drums, inscribed by UNESCO in 2015; central to Founding Day and royal occasions. Regional variants exist in the south (**secondary-only**).
 
@@ -47,7 +47,7 @@ Terms: البيت (line), الصدر (first half), العجز (second half), ا�
 - Competitions: «معلقة 45» (Literature, Publishing and Translation Commission; فصيح، نبطي and free verse; broadcast on القناة الثقافية; check whether it is the same programme as the next entry), the Ministry of Culture's «المعلقة», and «شاعر عكاظ» at the Souq Okaz festival in Taif (relaunched 2007). Million's Poet is Emirati (Abu Dhabi), not Saudi.
 - Citable historic Nabati poets: حميدان الشويعر، محسن الهزاني، محمد بن لعبون.
 - Religious and national themes are serious ground: keep verse on religion, the King, the state or tribes out of humour, parody and commercial puns.
-- Tribal and regional pride is a common Nabati theme; in brand content, praise the nation and its people rather than one tribe or region.
+- Tribal and regional pride is a common Nabati theme; in brand content praise the nation and its people, not one tribe or region.
 
 ### Checking AI-written verse
 
@@ -55,7 +55,7 @@ Evidenced:
 - Broken meter: lines rhyme but do not scan in the claimed meter.
 - Fabricated or wrong attribution: invented lines credited to real poets, or real lines credited to the wrong one.
 
-Seen in practice (not yet studied):
+Seen in practice (not studied):
 - Unstable rhyme: the روي drifts between letters, or ـة/ـه/ـا endings are treated as rhyming.
 - Mixed forms: Nabati vocabulary in a فصيح poem, or MSA case endings in a Nabati one.
 - Cliché stacks: «يا وطني»، «المجد»، «الشموخ»، «العز»، «رايتنا تعانق السماء» in every line with no image of its own.
@@ -99,17 +99,15 @@ Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/144
 
 ## Check before delivering
 
-- [ ] Every published poem is real and attributed (checked against a diwan or the poet's official source) or written by a named human poet.
-- [ ] Permission is recorded for any poem by a poet who died less than 50 years ago or is living.
+- [ ] Every published poem is real and attributed (checked against a diwan or the poet's official source) or by a named human poet; permission is recorded for any poet living or dead less than 50 years.
 - [ ] AI-drafted metered verse is labelled a draft with **[verify meter]**, with form, meter and scansion stated; metered فصيح drafts were run through a scansion tool. A قصيدة نثر is labelled as one.
-- [ ] One form per poem; the checks for that form (above) pass.
-- [ ] Verse on religion, the King, the state or tribes is serious in tone.
+- [ ] One form per poem, and its checks (above) pass; verse on religion, the King, the state or tribes is serious in tone.
 
 ## Sources
 
-Source access check, 24 October 2026: the Asian Ethnology download and Shaqra University page returned 404. Their earlier evidence remains cited here, but the meter-mapping and شيلة-definition claims were not reverified from those pages in this review.
+Source access check, 24 October 2026: the Asian Ethnology download and Shaqra University page returned 404. Their earlier evidence remains cited, but the meter-mapping and شيلة-definition claims were not reverified from those pages.
 
-Nabati meter names and mappings vary by source and region; confirm them with the poet. Confirm competition names and seasons before citing them, and read Article 27 of the 2026 Copyright Law before relying on the quotation exception. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
+Nabati meter names and mappings vary by source and region; confirm with the poet. Confirm competition names and seasons before citing them, and read Article 27 of the 2026 Copyright Law before relying on the quotation exception. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
 
 - Year of Arabic Poetry 2023: https://www.aljazeera.net/culture/2023/2/9/احتفاء-بقيمته-المحورية-في-الثقافة ; https://aawsat.com/node/4761411
 - Nabati poetry and meters: https://ar.wikipedia.org/wiki/شعر_نبطي ; https://sotor.com/بحور-الشعر-النبطي/ (secondary-only) ; Asian Ethnology: https://asianethnology.org/article/1016/download

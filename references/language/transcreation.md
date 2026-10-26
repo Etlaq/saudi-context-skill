@@ -1,10 +1,10 @@
 # Transcreation, brand voice and terminology
 
-When to transcreate, translate faithfully or skip English, plus the brand voice guide, termbase, UI string catalogs and machine drafts. Register: `dialects.md`; channel tone: `communication-defaults.md`; lines and formulas: `copywriting.md`; tells: `arabic-slop.md`; RTL, digits and bidi: `../localization/arabic-ui.md`.
+Transcreate, translate faithfully or skip English; brand voice guide, termbase, UI string catalogs, machine drafts. Register: `dialects.md`; channel tone: `communication-defaults.md`; lines and formulas: `copywriting.md`; tells: `arabic-slop.md`; RTL, digits and bidi: `../localization/arabic-ui.md`.
 
 ## Defaults
 
-- Pick the mode before writing: transcreate, translate faithfully, or write Arabic first (Decision guide). One asset can mix modes: a transcreated ad over a faithfully translated offer condition.
+- Pick the mode before writing (Decision guide). One asset can mix modes: a transcreated ad over a faithfully translated offer condition.
 - **Transcreate from a brief, not from the English sentence.** The writer gets audience, register and the one feeling or action; the English line is reference only.
 - Every Arabic deliverable ships with a back-gloss for non-Arabic reviewers, and native Saudi review before launch (`dialects.md`).
 - Fill the brand voice guide and the termbase once per brand, before the first batch of copy; every later string follows them.
@@ -46,7 +46,7 @@ When to transcreate, translate faithfully or skip English, plus the brand voice 
 
 ### Brand voice guide template
 
-Fill once per brand; store it beside the termbase.
+Fill once per brand; store beside the termbase.
 
 ```
 دليل صوت العلامة — Brand voice guide
@@ -92,7 +92,7 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 
 ### Termbase
 
-Columns: English, Saudi product Arabic, avoid, note. "Avoid" lists calques, loanwords and non-Saudi forms for UI and written copy; some are fine in speech. **[verify]** here marks a term choice for native review. Terms shared with `../localization/arabic-ui.md` (Saudi UI vocabulary) follow that file.
+"Avoid" lists calques, loanwords and non-Saudi forms for UI and written copy; some are fine in speech. **[verify]** marks a term choice for native review. Terms shared with `../localization/arabic-ui.md` (Saudi UI vocabulary) follow that file.
 
 | English | Saudi product Arabic | Avoid | Note |
 |---|---|---|---|
@@ -143,7 +143,7 @@ Columns: English, Saudi product Arabic, avoid, note. "Avoid" lists calques, loan
 
 ### UI string localisation
 
-Plural categories and traps, one key per sentence, bidi isolation and digit pinning are owned by `../localization/arabic-ui.md`; this is the worked catalog form.
+Plural categories and traps, one key per sentence, bidi isolation and digit pinning: `../localization/arabic-ui.md`; this is the worked catalog form.
 
 Plurals. One key, all six branches, one register (plain MSA for UI). Examples are shown wrapped; in a JSON catalog the value is one line (or uses `\n`).
 
@@ -176,11 +176,11 @@ Gender. In order of preference:
    ```
 4. Generic masculine for second-person CTAs (`dialects.md`, `../localization/arabic-ui.md` gender default). Avoid slash forms («عزيزي/عزيزتي»، «سجّل/ي») in consumer copy.
 
-No concatenation. `"Delivered by " + name + " on " + date` cannot agree in Arabic and may need a different order; write one key with `{name}` and `{date}` and let the translator move them. Keep each plural or gender-dependent message in a complete translation unit.
+No concatenation. `"Delivered by " + name + " on " + date` cannot agree in Arabic and may need a different order; write one key with `{name}` and `{date}` so the translator can move them. Keep each plural or gender-dependent message in a complete translation unit.
 
 Placeholders. Named, not positional (`{name}`, not `%s`); describe each one in the key's note. LTR values inside Arabic (codes, emails, order IDs, Latin brand names) need isolation at render time: `../localization/arabic-ui.md` (Bidi).
 
-Length. Budget extra width for Arabic (`copywriting.md`, "Space"); give translators the character limit for buttons, tabs and push titles in the key note.
+Length. Budget extra width (`copywriting.md`, "Space"); put character limits for buttons, tabs and push titles in the key note.
 
 Keys and context notes. Keys name the place and purpose (`checkout.payButton`, `orders.empty.title`). Each key carries a note for the translator:
 ```
@@ -188,26 +188,25 @@ checkout.payButton  "Pay {amount}"
   note: button, max 18 chars; {amount} is a preformatted SAR price with the riyal sign; imperative or مصدر per voice guide
 ```
 
-Screenshots for review. The reviewer approves strings on screens, in RTL, at the smallest supported width, with every plural branch and both genders rendered; reading a spreadsheet misses truncation, bidi and agreement errors.
+Screenshots for review. Approve strings on screens, in RTL, at the smallest supported width, with every plural branch and both genders rendered; a spreadsheet misses truncation, bidi and agreement errors.
 
 ### Machine translation and LLM drafts
 
 - Allowed as a first draft for UI, help content and internal text, and as a source of options for marketing lines.
-- Every draft passes the `arabic-slop.md` pass, the termbase and the voice guide, then a native Saudi check. Label unreviewed machine Arabic as such (`../localization/arabic-ui.md`, Review).
+- Every draft passes `arabic-slop.md`, the termbase and the voice guide, then a native Saudi check. Label unreviewed machine Arabic as such (`../localization/arabic-ui.md`, Review).
 - Never ship legal, financial-disclosure, health or tax text from a machine draft without qualified human review; this skill is orientation, not legal advice.
 - Feed the model the brief, the voice guide and the termbase, not only the English line; ask for options, not one "translation".
 - Check numbers, prices, dates and names against the source after every machine pass: models drop or invent them.
 
 ## Check before delivering
 
-- [ ] Each asset has a mode (transcreate, faithful, Arabic first) that matches the Decision guide; legal and invoice text is faithful and reviewed.
+- [ ] Each asset has a mode matching the Decision guide; legal and invoice text is faithful and reviewed.
 - [ ] Transcreated lines come from an intent brief; each carries a back-gloss and a "what changed" note.
-- [ ] The brand voice guide exists and the copy follows its register, address form, dialect level, emoji, Arabizi and numeral rules; no «حضرتك».
+- [ ] The brand voice guide exists and the copy follows its register, address form, dialect level, emoji, Arabizi and numeral rules; no «حضرتك»; machine drafts passed `arabic-slop.md` and native review.
 - [ ] Terms match the termbase; any [verify] term was checked by a native reviewer or stays flagged.
 - [ ] Every count string has all six plural branches in one register, tested at 0, 1, 2, 3, 11, 100, 103, 111; `#` prints the product's digit set.
 - [ ] No concatenated sentences; placeholders named and noted; LTR values isolated.
 - [ ] Gender handled by neutral wording or `select` with a neutral `other`.
-- [ ] Machine drafts passed `arabic-slop.md` and native review; none shipped as legal text unreviewed.
 - [ ] Strings reviewed on RTL screenshots, within each field's length limit.
 
 ## Sources

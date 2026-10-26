@@ -1,8 +1,8 @@
 # Saudi glossary: terms agents misread
 
-Saudi administrative terms, everyday words, service formulas, abbreviations and false friends that machine translation and LLM drafts get wrong. Tables only define the word and its trap; the rule behind each term lives in the owner file the row points to.
+Saudi administrative terms, everyday words, service formulas, abbreviations and false friends that machine translation and LLM drafts get wrong. Tables define the word and its trap; the rule lives in the owner file the row points to.
 
-How current is this: word meanings, politeness formulas, abbreviations and false friends are stable over years. Programme names, slogans and themed years change annually and carry a label; platform and authority mandates change with reorganisations (`../core/government-directory.md`). Colloquial rows tagged [verify] need a native Saudi reviewer, ideally from the target region.
+Currency: word meanings, politeness formulas, abbreviations and false friends are stable over years. Programme names, slogans and themed years change annually and carry a label; platform and authority mandates change with reorganisations (`../core/government-directory.md`). Colloquial rows tagged [verify] need a native Saudi reviewer, ideally from the target region.
 
 ## Defaults
 
@@ -173,7 +173,7 @@ Usage rules (where it is allowed): `copywriting.md`; keyword variants: `../local
 | 8 | ق said /g/, or غ | 8al (قال) | Writers differ: a Saudi corpus study records 8 for ق said /g/ and 3' for غ (secondary-only). Accept both readings in search |
 | 9 | ص | 9a7 (صح) | Gulf and Saudi (secondary-only); 9' = ض |
 
-Where it appears: usernames, hashtags, gaming, youth chat and search queries. Never in UI, customer service or official text.
+Appears in usernames, hashtags, gaming, youth chat and search queries; never in UI, customer service or official text.
 
 ### False friends and common mistranslations
 
@@ -193,21 +193,15 @@ Where it appears: usernames, hashtags, gaming, youth chat and search queries. Ne
 
 ### Common mistakes
 
-- Treating «كفيل» as a current legal role or translating the SME programme «كفالة» as sponsorship.
-- Reading «الرقم الموحد» in an ad as a company ID, or a letterhead UNN as a phone number.
-- Reading «م» after a time as ميلادي, or «م.» before a name as a date.
-- Rendering «منافسة» as competition, «نظام» as system, «مؤسسة» as foundation in contracts and summaries.
-- Calling Saudi coffee "Arabic coffee" in Saudi-facing copy, or mixing Founding Day and National Day slogans.
 - Using demeaning words for workers: write «عاملة منزلية» not «خدّامة», and «سائق» not «دريول».
-- Turning «واسطة» or «هياط» into playful marketing hooks.
-- Writing Arabizi in UI or official copy.
+- Treating «كفيل» as a current legal role, translating «كفالة» (SME programme) as sponsorship, or reading «الرقم الموحد», «م» and «م.» without context (see the tables).
+- Calling Saudi coffee "Arabic coffee", mixing Founding Day and National Day slogans, or turning «واسطة» or «هياط» into marketing hooks.
 
 ## Check before delivering
 
-- [ ] Every administrative term has its Saudi sense (statute, deed, tender, circular), not the dictionary one.
-- [ ] Ambiguous abbreviations (م، ص، الرقم الموحد) are read from position and context.
+- [ ] Administrative terms carry their Saudi sense (statute, deed, tender, circular); ambiguous abbreviations (م، ص، الرقم الموحد) are read from position and context.
 - [ ] Colloquial words appear only in conversational copy, and regional words only for that region; [verify] rows were reviewed by a native Saudi speaker or listed for review.
-- [ ] كفيل appears only as history or quoted speech; current transfer rules come from `../business/operations.md`.
+- [ ] كفيل appears only as history or quoted speech; current transfer rules: `../business/operations.md`.
 - [ ] Slogans and themed years are the current ones from their owner; «همة حتى القمة» appears only as a past National Day identity.
 - [ ] No offensive or demeaning slang.
 

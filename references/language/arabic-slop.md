@@ -1,15 +1,15 @@
 # Editing generated Arabic
 
-Patterns to check in generated or translated Arabic page content, UI and copy. Register: `dialects.md`; formulas: `copywriting.md`; UI mechanics: `../localization/arabic-ui.md`.
+Tells to check in generated or translated Arabic page content, UI and copy. Register: `dialects.md`; formulas: `copywriting.md`; UI mechanics: `../localization/arabic-ui.md`.
 
-Practitioner observation (a Saudi agency and a press columnist, not reader research): AI Arabic draws complaints less for grammar than for tone: correct but cold, «ركيك», translated in feel. Two likely causes are English structures carried into Arabic and register drift.
+Practitioner observation (a Saudi agency and a press columnist, not reader research): AI Arabic draws complaints less for grammar than for tone: correct but cold, «ركيك», translated in feel. Likely causes: English structures carried into Arabic, and register drift.
 
 Evidence tags: **[A]** Arabic language authority, error manual or the Microsoft Saudi Arabic style guide; **[D]** measured in AI-text detection research; **[P]** practitioner or press; **[W]** practice only, no Arabic source found. [P] and [W] are practitioner observations, and [D] measures model output; none measures what Saudi readers prefer.
 
 ## Defaults
 
-- Draft in Arabic from the facts: what the product does, for whom, with which numbers. Then write the Arabic sentence. Never invent numbers, features, customers or reviews to fill a template; models do this readily.
-- Check sentence order. A verb-first sentence often makes an announcement direct: «أعلنت الشركة اليوم إطلاق…». Subject-first order is also valid when the subject is the topic or emphasis. Judge the sentence in context, rather than treating either order as proof of translation [A].
+- Draft from the facts: what the product does, for whom, with which numbers. Never invent numbers, features, customers or reviews to fill a template; models do this readily.
+- Check sentence order. A verb-first sentence often makes an announcement direct: «أعلنت الشركة اليوم إطلاق…». Subject-first order is also valid when the subject is the topic or emphasis. Judge in context; neither order proves translation [A].
 - Concrete over grand. A number, a place, a time or a named feature beats abstract praise.
 - Hold the register. Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English, and frontier models scored about half marks on an expert Saudi-dialect rubric in one 31-prompt benchmark [D]; that measures models, not readers. Name the region, then re-read every line for register (`dialects.md`).
 - **Judge clusters, not single words.** «تم»، «خلال»، «تواجد»، «اعتبر» and «يمكن» are normal in human Gulf prose. Review repeated patterns in context rather than rejecting a word on sight.
@@ -19,7 +19,7 @@ Evidence tags: **[A]** Arabic language authority, error manual or the Microsoft 
 
 ### Structural calques (best evidenced)
 
-English grammar in Arabic words. These are the tells Arabic editors and a criticism essay on «العربية الأعجمية» hosted by the Ministry of Culture name first (an essay, not a ministry language standard).
+English grammar in Arabic words: the tells Arabic editors and a criticism essay on «العربية الأعجمية» hosted by the Ministry of Culture name first (an essay, not a ministry language standard).
 
 | Tell | Slop | Rewrite | Tag |
 |---|---|---|---|
@@ -85,11 +85,11 @@ Detection research finds these overused in LLM Arabic compared with human text [
 | Throat-clearing | «لا يخفى على أحد»، «مما لا شك فيه» | Delete | [W] |
 | Stock metaphors | «حجر الزاوية»، «نسيج»، «منارة» | Literal wording | [W] |
 
-The [W] rows are calques of known English AI tells; no Arabic study lists them yet, but reviewers flag them in practice.
+The [W] rows are calques of known English AI tells; no Arabic study lists them yet, but reviewers flag them.
 
 ### Page content
 
-Generated landing pages share a template. Saudi brand sites use the clichés too (Salla's «الرائدة» and «شركاء النجاح», Foodics's «الحل الأمثل»), so "a Saudi site does it" is no defence. For product copy, prefer a supported detail and a register that fits the audience. Examples include Tamara «قسّم مدفوعاتك حتى 24 شهر!» (MSA agreement would be «24 شهرًا»), Tabby «ادفع على مهلك», Foodics «أكثر من 40,000 مطعم» («أكثر من» with a number is fine; the tell is «أكثر» plus an adjective).
+Generated landing pages share a template, and Saudi brand sites use the clichés too (Salla's «الرائدة» and «شركاء النجاح», Foodics's «الحل الأمثل»), so "a Saudi site does it" is no defence. Prefer a supported detail and a register that fits the audience. Examples: Tamara «قسّم مدفوعاتك حتى 24 شهر!» (MSA agreement would be «24 شهرًا»), Tabby «ادفع على مهلك», Foodics «أكثر من 40,000 مطعم» («أكثر من» with a number is fine; the tell is «أكثر» plus an adjective).
 
 | Section | Slop version | Better default |
 |---|---|---|
@@ -119,17 +119,15 @@ Run this on every Arabic deliverable:
 2. Count the density words: several in one paragraph means rewrite the paragraph around concrete verbs.
 3. Check sentence openings: mostly verbs or the subject the reader cares about, not a fronted adverbial or «إنّ» repeated.
 4. Count list items, cards and adjectives: the count matches the facts.
-5. Check register line by line against the requested register and region (`dialects.md`).
+5. Check register line by line against the requested register and region.
 6. In differentiating marketing claims, rewrite or cut any sentence that would fit a competitor unchanged; delete every number you cannot source. Functional UI text, required disclosures, legal and safety wording, factual specs and exact quotations are exempt.
 7. Read it aloud in the intended register. Conversational copy should sound natural to the audience; formal notices should remain formal.
 
 ## Check before delivering
 
 - [ ] The slop pass ran; every remaining tell has a reason.
-- [ ] Every claim is concrete and sourced: a number, place, time, feature or licence; nothing invented.
-- [ ] The register is the one asked for, in every line.
-- [ ] Digits follow `../localization/arabic-ui.md` (Western by default in digital).
-- [ ] Gender and dialect follow `dialects.md`.
+- [ ] Every claim is concrete and sourced; nothing invented.
+- [ ] Register, gender and dialect follow the request and `dialects.md` in every line; digits follow `../localization/arabic-ui.md` (Western by default in digital).
 - [ ] Published copy has been read by a native Saudi writer, or the delivery says it still needs that review.
 
 ## Sources

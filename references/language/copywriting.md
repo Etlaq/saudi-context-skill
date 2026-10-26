@@ -1,14 +1,14 @@
 # Saudi copywriting
 
-Use this reference to write Arabic ads, app copy, social posts, email, SMS, outdoor campaigns, voice-over scripts, proposals and press releases.
+For Arabic ads, app copy, social posts, email, SMS, outdoor, voice-over, proposals and press releases.
 
 ## Defaults
 
-1. Write in Arabic first and transcreate (workflow, brand voice and termbase: `transcreation.md`; worked examples: `../examples/`). Start from the insight and the offer and write the Arabic line from them. Translate literally only specs, legal text and UI strings that must match.
+1. Write in Arabic first and transcreate (workflow, brand voice, termbase: `transcreation.md`; examples: `../examples/`): start from the insight and offer. Translate literally only specs, legal text and UI strings that must match.
 2. Register (`dialects.md`): consumer copy (ads, social, apps, push) in neutral Saudi spoken Arabic; corporate, B2B, B2G, finance disclosures, legal and press releases in MSA. A Saudi spoken headline over an MSA body is fine; each line stays in one register.
 3. Lead with the concrete benefit in consumer copy (a number, a time, a price). B2B and B2G copy is measured: context first, then evidence, no hard sell.
-4. Keep headlines short enough for their placement. Two to six words is a useful starting point, not a quota. Use rhyme or parallel clauses only when they fit the meaning.
-5. Use generic masculine-singular imperatives (اطلب، سجّل). Switch to feminine for women-targeted brands, to plural for family or social posts, or use gender-neutral nouns («التسجيل مجاني»).
+4. Keep headlines short enough for their placement (two to six words is a starting point, not a quota). Use rhyme or parallel clauses only when they fit the meaning.
+5. Use generic masculine-singular imperatives (اطلب، سجّل); feminine for women-targeted brands, plural for family or social posts, or gender-neutral nouns («التسجيل مجاني»).
 6. Use Arabic punctuation and one numeral system per asset. The digit rule (Western by default in digital, Arabic-Indic as a deliberate choice, often in formal print) is in `../localization/arabic-ui.md`.
 7. **Build national feeling from green, heritage patterns and everyday cultural cues.** The flag, the state emblem, leaders' images or names, and religious or sectarian symbols stay out of commercial use (MoC decisions of 2022 and Nov 2024, **secondary-only**, **verify**; `../business/business-culture.md`).
 8. Use religious phrases sincerely, as genuine greetings and hopes ("Religious and cultural phrases").
@@ -30,21 +30,21 @@ Use this reference to write Arabic ads, app copy, social posts, email, SMS, outd
 | Religious season (Ramadan, Eid, Hajj) | Saudi spoken or MSA | Calmer, generous, sincere | Greetings first, offer second |
 
 **Ask the user when:**
-- the target region is unclear (national vs Hijaz-only vs Eastern Province), which changes vocabulary and dialect forms (`dialects.md`);
-- the audience gender or age skews strongly, which affects gendered imperatives, slang and Arabizi;
+- the target region is unclear (national vs Hijaz-only vs Eastern Province; changes vocabulary and dialect forms, `dialects.md`);
+- the audience gender or age skews strongly (gendered imperatives, slang, Arabizi);
 - the brand has an existing voice, an official Arabic name, or a set numeral style;
 - the copy uses an official occasion's slogan or identity (confirm the current year's guidelines);
-- the copy makes health, financial or comparative claims, or advertises a discount (a licence is needed; see "Seasonal copy").
+- the copy makes health, financial or comparative claims, or advertises a discount (licence needed; see "Seasonal copy").
 
 ## Core knowledge
 
 ### Principles
-- Saudi warmth. Hospitality words (حيّاك، يا هلا، أبشر، ولا يهمك) suit welcomes, confirmations and service recovery; payment errors stay plain. Coffee in commercial copy is «قهوة سعودية», not «قهوة عربية» (MoC direction, 2022; not usable as a trade name: `../business/business-culture.md` Coffee).
-- Rhythm and saj'. Short, parallel, lightly rhymed lines stick. Examples: «وفّر أكثر، وعيش أكثر» (*Save more, live more*); «اطلب بضغطة، ويوصلك بلحظة» (*Tap to order, here in a moment*) **[verify]**. Use one rhyme per line; forced saj' sounds dated.
-- Pride and identity. Local manufacturing, Saudi talent, cities and regions, and Vision 2030 ambition resonate. Celebrate achievement; leave politics out.
+- Saudi warmth. Hospitality words (حيّاك، يا هلا، أبشر، ولا يهمك) suit welcomes, confirmations and service recovery, not payment errors. Coffee in commercial copy is «قهوة سعودية», not «قهوة عربية» (MoC direction, 2022; not usable as a trade name: `../business/business-culture.md` Coffee).
+- Rhythm and saj'. Short, parallel, lightly rhymed lines stick. Examples: «وفّر أكثر، وعيش أكثر» (*Save more, live more*); «اطلب بضغطة، ويوصلك بلحظة» (*Tap to order, here in a moment*) **[verify]**. One rhyme per line; forced saj' sounds dated.
+- Pride and identity. Local manufacturing, Saudi talent, cities, regions and Vision 2030 ambition resonate; celebrate achievement, leave politics out.
 - Family and togetherness. «اللمّة»، «السفرة»، «المجلس»، «الربع» (friends) are emotional anchors.
 - Price wording. «علينا» (on us) and «بسعر يناسبك» are options to test; «رخيص» can imply poor quality in some contexts.
-- Humour is observational and self-aware: traffic, the heat, family group chats. Keep regions, tribes, accents, nationalities, religion and women out of the joke. Outside-in stereotype jokes (camels, oil, desert, heat as hardship) fail from a foreign brand even where Saudi creators make them land; don't translate English sarcasm or irony, brief a Saudi writer (**inferred**).
+- Humour is observational and self-aware: traffic, the heat, family group chats. Keep regions, tribes, accents, nationalities, religion and women out of the joke. Outside-in stereotype jokes (camels, oil, desert, heat as hardship) fail from a foreign brand even where Saudi creators land them; don't translate English sarcasm or irony, brief a Saudi writer (**inferred**).
 - Winning brand work: 2–4-word Arabic lines with one clear benefit, colloquial warmth, and a mascot or ownable colour, e.g. HungerStation's «قبل الكل» (*Before everyone*) and Mobily's «منك أقرب» (*Ever closer*).
 
 ### Religious and cultural phrases
@@ -71,7 +71,7 @@ Use this reference to write Arabic ads, app copy, social posts, email, SMS, outd
 
 Instalment copy describes payment timing; claim a saving only when a real discount or lower cost is substantiated.
 
-Microcopy patterns: say what happened, then what to do, and keep the user blameless.
+Microcopy: say what happened, then what to do, user blameless.
 - Error: «صار خطأ بسيط، جرّب مرة ثانية» / «حدث خطأ، يُرجى المحاولة مرة أخرى»
 - Payment failed, provider confirms no charge: «لم تكتمل عملية الدفع ولم يُخصم أي مبلغ» (*Payment didn't go through; nothing was charged*)
 - Payment pending or outcome unknown (timeout, no provider answer): «نتحقق من حالة الدفع، وسنُعلمك بالنتيجة. لا تُعِد المحاولة الآن» (*We're checking your payment and will let you know; don't retry yet*) **[verify]**. State refund timing only when confirmed by the provider and policy; states: `../business/sales-ecommerce.md`.
@@ -95,17 +95,17 @@ Microcopy patterns: say what happened, then what to do, and keep the user blamel
 | اطلب عرض سعر | اطلب عرض سعر | Request a quote (B2B) |
 | احجز عرضًا توضيحيًا | احجز عرضًا توضيحيًا | Book a demo (B2B) |
 
-Marketing CTA buttons: an imperative of 1–3 words with no full stop; in-app UI buttons take the verbal noun (`../localization/arabic-ui.md`). Keep one register per screen.
+Marketing CTA buttons: a 1–3-word imperative, no full stop; in-app UI buttons take the verbal noun (`../localization/arabic-ui.md`). One register per screen.
 
 ### Format notes
-Formats below are optional starting points; the facts set the number of benefits, bullets and outcomes.
+Optional starting points; the facts set the number of benefits, bullets and outcomes.
 - Product description: a hook line (Saudi spoken), then benefit bullets (as many as the product has), an MSA specs line, a trust line (delivery, returns) and a CTA.
 - App stores: name and subtitle carry the core benefit in Arabic. Keywords include both Saudi spoken and MSA synonyms (مقاضي، بقالة). Screenshots are RTL-mirrored with Arabic captions.
 - Email subjects: put the main words in the first ~35 characters; RTL truncation hides the end of the line.
 - SMS: Arabic uses UCS-2, so a single message is 70 characters (67 per concatenated segment). Put the brand name first. Sender ID and opt-out rules: `communication-defaults.md`.
-- Landing pages: section order and trust strip in `../business/marketing.md` (Landing pages); this file sets the lines: a benefit H1 in Saudi spoken Arabic, verb-first CTAs, an FAQ in MSA.
+- Landing pages: section order and trust strip in `../business/marketing.md` (Landing pages); lines here: benefit H1 in Saudi spoken Arabic, verb-first CTAs, FAQ in MSA.
 - OOH: headline at top-right (where the RTL eye starts), logo and CTA at bottom-left. Arabic dominant on bilingual boards.
-- Radio/VO: roughly 2–2.5 Arabic words per second, so a 30-second spot is about 60–70 words. Cast the voice dialect to match the audience; read the legal line in MSA.
+- Radio/VO: roughly 2–2.5 Arabic words per second (a 30-second spot is about 60–70 words). Match the voice dialect to the audience; read the legal line in MSA.
 - B2B one-pager (MSA): challenge → solution → quantified outcomes (as many as you can evidence) → why us (local team, local data hosting, ZATCA-ready, Saudization) → CTA.
 - Press release (MSA):
   1. Headline.
@@ -115,7 +115,7 @@ Formats below are optional starting points; the facts set the number of benefits
   5. A «نبذة عن [الشركة]» boilerplate, a media contact, and «-انتهى-».
   Add the Hijri date (هـ) for government-linked or religious-season news. Opening thanks such as «في ظل دعم القيادة الرشيدة» suit B2G or national announcements rather than product launches.
 
-Platform limits (indicative; check Ads Manager or the store console). Check each platform's character counter with the actual Arabic text. Keep necessary disambiguating marks and preview the result on a real device.
+Platform limits (indicative; check Ads Manager or the store console with the actual Arabic text). Keep necessary disambiguating marks and preview on a real device.
 
 | Platform | Limits (characters) |
 |---|---|
@@ -126,7 +126,7 @@ Platform limits (indicative; check Ads Manager or the store console). Check each
 | App Store | Name 30, subtitle 30 |
 | Google Play | Title 30, short description 80 |
 
-Space. Arabic often uses fewer words than English but needs more visual room, because Arabic fonts need a larger size and taller line-height. Budget roughly 20–30% extra width; line height is in `../localization/arabic-ui.md`.
+Space. Arabic uses fewer words than English but needs more room (larger font size, taller line-height). Budget roughly 20–30% extra width; line height: `../localization/arabic-ui.md`.
 
 ### Seasonal copy
 Dates are in `../core/calendar-time.md`. **Discount advertising needs a MoC licence**, shown with its scannable code and enforced around national days and sales (`../business/marketing.md`).
@@ -145,14 +145,14 @@ Dates are in `../core/calendar-time.md`. **Discount advertising needs a MoC lice
 | Imported occasions | Reframe, don't import (**inferred**) | «عروض الشتاء» rather than Christmas; gifting "for someone you love" rather than Valentine's romance; «ليلة رعب» **[verify]** rather than «هالوين» in Arabic headlines. Tiers: `../business/cultural-differences.md`. |
 | Bereavement | No campaign copy | Employer to employee: a short private message, «أعظم الله أجرك، وأحسن عزاءك، وغفر لميتك» (**secondary-only**), no emoji, no offer (**inferred**). |
 
-**Founding Day and National Day are separate occasions** with separate identities: the edition number, the "unification" framing and the National Day slogan belong to National Day only. Check the current year's official identity before using either; GEA publishes National Day guidelines for private-sector use, usually in August.
+**Founding Day and National Day are separate occasions** with separate identities: the edition number, the "unification" framing and the National Day slogan belong to National Day only. Check the current year's official identity before using either; GEA publishes National Day private-sector guidelines, usually in August.
 
 Ramadan product copy. Describe the plan, schedule or offer, never the person's observance: «هذه وجبات الخطة، وليست سجلًا لصيام المتدرب.» For apps that track fasting (**product default**): use إفطار for the fast-breaking meal and فطور for breakfast (in general MSA, «وجبة الإفطار» is also breakfast). Label provisional dates plainly («من المتوقع أن يبدأ رمضان في [التاريخ]. قد تتغير التواريخ بعد الإعلان الرسمي.») and give after-midnight times with the weekday and date («بعد منتصف الليل، في بداية يوم الثلاثاء.»). (Lines from one Saudi app's specification.)
 
 ### Typography and formatting
 - Punctuation: ، ؛ ؟ (code points: `../localization/arabic-ui.md`); ٪ and ٫ only with Arabic-Indic digits. Pick « » or " " per brand. No space before punctuation. One «!» at most; «…» is fine for a pause.
-- Tashkeel: add vowel marks only to disambiguate or fix pronunciation (سجّل، تسوّق). Choose one tanween style (مجانًا or مجاناً) and use it throughout. Check that marks aren't clipped at small sizes.
-- Kashida and tatweel (ـ): logos and display art only; it breaks search, copy-paste and screen readers in body text, UI and searchable text.
+- Tashkeel: vowel marks only to disambiguate or fix pronunciation (سجّل، تسوّق). One tanween style (مجانًا or مجاناً) throughout. Check marks aren't clipped at small sizes.
+- Kashida and tatweel (ـ): logos and display art only; it breaks search, copy-paste and screen readers in body text and UI.
 - Emphasis (Arabic has no letter case), fonts, layout and mirroring: `../localization/arabic-ui.md`.
 
 ### Brand names, loanwords, Arabizi
@@ -166,21 +166,17 @@ Ramadan product copy. Describe the plan, schedule or offer, never the person's o
 
 ## Check before delivering
 
-- [ ] Transcreated: English ideas recreated in Arabic ("Hungry for more?" → «باقي لك مكان للحلا؟», not «جائع للمزيد؟»).
-- [ ] Register by audience: consumer lines conversational («وصلكم الجديد!», not «يسرّنا أن نعلن عن توفّر…»); B2G and formal copy MSA without slang or emojis; one register per line (no «سوف» in a Saudi spoken sentence).
-- [ ] Saudi vocabulary: conversational lines pass the `dialects.md` checks.
+- [ ] Transcreated, not translated ("Hungry for more?" → «باقي لك مكان للحلا؟», not «جائع للمزيد؟»).
+- [ ] Register by audience: consumer lines conversational («وصلكم الجديد!», not «يسرّنا أن نعلن عن توفّر…»); B2G and formal copy MSA without slang or emojis; one register per line (no «سوف» in a Saudi spoken sentence); conversational lines pass the `dialects.md` checks.
 - [ ] Agreement: women-targeted copy uses feminine forms; non-human plurals take feminine singular («العروض متاحة»); MSA number-gender agreement checked.
 - [ ] Religious phrases and symbols follow "Religious and cultural phrases" and Default 7: no verses, sacred names, flag, emblem, Shahada or leader imagery used to sell.
-- [ ] Founding Day and National Day kept distinct, with this year's slogan checked.
 - [ ] Honorifics match rank (`dialects.md`): «معالي الوزير», not «سعادة الوزير».
 - [ ] Imagery reads as Saudi: Saudi dress, wardrobe at GAMR's Sept 2025 published-content standard, modest styling without intimacy, coffee served to the guest of honour or eldest first with the right hand, the finjan not filled to the brim, everyday scenes over desert-and-camel clichés.
-- [ ] Saudi coffee: «قهوة سعودية» / "Saudi coffee" in commercial copy.
 - [ ] Occasions and themed year: imported occasions reframed (White Friday, 21 March Mother's Day; no Christmas, Valentine's-romance or «هالوين» theming in mass creative); the current themed year checked (2026: Year of AI, SDAIA, **verify**), earlier years cited as history, official logos only within the owner's guidance.
 - [ ] Humour and buttons: no outside-in stereotype jokes, no literal English sarcasm, no confirm-shaming in decline buttons.
 - [ ] Licences: every advertised sale has an MoC licence; every creator a Mawthooq licence (`../business/marketing.md`).
-- [ ] Typography: Arabic punctuation, one numeral system, no tatweel in UI text, bidi correct around brand names, codes and prices.
-- [ ] Fits the platform: each field within its limit; the main message survives RTL truncation.
-- [ ] Uncertain lines marked **[verify]**; taglines and official slogans quoted only when confirmed.
+- [ ] Typography and fit: Arabic punctuation, one numeral system, no tatweel in UI text, bidi correct around brand names, codes and prices; each field within its limit; the main message survives RTL truncation.
+- [ ] Uncertain lines marked **[verify]**; taglines and official slogans quoted only when confirmed; Founding Day and National Day kept distinct with this year's slogan checked.
 
 ## Sources
 

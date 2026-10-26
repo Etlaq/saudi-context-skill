@@ -52,7 +52,7 @@ Follow the issuing body's own template where one exists.
                                          [الاسم]
                                          [التوقيع]
 ```
-- Use the title-based pronoun throughout («سعادتكم»، «معاليكم»، «سموكم») in place of a bare «أنتم».
+- Use the title-based pronoun throughout («سعادتكم»، «معاليكم»، «سموكم»), not a bare «أنتم».
 - The institution usually speaks in the first-person plural («نفيدكم»).
 - «وبعد:» and «،،،» are conventions; modern e-correspondence often drops «،،،».
 - Dates: follow the issuing body's template. Traditionally Hijri first, then «الموافق» and Gregorian; many bodies now lead with Gregorian. Generate Hijri dates programmatically (see `../core/calendar-time.md`). Keep digits consistent within a document.
@@ -89,7 +89,7 @@ Four-part name structure: `../localization/fields/identity.md`; title plus name,
 
 ### Neutral Saudi spoken Arabic (educated Najdi base)
 
-For a national conversational brief, start with widely understood urban Saudi wording and avoid imitating a regional accent. Najdi-influenced copy appears in campaigns and service channels, but institutions also use MSA and other registers. "Neutral Saudi spoken Arabic" is a product default rather than a codified linguistic category. Follow the client's voice guide and local reviewer. Saudi bodies sometimes publish in dialect themselves (NCVC's «دليل الكشتة»), which makes such guides a usable attested corpus, though not a standard.
+For a national conversational brief, start with widely understood urban Saudi wording and avoid imitating a regional accent. Najdi-influenced copy appears in campaigns and service channels, but institutions also use MSA and other registers. "Neutral Saudi spoken Arabic" is a product default, not a codified linguistic category; follow the client's voice guide and local reviewer. Saudi bodies sometimes publish in dialect themselves (NCVC's «دليل الكشتة»), a usable attested corpus, though not a standard.
 - Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» or «أبي/تبي» (both Saudi; a vendor pairs «تبي» with Riyadh and «تبغى» with Jeddah, secondary-only; pick one per brand and keep it), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك».
 - Replace with the forms above: kaskasa spellings («عليتس»), heavy Bedouin or local slang, «گ/ڨ» for ق (write ق), «أنتو» in formal channels.
 - Keep MSA spelling for shared words (ق, ذ, ث, ظ, ـة) and the shadda where it disambiguates («مرّة» very vs «مرة» once).
@@ -109,7 +109,7 @@ Examples:
 - South and North: highly diverse. Use neutral Saudi spoken Arabic or MSA unless a local writer is involved; imitated regional dialect reads as mockery.
 
 #### High-value vocabulary
-Rows are common, well-attested usage; regional forms outside the table vary by speaker.
+Common, well-attested usage; regional forms outside the table vary by speaker.
 
 | Meaning | MSA | Neutral Saudi spoken / Najdi | Hijazi | Egyptian/Levantine (non-Saudi; replace) |
 |---|---|---|---|---|
@@ -136,12 +136,10 @@ The same message in three registers ("Your request has been approved"):
 - [ ] Saudi, not Egyptian: conversational copy uses the Neutral Saudi spoken or Hijazi columns of the vocabulary table; none of «عايز»، «دلوقتي»، «مش»، «أوي»، «إيه» (what), «حضرتك», or «اتـ» passives («اتقبل», «اتلغى»; Saudi «انقبل»).
 - [ ] Saudi, not Levantine: none of «بدّي»، «هلّق»، «شو»، «هيك»، «منيح»، «عم + verb»، «رح».
 - [ ] Saudi, not other Gulf: national copy has none of the Kuwaiti/Emirati «شلون»، «جذي»، «شحالك»; voice-over is checked by listening, not only by script (`../business/content-production.md`).
-- [ ] Saudi terms from Defaults are used in documents.
-- [ ] Register: legal, financial and official text is MSA throughout; each sentence holds one register.
+- [ ] Register: Saudi terms from Defaults in documents; legal, financial and official text MSA throughout; each sentence holds one register.
 - [ ] Greetings and idioms are Arabic originals («أهلًا أحمد» / «حيّاك الله يا أحمد» for «هاي أحمد!»), with no "Dear user" calques.
-- [ ] Honorifics: one title and one suffix per recipient; royal and ministerial titles confirmed.
+- [ ] Honorifics: one title and one suffix per recipient; royal and ministerial titles confirmed. Gender: one per message, neutral nouns where they work.
 - [ ] Religious formulae appear only in letters and occasion greetings; UI and ad copy stay plain.
-- [ ] Gender: one gender per message, neutral nouns where they work.
 
 ## Sources
 
