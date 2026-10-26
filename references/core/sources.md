@@ -1,24 +1,24 @@
 # Sources
 
-Source precedence, claim labels, which authority to check. Each reference lists its own sources; the research record is `research/sources-and-research.md` (repo root).
+Source precedence, labels and authorities. Each reference lists its sources; research record: `research/sources-and-research.md` (repo root).
 
 ## Defaults
 
-- Retrieve regulated or current claims rather than recalling them: law, regulation, government services, taxes, fees, licences, identity, telecom, payments, addresses, market size, prices, providers and consequential cultural claims.
-- Classify every consequential statement into one of five classes: verified fact (a current authoritative source, within its scope); domain requirement (applies because of the sector, entity or workflow); product decision; default (a reversible starter assumption); unknown (missing, stale or conflicting evidence: leave it marked unknown rather than filling it with a stereotype).
+- Look up regulated or current claims: law, regulation, government services, taxes, fees, licences, identity, telecom, payments, addresses, market size, prices, providers and consequential cultural claims.
+- Classify consequential statements: verified fact (current authoritative source, within scope); domain requirement (sector, entity or workflow); product decision; default (reversible assumption); unknown (missing, stale or conflicting evidence). Keep unknowns marked; never fill them with stereotypes.
 - Keep each claim's label wherever the claim is repeated:
-  - **verify**: a regulated figure to re-check against the official source before relying on it.
+  - **verify**: a regulated figure to re-check at the official source before use.
   - **unverified**: the official source could not be reached or does not confirm the claim.
-  - **secondary-only**: supported only by secondary sources (news, vendors, libraries, law-firm summaries).
+  - **secondary-only**: supported only by news, vendors, libraries, law-firm summaries or other secondary sources.
   - **inferred**: derived here from a source, not stated by it.
   - **de facto**: common practice with no official basis. The National ID Luhn check is de facto.
-  - **product default**: a value or pattern taken from a shipped Saudi product's specification or review, with no official source. Treat it as a starting point and make it a setting. Research notes sometimes tag a researcher's recommendation "product default"; when promoting it into a reference, relabel it inferred unless a shipped product is the source.
+  - **product default**: a shipped Saudi product's specification or review supplies the value or pattern, with no official source. Make it configurable. Research notes may call recommendations "product default"; relabel these inferred in references unless sourced from a shipped product.
   - **not publicly documented**: no public format exists; keep the field free text.
   - **[verify]**: a copy line whose naturalness a native Saudi copywriter should check; **[verify meter]** is the same for verse (`../language/poetry.md`).
   - **general knowledge**: widely known, not tied to a fetched source.
   - Evidence tiers [A] [D] [P] [W] for Arabic-style tells are defined in `../language/arabic-slop.md`.
 - Keep de facto and secondary rules at their label; only an official source upgrades them.
-- The integration-claim rule (`../../SKILL.md`, default 7) also covers "approved" and "government-verified", and Nusuk and Etimad as well as Nafath, Absher, ZATCA and SPL. A mock, link-out, login screen or redirect is not an integration.
+- Apply the integration-claim rule (`../../SKILL.md`, default 7) to "approved" and "government-verified" claims, including Nusuk, Etimad, Nafath, Absher, ZATCA and SPL. Mocks, link-outs, login screens and redirects are not integrations.
 
 ## Decision guide
 
@@ -30,17 +30,17 @@ Source precedence, highest first:
 5. high-quality independent research, for market interpretation;
 6. structured local user research and practitioner evidence, for lived workflow (not law or universal culture).
 
-If official Arabic and English differ, treat the current official Arabic text as controlling unless the authority says otherwise, and disclose the mismatch.
+If official Arabic and English differ, disclose it. The current official Arabic controls unless the authority says otherwise.
 
-Scope test for every prescriptive claim: what class is it (statute, regulation, circular, government-channel condition, provider contract, standard, common practice, product decision)? Which entities, sectors, places and dates does it cover? Is it mandatory, recommended, transitional, inferred or unknown? When a source covers one channel, sector or provider, attribute the claim to that scope instead of writing "Saudi requires".
+For every prescriptive claim, name its class: statute, regulation, circular, government-channel condition, provider contract, standard, common practice or product decision. State its entities, sectors, places and dates, and whether it is mandatory, recommended, transitional, inferred or unknown. Attribute channel-, sector- or provider-specific rules to that scope; avoid "Saudi requires".
 
-Blocked sources: many government sites block automated fetching, sit behind a WAF or have TLS problems. Record the attempt and look for another official page from the same authority. If none is reachable, label the claim unverified; model memory, social posts and vendor blogs do not stand in for the official source.
+Government sites may block automated fetching through a WAF or have TLS problems. Record failed attempts and try another page from the same authority. If none is reachable, label the claim unverified. Memory, social posts and vendor blogs cannot replace the official source.
 
 ## Core knowledge
 
 ### Where to look first
 
-Starting points, not exhaustive; verify each one's current mandate and scope:
+Starting points; verify current mandates and scope:
 
 | Area | Authority |
 |---|---|
@@ -63,10 +63,10 @@ Starting points, not exhaustive; verify each one's current mandate and scope:
 
 ## Check before delivering
 
-- [ ] Vendor blogs and law-firm summaries are cited as secondary sources, distinct from the regulation itself.
-- [ ] Government portals, login screens and API pages are cited as pointers only, never as proof of access, an SLA or an integration.
-- [ ] Every fee, threshold, holiday date or wave deadline that its source says changes carries a date and a re-check pointer.
-- [ ] Every source disagreement is recorded, not resolved silently.
+- [ ] Vendor blogs and law-firm summaries carry secondary-source labels.
+- [ ] Portals, login screens and API pages are pointers, not proof of access, an SLA or integration.
+- [ ] Changing fees, thresholds, holiday dates and wave deadlines carry dates and re-check pointers.
+- [ ] Source disagreements are recorded.
 
 ## Sources
 

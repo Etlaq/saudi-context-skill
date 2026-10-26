@@ -1,16 +1,16 @@
 # Country primer
 
-Stable background: history, state organisation, regions and cities, climate, everyday facts, national symbols. Read before describing the country, to avoid generic "Gulf" or pre-2017 assumptions.
+Use Saudi history, government, geography and national symbols to avoid generic "Gulf" or pre-2017 assumptions.
 
-Currency: history, geography, climate and the shape of government change rarely; a yearly review is enough. Officeholders, the currency peg, electrical standards, emergency numbers and giga-project status can change; check each time they matter. Population figures live in the culture files and move with each GASTAT release.
+Review history, geography, climate and government structure yearly. Check officeholders, the currency peg, electrical standards, emergency numbers and giga-project status when they matter. Population figures belong to the culture files and change with GASTAT releases.
 
 ## Defaults
 
-1. Write about Saudi Arabia as its own country. Don't borrow facts, dialect, dress or rules from the UAE, Qatar or "the Gulf" (`../business/cultural-differences.md`).
-2. Riyadh is the capital. Jeddah is the main Red Sea port and commercial city, not the capital.
-3. Use the region names and spellings in `../localization/fields/lists.md`; it owns the ISO 3166-2:SA codes and capitals.
+1. Use Saudi facts, dialect, dress and rules, rather than borrowing from the UAE, Qatar or "the Gulf" (`../business/cultural-differences.md`).
+2. Riyadh is the capital; Jeddah is the main Red Sea port and commercial city.
+3. Region names, spellings, ISO 3166-2:SA codes and capitals: `../localization/fields/lists.md`.
 4. Name posts, not people, in fixed text ("the Crown Prince and Prime Minister"), and check the holder on SPA (`government-directory.md`). Historical kings may be named.
-5. Keep history and government descriptions neutral and factual. No commentary on politics, succession or the royal family (`../business/business-culture.md` Default 5).
+5. Keep history and government factual. Avoid political, succession or royal-family commentary (`../business/business-culture.md` Default 5).
 6. Don't assume an audience is Saudi or Muslim. About 44% of residents are non-Saudi (GASTAT 2024 estimate; figures and breakdown in `../business/cultural-differences.md`).
 7. Describe Saudi Arabia as it is in 2026: tourism visas, cinemas, concerts, women driving and mixed workplaces are ordinary.
 
@@ -18,8 +18,8 @@ Currency: history, geography, climate and the shape of government change rarely;
 
 | The task | Do this |
 |---|---|
-| "About Saudi Arabia" page, pitch deck background, explainer | Use the timeline and structure below; cite official sources; keep it short and neutral |
-| A form or dataset with regions or cities | Use the IDs in `../localization/fields/lists.md`; this file only explains what places are |
+| "About Saudi Arabia" page, pitch deck background, explainer | Use the timeline and structure below; cite official sources; stay brief and neutral |
+| A form or dataset with regions or cities | Use the IDs in `../localization/fields/lists.md`; place descriptions below |
 | Scheduling outdoor work, events, deliveries or shoots | Check the season and climate notes below and the summer work ban in `../business/operations.md` |
 | Selling hardware or appliances | 230 V, 60 Hz, Type G plugs (Electricity row below); check the product's SASO conformity rules before writing specs |
 | National Day, Founding Day or Flag Day content | Dates in `calendar-time.md`; framing in `../language/copywriting.md`; flag and emblem rules in `../business/business-culture.md` |
@@ -30,7 +30,7 @@ Currency: history, geography, climate and the shape of government change rarely;
 
 ### History: a short timeline
 
-Dates are **general knowledge** unless marked; sources to check are listed in Sources.
+Dates are **general knowledge** unless marked. Check Sources.
 
 | Year | Event |
 |---|---|
@@ -49,19 +49,19 @@ Kings in order: Abdulaziz (1932–1953), Saud (1953–1964), Faisal (1964–1975
 
 ### Government structure
 
-- **The King** is head of state and the final authority for the executive, the regulatory (legislative) power and the judiciary under the Basic Law. Laws issue by royal decree.
+- **The King** heads the state and has final executive, regulatory (legislative) and judicial authority under the Basic Law. Laws issue by royal decree.
 - **The Crown Prince** («ولي العهد») is the designated successor. Royal Order A/61 of 1/3/1444H (27 Sept 2022) named the Crown Prince **Prime Minister** («رئيس مجلس الوزراء»), as an exception to Basic Law art. 56 and the relevant Cabinet Law provisions. The King chairs Cabinet sessions he attends. Check the current officeholder on SPA (**verify**).
 - **The Council of Ministers** («مجلس الوزراء») sets policy, approves laws article by article and runs the ministries. Two councils sit under it for economy and for security; ministries and authorities: `government-directory.md`.
-- **The Shura Council** («مجلس الشورى») is appointed by the King and consultative: it studies draft laws and proposes amendments, but does not pass laws on its own. There is no elected national legislature (**general knowledge**).
-- **The Basic Law of Governance** («النظام الأساسي للحكم», 1992) serves as the constitutional text, with the Quran and Sunnah as the constitution. Articles and the law-making ladder: `../compliance/legal-system.md`.
+- **The Shura Council** («مجلس الشورى») is appointed by the King to study draft laws and propose amendments. It cannot pass laws alone. There is no elected national legislature (**general knowledge**).
+- **The Basic Law of Governance** («النظام الأساسي للحكم», 1992) is the constitutional text; the Quran and Sunnah are the constitution. Articles and the law-making ladder: `../compliance/legal-system.md`.
 - **Regions**: each of the 13 regions has an emir («أمير المنطقة»), appointed by royal order, with a regional council. Governorates («محافظات») and centres sit under the region.
 - **Cities**: municipal services, permits and building rules run through amanat («أمانة»; for example «أمانة منطقة الرياض», «أمانة محافظة جدة») and smaller municipalities («بلديات»), under the Ministry of Municipalities and Housing (MOMAH) and its Balady platform (`government-directory.md`). Municipal councils exist with partly elected members (**general knowledge**, **verify** current rules).
 
-Practical consequence: a shop licence, signage permit or building approval is a municipal (amanah) matter; a CR is MoC; a work visa is HRSD and MOI. Ask "which level?" before naming an authority (**inferred**).
+Route shop licences, signage permits and building approvals to the municipality (amanah), CRs to MoC, work visas to HRSD and MOI. Check the level before naming an authority (**inferred**).
 
 ### Regions and cities
 
-The 13 administrative regions («المناطق الإدارية»), with Arabic names, ISO codes and capitals: `../localization/fields/lists.md` Regions. There is no SA-13. What each region is known for (**general knowledge**):
+The 13 administrative regions («المناطق الإدارية»), Arabic names, ISO codes and capitals: `../localization/fields/lists.md` Regions. There is no SA-13. Regional background (**general knowledge**):
 
 | Region | Known for |
 |---|---|
@@ -81,19 +81,19 @@ The 13 administrative regions («المناطق الإدارية»), with Arabic
 
 About two-thirds of residents live in the Riyadh, Makkah and Eastern regions (`../business/cultural-differences.md` Regions).
 
-Holy cities: non-Muslims may not enter Makkah. Madinah access wording and the unresolved perimeter are owned by `islam-in-practice.md`, Holy sites. Hajj and Umrah permits come through Nusuk, and during Hajj season access to Makkah is controlled for everyone, residents included (`../sectors/tourism-hospitality.md`). Don't plan Makkah shoots, events or deliveries in Hajj season without checking the year's announcements.
+Holy cities: non-Muslims may not enter Makkah. Madinah access and the unresolved perimeter: `islam-in-practice.md`, Holy sites. Nusuk handles Hajj and Umrah permits. Hajj-season access controls cover everyone, including residents (`../sectors/tourism-hospitality.md`). Check the year's Hajj announcements before planning Makkah shoots, events or deliveries.
 
 ### Geography and climate
 
-All qualitative; for figures, warnings and forecasts use the National Center for Meteorology (ncm.gov.sa).
+For figures, warnings and forecasts use the National Center for Meteorology (ncm.gov.sa).
 
-- Most of the country is desert: the Nafud in the north, the Rub' al-Khali (Empty Quarter) in the south, the Dahna sand belt between, and the Najd plateau in the centre. The Hijaz and Sarawat mountains run along the west; Asir and Al-Bahah are the green, cooler highlands. There are no permanent rivers; wadis carry water only after rain.
-- Summer (roughly May–September) is extremely hot. Riyadh and the interior are dry; Jeddah, Dammam and the coasts are humid. Midday is when outdoor life stops. The summer midday outdoor-work ban: `../business/operations.md`.
-- Winter (roughly November–February) is mild by day and can be cold at night, especially in the north and the highlands, where frost and occasional snow occur (Tabuk mountains).
+- Mostly desert: the Nafud in the north, the Rub' al-Khali (Empty Quarter) in the south, the Dahna sand belt between, and the Najd plateau in the centre. The Hijaz and Sarawat mountains run along the west; Asir and Al-Bahah are the green, cooler highlands. There are no permanent rivers; wadis carry water only after rain.
+- Summer (roughly May–September): extreme heat. Riyadh and the interior are dry; Jeddah, Dammam and the coasts are humid. Midday is when outdoor life stops. The summer midday outdoor-work ban: `../business/operations.md`.
+- Winter (roughly November–February): mild days; nights can be cold, especially in the north and highlands, with frost and occasional snow (Tabuk mountains).
 - Rain is low and irregular, mostly between November and April, with summer showers in Asir. Short heavy storms cause flash floods in wadis and in cities with limited drainage (Jeddah's floods are the known example). NCM and Civil Defence issue alerts; schools sometimes switch to remote learning on rain days (**general knowledge**).
-- Dust and sand storms are common in spring and early summer and cut visibility, flights and outdoor plans.
+- Spring and early-summer dust and sand storms disrupt visibility, flights and outdoor plans.
 
-What this means for business (**inferred**):
+Business implications (**inferred**):
 - Deliveries: cold chain for food and medicines in summer; rider heat breaks; delivery peaks move to the evening and late night.
 - Events and outdoor shoots: schedule October to April; summer events go indoors or late at night; keep rain and dust contingency days.
 - Outdoor ads: high sun and dust wash out fine detail and low contrast; summer footfall is in malls, not streets.
@@ -118,10 +118,10 @@ What this means for business (**inferred**):
 
 ### National symbols
 
-- **Flag** («العلم»): green, with the Shahada «لا إله إلا الله محمد رسول الله» in white above a drawn sword; width two-thirds of the length (saudiflag.sa). Because it carries the Shahada it is treated as sacred text. Usage rules, including half-mast, commercial use and merchandise: `../business/business-culture.md`.
+- **Flag** («العلم»): green, with the Shahada «لا إله إلا الله محمد رسول الله» in white above a drawn sword; width two-thirds of the length (saudiflag.sa). The Shahada makes it sacred text. Usage rules, including half-mast, commercial use and merchandise: `../business/business-culture.md`.
 - **Emblem** («الشعار»): two crossed swords under a palm tree. Not for commercial use (`../business/business-culture.md`).
 - **Anthem**: «النشيد الوطني», opening «سارعي للمجد والعلياء» (**general knowledge**). Don't use it as a jingle or remix it.
-- **National days**: Founding Day 22 Feb and National Day 23 Sep are public holidays; Flag Day 11 Mar is a commemoration, not a day off (`calendar-time.md`). Keep Founding Day (1727, Diriyah, heritage) and National Day (1932, unification) distinct (`../language/copywriting.md`).
+- **National days**: Founding Day 22 Feb and National Day 23 Sep are public holidays; Flag Day 11 Mar is a commemoration, not a day off (`calendar-time.md`). Distinguish Founding Day (1727, Diriyah, heritage) from National Day (1932, unification) (`../language/copywriting.md`).
 
 ### Common mistakes agents make
 
@@ -140,7 +140,7 @@ What this means for business (**inferred**):
 | Treating Founding Day as "the old National Day" | Two separate days and identities |
 | Summer outdoor launch or delivery promise at midday | Evening, indoor or winter scheduling |
 
-Example (**inferred**): an "About Saudi Arabia" slide for investors should read "Capital: Riyadh. 13 regions. Population ~35M (GASTAT 2024). Currency SAR, pegged to the US dollar. Vision 2030 since 2016", with each figure sourced and the peg rate marked verify, and no political commentary.
+Example (**inferred**): an investor slide could read "Capital: Riyadh. 13 regions. Population ~35M (GASTAT 2024). Currency SAR, pegged to the US dollar. Vision 2030 since 2016". Source each figure, mark the peg rate verify, and omit political commentary.
 
 ## Check before delivering
 

@@ -1,33 +1,33 @@
 # Data protection and residency
 
-Classify personal data, choose a lawful basis, plan transfers, confirm hosting.
+Classify data, choose lawful bases, plan transfers and hosting.
 
 ## Defaults
 
-- Apply the Saudi PDPL to any processing of personal data about people in KSA, including processing done abroad. The regulator is SDAIA.
-- Consent is the default lawful basis unless a statutory exception applies. When relying on consent, make it specific, clear, freely given and easy to withdraw. Store its time, version and text.
-- Pick the lawful basis per processing purpose (Art. 5–6). Where consent is the basis, make it explicit for sensitive data, credit data and fully automated decisions (Implementing Regulation Art. 11), and opt-in for marketing. The other Art. 6 bases (the subject's actual interest when unreachable, another law or prior agreement, public-entity security/judicial needs) can cover sensitive data; **legitimate interest cannot**. Keep sensitive data out of marketing.
-- National ID/Iqama numbers, passport numbers, IBANs, phones, emails and addresses are personal data under the PDPL, not sensitive data. Minimize them, mask them in UI and logs, and delete on schedule; masking is often a sector or contractual requirement.
-- Provide access, export, correction and deletion request flows. Record requests and meet the 30-day response deadline, subject to the permitted extension below. Self-service is a recommended interface (**inferred**), not a prescribed legal requirement.
+- The Saudi PDPL covers personal data about people in KSA, even when processed abroad. SDAIA regulates it.
+- Consent is the default unless a statutory exception applies. It must be specific, clear, freely given and easy to withdraw. Store its time, version and text.
+- Choose a lawful basis per purpose (Art. 5–6). Consent must be explicit for sensitive data, credit data and fully automated decisions (Implementing Regulation Art. 11); marketing needs opt-in. Other Art. 6 bases can cover sensitive data: the unreachable subject's actual interest, another law or prior agreement, public-entity security/judicial needs. **Legitimate interest cannot**. Keep sensitive data out of marketing.
+- National ID/Iqama numbers, passport numbers, IBANs, phones, emails and addresses are personal, not sensitive, data under the PDPL. Minimize collection, mask UI and logs, and delete on schedule. Sector rules or contracts often require masking.
+- Support access, export, correction and deletion requests. Record them and respond within 30 days, subject to the extension below. Self-service is recommended (**inferred**), not legally prescribed.
 - Keep a breach runbook (Breach notification).
-- **Every cross-border transfer needs a legal route:** adequacy, or one of the five Art. 4(2) exemption cases with the safeguard that case names (unmodified SDAIA SCCs, binding common rules or an accreditation certificate). Record the case and its safeguard together; a safeguard with no case is not a route (**inferred** from Art. 4(1)). List every sub-processor and its country.
-- Default to in-Kingdom hosting (storage, backups, logs) for government, critical-infrastructure, finance (SAMA-regulated) or health clients, and have their compliance team confirm data classification.
-- Provide privacy notices and consent text in language the audience understands. Arabic and English are the recommended languages for bilingual products (**inferred**). Cover purpose, legal basis, retention, recipients, transfers and rights.
+- **Every cross-border transfer needs a legal route:** adequacy or one of the five Art. 4(2) exemption cases, with its named safeguard: unmodified SDAIA SCCs, binding common rules or an accreditation certificate. Record the case with its safeguard; a safeguard alone is no route (**inferred** from Art. 4(1)). List every sub-processor and country.
+- Default to in-Kingdom storage, backups and logs for government, critical-infrastructure, finance (SAMA-regulated) or health clients. Confirm classification with their compliance team.
+- Write privacy notices and consent in the audience's language. Arabic and English are recommended for bilingual products (**inferred**). Cover purpose, legal basis, retention, recipients, transfers and rights.
 
 ## Decision guide
 
-Confirm these details before choosing the processing or hosting design:
+Before choosing processing or hosting:
 
-- If the client is a public body, government-owned company, critical-infrastructure operator or regulated financial or health organisation, confirm the applicable classification and hosting rules with its compliance team.
-- Identify sensitive data, such as health, biometric, religious or criminal data, as well as children's data and credit data.
+- For public bodies, government-owned companies, critical-infrastructure operators and regulated financial or health organisations, confirm classification and hosting rules with client compliance.
+- Identify sensitive data (health, biometric, religious, criminal), children's data and credit data.
 - Map any foreign storage, logs, backups, analytics, AI APIs, support access and SaaS sub-processors.
-- Check the impact-assessment triggers in Implementing Regulation Art. 25. A public-facing product alone does not establish that an assessment is required.
+- Check Implementing Regulation Art. 25 impact-assessment triggers. Being public-facing alone is no trigger.
 
-The following requirements depend on the organisation and processing:
+Check organisation-specific duties:
 
-- Commercial B2C apps may use foreign regions with a valid transfer route. Regulated-sector rules may restrict that choice or require approval. Check provider availability and the applicable CST registration or licensing requirements separately.
-- Controller registration is required for public entities, controllers of sensitive data, controllers whose main activity is processing personal data, and individuals processing beyond personal or family use. A DPO is required for large-scale public-entity processing, regular systematic monitoring, or core sensitive-data processing. Confirm both against SDAIA's rules.
-- For children and people lacking capacity, consent comes from the legal guardian; verify the guardian's authority.
+- Commercial B2C apps may use foreign regions with a valid transfer route, subject to sector restrictions or approval. Check provider availability and CST registration or licensing separately.
+- Register controllers that are public entities, process sensitive data, mainly process personal data, or are individuals processing beyond personal or family use. Appoint a DPO for large-scale public-entity processing, regular systematic monitoring or core sensitive-data processing. Check SDAIA's rules for both.
+- For children and people lacking capacity, get the legal guardian's consent and verify their authority.
 
 ## Core knowledge
 
@@ -36,7 +36,7 @@ The following requirements depend on the organisation and processing:
 | Concept | What to know |
 |---|---|
 | Law | Personal Data Protection Law (Royal Decree M/19 of 1443H (2021); amended by M/148 of 1444H (2023); decree numbers repeat across years, see `legal-system.md`). In force 14 Sep 2023; enforced since 14 Sep 2024. |
-| Regulator | SDAIA, via the National Data Governance Platform. A move of competence to NDMO was discussed; no evidence it has happened (unverified). |
+| Regulator | SDAIA, via the National Data Governance Platform. A proposed move of competence to NDMO is unconfirmed (unverified). |
 | Scope | Processing in KSA, and processing abroad of data about people in KSA |
 | Lawful bases | Assessed per purpose. Consent (default), explicit when it covers sensitive data, credit data or automated decisions; data subject's actual interest when unreachable; law or agreement; public-entity security/judicial needs; legitimate interest (excluded for sensitive data; documented assessment first) |
 | Sensitive data (Art. 1) | Racial/ethnic origin; religious, intellectual or political belief; security and criminal data; biometric; genetic; health; data indicating unknown parentage. Credit and location data were removed in 2023, but credit data still needs explicit consent. |
@@ -48,24 +48,24 @@ The following requirements depend on the organisation and processing:
 
 ### Breach notification
 
-Notify **SDAIA within 72 hours** (**verify**) of becoming aware, where the breach may harm data subjects or their rights. Notify affected data subjects without undue delay when the breach may harm their data or conflict with their rights or interests (Implementing Regulation Art. 24), and explain the risks and how they can protect themselves. Keep a breach record for every breach, notified or not.
+Notify **SDAIA within 72 hours** (**verify**) of awareness if a breach may harm data subjects or their rights. Notify affected subjects without undue delay if it may harm their data or conflict with their rights or interests (Implementing Regulation Art. 24). Explain the risks and protective steps. Record every breach, notified or not.
 
 ### Cross-border transfers
 
 - A transfer must not prejudice national security or vital interests, and protection must stay no lower than the PDPL's (Art. 29).
 - Legal routes (Transfer Regulation, amended Sep 2024):
   1. Adequacy (Art. 3): the destination is on SDAIA's list (whether a list has been published is unverified).
-  2. Art. 4(2) exemption cases: the controller is exempt from the conditions of PDPL Art. 29(2)(b)–(c) only in the listed cases, and only with that case's safeguard (Art. 4(1)): SDAIA Standard Contractual Clauses (four modules, governed by Saudi law, used unmodified), binding common rules for groups, or an accreditation certificate. The transfer's other conditions still apply.
+  2. Art. 4(2) exemption cases: the controller is exempt from the conditions of PDPL Art. 29(2)(b)–(c) only in the listed cases, and only with that case's safeguard (Art. 4(1)): SDAIA Standard Contractual Clauses (four modules, governed by Saudi law, used unmodified), binding common rules for groups, or an accreditation certificate. Other transfer conditions still apply.
 - Record each Art. 4 transfer as case plus safeguard: government-to-government (data-protection clauses in the agreement); occasional or limited transfers (SCCs or an accredited recipient; no sensitive data); central processing in a multinational group (binding common rules, SCCs or an accredited recipient); a service delivered to the data subject (accredited recipient; no sensitive data); scientific research (minimum data, SCCs or an accredited recipient; no sensitive data). Without the safeguard the exemption lapses and the transfer stops (Art. 6).
 - PDPL Art. 29 lifts its conditions only in extreme necessity to protect a person's life or vital interests, or to prevent, test for or treat disease.
-- Keep a risk assessment before every Art. 4 transfer and before continuous or large-scale sensitive-data transfers (Art. 7).
-- Logs, backups, analytics, error tracking, AI/LLM APIs and support tooling that copy personal data abroad are transfers. A CDN that terminates TLS outside the Kingdom sees the data in clear; use DNS-only routing or a Saudi-pinned region where residency matters (**inferred** from PDPL Art. 29). Ad pixels and analytics tags from a launch perspective: `../localization/digital-product-launch.md`.
+- Assess risk before every Art. 4 transfer and continuous or large-scale sensitive-data transfers (Art. 7).
+- Personal data sent abroad through logs, backups, analytics, error tracking, AI/LLM APIs or support tools is a transfer. A CDN terminating TLS abroad sees cleartext; use DNS-only routing or a Saudi-pinned region where residency matters (**inferred** from PDPL Art. 29). Launch rules for ad pixels and analytics tags: `../localization/digital-product-launch.md`.
 
 ### Copies of identity documents
 
-Copying or photographing an official identifying document (ID, Iqama, passport, licence) is **prohibited** unless a law requires it or a competent public entity requests it (PDPL Art. 28; Implementing Regulation Art. 31). Consent, masking or secure storage does not make a copy permissible. Collect the number instead, and verify it through the issuer (`../localization/fields/identity.md`). Where a copy is permitted, protect it, record the legal basis, and destroy it as soon as its purpose ends, unless a law requires keeping it.
+Copying or photographing an official identity document (ID, Iqama, passport, licence) is **prohibited** unless required by law or requested by a competent public entity (PDPL Art. 28; Implementing Regulation Art. 31). Consent, masking and secure storage do not permit a copy. Collect the number and verify through the issuer (`../localization/fields/identity.md`). For permitted copies, record the legal basis, protect them and destroy them when their purpose ends unless legally required to retain them.
 
-Separately, an image used to identify someone (face matching) is biometric, and so sensitive data.
+An image used for identification, such as face matching, is biometric and sensitive data.
 
 ### Classifying form fields
 
@@ -88,14 +88,14 @@ Mask identifiers in lists and logs to the last four characters. Field formats: `
 
 ### Frontend rules
 
-- Keep identifiers and sensitive data in memory only; form drafts containing them stay out of `localStorage`, `sessionStorage` and IndexedDB.
+- Keep identifiers and sensitive data in memory only, including drafts. Never put them in `localStorage`, `sessionStorage` or IndexedDB.
 - Mask by default with a "show" toggle on the owner's own screen. `autoComplete="off"` for ID fields on shared-device flows.
 - Error reporting and analytics get field names and message keys only, without values.
-- Exclude third-party scripts (chat widgets, heatmaps) from sensitive fields, or leave them unloaded on those routes.
-- When health processing relies on consent, obtain separate, versioned consent rather than bundling it into the terms. Renew consent when the processing falls outside its existing scope. Editorial changes alone do not establish that need. Example draft: «أوافق على معالجة بياناتي الصحية… لغرض تدريبي فقط، واطلاع مدربي عليها.» A minor's flow adds a guardian line: «(لمن هم دون 18 سنة) أنا وليّ أمر المتدرب، وأوافق… نيابةً عنه.» (draft wording from a Saudi app's terms).
-- If age determines access or consent, establish age before enabling the relevant feature. Withhold public display of a minor's name by default. These are recommended safeguards (**inferred**), not a rule that unknown age legally establishes minority.
-- Rights requests: support access, export, correction, deletion, objection and consent withdrawal as distinct request types; staff access to health data uses a time-boxed grant with a recorded reason.
-- Serve the privacy policy and terms from the product itself, with an offline copy in apps, so consent screens work without an external host.
+- Keep third-party scripts (chat widgets, heatmaps) away from sensitive fields or unloaded on those routes.
+- For consent-based health processing, get separate, versioned consent outside the terms. Renew it when processing exceeds its scope, not for editorial changes alone. Example draft: «أوافق على معالجة بياناتي الصحية… لغرض تدريبي فقط، واطلاع مدربي عليها.» A minor's flow adds a guardian line: «(لمن هم دون 18 سنة) أنا وليّ أمر المتدرب، وأوافق… نيابةً عنه.» (draft wording from a Saudi app's terms).
+- If age determines access or consent, check it before enabling the feature. Hide minors' names from public display by default. These safeguards are recommended (**inferred**); unknown age does not legally establish minority.
+- Separate rights requests: access, export, correction, deletion, objection and consent withdrawal. Time-box staff health-data access grants and record reasons.
+- Host privacy policies and terms in the product, with offline app copies, so consent screens work without external hosting.
 
 ### Sector residency
 
@@ -107,26 +107,25 @@ Mask identifiers in lists and logs to the last four characters. Field formats: `
 | CST cloud regulations | Providers are licensed by class; higher classes may host more sensitive government data. |
 | SAMA | Cyber Security Framework 3.4.3; public and hybrid cloud use needs SAMA approval before contracting (private cloud is out of scope), and in principle only cloud services located in Saudi Arabia; services outside need explicit SAMA approval (SAMA Rulebook, Cloud Computing; **verify** the current version). |
 
-As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) and an Alibaba partner region (Riyadh) were reported GA; Microsoft's 31 August announcement specifies November 2026 availability for Saudi Arabia East, and AWS retains a December 2026 launch target. These announcements do not establish current general availability. Check the provider's live region and service list before choosing a host (**verify**).
+As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) and an Alibaba partner region (Riyadh) were reported GA; Microsoft's 31 August announcement specifies November 2026 availability for Saudi Arabia East, and AWS retains a December 2026 launch target. Announcements do not prove current general availability. Check the provider's live region and service list before choosing (**verify**).
 
 ### Engineering checklist
 
-- [ ] Data map: classify each field, flag sensitive and credit data, record the lawful basis per purpose.
-- [ ] Granular consent with stored receipts and one-click withdrawal; export, correction and deletion endpoints with a 30-day SLA timer.
+- [ ] Map fields, sensitive and credit data, and lawful bases per purpose.
+- [ ] Granular consent, stored receipts, one-click withdrawal; export, correction and deletion endpoints with a 30-day SLA timer.
 - [ ] Incident runbook with a 72-hour SDAIA clock and subject notice templates.
-- [ ] Sub-processor list with countries and transfer route; risk assessment kept; for regulated sectors, residency confirmed with the client, including backups, logs and support access location.
-- [ ] Controller registration and DPO where required; impact-assessment applicability checked against Art. 25 and recorded; DPIA done before launch where a trigger applies.
+- [ ] Sub-processors, countries, transfer routes and risk assessments recorded; regulated-sector residency confirmed with clients for backups, logs and support access too.
+- [ ] Required controller registration and DPO; recorded Art. 25 applicability check; triggered DPIA completed before launch.
 - [ ] IDs and phones minimized, expired and masked to the last four characters in logs.
 
 ## Check before delivering
 
-- [ ] PDPL is assessed on its own terms; GDPR compliance is not taken as proof (consent default, own transfer rules and SCCs).
-- [ ] The lawful basis is recorded per purpose; legitimate interest appears only with a documented assessment, and never for sensitive data.
-- [ ] Exemption transfers carry their Art. 4 safeguard and an Art. 7 risk assessment.
-- [ ] ID document copies are collected only where a law or a competent authority requires them, and destroyed after the purpose.
-- [ ] The sensitive-data list is the 2023 one, without credit or location data (old law-firm summaries still list them).
-- [ ] Each non-adequacy transfer records its Art. 4(2) case and safeguard; SCCs are SDAIA's, unmodified.
-- [ ] Government, bank and hospital projects default to in-Kingdom hosting, and cloud region availability was checked on the provider's page.
+- [ ] PDPL assessed separately from GDPR: consent default, own transfer rules and SCCs.
+- [ ] Lawful bases recorded per purpose; legitimate interest assessed and documented, never used for sensitive data.
+- [ ] ID copies required by law or a competent authority, destroyed after their purpose.
+- [ ] Sensitive-data list uses the 2023 definition, excluding credit and location data despite old law-firm summaries.
+- [ ] Each non-adequacy transfer records its Art. 4(2) case, safeguard and Art. 7 risk assessment; SCCs are SDAIA's, unmodified.
+- [ ] Government, bank and hospital hosting defaults to in-Kingdom; region availability checked with the provider.
 
 ## Sources
 

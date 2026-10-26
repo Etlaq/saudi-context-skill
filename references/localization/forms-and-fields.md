@@ -114,7 +114,7 @@ Specify every screen's states and copy, not only its happy path. Per screen, lis
 
 ### Wiring
 
-- **Validators return message keys** (`"id.checksum"`); the UI looks up the text for the current language, so one validator serves both languages and a language switch doesn't re-validate. Write the messages in the brand voice; a validation library's generic Arabic locale names programming types.
+- **Validators return message keys** (`"id.checksum"`); the UI looks up the text for the current language, so one validator serves both languages and switching doesn't re-validate. Write the messages in the brand voice; a validation library's generic Arabic locale names programming types.
 - **Validate on blur and on submit.** `z.input` is what inputs hold; `z.output` is what you store.
 - **Lists** (`fields/lists.md`): store the `id`; derive the label for the current UI language. In a combobox, set `value = id` and index both labels plus known spelling variants (Jazan/Jizan, Asir/Aseer, Makkah/Mecca, Madinah/Medina, Al-Jawf/Al-Jouf, Qassim/Qaseem). Sort by `Intl.Collator(lang)`. Starter lists to maintain in your own code: regions (ISO 3166-2:SA), cities (curated, not exhaustive), banks (unofficial codes), nationalities (GASTAT names, curated adjectives), genders, ZATCA buyer ID schemes (`../compliance/tax-einvoicing.md`), NPHIES patient ID types, university grades.
 - **Identifiers are strings**: no grouping, no arithmetic. Only IBANs (groups of four) and phones have a display grouping.

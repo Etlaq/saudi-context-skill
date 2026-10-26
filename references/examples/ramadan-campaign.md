@@ -1,6 +1,6 @@
 # Example: Ramadan campaign for a food-delivery app
 
-Ramadan 1448 (2027) food-delivery campaign: brief, 20-second social video, captions, creator brief, posting dates, push notifications and SMS.
+Ramadan 1448 (2027) food-delivery campaign: brief, 20-second video script, captions, creator brief, posting calendar, push and SMS.
 
 > **Pattern: adapt, don't copy.** The brand «زادنا» (Zadna) is invented; check any real name for trademarks. Lines show register and structure, not finished copy. Every number marked `[fill]` comes from the brand's own data or is deleted; dates are **provisional** until the official announcement.
 

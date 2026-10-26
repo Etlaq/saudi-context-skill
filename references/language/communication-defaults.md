@@ -4,7 +4,7 @@ Tone and conventions per channel.
 
 ## Defaults
 
-- **Arabic first for Saudi consumer and government content.** Give English readers the same information when an English version is provided. Identify the governing language for each legal document from its applicable rules and approved language clause; do not assume every bilingual document has the same rule.
+- **Arabic first for Saudi consumer and government content.** Any English version carries the same information. Identify the governing language for each legal document from its rules and approved language clause; bilingual documents do not all share one rule.
 - Government tone: formal, impersonal, calm, factual; plain words with no emoji, slang, puns or superlatives. The user is «المستفيد».
 - Consumer tone: use familiar language and situations that fit the audience; keep humour light.
 - Service tone: return greetings («وعليكم السلام»), explain the next step and respond promptly. Mirror the customer's language and register; use their name and title when known.
@@ -33,7 +33,7 @@ Use MSA for notices and obligations (active or passive as the sentence needs); c
 - `lang="ar" dir="rtl"` by default; English toggle in the header.
 - Impersonal phrasing: «يُمكن للمستفيد…»، «تُقدَّم الخدمة عبر…». Use established Arabic terms («منصة», not «بورتال»).
 - A service page usually covers: وصف الخدمة، المتطلبات، خطوات الخدمة، مدة الإنجاز، رسوم الخدمة، الأسئلة الشائعة، ابدأ الخدمة.
-- Expected elements on registered portals: a `gov.sa` domain, the Digital Government Authority (DGA) registration banner/badge, accessibility tools and a skip link, privacy notice and personal-data rights pages, contact/complaints channels, and a cookie banner with a reject option.
+- Expected elements on registered portals: a `gov.sa` domain, the Digital Government Authority (DGA) registration banner or badge, accessibility tools, a skip link, privacy and personal-data-rights pages, contact and complaints channels, and a cookie banner with a reject option.
 - Label external links that leave `gov.sa`; use one digit system per page, Western or Arabic-Indic (`../localization/arabic-ui.md`).
 - Prefer the DGA national design system (Platforms Code, كود المنصات) for government work; target at least WCAG 2.1 AA with RTL screen-reader testing.
 - Name the state in full on first mention («المملكة العربية السعودية» / "the Kingdom of Saudi Arabia"), then «المملكة» / "the Kingdom". Use current official entity names; entities get renamed. Leader titles: `dialects.md`.
@@ -66,7 +66,7 @@ Use MSA for notices and obligations (active or passive as the sentence needs); c
 - SMS is regulated by CST's rules on curbing spam (Oct 2022 version; **verify**). Five message types: promotional «دعائية», service «خدمية», awareness «توعوية», warning «تحذيرية», personal «شخصية». Private companies may send promotional, awareness and service messages; government bodies awareness, service and warning; messages from outside the Kingdom only service or personal.
 - Every promotional sender name carries the suffix `-AD`. Sender names are registered through the SMS provider and operator, not a public CST self-service page; allow lead time.
 - Promotional and awareness messages (and calls) are barred 22:00–09:00 Saudi time; in Ramadan 01:00–12:00 (the text says «الثانية عشر مساءً»; provider guides read it as noon). Some providers stop earlier (Unifonic's guide: 21:45). The hours do not apply to service, warning or OTP messages.
-- A registered sender ID does not replace consent: promotional SMS needs the recipient's explicit opt-in, consent buried in a privacy policy or service contract does not count, and the sender carries the burden of proving consent. Opt-out must work at any time, by traditional and electronic channels.
+- A registered sender ID does not replace consent: promotional SMS needs explicit opt-in; consent buried in a privacy policy or service contract does not count, and the sender bears the burden of proof. Opt-out works at any time, through traditional and electronic channels.
 - An OTP message carries the purpose, the validity period and a do-not-share warning:
 ```
 رمز دخول [الخدمة]: 482913
@@ -79,7 +79,7 @@ Keep the Arabic message within one UCS-2 segment (70 characters; `copywriting.md
 
 ### One-to-one business communication
 - Email: open «السلام عليكم ورحمة الله وبركاته،» then «أرجو أن تكونوا بخير.»; use titles and the respectful plural; ask softly («نأمل التكرم بـ…»); close «وتقبلوا خالص التحية والتقدير». In English, "Dear Eng. Khalid," and "Kindly…" are common conventions.
-- WhatsApp: greet in full and identify yourself before the ask (a bare "Hi" reads as abrupt); business hours; text by default (in a 2025 scenario study of 485 Saudi WhatsApp users, text was chosen ~60% of the time and voice in under 10% of non-emotional situations); use voice notes when the other person accepts them, add a text summary, and confirm decisions in writing (rule **inferred**).
+- WhatsApp: greet in full and identify yourself before the ask (a bare "Hi" reads as abrupt); keep to business hours. Text by default: in a 2025 scenario study of 485 Saudi WhatsApp users, text was chosen ~60% of the time and voice in under 10% of non-emotional situations. Use voice notes when the other person accepts them, with a text summary, and confirm decisions in writing (rule **inferred**).
 - Saying no: explain the constraint and offer an alternative («نعتذر منكم، يصعب علينا الالتزام بهذا الموعد، ونقترح…»). Read «نشوف» / «إن شاء الله خير» as "not yet" and ask for a concrete next step. Send recaps as documentation (`../business/business-culture.md` Meetings).
 
 ### Timing

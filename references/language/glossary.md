@@ -1,12 +1,12 @@
 # Saudi glossary: terms agents misread
 
-Saudi administrative terms, everyday words, service formulas, abbreviations and false friends that machine translation and LLM drafts get wrong. Tables define the word and its trap; the rule lives in the owner file the row points to.
+Saudi terms, formulas, abbreviations and false friends that machine translation and LLM drafts get wrong. Each row defines the word and its trap; the rule lives in the owner file it points to.
 
-Currency: word meanings, politeness formulas, abbreviations and false friends are stable over years. Programme names, slogans and themed years change annually and carry a label; platform and authority mandates change with reorganisations (`../core/government-directory.md`). Colloquial rows tagged [verify] need a native Saudi reviewer, ideally from the target region.
+Word meanings, formulas, abbreviations and false friends stay stable for years. Programme names, slogans and themed years change annually and carry a label; authority mandates change with reorganisations (`../core/government-directory.md`). Colloquial rows tagged [verify] need a native Saudi reviewer, ideally from the target region.
 
 ## Defaults
 
-- Read a Saudi document's terms in their Saudi administrative sense first («نظام» = statute, «لائحة» = regulation, «صك» = deed). The everyday MSA sense is the fallback.
+- Read a Saudi document's terms in their administrative sense first («نظام» = statute, «لائحة» = regulation, «صك» = deed); fall back to the everyday MSA sense.
 - In English output, gloss the Arabic term on first use and keep the Arabic beside it: "commercial registration (السجل التجاري, CR)".
 - Use colloquial words only in conversational copy (`dialects.md`). In official or legal text, use the MSA equivalent given in the usage note.
 - Transliteration here is a reading aid only: ` = ع, ' = ء, gh = غ, kh = خ, dh = ذ, doubled letter = shadda. Use the spelling the authority or brand itself uses in English.
@@ -193,7 +193,7 @@ Appears in usernames, hashtags, gaming, youth chat and search queries; never in 
 
 ### Common mistakes
 
-- Using demeaning words for workers: write «عاملة منزلية» not «خدّامة», and «سائق» not «دريول».
+- Demeaning words for workers: write «عاملة منزلية» not «خدّامة», and «سائق» not «دريول».
 - Treating «كفيل» as a current legal role, translating «كفالة» (SME programme) as sponsorship, or reading «الرقم الموحد», «م» and «م.» without context (see the tables).
 - Calling Saudi coffee "Arabic coffee", mixing Founding Day and National Day slogans, or turning «واسطة» or «هياط» into marketing hooks.
 

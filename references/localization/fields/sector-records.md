@@ -4,7 +4,7 @@ Vehicle (plates: `../license-plates.md`), health, education, real-estate, employ
 
 ## Defaults
 
-- Use an internal record ID as the primary key. Collect an MOI or sector identifier only when the workflow requires it, and preserve its issuer and type. Visitor and other document paths are in `identity.md`.
+- Use an internal record ID as the primary key. Collect an MOI or sector identifier only when the workflow needs it, and keep its issuer and type. Visitor and other document paths are in `identity.md`.
 - **Store sector ids as trimmed strings**, digits normalized, leading zeros kept, no checksum unless one is published. Where no format is public, say so.
 - **Health data is sensitive data** under the PDPL (`../../compliance/data-protection.md`): collect it only for the health service itself and keep it out of browser storage, analytics and third-party scripts.
 - Dates on Hijri documents (deeds, licences): store the Gregorian key plus the Hijri parts (see `../../core/calendar-time.md`).
@@ -13,8 +13,8 @@ Vehicle (plates: `../license-plates.md`), health, education, real-estate, employ
 ## Decision guide
 
 - Driving licence: ask for the holder's ID/Iqama, plus a free-text licence number only if the product needs it. Whether the licence number equals the ID is not documented.
-- Job title: free text in the user's script by default. For an official bilingual record, use a GASTAT SSCO 6-digit code and derive both labels; no downloadable bilingual occupation list was found, so obtain GASTAT's list and freeze it.
-- Property or unit type: no official enumeration was retrieved; define your own list and label it as yours.
+- Job title: free text in the user's script by default. For an official bilingual record, use a GASTAT SSCO 6-digit code and derive both labels. No downloadable bilingual occupation list was found: get GASTAT's list and freeze it.
+- Property or unit type: no official list was retrieved. Define your own and label it as yours.
 - Grades: store the GPA with its scale (`{ gpa, scale: 4 | 5 }`).
 
 ## Core knowledge

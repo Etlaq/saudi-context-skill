@@ -23,7 +23,7 @@ Read, display, search and store Saudi vehicle plates for registration, parking, 
 
 ### The 17 letters
 
-A current plate has 3 letters from a fixed set of 17, each with exactly one Latin twin. Implement the mapping exactly as the table gives it:
+A current plate has 3 letters from a fixed set of 17, each with exactly one Latin twin. Implement the mapping exactly:
 
 | Arabic | ا | ب | ح | د | ر | س | ص | ط | ع | ق | ك | ل | م | ن | ه | و | ى |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

@@ -29,7 +29,7 @@ Phone, email, National Address. Rendering LTR values in Arabic: `../arabic-ui.md
 | Unified | `9200 XXXXX` | `^92(?:00\|11\|22)\d{5}$` | Shared-cost business numbers. |
 | Emergency and short codes | 911, 112, 999, 998, 997, 937, 993 | not a form value | Reject as a contact number. |
 
-- A well-formed number is unverified: only an OTP proves the user controls it, and only at that moment. Keep OTP codes out of logs.
+- A well-formed number is still unverified. Only an OTP proves the user controls it, and only at that moment. Keep OTP codes out of logs.
 - Unverified: whether 800 and 9200 numbers can be dialled from abroad.
 - Help numbers to show in health or safety features (**verify** before each release):
   - 911 unified emergency: SPA (Jun 2026) names operating 911 centres in Makkah, Madinah, Riyadh and the Eastern Region and says expansion continues. Don't claim nationwide 911.
@@ -55,7 +55,7 @@ Trim; lower-case the domain; keep the local part as typed; validate with `z.emai
 - Short address: 4 letters (region, branch, division, a distinguishing letter) and the 4-digit building number. The letter-to-region table is **not published**: store it normalized, without decoding it or cross-checking it against the city.
 - Postal code first digit → region (1 Riyadh … 8 Jazan) comes from Wikipedia citing older SPL pages, **not SPL's current page**: a soft hint at most.
 - SPL's API returns one language per call; English values look machine-transliterated. A bilingual list needs two calls joined by id.
-- Keep a street name as typed, untranslated (SPL keeps one name per record).
+- Keep the street name as typed, untranslated (SPL keeps one name per record).
 - Example Arabic display, with each number isolated LTR: `2929 طريق الملك فهد، العليا، الرياض 12211 - 7788`.
 
 ## Check before delivering

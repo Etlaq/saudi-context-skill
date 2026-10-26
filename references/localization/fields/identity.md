@@ -66,7 +66,7 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 | grandfather | اسم الجد | Grandfather's name |
 | family | اسم العائلة | Family name |
 
-- `بن` / `بنت` (son / daughter of) is usually omitted between parts; keep it only if the document has it. `آل` ("family of") and `ال` belong to the family name: keep them attached to it, whole.
+- `بن` / `بنت` (son / daughter of) is usually omitted between parts; keep it only if the document has it. `آل` ("family of") and `ال` belong to the family name: keep them attached, whole.
 - `عبدالله` and `عبد الله` both occur; the convention is **not publicly documented**.
 - Honorifics and titles (الأمير، الشيخ، د.، م.) are not name parts; use a separate optional title field.
 - **Search and dedupe:** fold `أ إ آ ٱ` → `ا`, `ة` → `ه`, `ى ئ ی` → `ي`, `ؤ` → `و`, `ک` → `ك`, strip spaces, tatweel and diacritics. (Plates use their own fold onto ى: `../license-plates.md`.) Store the folded key separately; the name stays as typed.

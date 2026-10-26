@@ -23,7 +23,7 @@ Rendering notes: prices below are shown in plain text (`9 ر.س`); on the page, 
 | meta description | اطلب خضارك ومقاضي البيت من تطبيق رفّ، ويوصلك الطلب خلال 45 دقيقة في أحياء الرياض المشمولة. ادفع بمدى أو Apple Pay أو تابي. |
 | `og:locale` | `ar_SA`, alternate `en_SA` |
 
-"45 دقيقة" is an illustrative promise. Use it only when the business can meet it in the named zone and hours, with the order cut-off and exceptions stated. A median delivery time alone does not support an unconditional deadline; otherwise qualify or remove the promise.
+"45 دقيقة" is an illustrative promise. Use it only when the business can meet it in the named zone and hours, with the order cut-off and exceptions stated. A median delivery time alone does not support an unconditional deadline; qualify or remove the promise.
 
 ## Page (Arabic)
 

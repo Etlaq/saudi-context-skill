@@ -1,16 +1,16 @@
 # Everyday life
 
-Practical details for realistic answers, apps and designs about life in KSA. Rules owned elsewhere are linked, not repeated.
+Use these details for answers, apps and designs about life in KSA.
 
-Currency: geography, climate, housing layouts, meal habits and the weekly rhythm are stable. Transport openings, fuel prices, telecom operators and SIM rules, health and education platforms, and event hosting change every few months to years; re-check before consequential use. Live facts carry their label; several were confirmed on official pages in a verification pass (24–25 Oct 2026; see Sources), the rest stay **unverified**.
+Geography, climate, housing layouts, meal habits and weekly rhythms are stable. Re-check transport openings, fuel prices, telecom operators, SIM rules, health and education platforms, and event hosting before consequential use. Some live facts were checked on official pages on 24–25 Oct 2026 (Sources); the rest stay **unverified**.
 
 ## Defaults
 
-1. **Assume a car.** Outside a few metro and rail corridors, people drive or take a ride-hailing car. Never default to walking, cycling or "a short bus ride" for a commute or errand, least of all from May to September.
-2. **Plan the day around heat, prayer and late evenings.** Outdoor life moves after Maghrib in the hot months; shops, malls and restaurants run late; lunch is the main meal and dinner is late (**general knowledge**). Prayer and the Saudi week: `calendar-time.md`.
-3. **Use the local vocabulary for accounts.** Utility bills carry an account or subscription number (رقم الحساب / رقم الاشتراك), paid through SADAD in bank apps. Phone lines are tied to the holder's National ID or Iqama.
-4. **Design for families.** Homes, outings, restaurants and listings are organised around the family: a majlis for guests, a weekend istiraha, a desert trip in winter. Single-person and Western-nuclear-family defaults read as foreign (**inferred**).
-5. **Take apps, payments and delivery from their owners.** Consumer apps and ride-hailing: `../business/consumer-apps.md`. Payments and cash: `../business/sales-ecommerce.md`. Delivery habits: same file, Retail and F&B.
+1. **Assume a car** or ride-hailing outside metro and rail corridors. Don't default to walking, cycling or "a short bus ride", especially from May to September.
+2. Plan around heat, prayer and late evenings. In hot months, outdoor life moves after Maghrib. Shops, malls and restaurants run late; lunch is the main meal and dinner is late (**general knowledge**). Prayer and the Saudi week: `calendar-time.md`.
+3. Utility bills use an account or subscription number (رقم الحساب / رقم الاشتراك), paid through SADAD in bank apps. Phone lines are tied to the holder's National ID or Iqama.
+4. Design homes, outings, restaurants and listings around families: a guest majlis, weekend istiraha or winter desert trip. Single-person and Western-nuclear-family defaults read as foreign (**inferred**).
+5. Consumer apps and ride-hailing: `../business/consumer-apps.md`. Payments and cash: `../business/sales-ecommerce.md`. Delivery habits: same file, Retail and F&B.
 
 ## Decision guide
 
@@ -30,40 +30,40 @@ Currency: geography, climate, housing layouts, meal habits and the weekly rhythm
 
 ### Utilities
 
-- Electricity: Saudi Energy Company (الشركة السعودية للطاقة, brand "Saudi Energy", se.com.sa) supplies homes nationwide. It is the former Saudi Electricity Company (الشركة السعودية للكهرباء); the legal rename was approved on 25 Feb 2026 and completed on 1 Mar 2026 (company notice). Use the new name in copy. Its app shows the account and takes payment by mada, credit card or Apple Pay. Bills are monthly and tied to an account number (رقم الحساب) and a meter number (رقم العداد); smart meters are widespread (**general knowledge**).
-- Water and sewerage: National Water Company (شركة المياه الوطنية, nwc.com.sa). Its site offers a connection request that opens an account for the property, a «حساب لا يخصني» service to report an account in someone else's name, and the «تطبيق المياه الوطنية» app (fetched Oct 2026).
-- Payment: bills are paid through SADAD (سداد), the national bill-pay rail, inside every bank app, by entering the biller and the account or subscription number. Rail details: `../business/operations.md`. Ejar rent also runs on SADAD (`../sectors/real-estate.md`).
-- In tenancies, the electricity account often stays in the landlord's name and the tenant pays it, or the account is transferred; Ejar contracts record who pays (**inferred**, check the contract).
-- In forms, label the field with the provider's own term, keep it free text and let users scan or paste it from the bill (**inferred**).
+- Electricity: Saudi Energy Company (الشركة السعودية للطاقة, brand "Saudi Energy", se.com.sa) supplies homes nationwide. Formerly Saudi Electricity Company (الشركة السعودية للكهرباء). The legal rename was approved on 25 Feb 2026 and completed on 1 Mar 2026 (company notice). Use the new name in copy. Its app shows the account and takes payment by mada, credit card or Apple Pay. Bills are monthly and tied to an account number (رقم الحساب) and a meter number (رقم العداد); smart meters are widespread (**general knowledge**).
+- Water and sewerage: National Water Company (شركة المياه الوطنية, nwc.com.sa). Its site offers property connection and account opening, a «حساب لا يخصني» service to report an account in someone else's name, and the «تطبيق المياه الوطنية» app (fetched Oct 2026).
+- Payment: enter the biller and account or subscription number in any bank app to pay through SADAD (سداد), the national bill-pay rail. Rail details: `../business/operations.md`. Ejar rent also runs on SADAD (`../sectors/real-estate.md`).
+- Electricity accounts often stay in the landlord's name with the tenant paying, or transfer to the tenant. Ejar records who pays (**inferred**, check the contract).
+- Use the provider's field label, free text and bill scanning or pasting (**inferred**).
 
 ### Telecom
 
 - Network operators: STC (اس تي سي), Mobily (موبايلي) and Zain (زين) (**general knowledge**). CST's 2025 market report names four virtual operators (MVNOs): Virgin Mobile, Lebara, Salam Mobile and Red Bull Mobile (**verify**).
 - Prepaid (مسبقة الدفع) and postpaid (مفوتر) both exist; prepaid dominates among lower-income expats and second lines (**inferred**). Data bundles sell heavily in summer (`../business/marketing.md`).
-- Every SIM is registered to a National ID, Iqama, visitor visa or passport and verified by fingerprint at the shop or through the operator app (**unverified**; CST sets the rules). A per-ID cap on the number of lines exists; no current CST figure was found (older press figures date from 2017), so don't state one (**unverified**). Users can review active, authenticated telephone numbers and data SIMs registered to their ID through CST's «الاستعلام عن أرقامي» service (**verify**; checked 25 Oct 2026).
+- Every SIM is registered to a National ID, Iqama, visitor visa or passport and verified by fingerprint at the shop or through the operator app (**unverified**; CST sets the rules). A per-ID line cap exists, but no current CST figure was found; press figures date from 2017. Don't quote a cap (**unverified**). Users can review active, authenticated phone numbers and data SIMs on their ID through CST's «الاستعلام عن أرقامي» service (**verify**; checked 25 Oct 2026).
 - eSIM: stc, Mobily, Zain, Lebara, Salam and Red Bull Mobile all offer it on their Saudi sites for compatible phones (operator pages, Oct 2026, **secondary-only**); Virgin Mobile's only Saudi evidence found is a 2021 brochure.
-- Home internet: fibre (ألياف بصرية) in most city districts, sold by the operators; 4G/5G home routers fill gaps and serve renters who move often (**general knowledge**). Coverage per district varies; never promise fibre at an address.
+- Home internet: fibre (ألياف بصرية) in most city districts, sold by the operators; 4G/5G home routers fill gaps and serve renters who move often (**general knowledge**). Check coverage; don't promise fibre at an address.
 - Phone number format and validation: `../localization/fields/contact-and-address.md`.
 
 ### Housing
 
-- Apartments (شقق) and villas (فلل) dominate. Villas often have two floors plus a rooftop annex (ملحق), and many are split into floor apartments (دور) with separate entrances (**general knowledge**).
-- Rooms a Saudi listing names: bedrooms (غرف نوم), a family living room (صالة), a men's or guest majlis (مجلس, sometimes a separate women's majlis), bathrooms (دورات مياه), a kitchen, a maid's room (غرفة خادمة) and a driver's room (غرفة سائق) in larger homes. A separate guest entrance (مدخل مستقل للمجلس) is a selling point (**general knowledge**).
-- Listing shorthand [verify]: «شقة ٣ غرف وصالة ومجلس، مطبخ راكب، مكيفات راكبة، مدخل مستقل». «مطبخ راكب» means the kitchen is fitted; unfurnished units often come without kitchen cabinets or air conditioners, so this matters (**de facto**). Size is given in square metres; prices as annual rent.
+- Apartments (شقق) and villas (فلل) dominate. Villas often have two floors and a rooftop annex (ملحق); many split into floor apartments (دور) with separate entrances (**general knowledge**).
+- Saudi listings name bedrooms (غرف نوم), a family living room (صالة), a men's or guest majlis (مجلس, sometimes a separate women's majlis), bathrooms (دورات مياه), a kitchen, a maid's room (غرفة خادمة) and a driver's room (غرفة سائق) in larger homes. A separate guest entrance (مدخل مستقل للمجلس) is a selling point (**general knowledge**).
+- Listing shorthand [verify]: «شقة ٣ غرف وصالة ومجلس، مطبخ راكب، مكيفات راكبة، مدخل مستقل». «مطبخ راكب» means the kitchen is fitted; unfurnished units often come without kitchen cabinets or air conditioners (**de facto**). Size is given in square metres; prices as annual rent.
 - Furnished (مفروشة) units are mostly short-term or serviced; long leases are usually unfurnished (**inferred**).
-- Families vs singles: many residential listings say «عوائل» (families only) or «عزاب» (singles). Keep it a filter, not a judgement, and check fair-advertising rules with REGA (**inferred**).
-- Rent is traditionally paid annually or in two instalments, upfront; Ejar contracts can set other schedules (**unverified**). Payment channels, the Riyadh rent freeze and broker licensing: `../sectors/real-estate.md`.
+- Families vs singles: listings often say «عوائل» (families only) or «عزاب» (singles). Use a neutral filter; check REGA's fair-advertising rules (**inferred**).
+- Rent traditionally falls due upfront, annually or in two instalments; Ejar can set other schedules (**unverified**). Payment channels, the Riyadh rent freeze and broker licensing: `../sectors/real-estate.md`.
 - Compounds (مجمعات سكنية): gated, serviced communities with pools, gyms and schools nearby, rented mostly by Western and senior expats, often through employers (**general knowledge**).
 
 ### Transport
 
-- Car dependence: cities are spread out, summer heat makes walking hard, and most households own one or more cars (**general knowledge**). Women drive (reform dates: `../business/cultural-differences.md` Generations and recent reforms); many families also employ a private driver.
-- Riyadh Metro: all six lines run. Blue, Yellow and Purple opened 1 Dec 2024, Red and Green 15 Dec 2024, Orange 5 Jan 2025 (RCRC). Regular tickets are time passes, not per-ride fares: SAR 4 for 2 hours, 20 for 3 days, 40 for 7 days, 140 for 30 days; first class costs more (RCRC FAQ, Oct 2026, **verify**). Tickets and the Darb card (درب) are sold in the Darb app and at stations. A bus network runs alongside (**general knowledge**). Expect riders to drive or take a ride-hailing car to a station; don't assume door-to-door coverage.
+- Car dependence: spread-out cities, summer heat and most households owning one or more cars (**general knowledge**). Women drive (reform dates: `../business/cultural-differences.md` Generations and recent reforms); many families also employ a private driver.
+- Riyadh Metro: all six lines run. Blue, Yellow and Purple opened 1 Dec 2024, Red and Green 15 Dec 2024, Orange 5 Jan 2025 (RCRC). Regular tickets are time passes, not per-ride fares: SAR 4 for 2 hours, 20 for 3 days, 40 for 7 days, 140 for 30 days; first class costs more (RCRC FAQ, Oct 2026, **verify**). Tickets and the Darb card (درب) are sold in the Darb app and at stations. A bus network runs alongside (**general knowledge**). Allow for driving or ride-hailing to stations; don't assume door-to-door coverage.
 - Intercity rail, operated by Saudi Arabia Railways (SAR, sar.com.sa; fetched Oct 2026): the East Line (Riyadh to Dammam), the North Line (Riyadh to Qurayyat), the Haramain High-Speed Railway (Makkah to Madinah, calling at Jeddah and King Abdulaziz International Airport; intermediate stops are **general knowledge**) and the Mashair train inside Makkah's holy sites for Hajj.
-- Ride-hailing and taxis: the apps are in `../business/consumer-apps.md`. At airports, use licensed airport taxis or the app pick-up zones; don't suggest street-hailing as the normal option (**inferred**).
-- Fuel: Aramco reviews petrol prices monthly, but a 2021 royal directive caps 91 at SAR 2.18 and 95 at SAR 2.33 a litre, with the state bearing any increase above that (Umm al-Qura, 10 Jul 2021, **verify**). Aramco's October 2026 list sat at those ceilings, with diesel at SAR 1.79 (Aramco, **secondary-only**). Take current prices from Aramco's monthly list; the diesel review cycle is not documented. Petrol stations are mostly attended, and big ones have a prayer room, shop and food (**general knowledge**).
+- Ride-hailing and taxis: the apps are in `../business/consumer-apps.md`. At airports, use licensed taxis or app pick-up zones rather than street-hailing (**inferred**).
+- Fuel: Aramco reviews petrol prices monthly, but a 2021 royal directive caps 91 at SAR 2.18 and 95 at SAR 2.33 a litre, with the state bearing any increase above that (Umm al-Qura, 10 Jul 2021, **verify**). Aramco's October 2026 list sat at those ceilings, with diesel at SAR 1.79 (Aramco, **secondary-only**). Check Aramco's monthly list; the diesel review cycle is not documented. Petrol stations are mostly attended, and big ones have a prayer room, shop and food (**general knowledge**).
 - Driving culture: fast highways, speed and red-light cameras (Saher, ساهر) and fines through Absher (**general knowledge**). Road safety is a public-campaign theme; never show speeding, phone use or drifting as fun in ads (**inferred**). Plates: `../localization/license-plates.md`.
-- Traffic peaks follow school and office start and finish times and the evening outing hours; in Ramadan the pre-iftar rush is the worst of the day (**inferred**).
+- Traffic peaks at school and office start and finish times and evening outings; Ramadan's pre-iftar rush is the worst (**inferred**).
 
 ### Healthcare
 
@@ -75,15 +75,15 @@ Currency: geography, climate, housing layouts, meal habits and the weekly rhythm
 
 ### Education
 
-- School calendar: public schools returned to two semesters from 2025–26 (MoE, Aug 2025; `../business/marketing.md` seasonal table). Start dates differ by authority: in 2026–27 Riyadh and the Eastern Province started on 23 Aug 2026, Royal Commission (RCJY) schools on 30 Aug. Take term dates from the local education authority each year (**verify**).
-- Public schools are free for citizens and largely gender-separated (the arrangement for early grades has changed, **unverified**); private schools teach the national curriculum, often with extra English; international schools teach foreign curricula and serve mainly expats (**general knowledge**). Who may enrol in which is **unverified**; ask.
+- School calendar: public schools returned to two semesters from 2025–26 (MoE, Aug 2025; `../business/marketing.md` seasonal table). Start dates vary: in 2026–27 Riyadh and the Eastern Province started on 23 Aug 2026, Royal Commission (RCJY) schools on 30 Aug. Take term dates from the local education authority each year (**verify**).
+- Public schools are free for citizens, largely gender-separated (the arrangement for early grades has changed, **unverified**); private schools teach the national curriculum, often with extra English; international schools teach foreign curricula and serve mainly expats (**general knowledge**). Enrolment eligibility is **unverified**; ask.
 - Madrasati (منصة مدرستي, MoE) is the public-school learning platform (`government-directory.md`).
-- Universities: public universities are free for Saudis, with a monthly student allowance (**unverified** amount). The King Abdullah (later Custodian of the Two Holy Mosques) Scholarship Programme (برنامج خادم الحرمين الشريفين للابتعاث) sent large numbers abroad; it has four tracks: Pioneers (الرواد), Imdad (إمداد), Research and Development (البحث والتطوير) and Waed (واعد) (MoE, Oct 2026). New applications go through the Qabool platform (منصة قبول), except Waed and health agreements; Safeer tracks existing ones. Eligible universities and fields change; take them from MoE.
+- Universities: public universities are free for Saudis, with a monthly student allowance (**unverified** amount). The King Abdullah (later Custodian of the Two Holy Mosques) Scholarship Programme (برنامج خادم الحرمين الشريفين للابتعاث) sent large numbers abroad; it has four tracks: Pioneers (الرواد), Imdad (إمداد), Research and Development (البحث والتطوير) and Waed (واعد) (MoE, Oct 2026). New applications go through the Qabool platform (منصة قبول), except Waed and health agreements; Safeer tracks existing ones. Check eligible universities and fields with MoE.
 
 ### Daily rhythm and leisure
 
 - Prayer, the weekend, working hours and Ramadan shifts: `calendar-time.md`.
-- Shops: many open late morning, take an afternoon lull and stay open late into the night; malls and cafés stay busy until late, especially Thursday and Friday nights; some outlets hold 24-hour licences (**inferred**; hours vary by city and licence, so take them from the business).
+- Shops often open late morning, slow in the afternoon and stay open late. Malls and cafés stay busy late, especially Thursday and Friday; some outlets hold 24-hour licences (**inferred**; hours vary by city and licence, check with the business).
 - Summer: the interior is extremely hot and dry, the coast hot and humid. People stay indoors by day, go out after Maghrib, and travel to Abha, Taif, Al-Baha or abroad (**general knowledge**; take temperatures from the National Center for Meteorology).
 - Weekend outings: malls (family social space, `../business/sales-ecommerce.md` Retail), the istiraha (استراحة, a rented rest-house with a garden, majlis and often a pool, booked for family or friends' gatherings), desert trips («كشتة», «طلعة بر») in the cooler months, especially after rain, and city seasons and events (`../business/marketing.md` calendar).
 - Gaming and esports are mainstream among young Saudis (`../business/marketing.md` audiences); cinemas and concerts are ordinary (`../business/business-culture.md` Default 1).
@@ -98,7 +98,7 @@ Currency: geography, climate, housing layouts, meal habits and the weekly rhythm
 
 ### Sports and entertainment
 
-- Football is the national sport. The top flight is the Saudi Pro League, branded Roshn Saudi League for 2026–27 (spl.com.sa, fetched Oct 2026). The biggest clubs are Al Hilal and Al Nassr (Riyadh) and Al Ittihad and Al Ahli (Jeddah); the Riyadh derby (Al Hilal v Al Nassr) and the Jeddah derby (Al Ittihad v Al Ahli) are the matches people plan evenings around (**general knowledge**).
+- Football is the national sport. The top flight is the Saudi Pro League, branded Roshn Saudi League for 2026–27 (spl.com.sa, fetched Oct 2026). The biggest clubs are Al Hilal and Al Nassr (Riyadh) and Al Ittihad and Al Ahli (Jeddah); people plan evenings around the Riyadh derby (Al Hilal v Al Nassr) and Jeddah derby (Al Ittihad v Al Ahli) (**general knowledge**).
 - Other sports with Saudi events: combat sports, motorsport, tennis, golf, horse and camel racing, falconry (`../business/marketing.md` calendar).
 - Hosting: the AFC Asian Cup Saudi Arabia 2027 is scheduled for 7 Jan–5 Feb 2027 (SAFF announcement, AFC match schedule, **verify** dates). FIFA World Cup 2034: `../business/vision-2030.md` Mega events.
 - Cinemas, concerts and seasons: `../business/business-culture.md`, `../business/marketing.md`.
@@ -108,7 +108,7 @@ Currency: geography, climate, housing layouts, meal habits and the weekly rhythm
 - Card and phone payments dominate, cash is shrinking: `../business/sales-ecommerce.md`.
 - Salaries are paid by bank transfer into a salary account; payroll files go through Mudad (`../business/operations.md`). Government salaries land on the 27th, and spending is assumed to rise around the 25th–1st (**de facto**; `../business/marketing.md` calendar).
 - Gold: jewellery from gold souqs and chains is a common store of value and a wedding gift (**general knowledge**); 21-carat is a common jewellery standard (**unverified**). Gold is priced by weight at the day's rate plus a making charge, and souq bargaining applies (`../business/sales-ecommerce.md`).
-- Expat remittances: workers send money home monthly, mostly after payday, through bank apps and licensed remittance providers; the corridor (South Asia, Egypt, the Philippines and others) shapes language and timing (**inferred**).
+- Expat remittances: monthly, mostly after payday, through bank apps and licensed providers. Corridors (South Asia, Egypt, the Philippines and others) shape language and timing (**inferred**).
 
 ### Common mistakes agents make
 
@@ -125,7 +125,7 @@ Currency: geography, climate, housing layouts, meal habits and the weekly rhythm
 
 Persona, wrong: «يمشي إلى المكتب صباحًا، يتغدى ساندويتش الساعة 12، ويتعشى مع زوجته 6:30». Right (**inferred**): drives or takes the metro to work, prays Dhuhr at the office, has the family lunch at home after work, goes out after Maghrib to the mall or a café, and on Thursday night joins friends at the istiraha for the Hilal–Nassr match.
 
-Rental card [verify]: «شقة للإيجار – حي النرجس، الرياض | ٣ غرف وصالة ومجلس مع مدخل مستقل | مطبخ راكب، مكيفات | للعوائل | الإيجار السنوي يُدفع على دفعتين عبر إيجار». Store rooms, majlis, entrance, kitchen and AC, tenant type and payment schedule as structured fields, not just text (**inferred**).
+Rental card [verify]: «شقة للإيجار – حي النرجس، الرياض | ٣ غرف وصالة ومجلس مع مدخل مستقل | مطبخ راكب، مكيفات | للعوائل | الإيجار السنوي يُدفع على دفعتين عبر إيجار». Store rooms, majlis, entrance, kitchen and AC, tenant type and payment schedule as structured fields (**inferred**).
 
 ## Check before delivering
 

@@ -2,7 +2,7 @@
 
 An unsolicited proposal to a minister, copied to the relevant deputy minister, with a bilingual cover email.
 
-> **Pattern: adapt, don't copy.** «شركة مرقاة للحلول الرقمية» (Mirqat), its identifiers and the domain `mirqat.example` are invented; the ministry, programme and deputy ministry are placeholders, because entity names and titles change. Confirm each against the ministry's own site or the Saudi Press Agency before sending, and follow the ministry's own template or correspondence portal where it has one.
+> **Pattern: adapt, don't copy.** «شركة مرقاة للحلول الرقمية» (Mirqat), its identifiers and the domain `mirqat.example` are invented; the ministry, programme and deputy ministry are placeholders. Confirm each against the ministry's own site or the Saudi Press Agency before sending, and use the ministry's own template or correspondence portal where it has one.
 
 **Rules applied**
 - Letter skeleton, formulae, honorifics, one suffix per recipient: [../language/dialects.md](../language/dialects.md) (Saudi official written style)
@@ -66,7 +66,7 @@ An unsolicited proposal to a minister, copied to the relevant deputy minister, w
 ```
 
 Notes:
-- **Date:** 14 Jumada al-Ula 1448 = Sunday 25 October 2026, computed with `islamic-umalqura` (a Sunday, so the letter is dated on a working day). Traditional order is Hijri then «الموافق» Gregorian; follow the ministry's template if it leads with Gregorian. Digits are Western throughout; Arabic-Indic is fine if the whole letter uses them.
+- **Date:** 14 Jumada al-Ula 1448 = Sunday 25 October 2026, computed with `islamic-umalqura`; a Sunday, so a working day. Traditional order is Hijri then «الموافق» Gregorian; follow the ministry's template if it leads with Gregorian. Digits are Western throughout; Arabic-Indic is fine if the whole letter uses them.
 - **Suffix:** one per recipient. This example uses «المحترم»; many ministries' own correspondence uses «حفظه الله» for the minister [verify against the ministry's usage]. Never both.
 - **Pronoun:** «معاليكم» throughout; the company speaks in the first-person plural («نأمل»، «نتشرف»).
 - **Claims:** a reference customer only with its permission; an NCA or hosting claim only with a certificate in the attachments.

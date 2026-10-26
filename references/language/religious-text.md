@@ -1,6 +1,6 @@
 # Religious text (القرآن، التفسير، الحديث)
 
-Use this reference when quoting the Quran, tafsir or hadith. Verify the text and attribution before including a quotation. For restrictions on religious text in advertising, imagery and humour, see `../business/business-culture.md`.
+Quoting the Quran, tafsir or hadith: verify text and attribution before use. Restrictions on religious text in advertising, imagery and humour: `../business/business-culture.md`.
 
 ## Defaults
 
@@ -35,9 +35,8 @@ Use this reference when quoting the Quran, tafsir or hadith. Verify the text and
 
 ### Hadith: hadith MCP and Dorar
 
-- hadith-mcp (`github.com/ovehbe/hadith-mcp`, GPL-3.0): a community MCP server over Sunnah.com-sourced text (the hadith-json dataset), Arabic and English, about 50,000 hadith across 17 collections. Tools: `fetch_grounding_rules`, `fetch_hadith` (by collection and number), `search_hadith`, `fetch_cross_references`, `show_hadith`. Self-hosted; it also runs a public search at `search.hadith-mcp.org`. Community-maintained (**secondary-only**): check the text against the collection when it matters.
+- hadith-mcp (`github.com/ovehbe/hadith-mcp`, GPL-3.0): a community MCP server over Sunnah.com-sourced text (the hadith-json dataset), Arabic and English, about 50,000 hadith across 17 collections. Tools: `fetch_grounding_rules`, `fetch_hadith` (by collection and number), `search_hadith`, `fetch_cross_references`, `show_hadith`. Self-hosted; it also runs a public search at `search.hadith-mcp.org`. Community-maintained, no official endorsement (**secondary-only**): check the text against the collection when it matters.
 - Grades: the hadith MCP returns text, not a reliable grade. Check the grade on Dorar (الدرر السنية, dorar.net «الموسوعة الحديثية»), which shows each scholar's ruling. Dorar has no MCP and its API sits behind bot protection; use the web page and cite it.
-- The hadith connector listed here is community-maintained; no official endorsement was established in this review.
 
 ### Wording around religious text
 

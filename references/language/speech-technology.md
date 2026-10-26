@@ -1,8 +1,8 @@
 # Speech technology: Arabic speech-to-text and text-to-speech
 
-Speech-to-text (ASR) and text-to-speech (TTS) for Saudi work, for products (voice agents, transcription, IVR) and content (dubbing, narration, subtitles). Pick by language register and channel, not by vendor ranking: no independent public benchmark ranks Saudi-dialect accuracy, so every vendor claim here is **secondary-only** unless an independent source is named.
+Speech-to-text (ASR) and text-to-speech (TTS) for Saudi work, for products (voice agents, transcription, IVR) and content (dubbing, narration, subtitles). Pick by language register and channel, not vendor ranking: no independent public benchmark ranks Saudi-dialect accuracy, so every vendor claim here is **secondary-only** unless an independent source is named.
 
-Voice-over workflow, creator licensing, AI-media review and subtitle RTL handling are owned by `../business/content-production.md`; point there rather than duplicating. Voice and recording consent sit under PDPL (`../compliance/data-protection.md`).
+Voice-over workflow, creator licensing, AI-media review and subtitle RTL handling: `../business/content-production.md`. Voice and recording consent: PDPL (`../compliance/data-protection.md`).
 
 ## Defaults
 
@@ -11,7 +11,7 @@ Voice-over workflow, creator licensing, AI-media review and subtitle RTL handlin
 - Batch transcription, realtime/streaming and subtitles are different jobs with different models and pricing. Check which mode a documented feature applies to.
 - Telephony (8 kHz) and studio audio need different models. Some providers ship a dedicated telephony model.
 - For products serving Saudis, run a small in-house eval set of your own audio before choosing a vendor (below). Vendor accuracy percentages are **secondary-only**.
-- Voice-over for campaigns: human casting, direction and native review are covered in `../business/content-production.md`. Synthetic voice is an option where disclosure and consent rules are met.
+- Voice-over for campaigns: human casting, direction and native review (`../business/content-production.md`). Synthetic voice is an option where disclosure and consent rules are met.
 - Never clone a real person's voice without documented consent; providers gate cloning features and PDPL treats voiceprints as sensitive data (below).
 
 ## Decision guide
@@ -28,7 +28,7 @@ Voice-over workflow, creator licensing, AI-media review and subtitle RTL handlin
 
 ## Core knowledge
 
-### Vendor landscape (all vendor-sourced claims are secondary-only)
+### Vendor list (all vendor-sourced claims are secondary-only)
 
 Speech-to-text:
 
@@ -88,10 +88,10 @@ Independent and semi-independent resources for orientation (not rankings):
 
 ### Subtitles and SRT/VTT
 
-RTL rendering mechanics, cue formatting and native review are owned by `../business/content-production.md` (it covers U+200F, Latin-run isolation and per-player testing). Speech-specific points:
+RTL rendering mechanics, cue formatting and native review (U+200F, Latin-run isolation, per-player testing): `../business/content-production.md`. Speech-specific points:
 
 - RTL is a rendering/layout problem in the player; keep SRT/VTT files UTF-8 with logical-order Arabic rather than reversing text.
-- Many ASR APIs return per-word timestamps (and OpenAI can emit SRT/VTT directly); use them for cue timing rather than re-segmenting after the fact.
+- Many ASR APIs return per-word timestamps (and OpenAI can emit SRT/VTT directly); use them for cue timing rather than re-segmenting.
 - Test the actual output file in the target players with Arabic-Latin mixed runs, numerals and punctuation; players differ on bidi handling.
 
 ## Check before delivering

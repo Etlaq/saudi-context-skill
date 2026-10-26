@@ -1,8 +1,8 @@
 # Example: sign-up flow (mobile + OTP first)
 
-Home-services sign-up: phone number first, address when a visit is booked, ID when a provider needs verification. Includes labels, errors, OTP text, consent choices and an Arabic privacy-notice summary.
+Home-services sign-up: phone first, address when a visit is booked, ID when a provider needs verification. Labels, errors, OTP text, consent and an Arabic privacy-notice summary.
 
-> **Pattern: adapt, don't copy.** «دبّرها» (Dabbirha), the domain `dabbirha.example` and every identifier are invented. Basis, retention and transfer rows are product decisions to confirm with counsel. Nafath, Yakeen and SPL are written as "designed against"; claim an integration only when it is live.
+> **Pattern: adapt, don't copy.** «دبّرها» (Dabbirha), the domain `dabbirha.example` and every identifier are invented. Basis, retention and transfer rows are product decisions for counsel to confirm. Nafath, Yakeen and SPL are "designed against"; claim an integration only once it is live.
 
 **Rules applied**
 - Field shapes, attributes, dynamic input, ask late: [../localization/forms-and-fields.md](../localization/forms-and-fields.md), [../localization/fields/contact-and-address.md](../localization/fields/contact-and-address.md), [../localization/fields/identity.md](../localization/fields/identity.md)
@@ -81,7 +81,7 @@ Buttons: «متابعة» / Continue, «إعادة إرسال الرمز» / Res
 ```
 دبّرها: رمز التحقق للدخول 482913، صالح 5 دقائق. لا تشاركه مع أحد.
 ```
-65 characters, one UCS-2 segment; carries purpose, validity and the do-not-share warning. Send in the user's chosen language; the English variant: `Dabbirha login code: 482913. Valid 5 min. Don't share it.` (A bilingual message runs to two segments.) OTP **product default**: 6 digits, hashed, 5-minute expiry, 5 attempts, 3 sends per 15 minutes; registered sender ID; codes never logged.
+65 characters, one UCS-2 segment, with purpose, validity and the do-not-share warning. Send in the user's chosen language; English variant: `Dabbirha login code: 482913. Valid 5 min. Don't share it.` (A bilingual message runs to two segments.) OTP **product default**: 6 digits, hashed, 5-minute expiry, 5 attempts, 3 sends per 15 minutes; registered sender ID; codes never logged.
 
 ## Consent text
 
@@ -97,7 +97,7 @@ Step 5, above the ID field:
 > نطلب رقم الهوية أو الإقامة للتحقق من هويتك قبل أول تحويل لمستحقاتك. لا نطلب صورة الهوية، ونعرض الرقم مخفيًا إلا لك.
 > We ask for your ID or Iqama number to verify you before your first payout. We never ask for a photo of it, and we show it masked to everyone but you.
 
-Keep a versioned record of terms acceptance and privacy-notice acknowledgement. Record marketing and analytics consent separately, including user ID, text version, language, timestamp and channel. Fire consent-based analytics and ad pixels only after the corresponding choice.
+Keep a versioned record of terms acceptance and privacy-notice acknowledgement. Record marketing and analytics consent separately: user ID, text version, language, timestamp, channel. Fire consent-based analytics and ad pixels only after the matching choice.
 
 ## Privacy-notice summary (Arabic, MSA)
 
@@ -110,7 +110,7 @@ Keep a versioned record of terms acceptance and privacy-notice acknowledgement. 
 > **حقوقك:** العلم، والوصول إلى بياناتك، والحصول على نسخة منها، وتصحيحها، وإتلافها، وسحب موافقتك في أي وقت. نرد على طلبك خلال 30 يومًا من «الإعدادات ← الخصوصية»، ويحق لك تقديم شكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا).
 > [إشعار الخصوصية كاملًا]
 
-The transfer paragraph is a placeholder: consent to analytics and signed standard clauses alone do not establish every condition for transfer. Confirm the applicable transfer route, any Article 4 exemption case, safeguards and risk-assessment duties under `../compliance/data-protection.md` before completing it.
+The transfer paragraph is a placeholder. Analytics consent plus signed standard clauses do not meet every transfer condition on their own. Before filling it, confirm the transfer route, any Article 4 exemption, safeguards and risk-assessment duties under `../compliance/data-protection.md`.
 
 English mirrors it section for section. Retention, hosting and the sub-processor list are `[fill]` from the real data map (**verify** the 30-day response, invoice retention and the SDAIA complaint route).
 

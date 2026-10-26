@@ -2,7 +2,7 @@
 
 Home-goods store: Arabic and English returns policies, delivery terms by region and an outline of consumer terms.
 
-> Pattern: adapt, don't copy. «نَسَق للأدوات المنزلية» (Nasaq) and every identifier are invented. This is a drafting starting point, not legal advice: the statutory figures are marked **verify** against the current E-Commerce Law and its Implementing Regulation (MoC), and the final text needs review by a Saudi-licensed lawyer. `[fill]` slots are business decisions.
+> Pattern: adapt, don't copy. «نَسَق للأدوات المنزلية» (Nasaq) and every identifier are invented. A drafting start, not legal advice: statutory figures are marked **verify** against the current E-Commerce Law and its Implementing Regulation (MoC), and a Saudi-licensed lawyer reviews the final text. `[fill]` slots are business decisions.
 
 **Rules applied**
 - Statutory withdrawal window, late-delivery right, disclosures, terms checklist, refunds: [../business/sales-ecommerce.md](../business/sales-ecommerce.md)
@@ -25,7 +25,7 @@ Home-goods store: Arabic and English returns policies, delivery terms by region 
 8. **الاستبدال:** يمكنك استبدال المنتج بمقاس أو لون آخر من الصنف نفسه خلال المدة ذاتها، أو بمنتج آخر مع دفع فرق السعر أو استرداده.
 9. **التواصل:** واتساب +966 5X XXX XXXX أو البريد الإلكتروني care@nasaq.example، من الأحد إلى الخميس من 9:00 صباحًا إلى 9:00 مساءً بتوقيت الرياض.
 
-Show the live last-return date on each order («آخر موعد للإرجاع: الأحد 1 نوفمبر 2026»), and enforce the same rule in the backend. Never write «جميع المبيعات نهائية».
+Show the live last-return date on each order («آخر موعد للإرجاع: الأحد 1 نوفمبر 2026») and enforce the same rule in the backend. Never write «جميع المبيعات نهائية».
 
 ## 2. سياسة التوصيل
 

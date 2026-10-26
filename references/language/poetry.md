@@ -5,7 +5,7 @@ Saudi verse forms, quoting and display, and the limits of generated verse. Check
 ## Defaults
 
 - **Quote real verse; commission new verse.** For anything published, use attributed lines by a known poet or a poem written by a human poet. AI drafts are sketches for a poet to fix.
-- Call unscanned AI metered verse «كلمات» or a slogan, marked **[verify meter]**; keep «قصيدة» and «شعر» for metered verse that scans, or for a قصيدة نثر the user asked for (no meter to check). A model trained only on Arabic poetry matched the requested meter in about 64% of poems, as judged by its own meter classifier; no published meter-breakage rate for general chat models was found, and no independent Nabati benchmark was found.
+- Call unscanned AI metered verse «كلمات» or a slogan, marked **[verify meter]**; keep «قصيدة» and «شعر» for metered verse that scans, or for a قصيدة نثر the user asked for (no meter to check). A model trained only on Arabic poetry matched the requested meter in about 64% of poems by its own meter classifier; no published meter-breakage rate for general chat models, and no independent Nabati benchmark.
 - Match the form to the audience: Nabati for national, heritage and popular occasions; فصيح for formal, institutional, religious-adjacent or pan-Arab contexts. Keep one form per poem.
 - Verify every attribution against a published diwan or the poet's official source. Misattribution is common: famous lines credited to الشافعي are documented as not his, and lines by living poets have been aired as his.
 - Get permission for modern verse. Saudi copyright lasts the poet's life plus 50 years (Copyright Law 2026, Art. 22); attribution (a moral right) applies forever.
@@ -68,7 +68,7 @@ When drafting anyway, check by form:
 - Nabati: one Nabati meter, the صدر and عجز rhymes held, scansion by spoken syllables.
 
 Scansion tools:
-- Ashaar (open source, ARBML, فصيح): https://huggingface.co/spaces/arbml/Ashaar. Its meter classifier scored about 94–96% accuracy on held-out lines from its own corpus (with or without diacritics); that is meter classification, not proof that a generated line scans, and the 64% generation figure uses the same classifier with a majority vote. Its analysis diacritizes unvocalized input itself (about 14% character and 48% word diacritization error), so supplying tashkeel still helps.
+- Ashaar (open source, ARBML, فصيح): https://huggingface.co/spaces/arbml/Ashaar. Its meter classifier scored about 94–96% accuracy on held-out lines from its own corpus (with or without diacritics); that is meter classification, not proof a generated line scans, and the 64% generation figure uses the same classifier with a majority vote. Its analysis diacritizes unvocalized input itself (about 14% character and 48% word error), so supplying tashkeel still helps.
 - adabworld tools (فصيح): https://adabworld.com/tools
 - Elyoxe Nabati meter scanner (developer-operated, Gulf Nabati): https://elyoxe.com/en/tools/heritage/nabati-meter/. Its own test of 18 verses put the right meter first 13 times and always in the top three; not independently validated.
 
@@ -78,9 +78,9 @@ A tool result does not replace a human metrical read; Nabati drafts need a poet.
 
 Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic poetry: poems with poet, era, meter, rhyme and theme, from جاهلي to معاصر. Code is MIT, data is CC0. It covers فصيح (عمودي and حر) and Nabati: its `nabati` type listed 10,932 poems by 576 poets in October 2026.
 
-- MCP server: https://mcp.qafiyah.com/mcp. If it is connected, use it to search the catalog, pull a poem's exact text and link the poem. Its tools are read-only: `search`, `get_poem`, `get_poet`, `list_poems`, `list_poets`, `list_terms`, `random_poem`, `list_feelings`, `feeling_verses` (verses by feeling). Quote verses exactly as it returns them. If it is not connected, tell the user it exists rather than quoting from memory.
+- MCP server: https://mcp.qafiyah.com/mcp. When connected, use it to search the catalog, pull a poem's exact text and link it. Read-only tools: `search`, `get_poem`, `get_poet`, `list_poems`, `list_poets`, `list_terms`, `random_poem`, `list_feelings`, `feeling_verses` (verses by feeling). Quote verses exactly as returned. If not connected, tell the user it exists rather than quoting from memory.
 - API: a read-only JSON API (https://api.qafiyah.com/v1/docs) with free keys (https://qafiyah.com/developers), for products that show verse.
-- Confirm published attributions against a diwan or the poet's official source, and check copyright for modern and contemporary poets. The catalog is a discovery source. Nabati entries are mostly modern (**inferred**), so check the edition and get permission before publishing them.
+- The catalog is a discovery source: confirm published attributions against a diwan or the poet's official source, and check copyright for modern and contemporary poets. Nabati entries are mostly modern (**inferred**); check the edition and get permission before publishing.
 
 ### Displaying verse
 
@@ -94,7 +94,7 @@ Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic 
 Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/1447H (13 Feb 2026); Royal Decree م/169 of 14/8/1447H), in force 180 days after gazette publication (Art. 61). It replaces the م/41 law of 1424H (Art. 59):
 - Economic rights last the author's life plus 50 years (Art. 22).
 - Moral rights include attribution (article not retrieved here).
-- Quotation (Art. 27): short passages from a lawfully published work may be quoted into another work without permission, for a lawful purpose, only as far as that purpose needs, per custom, with the source and author named. Advertising is not addressed; keep getting permission for modern verse in ads (cautious default).
+- Quotation (Art. 27): short passages from a lawfully published work may be quoted into another work without permission, for a lawful purpose, only as far as needed, per custom, with source and author named. Advertising is not addressed; keep getting permission for modern verse in ads (cautious default).
 - Penalties (Art. 47): up to one year's prison and/or a fine up to SAR 1 million for the listed violations; doubled for a repeat within three years (Art. 48).
 
 ## Check before delivering

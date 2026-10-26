@@ -4,7 +4,7 @@ Bilingual option lists for Saudi forms.
 
 ## Defaults
 
-- Store the stable `id` (ISO code where one exists) and show the label in the UI language: labels change with language and renames.
+- Store the stable `id` (ISO code where one exists) and show the label in the UI language. Labels change with language and renames.
 - Arabic nationality labels agree with the person's gender when it is known (سعودي / سعودية).
 
 ## Core knowledge
@@ -78,7 +78,7 @@ A curated starter list of major cities; fetch SPL's full list with an SPL API ke
 
 ### Nationalities
 
-ISO 3166-1 alpha-2 as the ID, with GASTAT's country code. Country names follow GASTAT's National Code of Countries and Nationalities (2017) except deliberate short forms: Arabic إندونيسيا, إثيوبيا, سريلانكا, المملكة المتحدة; English Syria, Türkiye, United States, Palestine, United Kingdom. The nationality adjectives are curated: no official Saudi list was found. Take names from this list, not a runtime display-name API, which varies by engine and gives "Palestinian Territories" where GASTAT says دولة فلسطين / Palestine.
+ISO 3166-1 alpha-2 as the ID, with GASTAT's country code. Country names follow GASTAT's National Code of Countries and Nationalities (2017) except deliberate short forms: Arabic إندونيسيا, إثيوبيا, سريلانكا, المملكة المتحدة; English Syria, Türkiye, United States, Palestine, United Kingdom. The nationality adjectives are curated: no official Saudi list was found. Take names from this list, not a runtime display-name API. Those vary by engine and give "Palestinian Territories" where GASTAT says دولة فلسطين / Palestine.
 
 | ID | Alpha-3 | GASTAT | Country (Arabic) | Country (English) | Nationality (m / f) | Nationality (English) |
 |---|---|---|---|---|---|---|
@@ -129,7 +129,7 @@ ISO 3166-1 alpha-2 as the ID, with GASTAT's country code. Country names follow G
 
 ### NPHIES patient identifier types
 
-The NPHIES ValueSet `http://nphies.sa/terminology/ValueSet/patient-identifier-type` version 1.0.0 (Healthcare Financial Services IG, Edition 1, v1.0.0 STU) has exactly these seven codes. Send the `system` with the `code`; check the IG version the payer's NPHIES environment runs before upgrading. Member ID and policy number limits: `sector-records.md`.
+The NPHIES ValueSet `http://nphies.sa/terminology/ValueSet/patient-identifier-type` version 1.0.0 (Healthcare Financial Services IG, Edition 1, v1.0.0 STU) has exactly these seven codes. Send the `system` with the `code`. Check the IG version the payer's NPHIES environment runs before upgrading. Member ID and policy number limits: `sector-records.md`.
 
 | Code | System | Arabic | English (ValueSet display) |
 |---|---|---|---|

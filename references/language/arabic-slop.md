@@ -2,24 +2,24 @@
 
 Tells to check in generated or translated Arabic page content, UI and copy. Register: `dialects.md`; formulas: `copywriting.md`; UI mechanics: `../localization/arabic-ui.md`.
 
-Practitioner observation (a Saudi agency and a press columnist, not reader research): AI Arabic draws complaints less for grammar than for tone: correct but cold, «ركيك», translated in feel. Likely causes: English structures carried into Arabic, and register drift.
+Practitioner observation (a Saudi agency and a press columnist, not reader research): AI Arabic draws complaints less for grammar than tone: correct but cold, «ركيك», translated in feel. Likely causes: English structures carried into Arabic, and register drift.
 
 Evidence tags: **[A]** Arabic language authority, error manual or the Microsoft Saudi Arabic style guide; **[D]** measured in AI-text detection research; **[P]** practitioner or press; **[W]** practice only, no Arabic source found. [P] and [W] are practitioner observations, and [D] measures model output; none measures what Saudi readers prefer.
 
 ## Defaults
 
-- Draft from the facts: what the product does, for whom, with which numbers. Never invent numbers, features, customers or reviews to fill a template; models do this readily.
+- Draft from the facts: what the product does, for whom, with which numbers. Never invent numbers, features, customers or reviews to fill a template; models do.
 - Check sentence order. A verb-first sentence often makes an announcement direct: «أعلنت الشركة اليوم إطلاق…». Subject-first order is also valid when the subject is the topic or emphasis. Judge in context; neither order proves translation [A].
 - Concrete over grand. A number, a place, a time or a named feature beats abstract praise.
-- Hold the register. Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English, and frontier models scored about half marks on an expert Saudi-dialect rubric in one 31-prompt benchmark [D]; that measures models, not readers. Name the region, then re-read every line for register (`dialects.md`).
-- **Judge clusters, not single words.** «تم»، «خلال»، «تواجد»، «اعتبر» and «يمكن» are normal in human Gulf prose. Review repeated patterns in context rather than rejecting a word on sight.
+- Hold the register. Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English; frontier models scored about half on an expert Saudi-dialect rubric in one 31-prompt benchmark [D], which measures models, not readers. Name the region, then re-read every line for register (`dialects.md`).
+- **Judge clusters, not single words.** «تم»، «خلال»، «تواجد»، «اعتبر» and «يمكن» are normal in human Gulf prose. Review patterns in context; don't reject a word on sight.
 - Run the slop pass below on every Arabic page, screen or post, then have a native Saudi writer read anything published.
 
 ## Core knowledge
 
 ### Structural calques (best evidenced)
 
-English grammar in Arabic words: the tells Arabic editors and a criticism essay on «العربية الأعجمية» hosted by the Ministry of Culture name first (an essay, not a ministry language standard).
+English grammar in Arabic words: the tells Arabic editors name first, plus a criticism essay on «العربية الأعجمية» hosted by the Ministry of Culture (an essay, not a ministry language standard).
 
 | Tell | Slop | Rewrite | Tag |
 |---|---|---|---|
@@ -89,7 +89,7 @@ The [W] rows are calques of known English AI tells; no Arabic study lists them y
 
 ### Page content
 
-Generated landing pages share a template, and Saudi brand sites use the clichés too (Salla's «الرائدة» and «شركاء النجاح», Foodics's «الحل الأمثل»), so "a Saudi site does it" is no defence. Prefer a supported detail and a register that fits the audience. Examples: Tamara «قسّم مدفوعاتك حتى 24 شهر!» (MSA agreement would be «24 شهرًا»), Tabby «ادفع على مهلك», Foodics «أكثر من 40,000 مطعم» («أكثر من» with a number is fine; the tell is «أكثر» plus an adjective).
+Generated landing pages share a template; Saudi brand sites use the clichés too (Salla's «الرائدة» and «شركاء النجاح», Foodics's «الحل الأمثل»), so "a Saudi site does it" is no defence. Prefer a supported detail and a register that fits the audience. Examples: Tamara «قسّم مدفوعاتك حتى 24 شهر!» (MSA agreement would be «24 شهرًا»), Tabby «ادفع على مهلك», Foodics «أكثر من 40,000 مطعم» («أكثر من» with a number is fine; the tell is «أكثر» plus an adjective).
 
 | Section | Slop version | Better default |
 |---|---|---|
@@ -121,7 +121,7 @@ Run this on every Arabic deliverable:
 4. Count list items, cards and adjectives: the count matches the facts.
 5. Check register line by line against the requested register and region.
 6. In differentiating marketing claims, rewrite or cut any sentence that would fit a competitor unchanged; delete every number you cannot source. Functional UI text, required disclosures, legal and safety wording, factual specs and exact quotations are exempt.
-7. Read it aloud in the intended register. Conversational copy should sound natural to the audience; formal notices should remain formal.
+7. Read it aloud in the intended register; conversational copy should sound natural, formal notices formal.
 
 ## Check before delivering
 

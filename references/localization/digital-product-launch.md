@@ -4,7 +4,7 @@ Launch checks for websites and apps serving Saudi users. Linked references hold 
 
 ## Defaults
 
-1. **Arabic-first, RTL, mobile-first** (`arabic-ui.md`). For bilingual products, build both languages together and keep the language switch available. This is an **inferred** design default; gamer survey results and search terms do not establish every audience's language needs.
+1. **Arabic-first, RTL, mobile-first** (`arabic-ui.md`). For bilingual products, build both languages together and keep the language switch available. This is an **inferred** default; gamer survey results and search terms do not establish every audience's language needs.
 2. **Phone number + OTP is the default login** for consumers (`../language/communication-defaults.md` for OTP rules). Add Sign in with Apple and Google as options. Use Nafath only where identity assurance is needed and an integration is actually in place.
 3. **No non-essential tracking before consent.** Analytics, ad pixels and session replay are optional processing under PDPL; pixels that send data abroad are transfers (`../compliance/data-protection.md`).
 4. **Decide data residency before choosing hosting** (`../compliance/data-protection.md`): government, finance, health and critical-infrastructure clients usually need in-Kingdom hosting and NCA controls.
@@ -33,7 +33,7 @@ Launch checks for websites and apps serving Saudi users. Linked references hold 
 
 - **Phone OTP:** Saudi mobiles only for SMS (`fields/contact-and-address.md`); sender ID registered with CST; code rules in `../language/communication-defaults.md`.
 - **Social login:** on iOS, offering a third-party login (Google, Snapchat) also requires a privacy-focused login option; Sign in with Apple satisfies it (App Store guideline 4.8, **verify**). Google for Android-heavy audiences.
-- **Nafath (النفاذ الوطني):** national single sign-on for identity-grade flows (financial onboarding, contracts, government services). Official site: www.iam.gov.sa (support 8001221111); nafath.sa is not an official domain. Elm sells Nafath among its Yakeen identity products, which is one commercial route (**secondary-only**); no public onboarding specification, price list or register of licensed providers was found, so confirm the route with Elm or SDAIA and plan the onboarding time. Never show a Nafath button that isn't wired. Absher transaction counts and Nafath adoption figures describe service use, not the usability expectations of a particular audience. Test identity steps with the intended users.
+- **Nafath (النفاذ الوطني):** national single sign-on for identity-grade flows (financial onboarding, contracts, government services). Official site: www.iam.gov.sa (support 8001221111); nafath.sa is not an official domain. Elm sells Nafath among its Yakeen identity products, one commercial route (**secondary-only**); no public onboarding specification, price list or register of licensed providers, so confirm the route with Elm or SDAIA and plan onboarding time. Never show a Nafath button that isn't wired. Absher transaction counts and Nafath adoption figures describe service use, not an audience's expectations; test identity steps with the intended users.
 - **National ID or Iqama** collected only at the step that needs it, verified through the issuer (`forms-and-fields.md`, `fields/identity.md`).
 
 ### Messaging and notifications
@@ -59,8 +59,8 @@ Launch checks for websites and apps serving Saudi users. Linked references hold 
 
 ### Accessibility
 
-- Law: the Rights of Persons with Disabilities Law («نظام حقوق الأشخاص ذوي الإعاقة») replaced the older disability-care law. It covers accessibility, non-discrimination and reasonable accommodation, and art. 14 protects access to readable, visual and audible content. Issued 27 Aug 2023, published 8 Sep 2023, in force 120 days after publication, about 6 Jan 2024 (calculated). Authority: «هيئة رعاية الأشخاص ذوي الإعاقة» (Authority for the Care of People with Disabilities, APD). The law text is confirmed in HRSD's official copy and the gazette (checked 25 October 2026; **verify**). The implementing regulation took effect on publication, 17 May 2024. The calculated January date is **inferred**, not an announced Gregorian commencement date.
-- No WCAG level is mandated for private apps as far as found. DGA's guide for digital channels (v2.0) covers disabled and older users, and agencies set their own levels: CST's policy commits its own services to WCAG 2.1 AAA, which binds CST, not the market. Target WCAG 2.1 AA (or 2.2) as a starting target (**inferred**) in both languages; test with VoiceOver and TalkBack in Arabic, where RTL reading order, mirrored icons and Arabic accessible names often fail.
+- Law: the Rights of Persons with Disabilities Law («نظام حقوق الأشخاص ذوي الإعاقة») replaced the older disability-care law. It covers accessibility, non-discrimination and reasonable accommodation; art. 14 protects access to readable, visual and audible content. Issued 27 Aug 2023, published 8 Sep 2023, in force 120 days after publication: about 6 Jan 2024 (calculated, **inferred**, not an announced Gregorian date). Authority: «هيئة رعاية الأشخاص ذوي الإعاقة» (Authority for the Care of People with Disabilities, APD). The text is confirmed in HRSD's official copy and the gazette (checked 25 October 2026; **verify**). The implementing regulation took effect on publication, 17 May 2024.
+- No mandated WCAG level for private apps was found. DGA's guide for digital channels (v2.0) covers disabled and older users, and agencies set their own levels: CST's policy commits its own services to WCAG 2.1 AAA, which binds CST, not the market. Target WCAG 2.1 AA (or 2.2) as a start (**inferred**) in both languages; test with VoiceOver and TalkBack in Arabic, where RTL reading order, mirrored icons and Arabic accessible names often fail.
 - Government work follows DGA's standards and the national design system (`../language/communication-defaults.md`).
 - Don't rely on colour alone (green/red) for state; Arabic fonts need larger sizes and line height than Latin (`arabic-ui.md` typography).
 
@@ -87,7 +87,7 @@ The cited privacy studies report family and reputation concerns in their samples
 
 ### AI features
 
-For Arabic-language AI features, answer in Arabic, cite sources and route government-procedure questions to the official service. Describe the feature's task and limits. These are **inferred** product recommendations; national adoption figures do not establish a particular audience's needs. Dated campaign references are in `../business/content-production.md`.
+For Arabic-language AI features, answer in Arabic, cite sources and route government-procedure questions to the official service; describe the feature's task and limits. These are **inferred** recommendations; national adoption figures do not establish a particular audience's needs. Dated campaign references: `../business/content-production.md`.
 
 ### Performance and devices
 

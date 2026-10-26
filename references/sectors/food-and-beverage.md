@@ -1,15 +1,15 @@
 # Sector playbook: Food and beverage
 
-Restaurants, cafés, cloud kitchens, kiosks and F&B retail: licences, food-handler records, menu disclosures. Linked files own shared business and product rules.
+Licences, food-handler records and menu disclosures for restaurants, cafés, cloud kitchens, kiosks and F&B retail.
 
 ## Defaults
 
-- Check municipal and SFDA requirements. The municipality (Ministry of Municipalities and Housing, MOMAH, through Balady) licenses and inspects the outlet; SFDA sets the food-safety, labelling and menu-disclosure standards the outlet must meet. The MOMAH restaurant requirements cite the SFDA standards directly.
-- **Every food handler holds a Balady health certificate** (الشهادة الصحية) before working; the establishment keeps them on file for inspectors.
-- **Menus carry calories and allergens** in Arabic (another language may sit beside it), on every menu the outlet offers, including screens and delivery listings (verify the digital scope with SFDA).
-- **Accept electronic payment.** Refusing it is prohibited; post the accepted methods at the entrance or inside.
+- The municipality (Ministry of Municipalities and Housing, MOMAH, through Balady) licenses and inspects outlets. SFDA sets food-safety, labelling and menu-disclosure standards, cited directly in MOMAH restaurant requirements.
+- Every food handler needs a Balady health certificate (الشهادة الصحية) before working; the establishment keeps them on file for inspectors.
+- Menus carry calories and allergens in Arabic (another language may sit beside it), on every menu the outlet offers, including screens and delivery listings (verify the digital scope with SFDA).
+- Accept electronic payment; refusal is prohibited. Post accepted methods at the entrance or inside.
 - Plan iftar and suhoor menus, night trading and staff hours around Ramadan (`../core/calendar-time.md`; copy in `../language/copywriting.md`).
-- Check halal sourcing and claims. Do not assume a supplier's compliance; use approved ingredients and verify any certification claim (`../business/business-culture.md`). SFDA certificate rules for imports and composite foods, and its halal-mark rule applying from 1 Jan 2027 (announced): `../core/islam-in-practice.md`.
+- Use approved ingredients and verify suppliers and halal certification claims (`../business/business-culture.md`). SFDA certificate rules for imports and composite foods, and its halal-mark rule applying from 1 Jan 2027 (announced): `../core/islam-in-practice.md`.
 - Mark every fee, ratio and date verify; orientation, not a licence opinion.
 
 ## Decision guide
@@ -25,45 +25,45 @@ Restaurants, cafés, cloud kitchens, kiosks and F&B retail: licences, food-handl
 | Sweetened or energy drinks on the menu | Excise tax: `../compliance/tax-einvoicing.md` (see the 2026 note below) |
 | Outlet in Madinah or the Haram central area | Regional localisation and delivery rules differ; check the regional decision |
 
-**Ask the user** for the format: dine-in, takeaway, cloud kitchen, kiosk, food truck or packaged retail (the licence and staff ratios differ). Ask for the city or region (Madinah has its own localisation decision), and whether they will serve shisha, host live entertainment or open 24 hours (each needs its own permit).
+Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packaged retail) and city; licences and staffing ratios differ, with a separate Madinah localisation decision. Shisha, live entertainment and 24-hour opening each need a permit.
 
 ## Core knowledge
 
 ### Licence stack (orientation; verify each with the issuer)
 
-- Commercial registration with the right ISIC activity code comes first, then the municipal licence on Balady for the premises. Civil Defense (Salamah) safety approval is commonly part of the stack (`../business/operations.md`).
-- The MOMAH restaurant requirements (اشتراطات المطاعم, ministerial decision 4600653138/1 of 15/10/1446H, 2025 edition; verify for a later edition) cover restaurants and cafés with or without table service, cloud kitchens and food kiosks. A separate 2025 document covers fine-dining (المطاعم الفاخرة). These points shape a product or a fit-out:
-  - The food-preparation area is visible to customers or behind clear glass, not covered; cameras and screens are allowed.
-  - A unified QR code on the shopfront links to the licence and government documents and stays reachable out of hours; the documents need not be printed.
-  - The outlet displays the awareness boards authorities require, including allergens and calories, and the meat types served (camel, beef, lamb, goat, poultry, fish) with origin: imported (country, chilled or frozen) or local.
+- Obtain a CR with the right ISIC activity, then a Balady municipal licence for the premises. Civil Defense (Salamah) safety approval is commonly required (`../business/operations.md`).
+- The MOMAH restaurant requirements (اشتراطات المطاعم, ministerial decision 4600653138/1 of 15/10/1446H, 2025 edition; verify for a later edition) cover restaurants and cafés with or without table service, cloud kitchens and food kiosks. A separate 2025 document covers fine-dining (المطاعم الفاخرة). Product and fit-out rules:
+  - Keep food preparation visible or behind clear glass, never covered; cameras and screens are allowed.
+  - A shopfront unified QR code links to the licence and government documents, including out of hours; printing is optional.
+  - Display required awareness boards, including allergens, calories and meat types served (camel, beef, lamb, goat, poultry, fish) with origin: imported (country, chilled or frozen) or local.
   - CCTV per the Security Surveillance Cameras Law; no sleeping on premises; smoking only in designated areas.
   - Cloud kitchens need a seated waiting and hand-over area (minimum sizes given for single kitchens and complexes; verify) and must manage courier traffic.
   - Labels on prepared food are in Arabic, another language only beside Arabic.
 - Extra permits on Balady cover 24-hour operation and a tobacco permit for shisha or other tobacco products (Monsha'at store manual; conditions on Balady).
-- Live shows (music, singing, stand-up) in a restaurant or café need a GEA permit through the Tarfeeh portal. A separate licence for recorded background music was not found (unverified); check GEA and the Music Commission before promising one way or the other.
+- Live music, singing or stand-up needs a GEA permit through Tarfeeh. A separate recorded-background-music licence remains unverified; check GEA and the Music Commission.
 
 ### Health certificates
 
-- Required for every worker in a food establishment (and other public-health trades such as salons and laundries). Steps on Balady: request, municipality checks the licence and profession, medical exam at an MOH-approved centre, health-education course in cities where it runs, fee, print.
+- Every food-establishment worker needs one, as do workers in public-health trades such as salons and laundries. Balady steps: request, municipal licence and profession check, medical exam at an MOH-approved centre, health-education course where available, payment, printing.
 - Fee on the service page: 60 (riyals implied), payable by mada, cards, Apple Pay or Sadad (verify). Valid one year, renewable from 60 days before expiry (MOMAH news; the service page itself states no validity; verify). A seasonal certificate service also exists for temporary workers.
-- For a staff app or HR record: store the certificate number as a trimmed string with issue and expiry dates, and alert before expiry; no public number format (not publicly documented).
+- Store the certificate number as a trimmed string with issue and expiry dates; alert before expiry. Its format is not publicly documented.
 
 ### Menu disclosure (SFDA)
 
 - Allergens: the 14 specified allergens and their protein derivatives, under SFDA.FD GSO 2605 for food served outside the home; packaged food follows GSO 9 and SFDA.FD 5028. Unlabelled prepared food shows allergens on the menu, packaging, display board or ticket, or staff trained to answer (MOMAH requirements, 5.5).
-- Calories: shown for meals and drinks; the outlet keeps a calorie analysis from an accredited lab or an in-house analysis made to SFDA instructions. SFDA announced calorie display in 2018 with enforcement reported from 2019 (secondary-only).
-- From 1 July 2025, SFDA requires a high-salt marker, caffeine disclosure for drinks and the activity time needed to burn a meal's calories on food-establishment menus, including paper, electronic and online-ordering menus (SFDA announcement, 18 Jun 2025; **verify**). Sugar and fat indicators were not confirmed by that announcement (**unverified**). Design menu data for the confirmed fields; obtain the technical regulations from SFDA's Mwasfah store for calculation and display rules.
+- Show meal and drink calories; retain accredited-lab analysis or in-house analysis following SFDA instructions. SFDA announced calorie display in 2018 with enforcement reported from 2019 (secondary-only).
+- From 1 July 2025, SFDA requires a high-salt marker, caffeine disclosure for drinks and the activity time needed to burn a meal's calories on food-establishment menus, including paper, electronic and online-ordering menus (SFDA announcement, 18 Jun 2025; **verify**). Sugar and fat indicators were not confirmed by that announcement (**unverified**). Include confirmed fields in menu data; get calculation and display rules from SFDA's Mwasfah store.
 - Data model: per item and per preparation method, `{ kcal, allergens[14], caffeine_mg?, high_sodium?, activity_minutes? }`, with Arabic labels as the source of truth (inferred).
 
 ### Saudization
 
-- Restaurant and café outlets carry their own localisation ratios. Madinah Province (HRSD procedural guide): 40% for restaurants with service, banquet kitchens, fast food and juice shops (from 4 workers per shift), 50% for cafés (from 2), excluded occupations aside (verify current text and dates).
+- Localisation ratios vary. Madinah Province (HRSD procedural guide): 40% for restaurants with service, banquet kitchens, fast food and juice shops (from 4 workers per shift), 50% for cafés (from 2), excluded occupations aside (verify current text and dates).
 - A 2021 national decision raised ratios in restaurant and café outlets per a procedural guide, reported as 40% and 50% in indoor malls, with restaurant and café manager reserved for Saudis (secondary-only). Read the current guide on HRSD before staffing.
 - Delivery: the Transport General Authority licenses order delivery; driver, carrier and app rules are in `logistics.md`. A restaurant's own fleet needs the TGA route checked.
 
 ### Tax and pricing notes
 
-- From the beginning of 2026, ZATCA confirms sugar-content tiers for sweetened-drink excise (**verify**). Rates and the FAQ's conflicting older entry are owned by `../compliance/tax-einvoicing.md`, which also covers VAT-inclusive menu prices shown to diners.
+- ZATCA confirms sugar-content excise tiers from the beginning of 2026 (**verify**). Rates, the conflicting older FAQ entry and VAT-inclusive menu pricing: `../compliance/tax-einvoicing.md`.
 
 ### Ramadan and marketing
 

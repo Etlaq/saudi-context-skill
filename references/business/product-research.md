@@ -1,6 +1,6 @@
 # Product research for Saudi apps
 
-Turn an app or product brief into researched, traceable requirements. This file owns the method; the linked files own the Saudi facts it routes to. Launch checklist: `../localization/digital-product-launch.md`. Interviewing Saudi users: `marketing.md` (Research with Saudi users). Claim labels and source precedence: `../core/sources.md`.
+Turn an app or product brief into researched, traceable requirements. This file owns the method; the linked files own the Saudi facts it routes to. Launch checklist: `../localization/digital-product-launch.md`. Claim labels and source precedence: `../core/sources.md`.
 
 ## Defaults
 
@@ -44,7 +44,7 @@ Classify the activity and data flow before adding requirements, then route:
 - Data-transfer and residency analysis is conditional on the actual flow (`../compliance/data-protection.md`); there is no blanket residency rule.
 - Sector obligations: the matching file under `../sectors/`.
 
-An official service page or a provider's marketing does not establish that an API is public, that the product is eligible, or that a feature converts. A government portal is discovery, not API rights (`sales-ecommerce.md`, Buying centre and claims).
+An official service page or a provider's marketing does not establish that an API is public, that the product is eligible, or that a feature works or converts. A government portal is discovery, not API rights (`sales-ecommerce.md`, Buying centre and claims).
 
 ### Evidence types
 
@@ -63,11 +63,10 @@ Labels on repetition follow `../core/sources.md` (**verify**, **inferred**, **pr
 
 - National adoption, penetration and download counts are not this product's demand, TAM or willingness to pay. Size a segment from the user's own data or a scoped source (`marketing.md`; segmenting: `cultural-differences.md`).
 - Survey figures describe stated behaviour of the sampled population; measured series describe events. Keep the two apart (`cultural-differences.md`, stated vs measured).
-- A vendor's marketing supports a claim about what it advertises, not that a feature works.
 
 ### Saudi-first benchmarking
 
-Pick references that solve a similar job for a similar user. Record per reference: market, customer, product model, the journey actually inspected, evidence date, access limits and why it is comparable. Do not invent local competitors to fill a quota; where no Saudi reference exists, say so and fall back to GCC then global with the reason logged. The Saudi app landscape as a starting list: `consumer-apps.md`.
+Pick references that solve a similar job for a similar user. Record per reference: market, customer, product model, the journey actually inspected, evidence date, access limits and why it is comparable. Do not invent local competitors to fill a quota; where no Saudi reference exists, say so and fall back to GCC then global with the reason logged. Starting list of Saudi apps: `consumer-apps.md`.
 
 | Dimension | Inspect | Output |
 |---|---|---|
@@ -105,6 +104,6 @@ Each high-impact requirement traces to the normalized brief, a piece of evidence
 
 ## Sources
 
-Verify the product's actual obligations against the authorities named in `../core/sources.md` (which authority to check) and the current texts linked from each routed reference: SAMA via `../sectors/fintech.md`, ZATCA via `../compliance/tax-einvoicing.md`, SDAIA via `../compliance/data-protection.md`. This file defines a method, not market facts.
+Verify the product's actual obligations against the authorities named in `../core/sources.md` (which authority to check) and the current texts linked from each routed reference: SAMA via `../sectors/fintech.md`, ZATCA via `../compliance/tax-einvoicing.md`, SDAIA via `../compliance/data-protection.md`.
 
 - Etlaq internal product-research specification v1.0 (26 Oct 2026), not public: the method here (normalize, question map, Saudi-first benchmarking, evidence types, blueprint, traceability).

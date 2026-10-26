@@ -2,7 +2,7 @@
 
 Which consumer apps Saudis use, by category, and what each tells an agent about everyday behaviour. Marketing reach and channel figures: `marketing.md`. Store, checkout and PSP rules: `sales-ecommerce.md`. Payment and bank licensing: `../sectors/fintech.md`. Stocks and listed companies: `../sectors/capital-markets.md`. Government platforms: `../core/government-directory.md`.
 
-Currency: categories, government apps and habits (Haraj bargaining, WhatsApp groups, Snap Map) are stable over years. App features, ownership, licence status, which brands still operate and who leads a category change within months. Re-check any named app before recommending it or claiming an integration.
+Currency: categories, government apps and habits (Haraj bargaining, WhatsApp groups, Snap Map) are stable over years. Features, ownership, licence status, operating status and category leaders change within months. Re-check any named app before recommending it or claiming an integration.
 
 ## Defaults
 
@@ -27,7 +27,7 @@ Currency: categories, government apps and habits (Haraj bargaining, WhatsApp gro
 
 ## Core knowledge
 
-Labels (as in `../core/sources.md`): **verify** = confirmed on an official page (regulator, gazette, government), but it changes; **secondary-only** = confirmed only on the company's own site, its terms or in news (verification pass, Oct 2026); **unverified** = not confirmed; **general knowledge** = widely known and stable. Every feature, owner and status line can go stale.
+Labels below follow `../core/sources.md` (**verify**, **secondary-only**, **unverified**, **general knowledge**), after an Oct 2026 verification pass. Every feature, owner and status line can go stale.
 
 ### Classifieds and marketplaces
 

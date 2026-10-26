@@ -1,6 +1,6 @@
 # Search and discovery
 
-How Saudi users find things: Arabic search behaviour, SEO for Saudi sites, app-store discovery, in-site search, and domains. Copy lengths for ads and store listings are in `../language/copywriting.md`; RTL layout in `arabic-ui.md`.
+How Saudi users find things: Arabic search behaviour, SEO for Saudi sites, app-store discovery, in-site search, domains. Ad and listing copy lengths: `../language/copywriting.md`; RTL layout: `arabic-ui.md`.
 
 ## Defaults
 
@@ -30,7 +30,7 @@ How Saudi users find things: Arabic search behaviour, SEO for Saudi sites, app-s
 ### How Saudis search
 
 - **Script and register mix:** «توصيل بقالة», «مقاضي», "grocery delivery", "ta6beeq" (Arabizi, digits for letters) may all lead to one page.
-- **Dialect vocabulary:** people search «جوال» not «هاتف محمول», «مقاضي» alongside «بقالة», «عروض» and «تخفيضات» for sales, «قريب مني» for nearby. Build these into keyword lists and synonyms (`../language/dialects.md`).
+- **Dialect vocabulary:** people search «جوال» not «هاتف محمول», «مقاضي» alongside «بقالة», «عروض» and «تخفيضات» for sales, «قريب مني» for nearby. Add them to keyword lists and synonyms (`../language/dialects.md`).
 - **Spelling variation is normal:** ة/ه at word end, ى/ي, أ/إ/آ/ا, hamza on ؤ/ئ, optional tashkeel and tatweel, and spaces around «ال» or prefixes.
 - Include spoken and longer queries when voice search appears in the product's research or query logs.
 

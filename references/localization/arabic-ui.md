@@ -5,8 +5,8 @@ Arabic-first, bilingual (`ar-SA` / `en-SA`) interfaces: direction, bidi, digits,
 ## Defaults
 
 - **Support RTL from the first screen.**
-- **Set `lang` and `dir` on `<html>` before first paint.** Arabic: `lang="ar-SA" dir="rtl"`; English: `lang="en-SA" dir="ltr"`. For a bilingual app, apply a saved choice in a tiny blocking `<script>` in `<head>` before the bundle loads (setting it later, for example in a client-side effect, flashes the wrong layout). Persist the user's choice and take the language from it, not from IP or country.
-- **Lay out with logical properties only**: `margin-inline-start`, `inset-inline-end`; in utility-class frameworks such as Tailwind, `ms- me- ps- pe- start- end- text-start text-end border-s border-e rounded-s rounded-e`. Keep the DOM in reading order and let `dir` reverse it, rather than "fixing" RTL with `flex-row-reverse`.
+- **Set `lang` and `dir` on `<html>` before first paint.** Arabic: `lang="ar-SA" dir="rtl"`; English: `lang="en-SA" dir="ltr"`. For a bilingual app, apply a saved choice in a tiny blocking `<script>` in `<head>` before the bundle loads; setting it later (for example in a client-side effect) flashes the wrong layout. Persist the choice and take the language from it, not from IP or country.
+- **Lay out with logical properties only**: `margin-inline-start`, `inset-inline-end`; in utility-class frameworks such as Tailwind, `ms- me- ps- pe- start- end- text-start text-end border-s border-e rounded-s rounded-e`. Keep the DOM in reading order and let `dir` reverse it; don't "fix" RTL with `flex-row-reverse`.
 - **Western digits `0-9` in Arabic UI** by default, via `ar-SA-u-nu-latn`. Arabic-Indic digits are a deliberate product choice (more common in formal or government print); if chosen, use `nu-arab` everywhere, including charts. One digit system per product or asset. Always pin `-u-nu-` and `-u-ca-` explicitly.
 - **Accept every digit set on input**: Western, Arabic-Indic `٠-٩` (U+0660–0669) and Persian `۰-۹` (U+06F0–06F9). Normalize to `0-9` in the parser or schema, before validation, not by regex over rendered text.
 - **Isolate known LTR values** (phone, email, URL, IBAN, VAT number, order ID, OTP, codes) with `<bdi dir="ltr">`. Unknown-direction user text gets `dir="auto"`.
@@ -59,7 +59,7 @@ Tests that compare formatted strings strip U+200E, U+200F and U+061C and turn U+
 ### Saudi riyal sign
 
 - Approved 20 February 2025; designed and published by SAMA as SVG, PNG and EPS. Encoded as U+20C1 SAUDI RIYAL SIGN in Unicode 17.0 (September 2025).
-- SAMA's usage rules as widely reported: the sign sits **to the left of the number in every language, with a space**; keep its proportions, clear space and contrast, and use the artwork as published, without redrawing, distorting or mirroring it. SAMA's guidelines also say to align the sign with the text direction; read that as placement of the glyph, not as mirroring or repositioning it relative to the number.
+- SAMA's usage rules as widely reported: the sign sits **to the left of the number in every language, with a space**; keep its proportions, clear space and contrast, and use the artwork as published: no redrawing, distorting or mirroring. SAMA's guidelines also say to align the sign with the text direction; read that as glyph placement, not mirroring or repositioning relative to the number.
 - U+FDFC `﷼` is a generic "rial" ligature, not the Saudi sign.
 - Font support is thin: common Arabic web-font subsets end their `unicode-range` before U+20C1, while some current full system fonts include it. A developer machine may show the glyph while users see tofu, so confirm support on the fonts users actually get.
 - The bundled artwork is [saudi-riyal-symbol.svg](../assets/saudi-riyal-symbol.svg), a copy of SAMA's download.

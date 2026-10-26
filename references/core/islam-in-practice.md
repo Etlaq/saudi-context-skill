@@ -1,17 +1,17 @@
 # Islam in practice
 
-How Islam shapes daily life, work and products in Saudi Arabia; telling a ruling from a custom and from a law. Quoting the Quran, tafsir or hadith: `../language/religious-text.md`. Etiquette and taboos: `../business/business-culture.md`. Dates and prayer times: `calendar-time.md`. The legal hierarchy: `../compliance/legal-system.md`.
+Distinguish religious rulings, customs and laws in Saudi daily life, work and products. Quran, tafsir and hadith: `../language/religious-text.md`. Etiquette and taboos: `../business/business-culture.md`. Dates and prayer times: `calendar-time.md`. The legal hierarchy: `../compliance/legal-system.md`.
 
-Currency: religious authority structure, finance terms, the religious calendar and holy-sites rules are stable over years. Enforcement practice (shop hours at prayer, Ramadan conduct, dress fines) has shifted several times since 2016 and can change by circular; re-check before stating as rules. Holiday dates change yearly (`calendar-time.md`).
+Religious authorities, finance terms, the religious calendar and holy-sites rules change slowly. Enforcement of shop hours at prayer, Ramadan conduct and dress fines has shifted since 2016 and can change by circular. Re-check before stating rules. Holiday dates change yearly (`calendar-time.md`).
 
 ## Defaults
 
-1. **Never issue a religious ruling.** Don't say an act is halal, haram, obligatory or permitted on your own authority. For a ruling question, point to the General Presidency of Scholarly Research and Ifta (alifta.gov.sa) or a qualified scholar the user trusts.
-2. Sort every religious claim into one of three boxes before writing it: religious ruling (fatwa, fiqh), cultural practice (custom), or legal requirement (statute, regulation). Say which box it is in.
+1. Refer halal, haram, obligation and permission questions to the General Presidency of Scholarly Research and Ifta (alifta.gov.sa) or a qualified scholar the user trusts. Never issue your own ruling.
+2. Label each religious claim: ruling (fatwa, fiqh), custom, or legal requirement (statute, regulation).
 3. Quote no religious text from memory. Retrieval and citation rules: `../language/religious-text.md`.
-4. Assume nothing about an individual's observance. Whether someone prays, fasts or wears hijab is their own matter, and religious belief is sensitive personal data (`../compliance/data-protection.md`).
-5. Treat Saudi audiences as religiously varied: Sunni and Shia citizens, Muslim and non-Muslim residents, practising and less practising people. Avoid sectarian framing (`../business/business-culture.md`, Sect, tribe, region).
-6. Use religious phrases sincerely, never as decoration or a sales hook (`../language/copywriting.md`, Religious and cultural phrases).
+4. Assume nothing about personal prayer, fasting or hijab. Religious belief is sensitive personal data (`../compliance/data-protection.md`).
+5. Saudi audiences include Sunni and Shia citizens, Muslim and non-Muslim residents, practising and less practising people. Avoid sectarian framing (`../business/business-culture.md`, Sect, tribe, region).
+6. Use religious phrases sincerely; follow the rules against decoration and sales hooks in (`../language/copywriting.md`, Religious and cultural phrases).
 
 ## Decision guide
 
@@ -30,11 +30,11 @@ Currency: religious authority structure, finance terms, the religious calendar a
 
 ### Three categories: ruling, custom, law
 
-- **Religious ruling** (فتوى، حكم فقهي): a scholar's or a body's opinion on what Islam requires or permits. Scholars and schools differ, and an individual follows the scholars they trust. Officially, rulings come from the Ifta presidency and the Council of Senior Scholars.
-- **Cultural practice** (عادة، عرف): what families and regions usually do. It varies by family, region, generation and nationality, and it changes over time.
-- **Legal requirement** (نظام، لائحة): what the state enforces, with a penalty. It is found in a gazetted text.
+- **Religious ruling** (فتوى، حكم فقهي): a scholar's or body's opinion on what Islam requires or permits. Scholars and schools differ; people follow scholars they trust. Official rulings come from the Ifta presidency and Council of Senior Scholars.
+- **Cultural practice** (عادة، عرف): customs that vary by family, region, generation and nationality, and change over time.
+- **Legal requirement** (نظام، لائحة): a gazetted rule the state enforces with a penalty.
 
-Saudi law does not sit outside religion. The Basic Law makes the Quran and Sunnah the constitution, courts apply Sharia, and the Civil Transactions Law codifies rules drawn from Hanbali fiqh (`../compliance/legal-system.md`, Hierarchy and precedent). The working rule here (**inferred**): a religious rule becomes a legal requirement when a statute or regulation codifies it or a court applies it. A fatwa on its own is not statute, and a custom on its own is neither.
+The Basic Law makes the Quran and Sunnah the constitution. Courts apply Sharia; the Civil Transactions Law codifies Hanbali fiqh rules (`../compliance/legal-system.md`, Hierarchy and precedent). A religious rule becomes a legal requirement when codified in statute or regulation, or applied by a court (**inferred**). A fatwa alone is not statute; custom alone is neither.
 
 | Example | Category | Who decides | Where it lives |
 |---|---|---|---|
@@ -59,21 +59,21 @@ Saudi law does not sit outside religion. The Basic Law makes the Quran and Sunna
 - The General Presidency of Scholarly Research and Ifta («الرئاسة العامة للبحوث العلمية والإفتاء») is the official ifta body; its site is alifta.gov.sa. The Grand Mufti heads it and the Council of Senior Scholars («هيئة كبار العلماء»). Its Permanent Committee for Scholarly Research and Ifta («اللجنة الدائمة للبحوث العلمية والإفتاء») issues collected fatwas (**general knowledge**). Don't name current officeholders; check the site.
 - Royal Order 13876 of 2/9/1431H restricted fatwa to members of the Council of Senior Scholars; other qualified scholars are put forward for royal permission (SPA reports, 16 Aug and 5 Sep 2010; **verify** current status). SPA confirms the number and Hijri date. The suffix /ب and the exception for private, individual, unpublished fatwas on worship, transactions and personal status remain **secondary-only**, from a press reproduction. It is not a ban on all religious advice.
 - The official religious establishment follows the Hanbali school in the main (**general knowledge**). Individuals may follow other schools or scholars.
-- Never state what is halal or haram for a person. Reporting what a named body has ruled is fine when cited with its date and called a fatwa, not a statute.
+- Report a named body's ruling with its date and citation; call it a fatwa, not a statute. Defaults 1 governs personal ruling questions.
 - Avoid labels such as "Wahhabi" for the establishment or for Saudis; they are contested and read as hostile.
 
 ### Daily practice at work and in products
 
-- Prayer: Dhuhr and often Asr fall in working hours; workplaces provide a prayer room (مصلى) and short breaks (`../business/operations.md`; scheduling in `calendar-time.md`).
-- Friday: weekend day with Jumu'ah at midday; no meetings, launches or notifications then (`calendar-time.md`, Fridays).
-- Ramadan: shorter working hours for Muslim employees, evening-shifted demand and conduct norms (`calendar-time.md`, Working hours and Ramadan; `../business/business-culture.md`).
-- Greetings: «السلام عليكم» and seasonal greetings (`../business/business-culture.md`, Etiquette; `../language/copywriting.md`).
-- Observance is private: infer nothing from name, nationality or dress; prayer and fasting features are opt-in (Defaults 4).
-- Don't design for the observant majority only: non-Muslim residents and visitors, and Muslims who don't fast for health, travel or other reasons, use the same products. Keep religious features switchable and copy about the plan, not the person.
+- Prayer rooms (مصلى) and breaks: `../business/operations.md`; Dhuhr/Asr work-hour scheduling: `calendar-time.md`.
+- Friday midday Jumu'ah restrictions on meetings, launches and notifications: `calendar-time.md`, Fridays.
+- Ramadan working hours for Muslim employees and evening demand: `calendar-time.md`, Working hours and Ramadan; conduct: `../business/business-culture.md`.
+- «السلام عليكم» and seasonal greetings: `../business/business-culture.md`, Etiquette; `../language/copywriting.md`.
+- Never infer observance from name, nationality or dress; apply Defaults 4 and opt-in prayer/fasting features.
+- Include non-Muslim residents and visitors and Muslims who don't fast for health, travel or other reasons. Keep religious features switchable; describe the plan, not the person.
 
 ### Islamic finance terms for product work
 
-Plain definitions (**general knowledge**) for naming fields and writing copy. They are not rulings on whether a product is Sharia-compliant; that is the product's Sharia committee's decision.
+Definitions for fields and copy (**general knowledge**). The product's Sharia committee decides Sharia compliance.
 
 | Term | Arabic | Meaning |
 |---|---|---|
@@ -92,21 +92,21 @@ Plain definitions (**general knowledge**) for naming fields and writing copy. Th
 
 ### Religious diversity and sensitivity
 
-- Most Saudi citizens are Sunni. A Shia minority lives mainly in the Eastern Province, in Qatif and Al-Ahsa, and Ismailis are concentrated in Najran (**general knowledge**). No official figures by sect were found; give none.
+- Most Saudi citizens are Sunni. A Shia minority lives mainly in the Eastern Province, in Qatif and Al-Ahsa, and Ismailis are concentrated in Najran (**general knowledge**). No official sect figures were found; give none.
 - Keep sect out of segmentation, personas and targeting. GAMR's Sept 2025 rules ban content promoting sectarian affiliation in ways that encourage bias (**secondary-only**; `../business/business-culture.md`, Sect, tribe, region).
-- Don't describe "Saudi religious practice" as uniform. Practice differs by family, region and generation (`../business/cultural-differences.md`).
+- Practice varies by family, region and generation (`../business/cultural-differences.md`).
 - Non-Muslim residents worship privately; there are no public non-Muslim places of worship. UK and US government guidance says private worship is permitted and proselytising and distributing religious literature are prohibited; no Saudi legal text was found for either (**unverified**). Don't promise private congregational worship or quote a penalty. Keep other religions' symbols out of mass creative (`../business/business-culture.md`, Taboos).
 
 ### Holy sites
 
 - Non-Muslims may not enter Makkah. Highway signs direct non-Muslims onto bypass routes (**general knowledge**).
-- In Madinah the Saudi eVisa terms §12.2 prohibit non-Muslim entry to "the Prophet's Mosque and its premises" (**verify**; read 26 Oct 2026). No official mapped perimeter was found (**unverified**); use the terms' wording and don't draw a boundary.
-- Hajj is once in a lifetime for those able, in Dhu al-Hijjah; Umrah can be done most of the year. Both need permits through Nusuk, and no Hajj without a permit. Seasons, permits and licences: `../sectors/tourism-hospitality.md`.
+- In Madinah the Saudi eVisa terms §12.2 prohibit non-Muslim entry to "the Prophet's Mosque and its premises" (**verify**; read 26 Oct 2026). No official mapped perimeter was found (**unverified**). Keep the terms' wording; draw no boundary.
+- Hajj is once in a lifetime for those able, in Dhu al-Hijjah. Umrah runs most of the year. Nusuk permits are required for both; seasons, permits and licences: `../sectors/tourism-hospitality.md`.
 - No Kaaba, Haram or mosque imagery in commercial content (`../business/business-culture.md`; `../language/copywriting.md`, Hajj/Umrah).
 
 ### Religious calendar beyond Ramadan and the Eids
 
-Dates come from announcements and one anchor per Hijri month (`calendar-time.md`, Religious dates as data). Saudi public holidays are only the two Eids, Founding Day and National Day, so the days below are not public holidays (**inferred** from that table).
+Use announced dates and one anchor per Hijri month (`calendar-time.md`, Religious dates as data). The days below are not public holidays (**inferred** from that table's two Eids, Founding Day and National Day).
 
 | Day | When | How content treats it |
 |---|---|---|
@@ -119,31 +119,30 @@ Dates come from announcements and one anchor per Hijri month (`calendar-time.md`
 
 ### Common mistakes
 
-- Quoting or paraphrasing-as-quoting a verse or hadith from memory. Fetch it (`../language/religious-text.md`).
-- Treating a fatwa as law ("this is illegal because scholars say it is haram"), or a law as a fatwa.
-- Calling custom religion: "Islam forbids women from X" when X is a family or regional custom, or a pre-2016 rule that no longer applies.
-- Assuming or inferring anyone's observance.
-- Sectarian generalisations, sect-based targeting, or describing Shia citizens as foreign or uniform.
-- Religious phrases as decoration: «ما شاء الله» on your own product, «بإذن الله» as a hedge on a refund date, a Basmala on packaging (`../language/copywriting.md`).
-- Stating outdated enforcement as current, such as compulsory shop closure at prayer or mandatory abaya for foreign women.
-- Inventing a ruling to fill a gap. Say the question is for a scholar and give the source.
+Apply Defaults to rulings, inferred observance and sect-based targeting. Also avoid:
+
+- Memory-based quotations or disguised paraphrases (`../language/religious-text.md`).
+- "Illegal because scholars say it is haram", or "Islam forbids women from X" for family/regional custom or an obsolete pre-2016 rule.
+- Describing Shia citizens as foreign or uniform.
+- Decorative «ما شاء الله» on your product, «بإذن الله» hedging a refund date, or Basmala on packaging (`../language/copywriting.md`).
+- Outdated enforcement claims: compulsory prayer-time shop closure or mandatory abaya for foreign women.
 
 ### Example
 
 Brief: "Add a halal badge and a 'pray now' banner for all users in KSA."
-Response (**inferred**): halal is the baseline, so a badge adds little and needs a certification source behind it (from 1 Jan 2027 SFDA requires any halal mark on food to come from a recognised body); a banner for all users assumes observance. Offer an opt-in prayer-times view with the Umm al-Qura method and city named, stored on the device (`calendar-time.md`).
+Response (**inferred**): halal is the baseline; a badge adds little and needs certification (SFDA requires a recognised body's halal mark on food from 1 Jan 2027). A universal banner assumes observance. Offer an opt-in, on-device prayer-times view naming the Umm al-Qura method and city (`calendar-time.md`).
 
 ## Check before delivering
 
 - [ ] No religious ruling issued; ruling questions point to alifta.gov.sa or a scholar.
 - [ ] Each religious claim is labelled as ruling, custom or law, and laws carry citations (`../compliance/legal-system.md`).
 - [ ] Any verse, tafsir or hadith was fetched and cited per `../language/religious-text.md`.
-- [ ] Nothing assumes an individual's observance; prayer and fasting features are opt-in; religious data is sensitive.
-- [ ] No sect-based targeting, figures or generalisations; no "Wahhabi" label; no officeholder named without a current source.
+- [ ] Observance is never assumed; prayer and fasting features are opt-in; religious data stays sensitive.
+- [ ] No sect targeting, figures, generalisations or "Wahhabi" label; officeholders have current sources.
 - [ ] Finance copy uses the product's contract names and leaves compliance claims to its Sharia committee.
-- [ ] Holy-site content keeps non-Muslim access rules, permits and imagery rules intact.
+- [ ] Holy-site content follows non-Muslim access, permit and imagery rules.
 - [ ] Religious dates come from announcements; Arafah, Ashura and Mawlid carry no sales campaigns.
-- [ ] Unverified claims (Madinah boundary, Ramadan public-eating penalty, worship and proselytising rules, AAOIFI mandate) keep their label; the SFDA halal-mark rule is stated as applying from 1 Jan 2027.
+- [ ] Madinah boundary, Ramadan public-eating penalty, worship/proselytising rules and AAOIFI mandate stay unverified; SFDA halal-mark rule starts 1 Jan 2027.
 
 ## Sources
 

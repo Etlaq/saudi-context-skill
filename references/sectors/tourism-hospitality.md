@@ -1,14 +1,14 @@
 # Sector playbook: Tourism and hospitality
 
-Hotels, holiday homes, travel agencies, tour guides, visas, Umrah and Hajj services, seasons and destinations. Copy: `../language/copywriting.md`; imagery and religion: `../business/business-culture.md`; dates: `../core/calendar-time.md`.
+Licensing, visas and operations for stays, travel, tours, Umrah and Hajj, seasons and destinations. Copy: `../language/copywriting.md`; imagery and religion: `../business/business-culture.md`; dates: `../core/calendar-time.md`.
 
 ## Defaults
 
-- Licensing sits with the Ministry of Tourism (وزارة السياحة, MT), through its Tourism Activities Licensing portal (TLG). The Saudi Tourism Authority (الهيئة السعودية للسياحة, STA) promotes the destination and runs Visit Saudi (visitsaudi.com); it does not license (inferred from MT's regulations naming MT as licensor; STA's own pages did not render). Name the right body in copy and decks.
-- **Every paid stay needs a licence or permit.** A furnished private unit rented to tourists needs an MT permit; operating without one, after expiry or during suspension is barred (Private Tourist Accommodation Facility Regulations, Art. 3).
-- Hajj and Umrah are a separate regime: the Ministry of Hajj and Umrah (MoHU) and the Nusuk platform. **A tourism licence does not cover pilgrim services.**
-- Holiday homes offer Arabic or English and Hijri or Gregorian in official dealings and publications, as the tourist wishes, and a price list in Arabic and English that includes fees and taxes (Art. 11.8, 13). Treat this as the sector baseline for all stays (inferred). VAT-inclusive display: `../business/marketing.md`.
-- Pilgrim copy is service information and greetings. Follow the seasonal-copy guidance in `../language/copywriting.md` and imagery restrictions in `../business/business-culture.md`. Hajj and Umrah dates stay provisional and keep MoHU's exact Gregorian milestones (`../core/calendar-time.md`).
+- The Ministry of Tourism (وزارة السياحة, MT) licenses through its Tourism Activities Licensing portal (TLG). The Saudi Tourism Authority (الهيئة السعودية للسياحة, STA) promotes tourism and runs Visit Saudi (visitsaudi.com), not licensing (inferred from MT regulations; STA pages did not render). Name the right body.
+- Paid stays need a licence or permit. Furnished private tourist units need an MT permit; operating without one, after expiry or during suspension is barred (Private Tourist Accommodation Facility Regulations, Art. 3).
+- Hajj and Umrah fall under a separate Ministry of Hajj and Umrah (MoHU) and Nusuk regime. A tourism licence does not cover pilgrim services.
+- Holiday homes offer the tourist's choice of Arabic or English and Hijri or Gregorian for official dealings and publications. Price lists use Arabic and English and include fees and taxes (Art. 11.8, 13). Treat this as the sector baseline for all stays (inferred). VAT-inclusive display: `../business/marketing.md`.
+- Limit pilgrim copy to service information and greetings. Seasonal copy: `../language/copywriting.md`; imagery restrictions: `../business/business-culture.md`. Hajj and Umrah dates stay provisional and keep MoHU's exact Gregorian milestones (`../core/calendar-time.md`).
 - Say "integrated with Nusuk, Shomoos or NTMP" only when live (`../core/sources.md`).
 
 ## Decision guide
@@ -25,27 +25,27 @@ Hotels, holiday homes, travel agencies, tour guides, visas, Umrah and Hajj servi
 | AlUla business | Royal Commission for AlUla (RCU) issues commercial licences there, including a tourism company licence (rcu.gov.sa e-services) |
 | Event-led campaign (Riyadh Season etc.) | Season dates from the organiser's announcement; event venues and permits: General Entertainment Authority (GEA) |
 
-**Ask the user** whether the unit is owned or leased, and by a Saudi or not (holiday-home permits need a Saudi applicant); whether the product touches Makkah or Madinah; and whether the audience is inbound visitors, residents or pilgrims.
+Ask who owns or leases the unit and their nationality (holiday-home applicants must be Saudi), whether it serves Makkah or Madinah, and whether users are inbound visitors, residents or pilgrims.
 
 ## Core knowledge
 
 ### Hotels and tourism accommodation
 Source: MT services guide, Tourism Accommodation Facility Regulations.
-- Types: hotels (1–5 stars), boutique, recovery, 6-star, heritage hotels, resorts, hotel villas, hotel apartments (51%+ apartment units), serviced apartments, camps, motels, chalets, temporary accommodation. Star rating comes with the licence.
-- Requirements: CR with the activity; MOMAH (Balady; formerly MoMRAH) or competent-authority licence (e.g. RCJY); Civil Defense permit; MEWA approval for agricultural plots; SAIP brand-use proof if any; Shomoos connection (guest reporting) and direct integration with NTMP (ntmp.gov.sa) for guest registration software. MT forwards the municipal and Civil Defense parts if missing.
+- Types: hotels (1–5 stars), boutique, recovery, 6-star, heritage hotels, resorts, hotel villas, hotel apartments (51%+ apartment units), serviced apartments, camps, motels, chalets, temporary accommodation. The licence includes the star rating.
+- Required: CR with the activity; MOMAH (Balady; formerly MoMRAH) or competent-authority licence (e.g. RCJY); Civil Defense permit; MEWA approval for agricultural plots; SAIP brand-use proof if any; Shomoos connection (guest reporting) and direct integration with NTMP (ntmp.gov.sa) for guest registration software. MT forwards the municipal and Civil Defense parts if missing.
 - Site visit within 3 working days; 20 working days to fix findings. Fees run by rooms and term, e.g. 1–100 rooms SAR 2,500 for 1 year up to 500+ rooms SAR 22,500 for 3 years (both verify).
 
 ### Private holiday homes
 Source: Private Tourist Accommodation Facility Regulations.
 - Applicant: Saudi national; electronic title deed or lease (Ejar, `../localization/fields/sector-records.md`); no objection from co-owners; residential property only.
 - Max 3 permits on the same property; more than 8 permits requires a contract with a licensed facility manager; permit valid up to 1 year; issuance fee SAR 1,100 (verify).
-- Host duties for product design: show permit data inside the unit; advertise with permit-matching data and real photos and state capacity; remove listings while suspended; take money only through the licensed provider; **verify the guest's original ID at check-in without taking a copy** (Art. 14.9); guest data private without consent (`../compliance/data-protection.md`).
+- Hosts show permit data inside the unit. Listings must match the permit, use real photos and state capacity; remove them during suspension. Take payment only through the licensed provider. Verify the guest's original ID at check-in without copying it (Art. 14.9); guest data private without consent (`../compliance/data-protection.md`).
 
 ### Travel and tourism services
-MT categories: General Travel and Tourism Services, Tour Operations, Travel and Tourism Agencies, Accommodation Unit Booking. Bank guarantee SAR 800,000 (General) or SAR 50,000 (Tour Operations) (verify). Only the General category may arrange inbound visas or market Saudi destinations to visitors; tourism programmes need MT approval.
+MT categories: General Travel and Tourism Services, Tour Operations, Travel and Tourism Agencies, Accommodation Unit Booking. Bank guarantee SAR 800,000 (General) or SAR 50,000 (Tour Operations) (verify). Only General licensees arrange inbound visas or market Saudi destinations to visitors. Tourism programmes need MT approval.
 
 ### Tourist visas
-All unverified (Visit Saudi renders by script; details from search extracts).
+All unverified: search extracts only; Visit Saudi renders by script.
 - The eVisa is one-year multiple-entry, with stays up to 90 days. The eligible-country count differs between pages (49 vs 66–68, verify). Fees differ by route: SAR 535 for the standard eVisa (Saudi embassy page) and SAR 300 plus insurance on the GCC-resident route (verify).
 - Umrah is allowed on the tourist visa outside Hajj season; Hajj is not.
 - Stopover (transit) visa up to 96 hours with partner airlines; Umrah or Ziyarah needs a Nusuk booking first (verify).
@@ -61,7 +61,7 @@ All unverified (Visit Saudi renders by script; details from search extracts).
 MT and HRSD localise 41 tourism professions in three phases from 22 Apr 2026, 3 Jan 2027 and 2 Jan 2028; phase one is already in effect and includes hotel receptionist at 100% (HRSD tourism-localisation guide, 2025; **verify**). General rules: `../business/operations.md`.
 
 ### Seasons and destinations
-Riyadh Season 2026 was announced for 21 Oct for 10 weeks, a start date now passed (GEA via SPA, 26 Sep 2026; **verify** current operating dates). Visit Saudi's Arabic season page repeats that narrative but displays 20 Oct 2026 to 28 Feb 2027 in its date fields (official indexed text checked 26 Oct; direct fetch unavailable). The operating calendar remains **unverified** where those sources conflict; confirm each venue's dates before booking. Other city seasons (Jeddah and others) follow their organisers' announcements. AlUla is run by RCU; Red Sea Global (PIF) develops The Red Sea and AMAALA (redseaglobal.com blocked: unverified). Calendar weight: `../business/marketing.md`.
+Riyadh Season 2026 was announced to start 21 Oct for 10 weeks (GEA via SPA, 26 Sep 2026; **verify** current operating dates). Visit Saudi's Arabic page repeats this but displays 20 Oct 2026 to 28 Feb 2027 in its date fields (official indexed text checked 26 Oct; direct fetch unavailable). The conflicting operating calendar remains **unverified**; confirm venue dates before booking. Other city seasons (Jeddah and others) follow their organisers' announcements. AlUla is run by RCU; Red Sea Global (PIF) develops The Red Sea and AMAALA (redseaglobal.com blocked: unverified). Calendar weight: `../business/marketing.md`.
 
 ## Check before delivering
 

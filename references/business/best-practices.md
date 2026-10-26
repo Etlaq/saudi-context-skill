@@ -105,7 +105,6 @@ Keep one calendar with an owner per line, and re-check every figure on the named
 - Keep the verify discipline. Date every regulated figure, name its platform, and never present a portal link or mock as an integration (`../../SKILL.md` default 7; `../core/sources.md`).
 
 ### Common mistakes foreign companies make
-Each comes from the research reports; inline labels give the evidence.
 - Importing creative from another market: religious symbols in Ramadan art, flag merchandise, Gulf voice-overs passed off as Saudi, revealing wardrobe (`cultural-differences.md` Adaptation pitfalls; secondary-only).
 - Interest or late-payment penalty clauses and "no hardship" waivers copied from home-market templates (CTL Art. 97 **verify**; Art. 178 secondary-only).
 - Assuming a blanket RHQ rule, or ignoring it until a tender (`sales-ecommerce.md`).

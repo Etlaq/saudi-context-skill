@@ -1,6 +1,6 @@
 # Example: product brief for a home-maintenance booking app
 
-A worked pass of `../business/product-research.md` on one brief: normalized brief, the questions that matter, a question map, an evidence-to-decision trace and a compiled build-prompt excerpt. It shows method, not findings.
+A worked pass of `../business/product-research.md` on one brief. It shows method, not findings.
 
 > **Pattern: adapt, don't copy.** The name «سند» (Sanad) is invented. Demand, competitors, pricing and the operating model are unresolved on purpose: they are the gates a real run closes. No Arabic line is final copy; a Saudi reviewer checks each [verify].
 
@@ -76,4 +76,4 @@ Skip what changes nothing structural: branding, the exact service list, launch d
 
 ## What stays open
 
-Fulfilment model, payment timing, seller of record, provider identity checks, demand, competitors and pricing remain gates. A real run researches the Saudi category first, records each benchmark's journey and date, and keeps every unresolved item a labelled conditional, never a silent default.
+Fulfilment model, payment timing, seller of record, provider identity checks, demand, competitors and pricing remain gates. A real run researches the Saudi category first, records each benchmark's journey and date, and keeps each unresolved item a labelled conditional, never a silent default.

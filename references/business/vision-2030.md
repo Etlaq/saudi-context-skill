@@ -2,7 +2,7 @@
 
 How the national transformation plan is structured, and how to use it accurately in proposals, market sizing, B2G pitches and content. Procurement mechanics (Etimad, RHQ, local content): `sales-ecommerce.md`; tourism: `../sectors/tourism-hospitality.md`.
 
-**Currency.** Stable: the 2016 launch, the three pillars, Vision Realization Programs (VRPs) under the Council of Economic and Development Affairs (CEDA), the PIF as the main investment vehicle. Live: the current VRP set (restructured since 2021), KPI targets and baselines, giga-project scope and timelines, company ownership, event dates. Projects and programmes have changed every year or two since 2016, so re-check status for every deliverable. The VRP list, pillar names and KPIs below come from the Vision 2030 Annual Report 2025 (fetched Oct 2026). Project companies' own sites and news reports stay **secondary-only**.
+**Currency.** Stable: the 2016 launch, the three pillars, Vision Realization Programs (VRPs) under the Council of Economic and Development Affairs (CEDA), the PIF as the main investment vehicle. Live, changing every year or two: the current VRP set (restructured since 2021), KPI targets and baselines, giga-project scope and timelines, company ownership, event dates. Re-check status for every deliverable. The VRP list, pillar names and KPIs below come from the Vision 2030 Annual Report 2025 (fetched Oct 2026). Project companies' own sites and news reports stay **secondary-only**.
 
 ## Defaults
 

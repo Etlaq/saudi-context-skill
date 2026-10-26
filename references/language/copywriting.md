@@ -44,7 +44,7 @@ For Arabic ads, app copy, social posts, email, SMS, outdoor, voice-over, proposa
 - Pride and identity. Local manufacturing, Saudi talent, cities, regions and Vision 2030 ambition resonate; celebrate achievement, leave politics out.
 - Family and togetherness. «اللمّة»، «السفرة»، «المجلس»، «الربع» (friends) are emotional anchors.
 - Price wording. «علينا» (on us) and «بسعر يناسبك» are options to test; «رخيص» can imply poor quality in some contexts.
-- Humour is observational and self-aware: traffic, the heat, family group chats. Keep regions, tribes, accents, nationalities, religion and women out of the joke. Outside-in stereotype jokes (camels, oil, desert, heat as hardship) fail from a foreign brand even where Saudi creators land them; don't translate English sarcasm or irony, brief a Saudi writer (**inferred**).
+- Humour is observational and self-aware: traffic, the heat, family group chats. Keep regions, tribes, accents, nationalities, religion and women out of the joke. Outside-in stereotype jokes (camels, oil, desert, heat as hardship) fail from a foreign brand even where Saudi creators land them; don't translate English sarcasm or irony; brief a Saudi writer (**inferred**).
 - Winning brand work: 2–4-word Arabic lines with one clear benefit, colloquial warmth, and a mascot or ownable colour, e.g. HungerStation's «قبل الكل» (*Before everyone*) and Mobily's «منك أقرب» (*Ever closer*).
 
 ### Religious and cultural phrases
@@ -145,7 +145,7 @@ Dates are in `../core/calendar-time.md`. **Discount advertising needs a MoC lice
 | Imported occasions | Reframe, don't import (**inferred**) | «عروض الشتاء» rather than Christmas; gifting "for someone you love" rather than Valentine's romance; «ليلة رعب» **[verify]** rather than «هالوين» in Arabic headlines. Tiers: `../business/cultural-differences.md`. |
 | Bereavement | No campaign copy | Employer to employee: a short private message, «أعظم الله أجرك، وأحسن عزاءك، وغفر لميتك» (**secondary-only**), no emoji, no offer (**inferred**). |
 
-**Founding Day and National Day are separate occasions** with separate identities: the edition number, the "unification" framing and the National Day slogan belong to National Day only. Check the current year's official identity before using either; GEA publishes National Day private-sector guidelines, usually in August.
+**Founding Day and National Day are separate occasions** with separate identities: the edition number, the "unification" framing and the slogan belong to National Day only. Check the current year's official identity before using either; GEA publishes National Day private-sector guidelines, usually in August.
 
 Ramadan product copy. Describe the plan, schedule or offer, never the person's observance: «هذه وجبات الخطة، وليست سجلًا لصيام المتدرب.» For apps that track fasting (**product default**): use إفطار for the fast-breaking meal and فطور for breakfast (in general MSA, «وجبة الإفطار» is also breakfast). Label provisional dates plainly («من المتوقع أن يبدأ رمضان في [التاريخ]. قد تتغير التواريخ بعد الإعلان الرسمي.») and give after-midnight times with the weekday and date («بعد منتصف الليل، في بداية يوم الثلاثاء.»). (Lines from one Saudi app's specification.)
 

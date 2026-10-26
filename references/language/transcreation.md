@@ -1,6 +1,6 @@
 # Transcreation, brand voice and terminology
 
-Transcreate, translate faithfully or skip English; brand voice guide, termbase, UI string catalogs, machine drafts. Register: `dialects.md`; channel tone: `communication-defaults.md`; lines and formulas: `copywriting.md`; tells: `arabic-slop.md`; RTL, digits and bidi: `../localization/arabic-ui.md`.
+When to transcreate, translate faithfully or skip English; brand voice guide, termbase, UI string catalogs, machine drafts. Register: `dialects.md`; channel tone: `communication-defaults.md`; lines and formulas: `copywriting.md`; tells: `arabic-slop.md`; RTL, digits and bidi: `../localization/arabic-ui.md`.
 
 ## Defaults
 
@@ -30,7 +30,7 @@ Transcreate, translate faithfully or skip English; brand voice guide, termbase, 
 ### Workflow
 
 1. English source, frozen and versioned. Mark lines that are legal, regulated or UI-bound: they leave the transcreation track.
-2. Intent brief, one per asset:
+2. Write one intent brief per asset:
    ```
    Audience:        who, region, gender skew, age
    Register:        MSA / neutral Saudi spoken / regional (dialects.md)
@@ -40,9 +40,9 @@ Transcreate, translate faithfully or skip English; brand voice guide, termbase, 
    Must not:        claims we can't substantiate, banned words from the voice guide
    Limits:          characters per field, seconds of VO
    ```
-3. Arabic written fresh from the brief, two or three options per headline. Apply the brand voice guide and termbase; run the `arabic-slop.md` pass.
-4. Back-gloss for non-Arabic reviewers: per line, a literal English gloss, then a note on what changed and why («سفرتك جاهزة قبل الأذان» → *Your table is ready before the call to prayer*; note: "dinner" became iftar timing; the offer is unchanged). A back-gloss explains; it is not a second translation to approve word by word.
-5. Native review by a Saudi writer from the target region: naturalness, register, gender, the [verify] lines, then a screenshot or layout check. No reviewer: follow `dialects.md` Defaults.
+3. Write the Arabic fresh from the brief, two or three options per headline. Apply the voice guide and termbase, then the `arabic-slop.md` pass.
+4. Back-gloss for non-Arabic reviewers: per line, a literal English gloss, then a note on what changed and why («سفرتك جاهزة قبل الأذان» → *Your table is ready before the call to prayer*; note: "dinner" became iftar timing; the offer is unchanged). The back-gloss explains. Reviewers don't approve it word by word.
+5. A Saudi writer from the target region reviews naturalness, register, gender and the [verify] lines, then checks a screenshot or layout. No reviewer: follow `dialects.md` Defaults.
 
 ### Brand voice guide template
 
@@ -92,7 +92,7 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 
 ### Termbase
 
-"Avoid" lists calques, loanwords and non-Saudi forms for UI and written copy; some are fine in speech. **[verify]** marks a term choice for native review. Terms shared with `../localization/arabic-ui.md` (Saudi UI vocabulary) follow that file.
+"Avoid" lists calques, loanwords and non-Saudi forms for UI and written copy; some are fine in speech. **[verify]** marks a term for native review. Where `../localization/arabic-ui.md` (Saudi UI vocabulary) covers a term, that file wins.
 
 | English | Saudi product Arabic | Avoid | Note |
 |---|---|---|---|
@@ -143,9 +143,9 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 
 ### UI string localisation
 
-Plural categories and traps, one key per sentence, bidi isolation and digit pinning: `../localization/arabic-ui.md`; this is the worked catalog form.
+Rules for plurals, one key per sentence, bidi isolation and digit pinning live in `../localization/arabic-ui.md`. This section shows the catalog form.
 
-Plurals. One key, all six branches, one register (plain MSA for UI). Examples are shown wrapped; in a JSON catalog the value is one line (or uses `\n`).
+Plurals. One key, all six branches, one register (plain MSA for UI). Examples are wrapped here; in a JSON catalog the value is one line (or uses `\n`).
 
 ```
 "cart.itemCount": "{count, plural,
@@ -159,7 +159,7 @@ Plurals. One key, all six branches, one register (plain MSA for UI). Examples ar
 ```
 
 - Test values: 0 zero, 1 one, 2 two, 3 and 10 few, 11 and 99 many, 100–102 other, **103 few, 111 many**, 1.5 other. Few and many follow `n % 100`, not a ceiling at 99 (CLDR; checked with `Intl.PluralRules("ar")`, Bun, 2026-10-24).
-- Prefer «منتج واحد» and «منتجان» in full sentences. Compact numeric labels need their own grammar and screen review; do not use a bare number-plus-singular template for every count.
+- Prefer «منتج واحد» and «منتجان» in full sentences. Compact numeric labels need their own grammar and screen review. Don't use one number-plus-singular template for every count.
 - An explicit `=0 {…}` branch overrides `zero`; use one or the other.
 - `#` formats with the locale's numbering system: bare `ar` or `ar-SA` prints ٣. Construct the formatter with `ar-SA-u-nu-latn` or pass a preformatted string (digit default: `../localization/arabic-ui.md`).
 
@@ -176,7 +176,7 @@ Gender. In order of preference:
    ```
 4. Generic masculine for second-person CTAs (`dialects.md`, `../localization/arabic-ui.md` gender default). Avoid slash forms («عزيزي/عزيزتي»، «سجّل/ي») in consumer copy.
 
-No concatenation. `"Delivered by " + name + " on " + date` cannot agree in Arabic and may need a different order; write one key with `{name}` and `{date}` so the translator can move them. Keep each plural or gender-dependent message in a complete translation unit.
+No concatenation. `"Delivered by " + name + " on " + date` can't agree in Arabic and may need a different order. Write one key with `{name}` and `{date}` so the translator can move them. Keep each plural or gender-dependent message whole.
 
 Placeholders. Named, not positional (`{name}`, not `%s`); describe each one in the key's note. LTR values inside Arabic (codes, emails, order IDs, Latin brand names) need isolation at render time: `../localization/arabic-ui.md` (Bidi).
 
@@ -188,15 +188,15 @@ checkout.payButton  "Pay {amount}"
   note: button, max 18 chars; {amount} is a preformatted SAR price with the riyal sign; imperative or مصدر per voice guide
 ```
 
-Screenshots for review. Approve strings on screens, in RTL, at the smallest supported width, with every plural branch and both genders rendered; a spreadsheet misses truncation, bidi and agreement errors.
+Screenshots for review. Approve strings on RTL screens at the smallest supported width, with every plural branch and both genders rendered. A spreadsheet misses truncation, bidi and agreement errors.
 
 ### Machine translation and LLM drafts
 
 - Allowed as a first draft for UI, help content and internal text, and as a source of options for marketing lines.
 - Every draft passes `arabic-slop.md`, the termbase and the voice guide, then a native Saudi check. Label unreviewed machine Arabic as such (`../localization/arabic-ui.md`, Review).
-- Never ship legal, financial-disclosure, health or tax text from a machine draft without qualified human review; this skill is orientation, not legal advice.
+- Never ship legal, financial-disclosure, health or tax text from a machine draft without qualified human review. This skill is orientation, not legal advice.
 - Feed the model the brief, the voice guide and the termbase, not only the English line; ask for options, not one "translation".
-- Check numbers, prices, dates and names against the source after every machine pass: models drop or invent them.
+- After every machine pass, check numbers, prices, dates and names against the source. Models drop or invent them.
 
 ## Check before delivering
 

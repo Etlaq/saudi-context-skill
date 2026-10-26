@@ -20,11 +20,11 @@ Defaults for Saudi-facing work. Follow the user's audience, language and format.
 8. Ask only when the answer changes the output (dialect, B2C vs B2G, hosting for a regulated client). Otherwise pick a default and say which.
 9. Adapt sample copy to the brand and audience. Apply legal and format rules within the scope and evidence labels stated in their reference file. A pattern check does not verify an identity, account or integration.
 
-Dated examples show a format; recheck regulated figures, holiday announcements and deadline counting before use. Review is due a month after the date above: flag it, but during ordinary tasks only verify the facts the task needs. Run the full review and change the date only when maintenance is requested.
+Dated examples show a format; recheck regulated figures, holiday announcements and deadline counting before use. Review is due a month after the date above: flag it, but verify only the facts the task needs. Run the full review and change the date only when maintenance is requested.
 
 ## References
 
-Load only what the task needs. For a general or unclear request start with `core/country-primer.md`. Paths are under `references/`. Each file ends with a `## Sources` section (about 14% of the text): read it only to verify or cite a claim, not for ordinary tasks.
+Load only what the task needs; start with `core/country-primer.md` for a general or unclear request. Paths are under `references/`. Each file ends with a `## Sources` section (about 14% of the text): read it only to verify or cite a claim.
 
 **Country and daily life**
 - `core/country-primer.md`: history, government, regions, climate, symbols, everyday facts
