@@ -1,6 +1,6 @@
 # New modules report, 26 October 2026
 
-Scope: three new deliverables built from web research, per request. No existing files were edited; nothing committed.
+Scope: new deliverables built from web research, per request. No existing files were edited; nothing committed.
 
 ## What was built
 
@@ -8,10 +8,6 @@ Scope: three new deliverables built from web research, per request. No existing 
 | --- | --- |
 | `references/language/speech-technology.md` | Saudi/Gulf ASR and TTS vendor landscape (HUMAIN Voice, Voho, Intella, Lahajati, Azure, Google, AWS, Deepgram, Speechmatics, OpenAI), selection by use case, an in-house eval-set recipe, consent/voice-cloning rules, SRT/VTT notes, pointers to `business/content-production.md`. All vendor claims labelled secondary-only; no rankings. |
 | `references/business/energy-utilities.md` | Regulator history (ECRA → WERA → SERA), providers (Saudi Energy, Marafiq, SPPC), full electricity tariff tables current-until-31-Dec-2026 and amended-from-1-Jan-2027, connection charges and billing, small-scale solar PV and self-consumption frameworks, NWC water tariffs effective 1 Jan 2027, district cooling scope. Figures carry **verify** plus as-of dates. |
-| `data/regions.csv` | 13 regions: ISO 3166-2:SA code, Arabic name, ISO English name, common Saudi English name, capital. Documents that ISO skips SA-13 (Asir = SA-14), resolving the inconsistency flagged in `references/localization/fields/lists.md`. |
-| `data/bank-codes.csv` | The 14 two-digit IBAN bank codes from `scripts/saudi_fields.py` with per-code caveats (legacy merged-bank codes 40/50, unverified Arabic names). Marked secondary-only; SAMA publishes no official list. |
-| `data/holidays.csv` | 12 rows: Founding Day, National Day, Eid al-Fitr and Eid al-Adha for 2026-2028 with Gregorian and Umm al-Qura Hijri dates, `announced`/`provisional` status, basis and source tag. |
-| `data/README.md` | Per-file description, owner reference, sources, as-of dates, refresh routines; private vs public-sector holiday leave lengths (sourced). |
 
 ## Key findings
 
@@ -27,7 +23,7 @@ Scope: three new deliverables built from web research, per request. No existing 
 - Pre-2027 NWC non-residential water tariff: NWC's live tariff page was not reachable; the announced 2027 figures (SAR 8/m³ water, SAR 4/m³ wastewater, fixed fees by meter size) come from official-linked tariff material and are labelled **verify**.
 - Whether the cloud-computing and high-intensity electricity tariffs persist after 1 Jan 2027 (not shown on SERA's amended page).
 - Whether SERA approves individual district-cooling provider tariffs.
-- Official SAMA machine-readable bank-code list: does not exist publicly; SAMA site and IBAN checker returned error pages. `data/bank-codes.csv` is therefore secondary-only and mirrors `scripts/saudi_fields.py`.
+- Official SAMA machine-readable bank-code list: does not exist publicly; SAMA site and IBAN checker returned error pages. The bank-code map is therefore secondary-only and mirrors `scripts/saudi_fields.py`.
 - Exact in-force text of the small-scale solar PV framework (decision numbers from secondary/legal-mirror sources; thresholds **verify**) and current digital-bank IBAN codes (**not publicly documented**).
 - Precise annual public-sector (civil-service) Eid leave spans: announced per occasion; only the 4-5 working-day range for government entities staffed under the Labor Law is gazetted.
 - Lahajati's marketing claims (192+ dialects, 99% STT accuracy): recorded as vendor claims, not verified.
@@ -44,13 +40,13 @@ Scope: three new deliverables built from web research, per request. No existing 
 
 ## Suggested pointers into existing files (not edited, per instructions)
 
-- `SKILL.md` / `README.md` routing table: add `references/language/speech-technology.md` (trigger: ASR/TTS, voice-over vs synthetic, voice cloning, subtitles) and `references/business/energy-utilities.md` (trigger: electricity/water bills, tariffs, connection, rooftop solar, district cooling); add a `data/` bullet listing the three CSVs.
-- `research/coverage-gaps.md`: mark covered (energy/utilities for business, Arabic speech technology, datasets for regions/bank codes/holidays).
+- `SKILL.md` / `README.md` routing table: add `references/language/speech-technology.md` (trigger: ASR/TTS, voice-over vs synthetic, voice cloning, subtitles) and `references/business/energy-utilities.md` (trigger: electricity/water bills, tariffs, connection, rooftop solar, district cooling).
+- `research/coverage-gaps.md`: mark covered (energy/utilities for business, Arabic speech technology).
 - `references/business/content-production.md`: add a one-line pointer to `../language/speech-technology.md` from the "Arabic voice-over, audio and subtitles" section for vendor selection detail; its speech-vendor block remains authoritative.
-- `references/core/calendar-time.md`: add a pointer to `../../data/holidays.csv` as the machine-readable companion for holiday dates; note no official holiday API exists.
-- `references/localization/fields/lists.md`: add a pointer to `../../data/regions.csv`; reconcile its region table with the ISO note (SA-13 does not exist; Asir = SA-14).
-- `references/localization/fields/business-and-money.md`: add a pointer to `../../data/bank-codes.csv` next to the bank-code map (keep the "SAMA publishes no list" caveat).
-- `references/localization/developer-resources.md`: add pointers to `../language/speech-technology.md` under Arabic NLP/speech tooling and to `../../data/` for fixture data (regions, bank codes, holidays).
+- `references/core/calendar-time.md`: note that no official holiday API or machine-readable dataset exists.
+- `references/localization/fields/lists.md`: reconcile its region table with the ISO note (SA-13 does not exist; Asir = SA-14).
+- `references/localization/fields/business-and-money.md`: keep the "SAMA publishes no list" caveat next to the bank-code map.
+- `references/localization/developer-resources.md`: add pointers to `../language/speech-technology.md` under Arabic NLP/speech tooling.
 - `references/core/government-directory.md`: optionally add SERA (sera.gov.sa), NWC (nwc.com.sa), Saudi Energy (se.com.sa), Marafiq (marafiq.com.sa), Shamsi (shamsi.gov.sa).
 
 ## Computed values appendix

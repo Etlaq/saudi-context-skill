@@ -141,4 +141,4 @@ Before a release, re-read SAMA's guidelines PDF and check the bundled SVG agains
 - Unicode 17.0 UnicodeData (U+20C1, U+FDFC): https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt ; riyal announcement: https://blog.unicode.org/2025/03/support-for-new-saudi-riyal-currency.html ; UAX #9: https://www.unicode.org/reports/tr9/
 - CLDR: https://cldr.unicode.org/ ; W3C, direction in HTML: https://www.w3.org/International/techniques/authoring-html#direction ; Arabic layout requirements (ALReq): https://www.w3.org/TR/alreq/
 - `Intl` probe: Bun 1.4.2 and Chromium, 2026-10-19.
-- Unverified: how often Saudi apps use Western digits (an observation, not a survey); per-platform system-font support for U+20C1. Cross-source notes: `research/sources-and-research.md`.
+- **Unverified**: how often Saudi apps use Western digits (an observation, not a survey); per-platform system-font support for U+20C1. Cross-source notes: `research/sources-and-research.md`.

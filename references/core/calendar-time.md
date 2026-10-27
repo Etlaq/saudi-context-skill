@@ -17,7 +17,7 @@ Time zones, calendars, holidays and scheduling. **Product default** values are c
 
 - Choose Gregorian, Hijri or both in the spec. Ask or use audience defaults: both for government and formal Arabic; Gregorian with optional Hijri for consumer apps.
 - Birth date: offer a هجري / ميلادي switch matching the document. The ID's first digit (1 → Hijri, 2 → Gregorian) is only a pre-selection guess; allow changes. Show the conversion below so users enter the date once. Citizens' Hijri and residents' Gregorian document dates are widespread practice; no official source was found.
-- Legal majority is 18 Hijri years. Driving, employment, insurance and banking may set different ages; Absher-specific rules were not found. Ask which applies and name the calendar in code. For day 30 births whose anniversary month has 29 days, the legal anniversary rule is unverified. Resolve it with the authority before enforcing an age gate.
+- Legal majority is 18 Hijri years (Civil Transactions Law, Art. 12(2); **verify**). Driving, employment, insurance and banking may set different ages; Absher-specific rules were not found. Ask which applies and name the calendar in code. For day 30 births whose anniversary month has 29 days, the legal anniversary rule is **unverified**. Resolve it with the authority before enforcing an age gate.
 - Ramadan hours and Eid length differ by public or private sector. Ask which, or make them configurable.
 - Account for Ramadan in scheduling, working hours, food, notifications and marketing. Ask about business-hour changes; operators must save date-ranged overrides explicitly.
 - Friday: ask whether the business closes all day or only around Jumu'ah, and make it a setting.
@@ -62,19 +62,34 @@ Preserve typed Hijri parts to match the document after conversion-table revision
 ### Working hours
 
 - Government offices run from about 7:30–8:00 to 14:30–15:00. Private-sector hours vary. Shop hours, meal times and summer behaviour: `everyday-life.md`.
-- In Ramadan, the Labor Law (Art. 98) limits actual working hours for Muslim employees in the private sector to 6 a day and 36 a week. Civil-service Ramadan hours are 5 a day, normally 10:00–15:00 (civil-service regulations Arts. 11–12, as cited in secondary material; **verify**).
+- In Ramadan, the Labor Law (Art. 98, **verify**) limits actual working hours for Muslim employees in the private sector to 6 a day and 36 a week. Civil-service Ramadan hours are 5 a day, normally 10:00–15:00 (civil-service regulations Arts. 11–12, as cited in secondary material; **verify**).
 - Freelancers and contractors set their own hours; employee limits don't cap them.
 
 ### Public holidays
 
-Machine-readable dates for 2026–2028, with announced or provisional status: `../../data/holidays.csv`.
-
 | Holiday | Basis | Notes |
 |---|---|---|
-| Founding Day (يوم التأسيس) | 22 February | Since 2022 |
-| National Day (اليوم الوطني) | 23 September | |
-| Eid al-Fitr | Hijri; private sector 4 days from the day after 29 Ramadan (**verify**) | Announced yearly. Civil service: 25 Ramadan – 5 Shawwal (Art. 127, **verify**) |
-| Eid al-Adha | Hijri; private sector 4 days from Arafah (9 Dhu al-Hijjah) (**verify**) | Announced yearly. Civil service: 5–15 Dhu al-Hijjah (Art. 127, **verify**) |
+| Founding Day (يوم التأسيس) | 22 February | 1 day. Since 2022 |
+| National Day (اليوم الوطني) | 23 September | 1 day |
+| Eid al-Fitr | Hijri; private sector 4 days from the day after 29 Ramadan (**verify**) | Announced yearly. Civil service: 25 Ramadan – 5 Shawwal (Art. 127, **secondary-only**) |
+| Eid al-Adha | Hijri; private sector 4 days from Arafah (9 Dhu al-Hijjah) (**verify**) | Announced yearly. Civil service: 5–15 Dhu al-Hijjah (Art. 127, **secondary-only**) |
+
+- Private-sector leave (Labor Law Implementing Regulation Art. 24, **verify**): Eid al-Fitr 4 days starting the day after 29 Ramadan by Umm al-Qura, Eid al-Adha 4 days from Arafah day (9 Dhu al-Hijjah), National Day and Founding Day 1 day each.
+- Government entities staffed under the Labor Law (authorities, programs and similar): each Eid holiday is 4 to 5 working days, minimum and maximum, per the royal order gazetted at https://uqn.gov.sa/details?p=24401.
+- Civil-service spans are announced each year and run longer than the private-sector four days. The spans in the table are a **secondary-only** reference, not the year's announcement; check each year's announcement (**verify** per occasion).
+- What happens when a holiday overlaps the weekly rest day or annual leave: `../business/operations.md`.
+- Banks and financial-market holidays may follow the SAMA-published schedule; there is no official public holiday API or machine-readable dataset (`tools.md`).
+
+Observance dates for 2026 to 2028, as of 26 October 2026. Fixed holidays are statutory Gregorian dates; their Hijri equivalents are Umm al-Qura conversions, not official designations. Eid dates are moon-sighting: 2026 was announced by the Supreme Court (carried by SPA), 2027 and 2028 are computed and stay **provisional** until announced, and can move by a day either way.
+
+| Holiday | 2026 | 2027 | 2028 |
+|---|---|---|---|
+| Founding Day (يوم التأسيس) | 22 Feb (1447-09-05) | 22 Feb (1448-09-15) | 22 Feb (1449-09-26) |
+| Eid al-Fitr (عيد الفطر) | 20 Mar (1447-10-01), announced | 9 Mar (1448-10-01), **provisional** | 26 Feb (1449-10-01), **provisional** |
+| Eid al-Adha (عيد الأضحى) | 27 May (1447-12-10), announced | 16 May (1448-12-10), **provisional** | 5 May (1449-12-10), **provisional** |
+| National Day (اليوم الوطني السعودي) | 23 Sep (1448-04-12) | 23 Sep (1449-04-22) | 23 Sep (1450-05-04) |
+
+Re-check each year before use: the Supreme Court call for Eid al-Fitr (before 29 Ramadan) and for Eid al-Adha (before 10 Dhu al-Hijjah), and the annual civil-service announcement.
 
 Flag Day (11 March) is a commemoration, not a day off. Keep provider schedules open on public holidays; mark nothing missed unless the operator closes them.
 
@@ -167,10 +182,15 @@ Holiday dates and lengths, Ramadan hours and work-hour rules are set yearly: con
 - HRSD, Labor Law Art. 98 and Ramadan hours: https://hrsd.gov.sa/en/knowledge-centre/articles/312
 - Royal Order on the government working week, 23 June 2013, effective 29 June 2013 (SPA): https://www.spa.gov.sa/7e453de27d ; private-sector scope clarification: https://www.spa.gov.sa/1123097
 - HRSD private-sector Eid leave, four days each: https://www.hrsd.gov.sa/sites/default/files/2021-01/4012021.pdf
+- HRSD, public-holiday leave and the rule for a holiday that overlaps the weekly rest day: https://www.hrsd.gov.sa/en/knowledge-centre/articles/322
+- Royal order, government-entity Eid leave, 4 to 5 working days per Eid: https://uqn.gov.sa/details?p=24401
 - Saudi Press Agency (holiday announcements): https://www.spa.gov.sa/
+- Royal Order A/371 (24/6/1443H), Founding Day: https://www.spa.gov.sa/2324647 ; National Day, Labor Law Implementing Regulation Art. 24: https://www.hrsd.gov.sa/en/knowledge-centre/articles/322
+- SPA, Supreme Court calls for the 2026 Eids: Eid al-Fitr https://www.spa.gov.sa/en/N2541040 ; Eid al-Adha https://www.spa.gov.sa/en/N2587986
+- ICU `islamic-umalqura` for the 2027 and 2028 Eid dates and the Umm al-Qura conversion of the fixed holidays: https://github.com/unicode-org/icu
 - Umm al-Qura calendar: https://www.ummulqura.org.sa/
 - Civil Transactions Law, Arts. 2 and 12(2): https://www.uqn.gov.sa/details?p=23125
 - ICU `islamcal.cpp` (Umm al-Qura range): https://github.com/unicode-org/icu ; `hijridate` API (range): https://hijridate.readthedocs.io/en/stable/api.html ; IANA tz database: https://www.iana.org/time-zones
 - Product defaults (quiet hours, Friday closure window, iqama waits, session breaks, Ramadan session timing, religious-date records): a Saudi fitness app's nutrition and scheduling specification (2026), not an official source.
-- Shop opening at prayer times (July 2021, secondary-only): Sabq https://sabq.org/saudia/bpzc4v ; CNN Arabic https://arabic.cnn.com/middle-east/article/2021/07/16/a-decision-to-allow-shops-to-open-during-prayer-times-in-saudi-arabia
-- Secondary-only: Gregorian adoption for civil-service pay (2016) and official dealings (2023); the Umm al-Qura prayer angles (praytimes.org, adhan-js); civil-service Ramadan hours and Eid leave (Arts. 11–12, 127) as cited in that specification. Disagreements are recorded in `research/sources-and-research.md`.
+- Shop opening at prayer times (July 2021, **secondary-only**): Sabq https://sabq.org/saudia/bpzc4v ; CNN Arabic https://arabic.cnn.com/middle-east/article/2021/07/16/a-decision-to-allow-shops-to-open-during-prayer-times-in-saudi-arabia
+- **Secondary-only**: Gregorian adoption for civil-service pay (2016) and official dealings (2023); the Umm al-Qura prayer angles (praytimes.org, adhan-js); civil-service Ramadan hours and Eid leave (Arts. 11–12, 127) as cited in that specification. Disagreements are recorded in `research/sources-and-research.md`.

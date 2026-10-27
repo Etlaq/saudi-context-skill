@@ -11,7 +11,7 @@ Review history, geography, climate and government structure yearly. Check office
 3. Region names, spellings, ISO 3166-2:SA codes and capitals: `../localization/fields/lists.md`.
 4. Name posts, not people, in fixed text ("the Crown Prince and Prime Minister"), and check the holder on SPA (`government-directory.md`). Historical kings may be named.
 5. Keep history and government factual. Avoid political, succession or royal-family commentary (`../business/business-culture.md` Default 5).
-6. Don't assume an audience is Saudi or Muslim. About 44% of residents are non-Saudi (GASTAT 2024 estimate; figures and breakdown in `../business/cultural-differences.md`).
+6. Don't assume an audience is Saudi or Muslim. About 44% of residents are non-Saudi (GASTAT 2024 estimate; **verify**; figures and breakdown in `../business/cultural-differences.md`).
 7. Describe Saudi Arabia as it is in 2026: tourism visas, cinemas, concerts, women driving and mixed workplaces are ordinary.
 
 ## Decision guide
@@ -41,7 +41,7 @@ Dates are **general knowledge** unless marked. Check Sources.
 | 1932, 23 Sep | The Kingdom of Saudi Arabia is proclaimed, joining the Hijaz and Najd and their dependencies. National Day marks this |
 | 1937, 11 Mar | King Abdulaziz approves the current flag design; Flag Day marks this (saudiflag.sa) |
 | 1938 | Commercial oil is found at Dammam No. 7, Dhahran |
-| 1992 | The Basic Law of Governance, the Shura Council Law and the Law of Regions are issued (details: `../compliance/legal-system.md`) |
+| 1992 | The Basic Law of Governance and the Shura Council Law are issued (details: `../compliance/legal-system.md`). The Law of Regions is issued in the same year; it is not covered in that file, so check the gazette before relying on it |
 | 2016, 25 Apr | Vision 2030 launched (official Vision achievements booklet) |
 | 2017–2019 | Social reforms: cinemas, women driving, eased guardianship travel rules (dates and labels: `../business/cultural-differences.md`) |
 
@@ -103,11 +103,11 @@ Business implications (**inferred**):
 
 | Item | Fact | Owner or check |
 |---|---|---|
-| Population | ~35.3M (GASTAT 2024 estimate), ~44% non-Saudi | `../business/cultural-differences.md` |
+| Population | ~35.3M (GASTAT 2024 estimate), ~44% non-Saudi (**verify**) | `../business/cultural-differences.md` |
 | Official language | Arabic; English is common in business and signage; expat communities speak Urdu, Hindi, Bengali, Malayalam, Tagalog and others (**general knowledge**) | `../language/dialects.md` |
 | Religion | Islam is the state religion; citizens are Muslim, mostly Sunni, with a Shia minority; many residents are not Muslim. Keep sect out of content | `../business/business-culture.md` |
 | Currency | Saudi riyal (SAR, «ريال سعودي»), 100 halalas; pegged at 3.75 per US dollar (**verify**; SAMA exchange-rate table, checked 25 Oct 2026) | Riyal sign: `../localization/arabic-ui.md` |
-| Time | Asia/Riyadh, UTC+3, no daylight saving; week starts Sunday, weekend Friday–Saturday | `calendar-time.md` |
+| Time | Asia/Riyadh, UTC+3, no daylight saving; week starts Sunday, weekend Friday–Saturday (**verify**) | `calendar-time.md` |
 | Calendar | Gregorian for most business; Hijri (Umm al-Qura) in official and religious contexts | `calendar-time.md` |
 | Driving | Right-hand traffic, left-hand-drive cars; speeds in km/h | |
 | Electricity | 230/400 V, 60 Hz (Gulf low-voltage regulation, SASO). National plug: Type G, three rectangular pins, fused 13 A. Older buildings may still have 127/220 V supply and other sockets; the transition has no confirmed end date | saso.gov.sa |
@@ -140,7 +140,7 @@ Business implications (**inferred**):
 | Treating Founding Day as "the old National Day" | Two separate days and identities |
 | Summer outdoor launch or delivery promise at midday | Evening, indoor or winter scheduling |
 
-Example (**inferred**): an investor slide could read "Capital: Riyadh. 13 regions. Population ~35M (GASTAT 2024). Currency SAR, pegged to the US dollar. Vision 2030 since 2016". Source each figure, mark the peg rate verify, and omit political commentary.
+Example (**inferred**): an investor slide could read "Capital: Riyadh. 13 regions. Population ~35M (GASTAT 2024). Currency SAR, pegged to the US dollar. Vision 2030 since 2016". Source each figure, mark the peg rate **verify**, and omit political commentary.
 
 ## Check before delivering
 

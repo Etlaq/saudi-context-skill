@@ -17,8 +17,8 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 | Task | Do |
 |---|---|
 | A persona, user journey or story set in KSA | Car or ride-hailing transport, evening peaks, family in the household, a phone line on the person's ID; ask nationality and city (`../business/cultural-differences.md`) |
-| A utilities or bill-pay feature | Store the provider's account number as a trimmed string (format not publicly documented); pay via SADAD or a bank app; show the biller name in Arabic |
-| A telecom or SIM flow | ID or Iqama, biometric verification at the point of sale, prepaid vs postpaid choice; take SIM-count limits from CST, not memory |
+| A utilities or bill-pay feature | Store the provider's account number as a trimmed string (format **not publicly documented**); pay via SADAD or a bank app; show the biller name in Arabic |
+| A telecom or SIM flow | ID or Iqama, biometric verification at the point of sale (**unverified**), prepaid vs postpaid choice; take SIM-count limits from CST, not memory |
 | A property listing or rental app | Room counts by Saudi convention (below), furnished flag, families vs singles, Ejar for the contract (`../sectors/real-estate.md`) |
 | A commute, delivery or field schedule | Car times, traffic peaks, summer heat, the midday outdoor-work ban (`../business/operations.md`) |
 | Health features | Sehhaty for appointments and records, 937 for advice, insurance card for private care; health record fields: `../localization/fields/sector-records.md` |
@@ -67,7 +67,7 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 
 ### Healthcare
 
-- Primary health centres (مراكز الرعاية الصحية الأولية) are the public first stop for citizens; booking runs through the Sehhaty app (sehhaty.sa, MOH).
+- Primary health centres (مراكز الرعاية الصحية الأولية) are the public first stop for citizens; booking runs through the Sehhaty app (sehhaty.sa, MOH; **unverified**).
 - Seha Virtual Hospital (مستشفى صحة الافتراضي, MOH): remote specialist care linked to more than 242 hospitals, with virtual ICU rounds, telestroke, specialty clinics and home monitoring; instant consultations go through 937, the Sehhaty app and X (MOH page, Oct 2026, **verify** figures). 937 is MOH's 24-hour line for medical advice, poison guidance and complaints, not ambulance dispatch (`government-services.md` Health).
 - Private hospitals and clinics serve most insured expats and many Saudis. Private-sector employers insure staff and usually dependants; patients show an insurance card or, increasingly, just the ID or Iqama number at reception (**unverified**). Regulator: Insurance Authority (`sources.md`).
 - Pharmacies are everywhere, many open 24 hours, and the big chains run delivery apps (**general knowledge**). SFDA scope for health products sold online: `../business/sales-ecommerce.md`.
@@ -106,7 +106,7 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 ### Money in daily life
 
 - Card and phone payments dominate, cash is shrinking: `../business/sales-ecommerce.md`.
-- Salaries are paid by bank transfer into a salary account; payroll files go through Mudad (`../business/operations.md`). Government salaries land on the 27th, and spending is assumed to rise around the 25th–1st (**de facto**; `../business/marketing.md` calendar).
+- Salaries are paid by bank transfer into a salary account; payroll files go through Mudad (`../business/operations.md`). Government salaries land on the 27th (**verify**; `../business/marketing.md` calendar), and spending is assumed to rise around the 25th–1st (**de facto**).
 - Gold: jewellery from gold souqs and chains is a common store of value and a wedding gift (**general knowledge**); 21-carat is a common jewellery standard (**unverified**). Gold is priced by weight at the day's rate plus a making charge, and souq bargaining applies (`../business/sales-ecommerce.md`).
 - Expat remittances: monthly, mostly after payday, through bank apps and licensed providers. Corridors (South Asia, Egypt, the Philippines and others) shape language and timing (**inferred**).
 

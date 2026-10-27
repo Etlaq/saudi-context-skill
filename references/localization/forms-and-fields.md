@@ -9,7 +9,7 @@ Collecting, validating, storing and displaying Saudi form data. Field formats: `
 3. **One canonical stored form per field:** Western digits, no separators, upper case, E.164 phones, ISO codes, amounts in integer halalas (unit prices at their own scale: `fields/business-and-money.md`), Gregorian `YYYY-MM-DD` date keys. Store ids and derive labels at render time.
 4. **Free text stays as typed.** Street names, job titles and display names are stored with their script and shown as typed in both UIs, untranslated and untransliterated.
 5. **Validation proves shape only.** Identity, account ownership and registration are confirmed by the issuer (Absher, Yakeen/Nafath, SPL, the bank, ZATCA) through a backend; a check-digit-valid ID or mod-97-valid IBAN is still unconfirmed.
-6. **Where no public format exists, accept a trimmed string and say so.** The "not publicly documented" list below is part of the contract; add no invented format to it.
+6. **Where no public format exists, accept a trimmed string and say so.** The "**not publicly documented**" list below is part of the contract; add no invented format to it.
 7. **Accept common input formats.** A phone may arrive as `05…`, `5…`, `966…`, `+966…`, `00966…` or a mix (`+966 05…`), with Arabic-Indic digits, spaces, dashes or a pasted label. Normalize all of them to one stored form.
 8. **Collect only what the flow needs**, mask identifiers outside the owner's own screens, and keep them out of URLs, logs, analytics and browser storage. Paths and query strings carry record ids, never ID, IBAN, phone or health values.
 
@@ -126,7 +126,7 @@ Specify every screen's states and copy, not only its happy path. Per screen, lis
 - [ ] Amounts are 2-decimal; unit prices and quantities keep ZATCA's precision.
 - [ ] Hijri conversion uses one pinned converter/table or service on frontend and backend, with matching bounds.
 - [ ] List fields store ids, not labels; digits, bidi marks and spaces are normalized before validating.
-- [ ] Luhn on an ID is presented as de facto, and a failure leaves an override path.
+- [ ] Luhn on an ID is presented as **de facto**, and a failure leaves an override path.
 - [ ] CR, VAT, GOSI, Qiwa, Ejar and policy numbers carry only published formats and check digits.
 - [ ] A valid shape is reported as shape only, not as verified identity, account ownership or registration.
 - [ ] Identifiers use `type="text"`, not `type="number"`; IDs and VAT numbers stay ungrouped.
@@ -136,10 +136,10 @@ Specify every screen's states and copy, not only its happy path. Per screen, lis
 
 ## Sources
 
-Confirm any newly published format with the issuer; until then the "not publicly documented" list stands.
+Confirm any newly published format with the issuer; until then the "**not publicly documented**" list stands.
 
 - SAMA Account Opening Rules (ID structure; check-digit formula not public): https://rulebook.sama.gov.sa/en/node/2420
 - ICAO Doc 9303 (MRZ; Part 4 4.2.3.1 names, including a primary identifier only); ISO 13616 (IBAN); 49 CFR 565 and EU Regulation 2021/535 (VIN).
 - ZATCA XML Implementation Standard (BR-KSA-40 VAT number shape).
-- De facto Luhn: alhazmy13/Saudi-ID-Validator, commit 069fb64 (MIT).
+- **De facto** Luhn: alhazmy13/Saudi-ID-Validator, commit 069fb64 (MIT).
 - Full record: `research/sources-and-research.md`.

@@ -33,14 +33,14 @@ Labels below follow `../core/sources.md` (**verify**, **secondary-only**, **unve
 
 | App | Arabic | Used for | Why it matters to an agent | Label |
 |---|---|---|---|---|
-| Haraj | حراج | Classifieds: cars first, then devices, real estate, furniture, animals, services, jobs, heritage items | Where people price used cars and second-hand goods. Listings cover Saudi cities and some in Kuwait, the UAE and Bahrain. Run by Haraj Information Technology Establishment; has a site-fee payment page and paid boosts | secondary-only |
-| Noon | نون | General marketplace and its own fulfilment | A default marketplace for retail sellers (`sales-ecommerce.md`) | unverified features |
-| Amazon.sa | أمازون السعودية | General marketplace | Same; Arabic listings matter | general knowledge |
-| Namshi | نمشي | Fashion and beauty e-commerce | A fashion benchmark for returns and sizing UX | unverified |
-| Salla, Zid | سلة، زد | SaaS storefronts for Saudi merchants | Many small Saudi brands sell on them. Store setup: `sales-ecommerce.md` | general knowledge |
-| Shein, Temu | شي إن، تيمو | Cross-border low-price shopping | Shapes price expectations for fashion and small goods; check current availability and customs treatment before mentioning | unverified |
+| Haraj | حراج | Classifieds: cars first, then devices, real estate, furniture, animals, services, jobs, heritage items | Where people price used cars and second-hand goods. Listings cover Saudi cities and some in Kuwait, the UAE and Bahrain. Run by Haraj Information Technology Establishment; has a site-fee payment page and paid boosts | **secondary-only** |
+| Noon | نون | General marketplace and its own fulfilment | A default marketplace for retail sellers (`sales-ecommerce.md`) | **unverified** features |
+| Amazon.sa | أمازون السعودية | General marketplace | Same; Arabic listings matter | **general knowledge** |
+| Namshi | نمشي | Fashion and beauty e-commerce | A fashion benchmark for returns and sizing UX | **unverified** |
+| Salla, Zid | سلة، زد | SaaS storefronts for Saudi merchants | Many small Saudi brands sell on them. Store setup: `sales-ecommerce.md` | **general knowledge** |
+| Shein, Temu | شي إن، تيمو | Cross-border low-price shopping | Shapes price expectations for fashion and small goods; check current availability and customs treatment before mentioning | **unverified** |
 
-Haraj culture (general knowledge; Arabic phrasing [verify]):
+Haraj culture (**general knowledge**; Arabic phrasing [verify]):
 - «سوم» is the offer a buyer makes on a listing; «على السوم» means the seller has set no fixed price and invites offers (attested on Haraj listings). It is not a timed auction, and the seller need not accept the highest offer. «السوم وصل» for reporting the current highest offer is **unverified**. Sellers often write «السعر عند التواصل» or a firm price («حد»).
 - Negotiation happens in comments, private messages and phone calls; many buyers inspect cars in person and may ask for a «فحص» (inspection) before paying.
 - In speech, «حراج السيارات» in a city often means the physical used-car market, not the app.
@@ -50,13 +50,13 @@ Haraj culture (general knowledge; Arabic phrasing [verify]):
 
 | App | Arabic | Used for | Why it matters | Label |
 |---|---|---|---|---|
-| HungerStation | هنقرستيشن | Restaurant and grocery delivery | One of the main F&B channels; wholly owned by Delivery Hero since Jul 2023; brand line in `../language/copywriting.md` | secondary-only |
-| Jahez | جاهز | Restaurant delivery | Saudi-founded; listed company, check `../sectors/capital-markets.md` sources before citing financials | secondary-only |
-| Keeta | كيتا | Restaurant delivery | Meituan's international brand, launched in KSA Sep 2024; share figures: `sales-ecommerce.md` | secondary-only |
-| Mrsool | مرسول | Courier for "anything from anywhere": food, pharmacy, groceries, parcels (Send It), a «معقّب» agent for government and commercial errands; tagline «مرسولك جاهز» | The "send someone to fetch it" habit. Users order from shops with no app of their own | secondary-only |
-| Ninja | نينجا | Quick-commerce groceries | Sets expectations for fast grocery delivery | secondary-only |
-| Nana | نعناع | Grocery delivery | Supermarket-style basket orders | secondary-only |
-| Careem | كريم | Food and other services alongside rides | Check which Careem services run in KSA today | unverified |
+| HungerStation | هنقرستيشن | Restaurant and grocery delivery | One of the main F&B channels; wholly owned by Delivery Hero since Jul 2023; brand line in `../language/copywriting.md` | **secondary-only** |
+| Jahez | جاهز | Restaurant delivery | Saudi-founded; listed company, check `../sectors/capital-markets.md` sources before citing financials | **secondary-only** |
+| Keeta | كيتا | Restaurant delivery | Meituan's international brand, launched in KSA Sep 2024; share figures: `sales-ecommerce.md` | **secondary-only** |
+| Mrsool | مرسول | Courier for "anything from anywhere": food, pharmacy, groceries, parcels (Send It), a «معقّب» agent for government and commercial errands; tagline «مرسولك جاهز» | The "send someone to fetch it" habit. Users order from shops with no app of their own | **secondary-only** |
+| Ninja | نينجا | Quick-commerce groceries | Sets expectations for fast grocery delivery | **secondary-only** |
+| Nana | نعناع | Grocery delivery | Supermarket-style basket orders | **secondary-only** |
+| Careem | كريم | Food and other services alongside rides | Check which Careem services run in KSA today | **unverified** |
 
 Mrsool habit (**inferred** from the app's model): couriers quote a delivery price on a request, so users expect to see and accept a courier's offer rather than a fixed fee. Confirm the current flow before describing it. Restaurant pricing per channel and delivery volumes: `sales-ecommerce.md`. Delivery licensing (TGA): `../sectors/food-and-beverage.md`.
 
@@ -64,13 +64,13 @@ Mrsool habit (**inferred** from the app's model): couriers quote a delivery pric
 
 | App | Arabic | Used for | Label |
 |---|---|---|---|
-| Careem | كريم | Ride-hailing; long-standing in KSA. Rides have belonged to Uber since Jan 2020 (Saudi ride terms name Uber Saudi Limited). The separate super-app, Careem Technologies, is another company: e& sold Uber a 12.5% stake on 31 Jul 2026, keeping about 37.5% (**inferred** from its former 50.03%). Don't state a full cap table | secondary-only |
-| Uber | أوبر | Ride-hailing | general knowledge |
-| Jeeny | جيني | Saudi ride-hailing app, formerly Easy Taxi (renamed 2018) | secondary-only |
-| Bolt | بولت | Ride-hailing; Saudi driver terms and city list on bolt.eu | secondary-only |
-| Car rental and leasing apps (e.g. Yelo, Theeb, Lumi) | | Daily and monthly rental, lease-to-own | unverified |
+| Careem | كريم | Ride-hailing; long-standing in KSA. Rides have belonged to Uber since Jan 2020 (Saudi ride terms name Uber Saudi Limited). The separate super-app, Careem Technologies, is another company: e& sold Uber a 12.5% stake on 31 Jul 2026, keeping about 37.5% (**inferred** from its former 50.03%). Don't state a full cap table | **secondary-only** |
+| Uber | أوبر | Ride-hailing | **general knowledge** |
+| Jeeny | جيني | Saudi ride-hailing app, formerly Easy Taxi (renamed 2018) | **secondary-only** |
+| Bolt | بولت | Ride-hailing; Saudi driver terms and city list on bolt.eu | **secondary-only** |
+| Car rental and leasing apps (e.g. Yelo, Theeb, Lumi) | | Daily and monthly rental, lease-to-own | **unverified** |
 
-Why it matters: ride-hailing replaced much of the taxi and private-driver use, and women drive and ride alone as a matter of course (general knowledge). Car finance and lease-to-own products are regulated finance (`../sectors/fintech.md`).
+Why it matters: ride-hailing replaced much of the taxi and private-driver use, and women drive and ride alone as a matter of course (**general knowledge**). Car finance and lease-to-own products are regulated finance (`../sectors/fintech.md`).
 
 ### Payments, wallets and banks
 
@@ -78,19 +78,19 @@ The checkout stack (mada, Apple Pay, cards, BNPL, COD) and its figures are owned
 
 | Name | Arabic | What it is | Label |
 |---|---|---|---|
-| mada | مدى | The national debit network; most cards carry it, usually used through Apple Pay | general knowledge |
-| STC Bank | بنك اس تي سي | Digital bank, licensed by Council of Ministers Decision 671 (22/06/2021); SAMA allowed it to start banking operations on 28 Jan 2025. The former stc pay; see `sales-ecommerce.md` | verify |
-| urpay | يور باي | Wallet for payments, transfers, salary payments and SADAD bills; run by Global Digital Financial Solutions Company, an Al Rajhi Bank affiliate | secondary-only |
-| barq | برق | E-wallet of Barraq Finance Company, licensed by SAMA on 22 Jan 2024; a wallet, not a bank, and unrelated to similarly named delivery services | verify |
+| mada | مدى | The national debit network; most cards carry it, usually used through Apple Pay | **general knowledge** |
+| STC Bank | بنك اس تي سي | Digital bank, licensed by Council of Ministers Decision 671 (22/06/2021); SAMA allowed it to start banking operations on 28 Jan 2025. The former stc pay; see `sales-ecommerce.md` | **verify** |
+| urpay | يور باي | Wallet for payments, transfers, salary payments and SADAD bills; run by Global Digital Financial Solutions Company, an Al Rajhi Bank affiliate | **secondary-only** |
+| barq | برق | E-wallet of Barraq Finance Company, licensed by SAMA on 22 Jan 2024; a wallet, not a bank, and unrelated to similarly named delivery services | **verify** |
 | Tabby, Tamara | تابي، تمارا | BNPL; licence dates in `../sectors/fintech.md` | see owner file |
-| D360 | بنك D360 | Shariah-compliant digital bank, licensed by Cabinet Decision 389 (14/07/1443H); operating since SAMA's go-ahead of 17 Dec 2024. Backed by a consortium including PIF and Derayah, not wholly PIF-owned | verify |
-| Vision Bank | | Digital bank, formerly Saudi Digital Bank (one bank, not two); SAMA allowed operations from 15 Sep 2025 | verify |
+| D360 | بنك D360 | Shariah-compliant digital bank, licensed by Cabinet Decision 389 (14/07/1443H); operating since SAMA's go-ahead of 17 Dec 2024. Backed by a consortium including PIF and Derayah, not wholly PIF-owned | **verify** |
+| Vision Bank | | Digital bank, formerly Saudi Digital Bank (one bank, not two); SAMA allowed operations from 15 Sep 2025 | **verify** |
 
-Bank apps (general knowledge): Al Rajhi (مصرف الراجحي), SNB AlAhli (البنك الأهلي السعودي), Riyad Bank (بنك الرياض), Alinma (مصرف الإنماء), SAB (البنك السعودي الأول), Banque Saudi Fransi (البنك السعودي الفرنسي), Arab National Bank (البنك العربي الوطني) and Bank Albilad (بنك البلاد). Saudis pay people and split bills by instant bank transfer to a phone number or IBAN, or through a wallet, not through Venmo-style social payments (**inferred**). Bank codes: `../localization/fields/business-and-money.md`.
+Bank apps (**general knowledge**): Al Rajhi (مصرف الراجحي), SNB AlAhli (البنك الأهلي السعودي), Riyad Bank (بنك الرياض), Alinma (مصرف الإنماء), SAB (البنك السعودي الأول), Banque Saudi Fransi (البنك السعودي الفرنسي), Arab National Bank (البنك العربي الوطني) and Bank Albilad (بنك البلاد). Saudis pay people and split bills by instant bank transfer to a phone number or IBAN, or through a wallet, not through Venmo-style social payments (**inferred**). Bank codes: `../localization/fields/business-and-money.md`.
 
 ### Government apps
 
-Owners: `../core/government-directory.md` (names, domains, operators), `../core/government-services.md` (how to use them) and `operations.md` (business platforms). Everyday use, general knowledge:
+Owners: `../core/government-directory.md` (names, domains, operators), `../core/government-services.md` (how to use them) and `operations.md` (business platforms). Everyday use, **general knowledge**:
 - Absher (أبشر): MOI services, IDs, passports, Iqama, traffic fines, exit and re-entry visas.
 - Tawakkalna (توكلنا): SDAIA's app for digital documents and a growing set of government services.
 - Sehhaty (صحتي): MOH appointments, sick leave, vaccinations and health records.
@@ -101,41 +101,41 @@ Owners: `../core/government-directory.md` (names, domains, operators), `../core/
 
 | Name | Arabic | Label |
 |---|---|---|
-| Saudia | الخطوط السعودية | National carrier; general knowledge |
-| flynas | طيران ناس | Low-cost carrier; general knowledge |
-| flyadeal | طيران أديل | Saudia Group low-cost carrier; general knowledge |
+| Saudia | الخطوط السعودية | National carrier; **general knowledge** |
+| flynas | طيران ناس | Low-cost carrier; **general knowledge** |
+| flyadeal | طيران أديل | Saudia Group low-cost carrier; **general knowledge** |
 | Riyadh Air | طيران الرياض | PIF-owned carrier; SPA announced public ticket sales and a 10 Jun 2026 inaugural London flight (**verify**). Readiness flights in Oct 2025 were a separate milestone (**secondary-only**). Its 25 Oct 2026 travel advisory lists cancellations after disruption at King Khalid International Airport; check live flight status before travel (**secondary-only**, provider) |
-| Almosafer, Wego, Booking.com | المسافر، ويقو | Flight and hotel booking. Almosafer belongs to Seera Group (formerly Al Tayyar); Almosafer and Wego secondary-only, Booking.com unverified |
+| Almosafer, Wego, Booking.com | المسافر، ويقو | Flight and hotel booking. Almosafer belongs to Seera Group (formerly Al Tayyar); Almosafer and Wego **secondary-only**, Booking.com **unverified** |
 
 Hotels, holiday homes, tourism licensing and Hajj and Umrah: `../sectors/tourism-hospitality.md`. Airline miles: see Loyalty below.
 
 ### Real estate
 
-- Aqar (عقار) and Bayut (بيوت, part of Dubizzle Group): property listing apps; Haraj also has a licensed real-estate section (secondary-only). Saudis search rentals and land here before calling a broker.
+- Aqar (عقار) and Bayut (بيوت, part of Dubizzle Group): property listing apps; Haraj also has a licensed real-estate section (**secondary-only**). Saudis search rentals and land here before calling a broker.
 - Sakani (سكني) for subsidised housing and Ejar (إيجار) for leases and rent payment: rules and eligibility in `../sectors/real-estate.md`, which also owns ad-licence requirements.
 
 ### Jobs and freelancing
 
-- Jadarat (جدارات): the Unified National Employment Platform (المنصة الوطنية الموحدة للتوظيف), run by HRDF under Cabinet Decision 241 (18/3/1445H), launched Aug 2024; serves Saudi job seekers and public and private employers (verify).
+- Jadarat (جدارات): the Unified National Employment Platform (المنصة الوطنية الموحدة للتوظيف), run by HRDF under Cabinet Decision 241 (18/3/1445H), launched Aug 2024; serves Saudi job seekers and public and private employers (**verify**).
 - Qiwa (قوى): contracts and employer services (`operations.md`).
-- LinkedIn for professional and B2B roles; Bayt (بيت.كوم) for regional job ads (general knowledge).
-- Freelance platform (منصة العمل الحر, freelance.sa): run by HRSD; issues the freelance document (وثيقة العمل الحر), with a linked bank account, digital payment options and document verification (verify). A freelance licence for selling online: `sales-ecommerce.md`.
+- LinkedIn for professional and B2B roles; Bayt (بيت.كوم) for regional job ads (**general knowledge**).
+- Freelance platform (منصة العمل الحر, freelance.sa): run by HRSD; issues the freelance document (وثيقة العمل الحر), with a linked bank account, digital payment options and document verification (**verify**). A freelance licence for selling online: `sales-ecommerce.md`.
 
 ### Social and content
 
-Reach and usage figures: `marketing.md`; production: `content-production.md`. Habits worth knowing (general knowledge):
+Reach and usage figures: `marketing.md`; production: `content-production.md`. Habits worth knowing (**general knowledge**):
 - Snapchat's Snap Map is used to find what's busy: cafés, events, queues.
 - WhatsApp groups carry family, neighbourhood, school-parent and business talk; forwarded messages spread news and rumours.
 - X is where news, sport, government announcements and public debate break.
-- Thmanyah (ثمانية) is the best-known Saudi podcast and media producer (unverified details).
+- Thmanyah (ثمانية) is the best-known Saudi podcast and media producer (**unverified** details).
 
 ### Loyalty programmes
 
-Qitaf (قطاف, stc) and Neqaty (نقاطي, Mobily) are telecom points schemes; Mokafaa (مكافأة) is a bank rewards scheme (owner unverified); Saudia's Alfursan (الفرسان) is the best-known airline miles scheme (unverified). Partner and member figures: `marketing.md`.
+Qitaf (قطاف, stc) and Neqaty (نقاطي, Mobily) are telecom points schemes; Mokafaa (مكافأة) is a bank rewards scheme (owner **unverified**); Saudia's Alfursan (الفرسان) is the best-known airline miles scheme (**unverified**). Partner and member figures: `marketing.md`.
 
 ### Telecom and super-apps
 
-stc (MySTC), Mobily (موبايلي) and Zain (زين) apps handle bills, top-ups, eSIM and plan changes, and wrap in loyalty, entertainment and payments (general knowledge; features unverified). stc's group spans telecom, STC Bank and loyalty, the closest Saudi example of a super-app (**inferred**). Virtual operators: `../core/everyday-life.md` Telecom.
+stc (MySTC), Mobily (موبايلي) and Zain (زين) apps handle bills, top-ups, eSIM and plan changes, and wrap in loyalty, entertainment and payments (**general knowledge**; features **unverified**). stc's group spans telecom, STC Bank and loyalty, the closest Saudi example of a super-app (**inferred**). Virtual operators: `../core/everyday-life.md` Telecom.
 
 ### Common mistakes
 

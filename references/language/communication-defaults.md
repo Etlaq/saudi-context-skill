@@ -53,7 +53,7 @@ Use MSA for notices and obligations (active or passive as the sentence needs); c
 
 ### Social media
 - X: news, announcements, public complaints. Official accounts post MSA with a label («#تنويه») and a link; acknowledge complaints publicly once, then move to DM. X reach is declining; formal consumer complaints go to MoC («بلاغ تجاري», 1900) (**secondary-only**).
-- Snapchat, TikTok: dialect, face-to-camera, fast hooks, native creators; Snapchat reaches more women than men (88% vs 80%). Instagram: polished visuals, Arabic-first captions, used by ~41% of internet users (CST 2025, **verify**; figures in `../business/marketing.md`). LinkedIn: professional MSA or English. WhatsApp: default messaging; marketing is opt-in only.
+- Snapchat, TikTok: dialect, face-to-camera, fast hooks, native creators; Snapchat use is higher among women than men, 88.2% against 80.2% (CST 2025, **verify**; use share, not ad reach; figures in `../business/marketing.md`). Instagram: polished visuals, Arabic-first captions, used by ~41% of internet users (CST 2025, **verify**; figures in `../business/marketing.md`). LinkedIn: professional MSA or English. WhatsApp: default messaging; marketing is opt-in only.
 - Arabic hashtags use underscores (#اليوم_الوطني_السعودي). Pause promotional content during national mourning.
 
 ### Customer service

@@ -5,7 +5,7 @@ Invoice types, invoice fields, Phase 2 planning. VAT-number format: `../localiza
 ## Defaults
 
 - ZATCA is the Zakat, Tax and Customs Authority (هيئة الزكاة والضريبة والجمارك). The e-invoicing program is Fatoora (الفوترة الإلكترونية).
-- The standard VAT rate is 15% since 1 July 2020 (5% from 1 January 2018 to 30 June 2020). Configure the rate with an effective date; never hard-code `0.15` in components.
+- The standard VAT rate is 15% since 1 July 2020 (5% from 1 January 2018 to 30 June 2020; **secondary-only**). Configure the rate with an effective date; never hard-code `0.15` in components.
 - **Prices shown to consumers include VAT.** Invoices break out the VAT amount.
 - E-invoicing binds resident taxable persons and customers or third parties issuing tax invoices for them. Non-resident taxable persons need not issue e-invoices or e-notes (E-Invoicing Detailed Guideline, 3.1). Below-threshold, unregistered sellers issue no tax invoice. The rules below assume a resident, VAT-registered seller.
 - Generate invoices in a compliant electronic system (Phase 1). Word, Excel, editable PDF and handwritten invoices fail.
@@ -22,7 +22,7 @@ Invoice types, invoice fields, Phase 2 planning. VAT-number format: `../localiza
 - Ask whether sales are B2B/B2G or B2C to choose the invoice type:
   - B2B/B2G → standard tax invoice (فاتورة ضريبية). Include registered buyers' VAT numbers; in Phase 2, get ZATCA clearance before delivery.
   - B2C → simplified tax invoice (فاتورة ضريبية مبسطة). Report to ZATCA within 24 hours in Phase 2. Also permitted for B2B supplies under SAR 1,000 (**verify**).
-- Ask whether ZATCA has notified the business of its Phase 2 wave. Notification comes at least 6 months ahead, based on revenue in reference years; thresholds keep falling. Until notified, apply Phase 1 and design for Phase 2.
+- Ask whether ZATCA has notified the business of its Phase 2 wave. Notification comes at least 6 months ahead (**verify**), based on revenue in reference years; thresholds keep falling. Until notified, apply Phase 1 and design for Phase 2.
 - Use a provider or ERP module unless the team can maintain onboarding, signing, the hash chain, API failure handling and specification updates. Test the implementation even for a ZATCA-listed provider.
 - Is VAT 15% for this supply? Some supplies are zero-rated (exports, international transport, certain medicines and medical equipment, qualifying precious metals) and some are exempt (certain financial services, residential rent). Ask if either may apply.
 - Flag uncertain VAT registration. ZATCA's registration service page makes it mandatory above SAR 375,000 annual turnover, voluntary above SAR 187,500 (**verify**).
@@ -31,7 +31,7 @@ Invoice types, invoice fields, Phase 2 planning. VAT-number format: `../localiza
 
 ### E-invoicing phases
 
-- Phase 1 (Generation), from 4 Dec 2021: invoices are generated and stored electronically, and simplified invoices carry a QR code.
+- Phase 1 (Generation), from 4 Dec 2021 (**verify**): invoices are generated and stored electronically, and simplified invoices carry a QR code.
 - Phase 2 (Integration), from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn; Wave 25 (announced 24 Jul 2026) covers VAT-taxable revenue above SAR 187,500 in any of 2022–2025, with integration from 1 Feb 2027 in the official Arabic announcement; its English version says "no later than" that date. Confirm the business's notified deadline with ZATCA (**verify**). No Wave 26 announcement was found as of 25 Oct 2026. Do not infer its threshold from VAT registration or earlier waves. Check the roll-out page.
 
 ### Phase 2 technical essentials
@@ -39,7 +39,7 @@ Invoice types, invoice fields, Phase 2 planning. VAT-number format: `../localiza
 - Use UBL 2.1 XML, the legal invoice. Share it in a PDF/A-3 with embedded XML if needed.
 - CSID (Cryptographic Stamp Identifier): onboard each device or solution through ZATCA compliance and production APIs: Fatoora-portal OTP, CSR, compliance-check invoices, then production CSID. Renew before expiry; secure private keys.
 - Cryptographic stamp: an ECDSA signature, a SHA-256 invoice hash, a previous-invoice-hash (PIH) chain, an invoice counter and a UUID.
-- QR code: TLV (1-byte tag, 1-byte length, UTF-8 value), then Base64, up to 700 characters (an older guide said 500). Tags 1–5: seller name, VAT number, timestamp, total with VAT, VAT total. Phase 2 adds the hash (6), signature (7), public key (8) and, for simplified invoices, ZATCA's signature over the stamp certificate (9). A very long Arabic seller name may exceed tag 1's one-byte length (inferred).
+- QR code: TLV (1-byte tag, 1-byte length, UTF-8 value), then Base64, up to 700 characters (an older guide said 500). Tags 1–5: seller name, VAT number, timestamp, total with VAT, VAT total. Phase 2 adds the hash (6), signature (7), public key (8) and, for simplified invoices, ZATCA's signature over the stamp certificate (9). A very long Arabic seller name may exceed tag 1's one-byte length (**inferred**).
 - Correct mistakes with credit or debit notes referencing the original invoice and a reason. Never edit or delete issued invoices.
 - Block issued-invoice deletion or editing, counter resets, system-time changes, uncontrolled access and stamping-key exports.
 - Check XML and QR output with ZATCA's SDK and validator before going live.
@@ -105,4 +105,4 @@ Check rates, wave thresholds and technical specs each time against ZATCA's e-inv
 - ZATCA excise FAQ, including the 2026 sweetened-drink tiers: https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?cat=4
 - Second sources: PwC tax summaries (rate history); EY and KPMG (Wave 25).
 - VAT registration thresholds: https://zatca.gov.sa/en/eServices/Pages/eServices-002.aspx
-- Unverified or secondary-only: VAT rate history (secondary-only); waves 1–23 thresholds and dates (secondary-only or unverified); penalty amounts, reportedly SAR 5,000–50,000 per violation (secondary-only); the article number for record retention (unverified); QR tag 9's official wording is garbled in ZATCA's text.
+- **Unverified** or **secondary-only**: VAT rate history (**secondary-only**); waves 1–23 thresholds and dates (**secondary-only** or **unverified**); penalty amounts, reportedly SAR 5,000–50,000 per violation (**secondary-only**); the article number for record retention (**unverified**); QR tag 9's official wording is garbled in ZATCA's text.

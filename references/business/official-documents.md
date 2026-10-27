@@ -55,8 +55,8 @@ What MOFA's Apostille search returns: certificate number, issue date, ratificati
 ### Identity and civil documents
 
 - National ID and Iqama numbers match `^[12]\d{9}$`; shapes and checks live in `../localization/fields/identity.md`. Only the issuer verifies an identity.
-- Issuers, general knowledge and unsourced: the National ID, family record and civil events come from the Civil Status Agency (الأحوال المدنية, MOI); the Iqama and passports from Jawazat (MOI).
-- Absher Individuals has offered a digital ID since Mar 2021, plus birth and death registration and marital-status updates (secondary-only). Whether an Absher or Tawakkalna digital ID is legally equivalent to the card was not confirmed (**unverified**).
+- Issuers, **general knowledge** and unsourced: the National ID, family record and civil events come from the Civil Status Agency (الأحوال المدنية, MOI); the Iqama and passports from Jawazat (MOI).
+- Absher Individuals has offered a digital ID since Mar 2021, plus birth and death registration and marital-status updates (**secondary-only**). Whether an Absher or Tawakkalna digital ID is legally equivalent to the card was not confirmed (**unverified**).
 - Marriage contracts are issued by licensed officiants (مأذون) listed in the Najiz directory. The Personal Status Law requires marriages to be documented (Art. 8, **verify**).
 - MOFA attests civil documents, including birth certificates, marriage contracts and criminal records. Saudis are exempt from the SAR 30 fee only for birth, academic and death certificates.
 
@@ -64,19 +64,19 @@ What MOFA's Apostille search returns: certificate number, issue date, ratificati
 
 - The CR rules (no expiry, annual confirmation, the UNN starting with 7) are owned by `operations.md`. A PDF says nothing about current status; use the QR code, an MoC inquiry or Wathq.
 - Wathq (developer.wathq.sa) sells self-serve API packages, 24 APIs in all: Commercial Register and Company Contracts (MoC), Judicial Powers of Attorney and Real Estate Deeds (MoJ), National Address (SPL), employee data (GOSI), foreign-investing entities (MISA). Prices are not on the landing page.
-- Other company certificates, general knowledge and unsourced: VAT and zakat certificates from ZATCA, the GOSI certificate from GOSI, the Nitaqat certificate from Qiwa, chamber membership from the regional chamber, the municipal licence from Balady. Which of these Etimad bids and bank KYC require is **unverified**.
+- Other company certificates, **general knowledge** and unsourced: VAT and zakat certificates from ZATCA, the GOSI certificate from GOSI, the Nitaqat certificate from Qiwa, chamber membership from the regional chamber, the municipal licence from Balady. Which of these Etimad bids and bank KYC require is **unverified**.
 - MOFA attests commercial documents, including MoC registrations. Chamber attestation before MOFA is reported as common practice (**unverified**).
 
 ### Powers of attorney and notarisation
 
-- Najiz issues, verifies, registers, and activates or deactivates («تعطيل») POAs (secondary-only). Najiz says deactivation, not revocation (فسخ).
+- Najiz issues, verifies, registers, and activates or deactivates («تعطيل») POAs (**secondary-only**). Najiz says deactivation, not revocation (فسخ).
 - A POA for use abroad has its own MOFA request type: «طلب تصديق وكالة إلكترونية».
-- Notarisation (التوثيق) runs through MoJ; the Najiz developer portal lists 49 notarisation API products. MoJ appointed 100 women notaries in Oct 2020 (secondary-only). Private notaries licensed by MoJ work through الموثق (Al-Muwathiq, mwathiq.sa), which needs an active national digital identity; MoJ lists property transactions, financial acknowledgments, POAs and company contracts among its services, within each notary's competence (MoJ e-services, **verify**). Fees and steps are **unverified**.
+- Notarisation (التوثيق) runs through MoJ; the Najiz developer portal lists 49 notarisation API products. MoJ appointed 100 women notaries in Oct 2020 (**secondary-only**). Private notaries licensed by MoJ work through الموثق (Al-Muwathiq, mwathiq.sa), which needs an active national digital identity; MoJ lists property transactions, financial acknowledgments, POAs and company contracts among its services, within each notary's competence (MoJ e-services, **verify**). Fees and steps are **unverified**.
 - POA and deed number formats: **not publicly documented**; store them as trimmed strings (`../localization/fields/sector-records.md`).
 
 ### Title deeds
 
-In announced real-estate areas, the Real Estate Registry (rer.sa, السجل العقاري) issues a «صك تسجيل الملكية» and a property sheet («الصحيفة العقارية»), both downloadable, with its own verification service. Its registrars are licensed by REGA (الهيئة العامة للعقار). Elsewhere, Najiz handles deed inquiry, transfer (إفراغ), updates, replacements and verification (secondary-only). Ask which system holds the property before requesting a document.
+In announced real-estate areas, the Real Estate Registry (rer.sa, السجل العقاري) issues a «صك تسجيل الملكية» and a property sheet («الصحيفة العقارية»), both downloadable, with its own verification service. Its registrars are licensed by REGA (الهيئة العامة للعقار). Elsewhere, Najiz handles deed inquiry, transfer (إفراغ), updates, replacements and verification (**secondary-only**). Ask which system holds the property before requesting a document.
 
 ### Contracts on government platforms
 
@@ -98,7 +98,7 @@ First two points and the attestation fee: **verify**.
 ### Certified translation
 
 - Court: the certified Arabic translation rule (Sharia Procedure Law Art. 23) is owned by `../compliance/legal-system.md`. One reading of Art. 23 requires a translation "from a licensed office" (**verify**); no licensing rule was confirmed, so treat it as unresolved.
-- Commercial agency registration needs a certified Arabic translation, and the Arabic controls there (secondary-only).
+- Commercial agency registration needs a certified Arabic translation, and the Arabic controls there (**secondary-only**).
 - Translation offices need an activity licence from the Ministry of Culture's Literature, Publishing and Translation Commission on the Abdea platform, valid one year, with CR activity 749010 and registered translators and languages; a CR alone is not enough (**unverified**: reported from the Abdea and my.gov.sa service pages).
 - No nationwide sworn-translator status was found, nor any rule that a licensed office's translation is accepted by every court or agency. Ask the receiving body what translation and authentication it accepts.
 
@@ -114,7 +114,7 @@ First two points and the attestation fee: **verify**.
 - [ ] Each document's status was checked against its issuer's live record, and the check is named.
 - [ ] QR codes verified by the issuer's scheme; the ZATCA QR is decoded, not opened.
 - [ ] POAs confirmed active at the time of use.
-- [ ] The cross-border route is named, with the UAE, Qatar and Kuwait on the legalisation chain; fees carry "verify".
+- [ ] The cross-border route is named, with the UAE, Qatar and Kuwait on the legalisation chain; fees carry "**verify**".
 - [ ] A certified Arabic translation is planned for court use; the receiving body's translation requirements were asked, not assumed.
 - [ ] No portal lookup is described as an integration.
 
@@ -132,4 +132,4 @@ Check status with the issuer and fees on MOFA and HCCH before relying on them. M
 - MoJ private-notary services: https://www.moj.gov.sa/ar/eServices/pages/72679ac6-599e-4d44-8e6d-3aec3f8b29ce.aspx ; الموثق: https://mwathiq.sa/
 - Translation-office licence: https://abdea.moc.gov.sa/literature-publishing-and-translation-authority/practicing-the-translation-profession-license ; https://my.gov.sa/en/services/787914
 - Secondary: ar.wikipedia, ناجز https://ar.wikipedia.org/wiki/ناجز ; Wikipedia, Absher https://en.wikipedia.org/wiki/Absher_(application) ; Wikipedia, MoJ https://en.wikipedia.org/wiki/Ministry_of_Justice_(Saudi_Arabia) ; Vanzbon https://www.vanzbonsa.com/en/saudi-arabia-trade-distribution-guide/
-- Unverified gaps: translation-office licence details; chamber attestation; private-notary fees; digital-ID equivalence; POA and deed number formats; Ejar as an executive instrument. Full record: `research/reports/Saudi legal system and business law.md`.
+- **Unverified** gaps: translation-office licence details; chamber attestation; private-notary fees; digital-ID equivalence; POA and deed number formats; Ejar as an executive instrument. Full record: `research/reports/Saudi legal system and business law.md`.

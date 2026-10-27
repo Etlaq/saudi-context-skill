@@ -35,13 +35,13 @@ Check organisation-specific duties:
 
 | Concept | What to know |
 |---|---|
-| Law | Personal Data Protection Law (Royal Decree M/19 of 1443H (2021); amended by M/148 of 1444H (2023); decree numbers repeat across years, see `legal-system.md`). In force 14 Sep 2023; enforced since 14 Sep 2024. |
-| Regulator | SDAIA, via the National Data Governance Platform. A proposed move of competence to NDMO is unconfirmed (unverified). |
+| Law | Personal Data Protection Law (Royal Decree M/19 of 1443H (2021); amended by M/148 of 1444H (2023); both Hijri years **verify**, decree numbers repeat across years and this M/148 is not the 1445H Whistleblower Law, see `legal-system.md`). In force 14 Sep 2023; enforced since 14 Sep 2024. |
+| Regulator | SDAIA, via the National Data Governance Platform. A proposed move of competence to NDMO is unconfirmed (**unverified**). |
 | Scope | Processing in KSA, and processing abroad of data about people in KSA |
 | Lawful bases | Per purpose (Defaults). Legitimate interest needs a documented assessment first and is excluded for sensitive data |
 | Sensitive data (Art. 1) | Racial/ethnic origin; religious, intellectual or political belief; security and criminal data; biometric; genetic; health; data indicating unknown parentage. Credit and location data were removed in 2023, but credit data still needs explicit consent. |
 | Rights | Be informed, access, copy in a readable format, correction, destruction. Respond within 30 days (extendable by 30 with advance notice and reasons; **verify**). |
-| Records / DPIA | Keep records of processing. Art. 25 requires a documented impact assessment for sensitive-data processing; combining datasets from different sources; the specified large-scale or repeated processing involving limited capacity, monitoring, emerging technologies or automated decisions; and products or services likely to cause serious privacy harm. |
+| Records / DPIA | Keep records of processing. Implementing Regulation Art. 25 requires a documented impact assessment for sensitive-data processing; combining datasets from different sources; the specified large-scale or repeated processing involving limited capacity, monitoring, emerging technologies or automated decisions; and products or services likely to cause serious privacy harm. |
 | Penalties | Administrative: warning or fine up to SAR 5M (can double for repeats). Criminal: up to 2 years and/or SAR 3M for disclosing sensitive data with intent to harm or for benefit (**verify**). |
 - Citation trap: health data is sensitive through the Art. 1 definitions and Art. 23; Art. 5 has no paragraph 3, though "Art. 5(3)" is often cited. Quote the gazetted Arabic text.
 - SDAIA's DPO rules give "health and fitness data through wearables" as an example of processing that needs a DPO (**verify** the current rule).
@@ -54,7 +54,7 @@ Notify **SDAIA within 72 hours** (**verify**) of awareness if a breach may harm 
 
 - A transfer must not prejudice national security or vital interests, and protection must stay no lower than the PDPL's (Art. 29).
 - Legal routes (Transfer Regulation, amended Sep 2024):
-  1. Adequacy (Art. 3): the destination is on SDAIA's list (whether a list has been published is unverified).
+  1. Adequacy (Art. 3): the destination is on SDAIA's list (whether a list has been published is **unverified**).
   2. Art. 4(2) exemption cases: the controller is exempt from the conditions of PDPL Art. 29(2)(b)–(c) only in the listed cases, and only with that case's safeguard (Art. 4(1)): SDAIA Standard Contractual Clauses (four modules, governed by Saudi law, used unmodified), binding common rules for groups, or an accreditation certificate. Other transfer conditions still apply.
 - Record each Art. 4 transfer as case plus safeguard: government-to-government (data-protection clauses in the agreement); occasional or limited transfers (SCCs or an accredited recipient; no sensitive data); central processing in a multinational group (binding common rules, SCCs or an accredited recipient); a service delivered to the data subject (accredited recipient; no sensitive data); scientific research (minimum data, SCCs or an accredited recipient; no sensitive data). Without the safeguard the exemption lapses and the transfer stops (Art. 6).
 - PDPL Art. 29 lifts its conditions only in extreme necessity to protect a person's life or vital interests, or to prevent, test for or treat disease.
@@ -101,7 +101,7 @@ Mask identifiers in lists and logs to the last four characters. Field formats: `
 
 | Regime | What it means for hosting |
 |---|---|
-| NCA ECC-2:2024 | Government bodies, their companies and critical-infrastructure operators. The ECC-1 in-Kingdom hosting control was removed; localization now sits with the NDMO/SDAIA data-management rules (their text unverified). |
+| NCA ECC-2:2024 | Government bodies, their companies and critical-infrastructure operators. The ECC-1 in-Kingdom hosting control was removed; localization now sits with the NDMO/SDAIA data-management rules (their text **unverified**). |
 | NCA CCC-2:2024 | Cloud providers and tenants serving those entities. |
 | Government Cloud First Policy (MCIT, October 2020; earlier text a February 2019 draft; approval status **unverified**) | Government entities (excluding SAMA and defence/security bodies). Level 1–2 (top secure, secure) data goes to the government cloud (NIC) if it meets the requirements, otherwise approved internal hosting; Level 3 (restricted) needs NDMO approval for commercial government cloud; Level 4 (open) may use commercial government cloud providers. **verify** against current DGA/NDMO rules. |
 | CST cloud regulations | Providers are licensed by class; higher classes may host more sensitive government data. |
@@ -141,4 +141,4 @@ Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud reg
 - CST Cloud Computing Services Provisioning Regulations: https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1550 ; Cloud First Policy (October 2020): https://www.mcit.gov.sa/sites/default/files/cloud_policy_en.pdf ; February 2019 draft: https://www.mcit.gov.sa/sites/default/files/ksa_cloud_first_policy_en.pdf
 - Second sources: DLA Piper https://www.dlapiperdataprotection.com/index.html?c=SA&t=law ; Mayer Brown (2023, 2024); Latham & Watkins (2023).
 - Cloud regions: Google https://docs.cloud.google.com/docs/dammam-region-access ; Oracle https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm ; Microsoft (rechecked 26 Oct 2026: still November 2026) https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/ ; AWS https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia
-- Unverified or secondary-only: SAMA Cyber Security Framework details beyond cloud (secondary-only); NDMO classification and localization text (unverified); whether SDAIA has published an adequacy list; a move of competence to NDMO (unverified); the AWS region code and the Alibaba partner operator (unverified).
+- **Unverified** or **secondary-only**: SAMA Cyber Security Framework details beyond cloud (**secondary-only**); NDMO classification and localization text (**unverified**); whether SDAIA has published an adequacy list; a move of competence to NDMO (**unverified**); the AWS region code and the Alibaba partner operator (**unverified**).

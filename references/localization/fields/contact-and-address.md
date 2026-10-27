@@ -29,8 +29,8 @@ Phone, email, National Address. Rendering LTR values in Arabic: `../arabic-ui.md
 | Unified | `9200 XXXXX` | `^92(?:00\|11\|22)\d{5}$` | Shared-cost business numbers. |
 | Emergency and short codes | 911, 112, 999, 998, 997, 937, 993 | not a form value | Reject as a contact number. |
 
-- A well-formed number is still unverified. Only an OTP proves the user controls it, and only at that moment. Keep OTP codes out of logs.
-- Unverified: whether 800 and 9200 numbers can be dialled from abroad.
+- A well-formed number is still **unverified**. Only an OTP proves the user controls it, and only at that moment. Keep OTP codes out of logs.
+- **Unverified**: whether 800 and 9200 numbers can be dialled from abroad.
 - Help numbers to show in health or safety features (**verify** before each release):
   - 911 unified emergency: SPA (Jun 2026) names operating 911 centres in Makkah, Madinah, Riyadh and the Eastern Region and says expansion continues. Don't claim nationwide 911.
   - The national platform's emergency directory (my.gov.sa, updated 10 Dec 2024) still lists 999 police, 997 ambulance, 998 civil defence and 993 traffic accidents beside 911. Show the specialist number wherever 911 coverage isn't confirmed.
@@ -74,4 +74,4 @@ CST may merge the geographic ranges into a single `01`: re-check the numbering p
 - Emergency numbers: SPA, 911 centres (Jun 2026): https://www.spa.gov.sa/fa/N2615201 ; national directory: https://my.gov.sa/en/emergency-contact
 - SPL National Address: https://splonline.com.sa/en/national-address-1/ ; API overview: https://splonline.com.sa/en/national-address-api/
 - National Address API developer documentation (search, verification, geocoding and region/city/district lookups): https://api.address.gov.sa/apidocumentation . Documentation is not evidence of an onboarded integration.
-- Secondary-only: short-address letter meanings; the postal-code region digits. Full record: `research/sources-and-research.md`.
+- **Secondary-only**: short-address letter meanings; the postal-code region digits. Full record: `research/sources-and-research.md`.

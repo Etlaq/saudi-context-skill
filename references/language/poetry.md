@@ -93,7 +93,7 @@ Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic 
 
 Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/1447H (13 Feb 2026); Royal Decree م/169 of 14/8/1447H), in force 180 days after gazette publication (Art. 61). It replaces the م/41 law of 1424H (Art. 59):
 - Economic rights last the author's life plus 50 years (Art. 22).
-- Moral rights include attribution (article number unverified).
+- Moral rights include attribution (article number **unverified**).
 - Quotation (Art. 27): short passages from a lawfully published work may be quoted into another work without permission, for a lawful purpose, only as far as needed, per custom, with source and author named. Advertising is not addressed; keep getting permission for modern verse in ads (cautious default).
 - Penalties (Art. 47): up to one year's prison and/or a fine up to SAR 1 million for the listed violations; doubled for a repeat within three years (Art. 48).
 
@@ -108,7 +108,7 @@ Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/144
 Nabati meter names and mappings vary by source and region; confirm with the poet. Confirm competition names and seasons before citing them, and read Article 27 of the 2026 Copyright Law before relying on the quotation exception. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
 
 - Year of Arabic Poetry 2023: https://www.aljazeera.net/culture/2023/2/9/احتفاء-بقيمته-المحورية-في-الثقافة ; https://aawsat.com/node/4761411
-- Nabati poetry and meters: https://ar.wikipedia.org/wiki/شعر_نبطي ; https://sotor.com/بحور-الشعر-النبطي/ (secondary-only) ; Asian Ethnology: https://asianethnology.org/article/1016/download
+- Nabati poetry and meters: https://ar.wikipedia.org/wiki/شعر_نبطي ; https://sotor.com/بحور-الشعر-النبطي/ (**secondary-only**) ; Asian Ethnology: https://asianethnology.org/article/1016/download
 - شيلة definition: https://www.su.edu.sa/ar/colleges/college-science-and-humanities-shaqra/%D8%A7%D9%84%D8%B4%D9%8A%D9%84%D8%A9
 - العرضة النجدية, UNESCO decision 10.COM: https://ich.unesco.org/en/Decisions/10.COM/10.b.26
 - Competitions: https://sabq.org/article/nVFtZ9N ; https://aawsat.com/node/4894851 ; https://www.almowaten.net/?p=1817818

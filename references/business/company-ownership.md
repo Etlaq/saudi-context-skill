@@ -19,7 +19,7 @@ Entity and ownership unit (both tables, Companies Law: **verify** unless marked)
 
 | Entity | Unit | Ownership passes on | Minimum capital | Share classes |
 |---|---|---|---|---|
-| LLC | stakes (حصص) | registration in the commercial register (Art. 25) | none in the statute (secondary-only) | none in the law; economics go in the MoA or a side agreement (**inferred**) |
+| LLC | stakes (حصص) | registration in the commercial register (Art. 25) | none in the statute (**secondary-only**) | none in the law; economics go in the MoA or a side agreement (**inferred**) |
 | Unlisted JSC | shares (أسهم) | entry in the shareholders' register (Art. 25) | SAR 500,000, a quarter paid up (Art. 59) | ordinary, preferred, redeemable (Art. 108) |
 | SJSC | shares (أسهم) | entry in the shareholders' register (Art. 25) | none (Art. 139) | as JSC; articles set classes and rights (Art. 140) |
 | Listed JSC | shares | Capital Market Law rules | n/a | `../sectors/capital-markets.md` |
@@ -44,7 +44,7 @@ Ask the user when: the entity type is unknown; a foreign holder is involved (MIS
 
 ### The law and its dates
 Unless labelled: **verify**.
-- Companies Law: Royal Decree M/132 of 1/12/1443H (30 Jun 2022), in force 19 Jan 2023. Existing companies had two years to conform, to about 19 Jan 2025 (**inferred**); one law firm counts from 30 Dec 2022 (secondary-only).
+- Companies Law: Royal Decree M/132 of 1/12/1443H (30 Jun 2022), in force 19 Jan 2023. Existing companies had two years to conform, to about 19 Jan 2025 (**inferred**); one law firm counts from 30 Dec 2022 (**secondary-only**).
 - The law leaves SAMA's and the CMA's powers intact, so banks, insurers and listed companies follow sector rules on ownership changes.
 - SJSC governance (Art. 138): shareholders replace the general assemblies, and gaps are filled from JSC rules except listed articles. The English exclusion list looks garbled; check the Arabic.
 - SJSC articles state the number, classes and nominal value of shares, each class's rights, transfer rules and quorums (Art. 140). They list the matters that need unanimity (Art. 145(4)). Holders of ≥10% of voting shares can call a meeting on 5 days' notice (Art. 146). Disputes may go to arbitration (Art. 153).
@@ -66,12 +66,12 @@ Article references below: **verify**.
 - LLC (Art. 178): partners transfer among themselves on the MoA's terms. A sale to an outsider goes through the manager, and any partner or the company may buy pro rata within 30 days at the agreed price or an appraised fair value. The MoA may lengthen the period. The right doesn't apply to inheritance, bequest or a court judgment.
 - JSC (Arts. 128–131): pre-emption applies to cash capital increases, not to transfers. The EGM may suspend it if the articles allow. No pre-emption applies to shares allotted to employees (Art. 127(2)).
 - A JSC's articles may restrict trading but not ban it outright (Art. 111(2)). SJSCs are excluded from that limit and may go further under Art. 151 (**inferred**).
-- Shareholder agreements and family charters are recognised (Art. 11). Secondary sources read them as unable to override the law or the articles (secondary-only). Insert protections at incorporation or a new round, while unanimity is easy (**inferred**).
+- Shareholder agreements and family charters are recognised (Art. 11). Secondary sources read them as unable to override the law or the articles (**secondary-only**). Insert protections at incorporation or a new round, while unanimity is easy (**inferred**).
 - No Saudi court or arbitration decisions on enforcing drag, tag or SHA clauses were found.
 
 ### Registers
 - Unlisted JSCs and SJSCs keep a shareholders' register in KSA: names, nationality, residence, profession, shares, registration numbers and amounts paid. The company files it and every change with the CR office within 15 days (Art. 112, **verify**). A third party may keep the register.
-- Shareholders can view their holdings through an MoC e-service (**verify**). Edaa sells an optional register service to closed JSCs, about SAR 30,000–50,000 a year (secondary-only).
+- Shareholders can view their holdings through an MoC e-service (**verify**). Edaa sells an optional register service to closed JSCs, about SAR 30,000–50,000 a year (**secondary-only**).
 - An LLC transfer means an amended MoA plus a CR update; it is not effective until registered (**inferred**).
 
 Register software, all **inferred** from Arts. 25 and 112 and the UBO Rules:
@@ -84,42 +84,42 @@ Register software, all **inferred** from Arts. 25 and 112 and the UBO Rules:
 
 ### Beneficial ownership (UBO Rules)
 - Current rules: Minister of Commerce Decision 99 of 5/6/1447H, announced 8 Dec 2025, replacing the rules in force from 3 Apr 2025 (**unverified**: reported from MoC's announcement; gazette publication and commencement not confirmed). Decision 186 below, which is on the gazette, already penalises missing the annual confirmation.
-- Test, in order: a natural person with at least 25% ownership, direct or indirect; failing that, a person with control by other means; failing that, the relevant senior manager or board member (MoC guide, **unverified**; the 2025 rules used the same 25%-then-control-then-manager sequence, secondary-only). A 25% threshold alone is incomplete.
+- Test, in order: a natural person with at least 25% ownership, direct or indirect; failing that, a person with control by other means; failing that, the relevant senior manager or board member (MoC guide, **unverified**; the 2025 rules used the same 25%-then-control-then-manager sequence, **secondary-only**). A 25% threshold alone is incomplete.
 - Duties: disclose at incorporation, confirm annually and update changes. The register holds identity, nationality, birth and contact details, and the basis and date of ownership or control (MoC, Feb 2026, **unverified**). Deadlines under Decision 99 were not confirmed: the 15-day update and the confirmation in the 30 days before the registration anniversary come from the 2025 rules (**unverified**).
-- Scope under the 2025 rules: every company registered in KSA except listed JSCs, wholly state-owned companies, companies in bankruptcy liquidation and those exempted by ministerial decision (secondary-only; not re-checked against Decision 99).
+- Scope under the 2025 rules: every company registered in KSA except listed JSCs, wholly state-owned companies, companies in bankruptcy liquidation and those exempted by ministerial decision (**secondary-only**; not re-checked against Decision 99).
 - Penalties (Decision 186 of 24/8/1447H, in force on publication 13 Feb 2026, **verify**): a warning first, with 30 days from the day after notification to disclose or confirm. Uncorrected, the fine runs by capital: SAR 4,000 below SAR 500,000; SAR 20,000 up to SAR 2.5m; SAR 40,000 up to SAR 5m; SAR 80,000 above. Missing the next year's confirmation after a final penalty doubles the fine, up to SAR 500,000.
 
 ### Startup equity
 - The SJSC is the onshore VC vehicle: no minimum capital, articles-driven governance, share classes, lock-ups and compulsory transfer.
 - Employee equity comes from EGM-approved allotments outside pre-emption (Art. 127(2), **verify**) or a treasury pool. Vesting is enforced by contract plus Art. 152 compulsory transfer (**inferred**).
 - The law has no share-option concept. Describe an ESOP "option" as a contractual promise to allot or transfer shares later, which needs a resolution at that time. An LLC has no ESOP route short of making the employee a registered partner (both **inferred**).
-- No ZATCA guidance on ESOPs was found. Saudi Arabia has no personal income tax on wages (secondary-only).
-- SAFEs and convertible notes have no statute or official model. Interest on a note raises riba issues. OQAL, a Saudi angel network, publishes the OQAL Note, a Sharia-adapted instrument modelled on KISS and SAFE, with a Qard Hassan variant (Nov 2021). The Saudi VC and PE association (VCPEA) offers a term-sheet template. All three: secondary-only. No SVC model documents were found.
-- Funding: Saudi startups raised $1.72bn across 257 deals in 2025, then $219m across 72 deals in H1 2026, down 74% (MAGNiTT, secondary-only).
+- No ZATCA guidance on ESOPs was found. Saudi Arabia has no personal income tax on wages (**secondary-only**).
+- SAFEs and convertible notes have no statute or official model. Interest on a note raises riba issues. OQAL, a Saudi angel network, publishes the OQAL Note, a Sharia-adapted instrument modelled on KISS and SAFE, with a Qard Hassan variant (Nov 2021). The Saudi VC and PE association (VCPEA) offers a term-sheet template. All three: **secondary-only**. No SVC model documents were found.
+- Funding: Saudi startups raised $1.72bn across 257 deals in 2025, then $219m across 72 deals in H1 2026, down 74% (MAGNiTT, **secondary-only**).
 
 ### Crowdfunding
 - Licensing sits in `../sectors/fintech.md`: CMA arranging firms run equity crowdfunding, and since Sep 2025 crowdfunding of CMA debt instruments and sukuk (CMA_N_3862, **verify**); SAMA licenses debt-based lending platforms.
-- The CMA Offer Rules (11/2025) contain a SAR 25,000 per-offering limit for retail clients. Whether it applies to crowdfunding offers is unconfirmed (**verify**). The same rules reportedly limit offers under SAR 10m to 50 offerees and SAR 200,000 per offeree, and bar retail clients from shares of non-Saudi issuers; these look like general private-offer limits (secondary-only).
-- A May 2026 CMA draft proposed SAR 2m minimum capital for securities crowdfunding firms that hold client money. It is a proposal, not in force (secondary-only).
+- The CMA Offer Rules (11/2025) contain a SAR 25,000 per-offering limit for retail clients. Whether it applies to crowdfunding offers is unconfirmed (**verify**). The same rules reportedly limit offers under SAR 10m to 50 offerees and SAR 200,000 per offeree, and bar retail clients from shares of non-Saudi issuers; these look like general private-offer limits (**secondary-only**).
+- A May 2026 CMA draft proposed SAR 2m minimum capital for securities crowdfunding firms that hold client money. It is a proposal, not in force (**secondary-only**).
 - A crowdfunded round adds many small holders to the register, which makes the unanimity clauses above harder to use (**inferred**).
 
 ### Family firms and inheritance
 Article references below: **verify**.
-- About 538,000 family establishments, 63% of the total (SPA via Arab News, 2022, secondary-only).
+- About 538,000 family establishments, 63% of the total (SPA via Arab News, 2022, **secondary-only**).
 - A family charter may cover ownership, governance, family employment, dividends, disposal of shares and disputes; agreements may set how legal heirs take part (Art. 11).
-- Shares pass under Sharia inheritance (faraid), which buy-sell clauses cannot override; wills are limited to one third without the heirs' consent (secondary-only). Inheritance runs through court deeds; estate mechanics are outside this file.
+- Shares pass under Sharia inheritance (faraid), which buy-sell clauses cannot override; wills are limited to one third without the heirs' consent (**secondary-only**). Inheritance runs through court deeds; estate mechanics are outside this file.
 - An LLC stake is indivisible. Co-heirs name one holder, or the company may suspend the stake's rights and, after a set time, sell it, offering it to partners first (Art. 174).
-- A waqf company is one whose shares are all waqf (secondary-only).
+- A waqf company is one whose shares are all waqf (**secondary-only**).
 - Register software needs inheritance transfers that cite the court deed, fractional heir interests, and a frozen status until the deed issues (**inferred**).
 
 ### Nationality and the state
 - Nitaqat governs the workforce, not ownership. When a non-GCC investor buys into a Saudi-owned company, it newly needs MISA registration and income tax on the foreign share (both **inferred**; `operations.md`, `../compliance/tax-einvoicing.md`).
-- Privatization runs under the Private Sector Participation Law (Royal Decree M/63, 2021; secondary-only). No source on government golden shares or PIF ownership patterns was found.
+- Privatization runs under the Private Sector Participation Law (Royal Decree M/63, 2021; **secondary-only**). No source on government golden shares or PIF ownership patterns was found.
 - Property-owning companies: `../sectors/real-estate.md`. Personal data in registers: `../compliance/data-protection.md`.
 
 ### Open questions
-- Buybacks executed within 12 months (Nova Legal, secondary-only); the 50% and 10% caps themselves are under Share classes.
-- Holders of preferred shares typically cannot vote them, so investors also hold ordinary shares (secondary-only; class rules largely untested).
+- Buybacks executed within 12 months (Nova Legal, **secondary-only**); the 50% and 10% caps themselves are under Share classes.
+- Holders of preferred shares typically cannot vote them, so investors also hold ordinary shares (**secondary-only**; class rules largely untested).
 - No official SJSC model articles with share classes; no data on offshore holding companies or "flips" for Saudi startups.
 
 ## Check before delivering
@@ -141,5 +141,5 @@ Verify on the Arabic Companies Law (Bureau of Experts, laws.boe.gov.sa; MoC, mc.
 - CMA debt crowdfunding (Sep 2025): https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3862.aspx ; Offer Rules 11/2025: https://cma.gov.sa/en/RulesRegulations/Regulations/Documents/Rules_on_the_offer_of_securities_and_continuing_obligations_11_2025_EN.pdf
 - Implementing Regulations (Arts. 34, 51, 52): https://www.uqn.gov.sa/details?p=21325
 - UBO: Decision 99 announcement https://mc.gov.sa/ar/mediacenter/News/Pages/08-12-25-01.aspx ; MoC guide https://mc.gov.sa/ar/guides/Documents/BOG.pdf ; MoC workshop, Feb 2026 https://mc.gov.sa/ar/mediacenter/News/Pages/17-02-26-02.aspx ; portal https://mc.gov.sa/ar/about/pages/rb.aspx ; penalties, Decision 186 https://www.uqn.gov.sa/decisions-and-regulations/4000311
-- Secondary-only: Nova Legal on share capital and treasury shares (https://novalegal.sa/en/blog/amending-share-capital-joint-stock-company-treasury-shares-saudi-arabia); Greenberg Traurig on UBO (https://www.gtlaw.com/en/insights/2025/3/ksa-introduces-new-ultimate-beneficial-ownership-rules); Gibson Dunn on UBO (https://www.gibsondunn.com/publication-of-ultimate-beneficial-ownership-rules-in-saudi-arabia/?pdf=display); CMS on family businesses (https://cms.law/en/are/legal-updates/the-legal-framework-for-sustainable-family-businesses-in-the-kingdom); Edaa unlisted-issuer services (https://fi.saudiexchange.sa/wps/portal/edaa/services/unlistedissuersservices?locale=en); OQAL Note (https://oqal.org/en/our-services-and-program/oqal-note/); Wamda (https://www.wamda.com/2021/11/oqal-launches-shariah-compliant-oqal-note-fund-early-stage-startups); VCPEA (https://vcpea.org.sa/en/newsletter/understanding-term-sheets-during-fundraising/); MAGNiTT H1 2026 (https://www.magnitt.com/research/KSA-Venture-Capital-The-H1-2026-Review-51048); Arab News (https://www.arabnews.com/node/2651440/amp ; https://arabnews.com/node/2119721/); TradeArabia on equity crowdfunding (https://www.tradearabia.com/News/298272/Saudi-Arabia-approves-crowdfunding-via-capital-market-institutions-); Batic on faraid (https://baticfirm.com/estate-distribution-saudi-arabia-faraid-law-guide/); SESRIC on waqf companies (https://journal.sesric.org/Article/Detail/ART20120803); Lexology on the transition date.
-- Gaps (unverified until sourced): ZATCA guidance on ESOPs; golden shares and PIF ownership patterns; Commercial Pledge Law mechanics for share pledges; whether the 2023 regulations required UBO data before April 2025.
+- **Secondary-only**: Nova Legal on share capital and treasury shares (https://novalegal.sa/en/blog/amending-share-capital-joint-stock-company-treasury-shares-saudi-arabia); Greenberg Traurig on UBO (https://www.gtlaw.com/en/insights/2025/3/ksa-introduces-new-ultimate-beneficial-ownership-rules); Gibson Dunn on UBO (https://www.gibsondunn.com/publication-of-ultimate-beneficial-ownership-rules-in-saudi-arabia/?pdf=display); CMS on family businesses (https://cms.law/en/are/legal-updates/the-legal-framework-for-sustainable-family-businesses-in-the-kingdom); Edaa unlisted-issuer services (https://fi.saudiexchange.sa/wps/portal/edaa/services/unlistedissuersservices?locale=en); OQAL Note (https://oqal.org/en/our-services-and-program/oqal-note/); Wamda (https://www.wamda.com/2021/11/oqal-launches-shariah-compliant-oqal-note-fund-early-stage-startups); VCPEA (https://vcpea.org.sa/en/newsletter/understanding-term-sheets-during-fundraising/); MAGNiTT H1 2026 (https://www.magnitt.com/research/KSA-Venture-Capital-The-H1-2026-Review-51048); Arab News (https://www.arabnews.com/node/2651440/amp ; https://arabnews.com/node/2119721/); TradeArabia on equity crowdfunding (https://www.tradearabia.com/News/298272/Saudi-Arabia-approves-crowdfunding-via-capital-market-institutions-); Batic on faraid (https://baticfirm.com/estate-distribution-saudi-arabia-faraid-law-guide/); SESRIC on waqf companies (https://journal.sesric.org/Article/Detail/ART20120803); Lexology on the transition date.
+- **Gaps** (**unverified** until sourced): ZATCA guidance on ESOPs; golden shares and PIF ownership patterns; Commercial Pledge Law mechanics for share pledges; whether the 2023 regulations required UBO data before April 2025.

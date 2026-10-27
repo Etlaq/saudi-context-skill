@@ -6,7 +6,7 @@ Saudi ministries, authorities and platforms, dated 24 Oct 2026. Regulatory manda
 
 - First mention: use the body's official Arabic name, English name and acronym: «وزارة التجارة» (Ministry of Commerce, MoC). Then use the acronym. Arabic controls where names differ.
 - "MoC" means the Ministry of Commerce (mc.gov.sa). Write the Ministry of Culture in full (moc.gov.sa); check the domain.
-- Don't put officeholders' names in fixed text. Write the post and "verify on SPA".
+- Don't put officeholders' names in fixed text. Write the post and "**verify** on SPA".
 - Check legacy domains against current mandates: chi.gov.sa still loads although the Insurance Authority took over CHI's health-insurance mandate.
 - For failed fetches, follow `sources.md`: record the attempt and try another official page. Geo-blocks and WAFs can block access from abroad.
 - No fetched source confirms a "199" unified government call centre; DGA's homepage does not mention it. Use each body's published contact.
@@ -148,7 +148,7 @@ Official Arabic name patterns: «وزارة …» for ministries; «هيئة …
 ## Check before delivering
 
 - [ ] Entities introduced per Defaults; "MoC" only ever Commerce, mc.gov.sa and moc.gov.sa not swapped.
-- [ ] No 199 call centre; contacts come from the body's own page; officeholders marked "verify on SPA".
+- [ ] No 199 call centre; contacts come from the body's own page; officeholders marked "**verify** on SPA".
 - [ ] Domains come from this file or a fresh check; a legacy or unreachable domain is not treated as proof either way.
 - [ ] Nafath links point to iam.gov.sa, never nafath.sa.
 
@@ -161,4 +161,4 @@ Re-check against each body's own site, SPA and Umm al-Qura.
 - Renames (**secondary-only**): Argaam, Housing merger https://www.argaam.com/en/article/articledetail/id/1437954 ; Argaam, MOMAH rename https://www.argaam.com/en/article/articledetail/id/1742111 ; Wikipedia, Council of Ministers https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia ; MISA https://en.wikipedia.org/wiki/Ministry_of_Investment_(Saudi_Arabia) ; MIM https://en.wikipedia.org/wiki/Ministry_of_Industry_and_Mineral_Resources_(Saudi_Arabia) ; MOTLS https://en.wikipedia.org/wiki/Ministry_of_Transport_and_Logistic_Services ; HRSD https://en.wikipedia.org/wiki/Ministry_of_Human_Resources_and_Social_Development ; Media https://en.wikipedia.org/wiki/Ministry_of_Media_(Saudi_Arabia) ; Tourism https://en.wikipedia.org/wiki/Ministry_of_Tourism_(Saudi_Arabia)
 - Official rename and appointment sources: MOMAH, https://www.uqn.gov.sa/details?p=25278 ; 12 Feb 2026 appointments, https://spa.gov.sa/en/N2511150 ; 11 Jul 2026 Industry appointment, https://www.uqn.gov.sa/news/4001364
 - HRSD merger sources conflict: 2020 report, https://www.hrsd.gov.sa/sites/default/files/2020-05/12052020.pdf ; current history, https://www.hrsd.gov.sa/ministry/about-ministry/about-us
-- Unverified: the 199 call centre; order number for the 2024 MOMAH rename; the gazetted date of the HRSD merger; whether any ministry was created in 2025–26; founding dates of the authorities. Full record: `research/reports/Saudi legal system and business law.md`.
+- **Unverified**: the 199 call centre; order number for the 2024 MOMAH rename; the gazetted date of the HRSD merger; whether any ministry was created in 2025–26; founding dates of the authorities. Full record: `research/reports/Saudi legal system and business law.md`.

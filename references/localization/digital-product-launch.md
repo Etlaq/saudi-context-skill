@@ -40,7 +40,7 @@ Launch checks for websites and apps serving Saudi users. Linked references hold 
 
 - **WhatsApp Business Platform:** approved message templates for anything business-initiated, opt-in recorded per user, Arabic and English template variants, a route to a human (`../language/communication-defaults.md`).
 - **SMS:** UCS-2 length limits (`../language/copywriting.md`), CST sender-ID types and quiet hours for promotional SMS (`../language/communication-defaults.md`).
-- **Push:** marketing pushes avoid prayer times and follow `../business/marketing.md` Default 4 (pushes before 23:00); in Ramadan, shift to after iftar and late evening (`../core/calendar-time.md`). Transactional pushes go any time.
+- **Push:** marketing pushes avoid prayer times and run 09:00–22:00, outside those hours they are barred (`../language/communication-defaults.md`; `../business/marketing.md` Default 4); in Ramadan, shift to after iftar and late evening (`../core/calendar-time.md`). Transactional pushes go any time.
 - **Email:** Arabic block first with `dir="rtl"`, plain-text fallback, unsubscribe in both languages.
 
 ### Tracking, cookies and consent

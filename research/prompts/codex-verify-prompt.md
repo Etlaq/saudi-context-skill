@@ -9,7 +9,7 @@ You are running a verification pass on the saudi-context agent skill in this rep
 - Be critical. Change a fact only on clear official evidence; give the effective date. If sources conflict, keep both and keep the label weak. Never fill a gap from memory.
 - Use only the labels in references/core/sources.md. Upgrade **unverified**/**secondary-only** to **verify** only on an official source. Never remove "verify" from a fact that changes.
 - Keep section skeletons and one owner per rule; grep for repeats of any fact you change. Plain style: no em dashes in prose, light bold.
-- Edit only existing files under references/ and research/coverage-gaps.md. Do NOT create new reference files, and do NOT touch: SKILL.md, README.md, CHANGELOG.md, scripts/, data/, references/language/speech-technology.md, references/business/energy-utilities.md (another agent is writing those in parallel).
+- Edit only existing files under references/ and research/coverage-gaps.md. Do NOT create new reference files, and do NOT touch: SKILL.md, README.md, CHANGELOG.md, scripts/, references/language/speech-technology.md, references/business/energy-utilities.md (another agent is writing those in parallel).
 - Don't commit or push.
 
 ## Report

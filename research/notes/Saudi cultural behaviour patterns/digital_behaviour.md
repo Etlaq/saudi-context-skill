@@ -211,7 +211,7 @@ Peer-reviewed evidence exists, but it is **old (2011–2019) and from small qual
 - **Young Saudi women in another study:** reported using nicknames, hiding their images and using first names only, so they could not be traced to their families [secondary-only via search snippet; older study] — [ResearchGate](https://www.researchgate.net/publication/250310681_Saudi_females_on_Facebook_An_ethnographic_study).
 - **Exploratory study (about 2017; 16 interviewees plus a focus group of 10):** participants were concerned about privacy and blackmail, knew how to use privacy settings, and linked sharing an address or school to blackmail risk [secondary-only; tiny sample] — [ResearchGate](https://www.researchgate.net/publication/313368147_An_Exploratory_Study_of_Attitudes_Towards_Privacy_in_Social_Media_and_the_Threat_of_Blackmail_The_Views_of_a_Group_of_Saudi_Women).
 - **Abokhodair (Arab Gulf, about 2016):** photos carry more weight than text. An image spread beyond its intended audience can harm a user's and family's reputation [secondary-only] — [arXiv 1604.03626](https://arxiv.org/pdf/1604.03626).
-- **Legal backdrop (already in repo notes):** the Public Decency rules on photographing people without consent, and the Anti-Cyber Crime Law — see `content_adaptation_pitfalls.md` and `everyday_norms_identity.md` in `Saudi culture and differences 2026/`.
+- **Legal backdrop (already in repo notes):** the Public Decency rules on photographing people without consent, and the Anti-Cyber Crime Law — see `../Saudi culture and differences 2026/content_adaptation_pitfalls.md` and `../Saudi culture and differences 2026/everyday_norms_identity.md` in `Saudi culture and differences 2026/`.
 
 ### Inferences
 
@@ -248,7 +248,7 @@ The measured, official complaint channel is the Ministry of Commerce «بلاغ 
   - The same article says e-store reports "exceeded 166k in Q2 2025". That conflicts in scale with the 2026 e-store figure, so it may be a misreport [unverified].
 - **AI triage:** MoC says AI "smart classification" sorted 70% of reports (more than 82k) [secondary-only] — [Akhbaar24](https://www.akhbaar24.com/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%B5%D9%86%D9%81-70-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%AF%D9%82%D8%A9-772949).
 - **How to file:** the «بلاغ تجاري» app or the unified number 1900. Free, with a stated service target of 7 working days. One outlet totals about 443k reports processed in 2026 so far [secondary-only, Egyptian expat outlet] — [Al-Masry in Gulf](https://www.almasryingulf.com/%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9-443-%D8%A3%D9%84%D9%81-%D8%A8%D9%84%D8%A7%D8%BA-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-2026-%D9%83/).
-- **Already covered elsewhere:** review legality (negative factual reviews are lawful; defamation risk under the Anti-Cyber Crime Law) and WhatsApp service response — `everyday_norms_identity.md` §5.
+- **Already covered elsewhere:** review legality (negative factual reviews are lawful; defamation risk under the Anti-Cyber Crime Law) and WhatsApp service response — `../Saudi culture and differences 2026/everyday_norms_identity.md` §5.
 
 ### Inferences
 

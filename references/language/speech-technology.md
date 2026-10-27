@@ -28,7 +28,7 @@ Voice-over workflow, creator licensing, AI-media review and subtitle RTL handlin
 
 ## Core knowledge
 
-### Vendor list (all vendor-sourced claims are secondary-only)
+### Vendor list (all vendor-sourced claims are **secondary-only**)
 
 Speech-to-text:
 

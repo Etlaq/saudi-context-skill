@@ -91,9 +91,9 @@ Published leaderboards can lag and are often vendor-run or co-run. Use them to s
 
 Research inputs, including detailed citations and access limitations:
 
-- `research/research_notes/Arabic LLM landscape October 2026/frontier_closed_models.md`
-- `research/research_notes/Arabic LLM landscape October 2026/open_and_arabic_models.md`
-- `research/research_notes/Arabic LLM landscape October 2026/arabic_evals_and_limits.md`
+- `research/notes/Arabic LLM landscape October 2026/frontier_closed_models.md`
+- `research/notes/Arabic LLM landscape October 2026/open_and_arabic_models.md`
+- `research/notes/Arabic LLM landscape October 2026/arabic_evals_and_limits.md`
 
 Primary follow-up pages read through indexed text on 25 October 2026:
 

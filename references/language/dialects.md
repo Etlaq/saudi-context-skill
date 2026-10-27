@@ -89,8 +89,8 @@ Four-part name structure: `../localization/fields/identity.md`; title plus name,
 
 ### Neutral Saudi spoken Arabic (educated Najdi base)
 
-For a national conversational brief, use widely understood urban Saudi wording and don't imitate a regional accent. Campaigns and service channels often sound Najdi, but institutions also use MSA and other registers. "Neutral Saudi spoken Arabic" is a product default, not a codified linguistic category; the client's voice guide and local reviewer win. Saudi bodies sometimes publish in dialect themselves (NCVC's «دليل الكشتة»): attested usage, not a standard.
-- Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» or «أبي/تبي» (both Saudi; a vendor pairs «تبي» with Riyadh and «تبغى» with Jeddah, secondary-only; pick one per brand and keep it), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك».
+For a national conversational brief, use widely understood urban Saudi wording and don't imitate a regional accent. Campaigns and service channels often sound Najdi, but institutions also use MSA and other registers. "Neutral Saudi spoken Arabic" is **product default**, not a codified linguistic category; the client's voice guide and local reviewer win. Saudi bodies sometimes publish in dialect themselves (NCVC's «دليل الكشتة»): attested usage, not a standard.
+- Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» or «أبي/تبي» (both Saudi; a vendor pairs «تبي» with Riyadh and «تبغى» with Jeddah, **secondary-only**; pick one per brand and keep it), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك».
 - Replace with the forms above: kaskasa spellings («عليتس»), heavy Bedouin or local slang, «گ/ڨ» for ق (write ق), «أنتو» in formal channels.
 - Keep MSA spelling for shared words (ق, ذ, ث, ظ, ـة) and the shadda where it disambiguates («مرّة» very vs «مرة» once).
 

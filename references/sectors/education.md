@@ -9,7 +9,7 @@ Re-check licensing steps, e-learning articles, admission cycles and test rules f
 - MOE licenses private schools and runs unified university admission. The National eLearning Center (NeLC, المركز الوطني للتعليم الإلكتروني) licenses online courses and programmes. The Education and Training Evaluation Commission (ETEC, هيئة تقويم التعليم والتدريب) runs the national tests.
 - A private school's operating licence needs initial approval, a Civil Defense safety licence and, for a new private school, an educational-building licence.
 - Online-course licensing, integration with FutureX (the national e-learning platform) and individual instructors: see E-learning below.
-- Don't assume every education app needs a programme licence. NeLC's licence covers online courses and programmes; a homework tracker, school-management system or tutoring marketplace needs its scope checked (unverified case by case).
+- Don't assume every education app needs a programme licence. NeLC's licence covers online courses and programmes; a homework tracker, school-management system or tutoring marketplace needs its scope checked (**unverified** case by case).
 - Keep admission cutoffs and weights configurable by university, programme and cycle.
 
 ## Decision guide
@@ -19,8 +19,8 @@ Re-check licensing steps, e-learning articles, admission cycles and test rules f
 | Private national or international school | MOE operating licence through the business platform (منصة الأعمال): initial licence, Civil Defense safety licence, educational-building licence | Is the initial licence in place? Is the building licensed for education? |
 | Online course, bootcamp or e-training provider | NeLC eLearning Regulation: institutional licence, course or programme licence, FutureX integration (Art. 7) | Are courses offered fully online in the Kingdom? Institution or individual? |
 | Individual instructor selling courses | Licensed course delivered through a NeLC-accredited provider (Art. 6) | Which accredited provider hosts it? |
-| School-management, LMS or homework software sold to schools | No NeLC programme licence identified for software alone (inferred); the buying school or MOE sets procurement and data terms | Who is the buyer? Does the product deliver courses itself? |
-| Test-prep for Qiyas or Tahsili | ETEC runs the tests; prep providers offering online courses fall under NeLC (inferred) | Is prep delivered as an online course? |
+| School-management, LMS or homework software sold to schools | No NeLC programme licence identified for software alone (**inferred**); the buying school or MOE sets procurement and data terms | Who is the buyer? Does the product deliver courses itself? |
+| Test-prep for Qiyas or Tahsili | ETEC runs the tests; prep providers offering online courses fall under NeLC (**inferred**) | Is prep delivered as an online course? |
 | University or technical-college admission feature | MOE National Unified Admission Platform (المنصة الوطنية للقبول الموحد) | Which cycle and institution rules apply? |
 
 Ask whether the product mixes courses and software or serves public and private schools; licensing and buyers differ.
@@ -29,7 +29,7 @@ Ask whether the product mixes courses and software or serves public and private 
 
 ### Private schools (MOE)
 - Apply for the MOE operating licence for private general-education facilities (الترخيص التشغيلي لمنشآت التعليم العام الأهلي) on the business platform. Prerequisites: an existing initial licence, a Civil Defense safety licence, and an educational-building licence when opening a private school.
-- Fee rules, curriculum approvals for international schools and who may enrol where were not checked (unverified; `../core/everyday-life.md`).
+- Fee rules, curriculum approvals for international schools and who may enrol where were not checked (**unverified**; `../core/everyday-life.md`).
 
 ### E-learning (NeLC)
 - The eLearning Regulation applies to local and international governmental, private and nonprofit institutions engaged in e-learning and training in the Kingdom (Art. 3).
@@ -37,7 +37,7 @@ Ask whether the product mixes courses and software or serves public and private 
 - Approved by NeLC Board decision 6/17/46 of 11/5/1446H. That is the approval date; a separate commencement date was not verified. The page was last updated 20 Sep 2026.
 
 ### Testing and admission
-- ETEC runs standardised higher-education admission tests, including scientific Tahsili (biology, chemistry, physics and mathematics). Test fees, dates and score scales: take them from ETEC each cycle (verify).
+- ETEC runs standardised higher-education admission tests, including scientific Tahsili (biology, chemistry, physics and mathematics). Test fees, dates and score scales: take them from ETEC each cycle (**verify**).
 - MOE's National Unified Admission Platform covers government universities and Saudi technical colleges. Each institution sets weighted or composite percentages; some add aptitude or achievement tests or interviews. The platform's rollout date was not established.
 - Don't send users to older regional admission portals or present one weighted-score formula as national.
 - Scholarship programmes and where to apply: `../core/everyday-life.md` (Universities).
@@ -73,4 +73,4 @@ Verify on moe.gov.sa (licences, admission), nelc.gov.sa (regulation text) and et
 - MOE, unified admission: https://www.moe.gov.sa/ar/knowledgecenter/eservices/pages/unified-admission.aspx
 - NeLC eLearning Regulation: https://nelc.gov.sa/en/regulations-and-standards/elearning-regulation ; official text (PDF): https://nelc.gov.sa/sites/default/files/nelc-block/button-icon/elearning-regulations_0.pdf
 - ETEC, scientific Tahsili test: https://etec.gov.sa/ar/eservices-catalogue/individual/p-506bbdad-97c6-4331-99e6-a333b54f7c9a
-- Unverified: NeLC commencement date, private-school fee rules, international-school curriculum approval, licensing scope for school software and tutoring marketplaces.
+- **Unverified**: NeLC commencement date, private-school fee rules, international-school curriculum approval, licensing scope for school software and tutoring marketplaces.

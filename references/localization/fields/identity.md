@@ -6,9 +6,9 @@ National ID, Iqama, visitor, border, passport, GCC numbers; names, gender, natio
 
 - Store every MOI number as **10 Western digits in a string**. Accept spaces, dashes, Arabic-Indic and Persian digits and pasted bidi marks.
 - **Derive the holder kind from the first digit** and show it ("مواطن" / "مقيم"); the user picks nothing.
-- **Luhn over the 10 digits is de facto, not official.** Use it to catch typos with a calm message and keep an operator override.
+- **Luhn over the 10 digits is **de facto**, not official.** Use it to catch typos with a calm message and keep an operator override.
 - Visitors take a separate path (passport, optionally border number) that skips the citizen or resident check.
-- **Identity-grade records take the legal name exactly as the document or issuer holds it.** Four parts in both scripts only where the issuer or its API requires them (Saudi ID data; the four-part convention is secondary-only). A foreign passport keeps its own structure: primary and secondary identifiers, or a primary identifier only (mononym), and possibly no Arabic name. Everything else takes one name in the script the user prefers.
+- **Identity-grade records take the legal name exactly as the document or issuer holds it.** Four parts in both scripts only where the issuer or its API requires them (Saudi ID data; the four-part convention is **secondary-only**). A foreign passport keeps its own structure: primary and secondary identifiers, or a primary identifier only (mononym), and possibly no Arabic name. Everything else takes one name in the script the user prefers.
 - **Don't photograph or copy ID documents by default:** collect the number and verify it with the issuer. Copying gate (PDPL Art. 28): Passport below.
 - Ask for gender and nationality only when the service needs them.
 
@@ -81,7 +81,7 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 
 ## Check before delivering
 
-- [ ] Luhn is called de facto and a failure leaves an override; visitors and GCC citizens have a path past the 1/2-prefix check; passports are checked only against `^[A-Z0-9]{1,9}$`.
+- [ ] Luhn is called **de facto** and a failure leaves an override; visitors and GCC citizens have a path past the 1/2-prefix check; passports are checked only against `^[A-Z0-9]{1,9}$`.
 - [ ] Legal names follow the document's structure (four bilingual parts only where the issuer requires them; mononyms accepted), with `بن` only where the document has it and `آل` kept.
 - [ ] Transliterations are stored as user-supplied, not official; no ID or passport copy is collected without a law or authority request; IDs are strings, masked in lists.
 
@@ -92,4 +92,4 @@ Re-check the SAMA appendix and any new NIC guidance before tightening validation
 - SAMA Account Opening Rules, Appendix C: https://rulebook.sama.gov.sa/en/node/2420
 - Community Luhn validator (unofficial): https://github.com/alhazmy13/Saudi-ID-Validator
 - ICAO Doc 9303 Parts 3 and 4 (names, MRZ; Part 4 4.2.3.1(f), no secondary identifier): https://www.icao.int/sites/default/files/publications/DocSeries/9303_p4_cons_en.pdf ; PDPL Art. 28 and Implementing Regulation Art. 31: `../../compliance/data-protection.md`; GASTAT National Code of Countries and Nationalities (2017).
-- Secondary-only: the border number's 3/4 first digit; the four-part name convention as a general rule. Full record: `research/sources-and-research.md`.
+- **Secondary-only**: the border number's 3/4 first digit; the four-part name convention as a general rule. Full record: `research/sources-and-research.md`.

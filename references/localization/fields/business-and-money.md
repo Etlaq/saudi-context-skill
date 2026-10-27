@@ -27,7 +27,7 @@ Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels a
 | Saudi IBAN | `SA` + 2 check digits + 2-digit bank code + 18 account characters = 24 (registry `18!c`; digits in practice; validate `^SA\d{4}[A-Z0-9]{18}$`) | Recalculate ISO 13616 check digits (02–98); mod-97 = 1 alone admits noncanonical 00/01/99 aliases | SAMA examples `SA0380000000608010167519` and `SA3915000999103143430001` pass. The layout is from the ISO/SWIFT registry (secondary mirror). |
 
 - The Commercial Register Law came into force on 3 April 2025: one register per establishment, no branch registers, CRs confirmed annually instead of renewed. SAMA Circular 106900951 adopts the UNN "beginning with (7)" as the sole identifier in place of the CR number.
-- Bank codes: SAMA publishes no code-to-bank list (the same map as CSV: `../../../data/bank-codes.csv`). The table below is secondary, corroborated by SAMA's examples for codes 80 (Al Rajhi) and 15 (AlBilad). Legacy codes of merged banks (Samba 40 → SNB; Alawwal 50 → SAB) map to the current bank by public merger history. Codes for digital banks (STC Bank, D360, Vision Bank) are **not publicly documented**. SAMA's current Arabic licensed-banks register lists البنك الأهلي السعودي, البنك السعودي الأول and بنك الإمارات دبي الوطني (**verify**). That confirms display names, not the IBAN-code mapping.
+- Bank codes: SAMA publishes no code-to-bank list. The table below is secondary, corroborated by SAMA's examples for codes 80 (Al Rajhi) and 15 (AlBilad). Legacy codes of merged banks (Samba 40 → SNB; Alawwal 50 → SAB) map to the current bank by public merger history. Codes for digital banks (STC Bank, D360, Vision Bank) are **not publicly documented**. SAMA's current Arabic licensed-banks register lists البنك الأهلي السعودي, البنك السعودي الأول and بنك الإمارات دبي الوطني (**verify**). That confirms display names, not the IBAN-code mapping.
 
 | Code | Bank (Arabic) | Bank (English) |
 |---|---|---|
@@ -54,7 +54,7 @@ Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels a
 ## Check before delivering
 
 - [ ] CR, UNN and VAT numbers are checked by shape only; CR prefixes stay undecoded.
-- [ ] The 10-digit UNN length is labelled inferred.
+- [ ] The 10-digit UNN length is labelled **inferred**.
 - [ ] The bank name is derived from the IBAN.
 - [ ] Amounts are 2-decimal (integer halalas or 2-scale decimal); unit prices and quantities keep their own scale; no floats; `1,5` is rejected.
 - [ ] VAT numbers are shown ungrouped; IBANs stay out of URLs and logs.
@@ -68,4 +68,4 @@ Re-check the Ministry of Commerce (MoC) and SAMA for UNN details and any publish
 - HRSD Nitaqat wage-counting decision, announced 18 November 2020: https://www.hrsd.gov.sa/media-center/news/777585 ; decision: https://www.hrsd.gov.sa/sites/default/files/2020-11/61706.pdf
 - SAMA Arabic licensed-banks register: https://www.sama.gov.sa/ar-sa/Supervision/LicenseEntities/Pages/LicensedBanks.aspx
 - SAMA IBAN checker; SWIFT IBAN registry mirror: https://raw.githubusercontent.com/globalcitizen/php-iban/master/registry.txt
-- Inferred: the 10-digit UNN length. Secondary-only: the IBAN layout, the bank-code mapping. Full record: `research/sources-and-research.md`.
+- **Inferred**: the 10-digit UNN length. Secondary-only: the IBAN layout, the bank-code mapping. Full record: `research/sources-and-research.md`.

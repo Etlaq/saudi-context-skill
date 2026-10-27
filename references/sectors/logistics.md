@@ -17,7 +17,7 @@ The Transport General Authority (TGA, الهيئة العامة للنقل) lice
 | Product or role | Route | Ask |
 |---|---|---|
 | Delivery app or platform (food, grocery, parcels) | TGA order-delivery licence under the implementing regulation | Is the licence issued, or only a restricted interim licence? |
-| Merchant or restaurant using a licensed app | The app holds the TGA licence; the merchant checks its carrier is licensed (inferred) | Does the merchant run any own fleet? |
+| Merchant or restaurant using a licensed app | The app holds the TGA licence; the merchant checks its carrier is licensed (**inferred**) | Does the merchant run any own fleet? |
 | Merchant's own delivery fleet | TGA route to be checked; whether own-fleet delivery needs the same licence is **unverified** | How many vehicles and drivers? Saudi or non-Saudi drivers? |
 | Non-Saudi drivers | Employed through a licensed light-transport company per the 2024 announcement (**unverified** current stage per region) | Which company employs them? Which region? |
 | Saudi freelance drivers | Separate freelance route (**unverified** registration steps) | Is the driver registered on the route TGA accepts? |
@@ -28,15 +28,15 @@ Ask whether the business runs its own drivers or mixes Saudi freelancers with co
 ## Core knowledge
 
 ### TGA order-delivery licence
-- The licence prohibition reads «يُحظر ممارسة النشاط دون الحصول على الترخيص» (verify).
+- The licence prohibition reads «يُحظر ممارسة النشاط دون الحصول على الترخيص» (**verify**).
 - Article 3(2) requires a valid CR including order delivery, a trademark registration certificate for the technical system, and other organisational and technical conditions. Article 3(4) sets a 3-year licence term (**verify**; TGA board decision dated 24 Aug 2025, PDF p. 6).
 - Article 3(3) provides a restricted licence for 60 days after the CR condition is met, to complete the remaining conditions. It expressly prohibits operating under that restricted licence and cancels it when the period ends (**verify**; PDF p. 6). Don't launch on it.
-- Gazetted commencement remains unverified.
+- Gazetted commencement remains **unverified**.
 
 ### Drivers
 - TGA announced six delivery-sector decisions in January 2024 (SPA headline confirmed): non-Saudi drivers to work through light-transport companies, driver uniforms, face verification and motorcycle controls, phased over about 14 months. Only the headline is on SPA; these details are **secondary-only**.
 - Regional rollout by 2026 is **unverified**; confirm with the client or TGA.
-- Build driver onboarding so identity checks, uniform and vehicle type are configurable per region and date (inferred).
+- Build driver onboarding so identity checks, uniform and vehicle type are configurable per region and date (**inferred**).
 
 ### Terms for copy and contracts
 
@@ -74,4 +74,4 @@ Verify on tga.gov.sa (regulations, licences) and spa.gov.sa (announcements). Ask
 
 - TGA, implementing regulation for order delivery, board decision dated 24 Aug 2025 (scanned PDF; Art. 3 on p. 6: licensing conditions, 60-day restricted licence and 3-year term): https://www.tga.gov.sa/WebSiteFile/f1711830-fb1b-4569-a6c1-7f4778f9e02c
 - SPA, six regulatory decisions for the delivery sector (Jan 2024): https://spa.gov.sa/N2034788
-- Unverified: commencement date, regional rollout of driver rules, own-fleet and parcel-courier licensing, freight.
+- **Unverified**: commencement date, regional rollout of driver rules, own-fleet and parcel-courier licensing, freight.

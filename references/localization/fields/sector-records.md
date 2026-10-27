@@ -1,6 +1,6 @@
 # Fields: sector records
 
-Vehicle (plates: `../license-plates.md`), health, education, real-estate, employment records. Most have no public format.
+Vehicle (plates: `../license-plates.md`), health, education and real-estate records. Most have no public format. Employment-record fields sit elsewhere: National ID and Iqama in `identity.md`, the Unified National Number in `business-and-money.md`, pay allowances in `../../business/operations.md`.
 
 ## Defaults
 
@@ -58,4 +58,4 @@ Re-check the issuing platform (Absher, Najm, NPHIES, Seha, Najiz, REGA, GOSI, Qi
 - Unified Undergraduate Study and Examinations Regulation (1444), Art. 37–39 and Annex 1 (KKU copy, cross-checked with KSU).
 - Ministry of Human Resources and Social Development (HRSD), Labor Law Article 98: https://hrsd.gov.sa/en/knowledge-centre/articles/312
 - GASTAT Saudi Standard Classification of Occupations (manual, January 2025).
-- Secondary-only: Istimara sequence length; the 12-digit electronic deed rule (as reported). Full record: `research/sources-and-research.md`.
+- **Secondary-only**: Istimara sequence length; the 12-digit electronic deed rule (as reported). Full record: `research/sources-and-research.md`.

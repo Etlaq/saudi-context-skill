@@ -24,18 +24,19 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 - Arabic quality: a `references/language/arabic-slop.md` pass on every Arabic deliverable; Saudi verse forms, quoting and scansion (`references/language/poetry.md`).
 - Religious text: Quran, tafsir and hadith retrieved from named editions, cited and graded, with connector and primary-publisher options.
 - Business: marketing, content production (social and video scripts, creator briefs, shot lists, content calendar, community replies, AI-generated media), sales, business culture, a best-practices playbook (market entry, government relations, contracting and collection, compliance calendar, common mistakes).
+- Utilities: electricity and water tariffs for business premises, connection charges, rooftop solar, district cooling.
 - Culture and behaviour: differences inside KSA (region, generation, expats), adapting content from other markets, what has relaxed vs not, consumer and digital behaviour.
 - Business automation: company setup, HR, Saudization, government platforms; company ownership (share classes, transfers, UBO, ESOPs).
 - Time and calendar: Asia/Riyadh, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan, Eid, prayer times, date storage.
 - Localization: RTL, bidi, digits, the riyal sign, typography, UI copy mechanics; forms and fields (entry, storage, validation, masking, per-field shapes and option lists); vehicle plates (the 17-letter mapping, reading order, plate form and storage).
-- Developer resources: provider documentation, Arabic tooling, fonts, synthetic fixtures and localisation QA; dated Arabic-model landscape with evidence and hosting limits.
+- Developer resources: provider documentation, Arabic tooling, fonts, synthetic fixtures and localisation QA; Arabic speech technology (ASR and TTS vendors, evaluation recipe, voice-cloning consent); dated Arabic-model landscape with evidence and hosting limits.
 - Digital products: website and app launch (login, messaging, tracking consent, hosting, accessibility, app stores), Arabic SEO and site search, domains.
 - Compliance: VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency.
 - Legal system and documents: sources of law, in-force checks, courts and Najiz, contract drafting, arbitration, the compliance map; government directory; official documents, attestation and Apostille.
 - Country and daily life: history and government structure, regions and cities, climate, everyday life (utilities, telecom, housing, transport, healthcare, schools, leisure, football), government services for individuals, Islam in daily life and products, Saudi terminology and slang.
 - Markets: consumer apps by category, Vision 2030 programmes and giga-projects, regional assortment.
 - Sectors: food and beverage, real estate, tourism and hospitality, fintech, capital markets (Saudi Exchange, foreign access, investing abroad, investment content), healthcare, education, transport and logistics, media.
-- Worked examples: Ramadan campaign, landing page, sign-up flow, B2G letter, store policies.
+- Worked examples: Ramadan campaign, landing page, sign-up flow, B2G letter, store policies, product brief.
 - Sources and tools: precedence, claim labels, which authority to check; MCP servers and APIs to query instead of memory.
 
 ## Files
@@ -52,11 +53,10 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 | `references/examples/` | Complete worked examples to adapt |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
 | `scripts/` | Reference validators and normalisers with self-tests |
-| `data/` | Machine-readable regions, IBAN bank codes and public holidays, each with source, as-of date and refresh routine |
 | `tests/agent-scenarios.md` | Manual validation scenarios: prompts, expected routing, pass and fail criteria |
 | `research/coverage-gaps.md` | Maintainers: unconfirmed claims, verification backlog and uncovered topics |
 | `CHANGELOG.md` | Change sets; read before editing |
-| `research/` | Maintainers only: research record, recorded disagreements and notes. Reference files cite it as evidence; the routing table does not load it |
+| `research/` | Maintainers only: research record, recorded disagreements and notes. `research/README.md` is the map of the folder. Reference files cite it as evidence; the routing table does not load it |
 
 ## Conventions
 

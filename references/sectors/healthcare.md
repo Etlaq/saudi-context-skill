@@ -7,7 +7,7 @@ Re-check licensing annexes, telecare rules, SFDA guidance versions and hospital 
 ## Defaults
 
 - MOH licenses health facilities and telecare. SFDA regulates medical devices, including software that is a medical device (SaMD). The Insurance Authority regulates health insurance. One product can touch all three.
-- No private health institution opens without an MOH licence («لا يجوز افتتاح مؤسسة صحية خاصة»). A CR or a software registration does not replace it. Institution licences run five years and are renewable (verify on the current law and annexes).
+- No private health institution opens without an MOH licence («لا يجوز افتتاح مؤسسة صحية خاصة»). A CR or a software registration does not replace it. Institution licences run five years and are renewable (**verify** on the current law and annexes).
 - Check practitioner registration and classification by the Saudi Commission for Health Specialties (SCFHS, الهيئة السعودية للتخصصات الصحية) separately from the facility licence.
 - Telehealth needs a licensed Saudi health institution with licensed practitioners (MOH telecare annex 30).
 - Classify a health app by its intended use before writing copy (SFDA MDS-G027). Copy that promises diagnosis, treatment or monitoring of a specific patient can make it a medical device.
@@ -19,11 +19,11 @@ Re-check licensing annexes, telecare rules, SFDA guidance versions and hospital 
 |---|---|---|
 | Private clinic, hospital or other health facility | MOH institution licence under the private health institutions law, plus the current activity-specific MOH annex | Which annex covers the activity? Are the practitioners licensed? |
 | Telehealth or virtual clinic | MOH telecare annex 30; applications go through Seha | Which licensed Saudi institution delivers the care? Own or contracted practitioners? |
-| Booking, scheduling or delivery-only app | Outside the telecare clinical-centre annex; whether another MOH registration applies is unverified | Does any clinician give care through the app? |
+| Booking, scheduling or delivery-only app | Outside the telecare clinical-centre annex; whether another MOH registration applies is **unverified** | Does any clinician give care through the app? |
 | Software that diagnoses, treats or monitors patients | SFDA: may be SaMD, needing the applicable medical-device marketing authorisation (MDMA) pathway | What medical purpose does the manufacturer state? Is off-label medical use known? |
 | General wellness or health-education app | Not automatically a medical device; Arabic and English labelling stating the non-medical purpose | Do the claims or known uses go beyond wellness? |
 | Health insurance product | Insurance Authority (`../core/sources.md`) | Is the product insurance, or a discount or membership scheme? |
-| Selling to public hospitals | The buyer may be a Health Holding cluster rather than MOH (inferred); tender route in `../business/sales-ecommerce.md` | Has the target hospital moved into a cluster? |
+| Selling to public hospitals | The buyer may be a Health Holding cluster rather than MOH (**inferred**); tender route in `../business/sales-ecommerce.md` | Has the target hospital moved into a cluster? |
 
 Ask which licensed institution and practitioners provide care, and the app's intended use. These determine licensing, copy and launch.
 
@@ -31,12 +31,12 @@ Ask which licensed institution and practitioners provide care, and the app's int
 
 ### MOH and Health Holding
 - State-owned Health Holding (الصحة القابضة) runs 20 geographic health clusters (تجمعات صحية) that deliver integrated prevention and treatment.
-- Check each hospital's legal transfer separately; the 20-cluster map does not confirm completion (unverified per hospital).
+- Check each hospital's legal transfer separately; the 20-cluster map does not confirm completion (**unverified** per hospital).
 
 ### Facility and practitioner licensing
 - MOH's consolidated private health institutions law and regulations PDF dates to 2019. This is its publication date, not the law's commencement.
 - Apply the MOH licensing annex for the facility type.
-- Current SCFHS steps and fees remain unverified.
+- Current SCFHS steps and fees remain **unverified**.
 
 ### Telehealth (MOH annex 30)
 - Annex 30, «مركز الرعاية عن بعد والطب الاتصالي» (version 4), allows telecare within a hospital, medical complex or other facility, or as a standalone centre. Care may come from the centre's practitioners, practitioners at other licensed private Saudi institutions with employer approval, or another licensed institution under a documented contract. Every practitioner needs a valid SCFHS registration and classification. Applications go through the Seha platform (منصة صحة).
@@ -56,7 +56,7 @@ Ask which licensed institution and practitioners provide care, and the app's int
 - Showing 937 as an emergency number. It is MOH's advice and complaints line (`../localization/fields/contact-and-address.md`).
 
 ### Not covered here
-Pharmacy and laboratory annexes, health-data hosting, NPHIES integration, health-ad pre-approval and SCFHS classification steps remain unverified. Check MOH, SFDA or the Insurance Authority before relying on them. Health and fitness ad claims: `../business/marketing.md`.
+Pharmacy and laboratory annexes, health-data hosting, NPHIES integration, health-ad pre-approval and SCFHS classification steps remain **unverified**. Check MOH, SFDA or the Insurance Authority before relying on them. Health and fitness ad claims: `../business/marketing.md`.
 
 ## Check before delivering
 
@@ -65,7 +65,7 @@ Pharmacy and laboratory annexes, health-data hosting, NPHIES integration, health
 - [ ] Facility and practitioner licences are separate checks.
 - [ ] The app's intended use is written down and matches its copy; patient-specific diagnosis, treatment or monitoring is routed to SFDA.
 - [ ] Wellness products carry Arabic and English non-medical-purpose labelling; MOH (regulator) and the cluster (provider) are not confused in copy or sales plans.
-- [ ] Licence terms and annex references carry verify and a check date.
+- [ ] Licence terms and annex references carry **verify** and a check date.
 
 ## Sources
 
@@ -75,4 +75,4 @@ Verify on moh.gov.sa (licensing annexes, telecare), sfda.gov.sa (digital health 
 - MOH private health institutions law and regulations (PDF, 2019): https://www.moh.gov.sa/Documents/2019-09-30-002.pdf ; licensing annexes: https://www.moh.gov.sa/eservices/licences/pages/regulations-annexes.aspx
 - MOH annex 30, telecare: https://www.moh.gov.sa/eServices/Licences/Documents/30.pdf
 - SFDA Guidance on Digital Health Products, MDS-G027 (Aug 2025): https://www.sfda.gov.sa/sites/default/files/2025-08/MDS-G027.pdf
-- Unverified: per-hospital cluster transfer dates, the telecare annex's commencement date, SCFHS classification steps, health-data hosting rules.
+- **Unverified**: per-hospital cluster transfer dates, the telecare annex's commencement date, SCFHS classification steps, health-data hosting rules.

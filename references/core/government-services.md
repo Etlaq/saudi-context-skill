@@ -20,19 +20,19 @@ Y = yes; Sponsor = head of family or employer acts for them; N = no. Cells are *
 
 | Service | Citizen | Resident | Visitor | GCC national |
 |---|---|---|---|---|
-| Absher Individuals | Y | Y (own account) | unverified | unverified |
+| Absher Individuals | Y | Y (own account) | **unverified** | **unverified** |
 | Iqama issue and renewal | N | Sponsor (employer or head of family) | N | N |
 | Exit and re-entry, final exit | N | Y for dependants via sponsor; workers per `../business/operations.md` | N | N |
-| Family visit visa (inviting relatives) | Y | Y, with a work Iqama (not a dependant one) | N | unverified |
-| Driving licence, vehicle registration | Y | Y | Drive on a recognised foreign or international licence for up to one year from entry or until it expires (Traffic Law art. 42, **unverified**) | unverified |
+| Family visit visa (inviting relatives) | Y | Y, with a work Iqama (not a dependant one) | N | **unverified** |
+| Driving licence, vehicle registration | Y | Y | Drive on a recognised foreign or international licence for up to one year from entry or until it expires (Traffic Law art. 42, **unverified**) | **unverified** |
 | Saher fines, Najm | Y | Y | Y if driving | Y if driving |
-| Sehhaty | Y | Y | unverified | unverified |
+| Sehhaty | Y | Y | **unverified** | **unverified** |
 | Citizen's Account, social security | Y (means-tested) | Only listed exceptions (non-Saudi wife, widow or divorcee with Saudi children, mobility-card holders) | N | N |
 | Job-search allowance, Sakani | Y (eligibility rules apply) | N | N | N |
-| Balady complaints | Y | Y | unverified | unverified |
+| Balady complaints | Y | Y | **unverified** | **unverified** |
 | Tawakkalna | Y (Nafath) | Y (Nafath) | Y (passport + OTP) | Y (passport + OTP) |
-| my.gov.sa | Y | Y | unverified | unverified |
-| Tourist eVisa | N | N (not needed) | Y; expats living in another GCC state have a GCC-resident route (`../sectors/tourism-hospitality.md`) | Not needed (general knowledge) |
+| my.gov.sa | Y | Y | **unverified** | **unverified** |
+| Tourist eVisa | N | N (not needed) | Y; expats living in another GCC state have a GCC-resident route (`../sectors/tourism-hospitality.md`) | Not needed (**general knowledge**) |
 
 Common routes:
 - "Renew my wife's Iqama" or "exit re-entry for my son": Absher Individuals, done by the head of family (Absher below).
@@ -48,7 +48,7 @@ Common routes:
 
 ### Login and identity
 
-- Nafath (النفاذ الوطني): national single sign-on, confirmed for Tawakkalna and MoHU's Rawdah permit; most other individual platforms also use it (general knowledge). Its official site is www.iam.gov.sa, whose contact page names Nafath and its support line 8001221111 (`government-directory.md`); nafath.sa is not an official domain. The user approves a login by matching a number in the Nafath app. Route Nafath login problems to Nafath or Absher (**inferred**).
+- Nafath (النفاذ الوطني): national single sign-on, confirmed for Tawakkalna and MoHU's Rawdah permit; most other individual platforms also use it (**general knowledge**). Its official site is www.iam.gov.sa, whose contact page names Nafath and its support line 8001221111 (`government-directory.md`); nafath.sa is not an official domain. The user approves a login by matching a number in the Nafath app. Route Nafath login problems to Nafath or Absher (**inferred**).
 - Tawakkalna (توكلنا), SDAIA, ta.sdaia.gov.sa: the national all-in-one app. Its site lists documents and personal cards for citizens, residents and visitors. Citizens and residents use Nafath; first registration sends a code to their Absher mobile. Visitors and GCC nationals register with passport number, mobile, date of birth and nationality, then an SMS code and a password of at least 8 characters. Legal equivalence of Tawakkalna or Absher digital ID to the card is **unverified** (`../business/official-documents.md`).
 - my.gov.sa (المنصة الوطنية الموحدة), DGA: the unified national platform; Tawakkalna links to it. It lists government services, guides and provider links (**inferred**). Send users there to find a service, then complete it on the provider's platform.
 
@@ -93,7 +93,7 @@ Support is means-tested and mostly for Saudis. The Social Security Law (art. 10,
 
 - Citizen's Account («حساب المواطن»), portal.ca.gov.sa: means-tested support for low- and limited-income households, not a payment to every citizen. Eligibility depends on household income, size and financial capacity, with nationality exceptions like those above (**secondary-only** in detail). Payments normally land on the 10th of each Gregorian month, moved to Thursday the 9th when the 10th is a Friday and to Sunday the 11th when it is a Saturday (**secondary-only**, the programme as quoted by Ajel, Jul 2026).
 - Developed social security («الضمان الاجتماعي المطوّر»): HRSD, on «منصة الدعم والحماية الاجتماعية» at sbis.hrsd.gov.sa, login through Nafath; registration opened 20 Nov 2021. Conditions include permanent residence in the Kingdom, income below the calculated minimum, wealth limits and set health, education or rehabilitation duties. Per HRSD (Oct 2026), the application lists everyone living in the home, linked to a verified National Address, with proof of housing: an Ejar-documented lease, a title deed or a government housing certificate. Eligibility results come out on the 27th of each Gregorian month and the pension is paid on the 1st. Amounts: **verify** on the platform.
-- Job-search allowance («إعانة البحث عن عمل»), HRDF, hrdf.org.sa: for Saudis aged 20–40, permanently resident, able and seriously looking for work, not employed, studying, training, running a business or drawing a pension, and under the income and wealth limits. It targets new entrants within two years of finishing study or training and people out of work for over two years. Fifteen monthly payments (HRDF page, Oct 2026; **verify**): SAR 2,000 for four months, SAR 1,500 for four, SAR 1,000 for four, SAR 750 for three. Earlier Hafiz («حافز») payments can count toward the 15-payment ceiling, so treat Hafiz as the predecessor, not a current entitlement. Payment depends on keeping up check-ins, training and job search. Separately, GOSI's SANED («ساند») is unemployment insurance for contributing Saudi workers (general knowledge).
+- Job-search allowance («إعانة البحث عن عمل»), HRDF, hrdf.org.sa: for Saudis aged 20–40, permanently resident, able and seriously looking for work, not employed, studying, training, running a business or drawing a pension, and under the income and wealth limits. It targets new entrants within two years of finishing study or training and people out of work for over two years. Fifteen monthly payments (HRDF page, Oct 2026; **verify**): SAR 2,000 for four months, SAR 1,500 for four, SAR 1,000 for four, SAR 750 for three. Earlier Hafiz («حافز») payments can count toward the 15-payment ceiling, so treat Hafiz as the predecessor, not a current entitlement. Payment depends on keeping up check-ins, training and job search. Separately, GOSI's SANED («ساند») is unemployment insurance for contributing Saudi workers (**general knowledge**).
 - Sakani («سكني»): owned by `../sectors/real-estate.md`; send users to sakani.sa.
 
 Don't promise: eligibility, a payment amount, or that a resident married to a Saudi qualifies without checking the exception.

@@ -146,7 +146,7 @@ Verify on vision2030.gov.sa (programmes and KPIs; Arabic at /ar), pif.gov.sa, ea
 - GAMI: https://www.gami.gov.sa/en
 - AFC Asian Cup dates (checked 25 Oct 2026): https://www.saff.com.sa/en/news.php?id=3440 ; AFC match schedule: https://assets.the-afc.com/2027_AFC_Asian_Cup/Downloads/Match_Schedule/AC27F_MatchSchedule_13may26.pdf
 
-Verification record: `../../research/reports/verification-2026-10-24.md`. Still unverified: The Line's revised scope, other current club stakes, and renewables and hydrogen implementation.
+Verification record: `../../research/reports/verification-2026-10-24.md`. Still **unverified**: The Line's revised scope, other current club stakes, and renewables and hydrogen implementation.
 
 - Club checks, 26 Oct 2026: PIF signing announcement https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-kingdom-holding-company-khc-sign-agreement-for-khc-to-acquire-70-of-al-hilal-club-company/ ; Al-Hilal completion announcement, 1 Sep 2026 https://alhilal.com/en/news/kingdom-holding-completes-acquisition-of-70-stake-in-al-hilal ; KHC issuer disclosure, 1 Sep 2026 https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&anId=97949&cs=4280&locale=ar ; Ministry of Sport five-club offering, 8 Jun 2026 https://www.mos.gov.sa/media/news/2026/06/09/privatization%D9%A1
 - Historical electricity target, SPA (checked 26 Oct 2026): https://www.spa.gov.sa/2181891

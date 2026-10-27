@@ -67,7 +67,7 @@ Ask the user when: ownership and nationality of the shareholders are unknown; go
 - E-invoicing. Confirm the ZATCA Phase 2 wave before quoting delivery dates to enterprise buyers; B2B invoices are cleared before they reach the buyer (`../compliance/tax-einvoicing.md`).
 
 ### Operations and people
-- Saudization as strategy. Treat Saudi hiring as capability building (training, clear progression and knowledge transfer) rather than headcount bought to reach a band. Research found Nitaqat raised Saudi employment but cut productivity (BU GDP Center, secondary-only). Show the plan in B2B and B2G proposals (`sales-ecommerce.md` proposal outline).
+- Saudization as strategy. Treat Saudi hiring as capability building (training, clear progression and knowledge transfer) rather than headcount bought to reach a band. Research found Nitaqat raised Saudi employment but cut productivity (BU GDP Center, **secondary-only**). Show the plan in B2B and B2G proposals (`sales-ecommerce.md` proposal outline).
 - Platform hygiene. Qiwa contracts, Mudad payroll files and GOSI records must agree; reconcile them monthly before diagnosing a payroll or visa block (`operations.md` Decision guide).
 - Ramadan and Eid. Shorter hours for Muslim staff, meetings in the morning, and no deadlines, audits or launches in the last ten days or over Eid (`../core/calendar-time.md`; `operations.md` Admin norms).
 - Flexible and remote work. Offer remote or hybrid roles to everyone (`operations.md` HR and labour).
@@ -102,21 +102,21 @@ Keep one calendar with an owner per line, and re-check every figure on the named
 
 - Naming and shaming. Most business-facing penal laws let the authority or court publish a violator's name at the violator's cost, and the Anti-Bribery Law requires it (legal report, **verify** each law). Treat reputational exposure as part of every compliance gap.
 - Watch drafts. Draft laws and rules appear on Istitlaa (istitlaa.ncc.gov.sa). A draft is not law. Confirm the final text on BOE or Umm al-Qura; BOE can lag (`../sectors/capital-markets.md` shows a live example).
-- Keep the verify discipline. Date every regulated figure, name its platform, and never present a portal link or mock as an integration (`../../SKILL.md` default 7; `../core/sources.md`).
+- Keep the **verify** discipline. Date every regulated figure, name its platform, and never present a portal link or mock as an integration (`../../SKILL.md` default 7; `../core/sources.md`).
 
 ### Common mistakes foreign companies make
-- Importing creative from another market: religious symbols in Ramadan art, flag merchandise, Gulf voice-overs passed off as Saudi, revealing wardrobe (`cultural-differences.md` Adaptation pitfalls; secondary-only).
-- Interest or late-payment penalty clauses and "no hardship" waivers copied from home-market templates (CTL Art. 97 **verify**; Art. 178 secondary-only).
+- Importing creative from another market: religious symbols in Ramadan art, flag merchandise, Gulf voice-overs passed off as Saudi, revealing wardrobe (`cultural-differences.md` Adaptation pitfalls; **secondary-only**).
+- Interest or late-payment penalty clauses and "no hardship" waivers copied from home-market templates (CTL Art. 97 **verify**; Art. 178 **secondary-only**).
 - Assuming a blanket RHQ rule, or ignoring it until a tender (`sales-ecommerce.md`).
-- Casting talent without vetting bios for Israeli military service (Adidas Arabia, Sept 2026; secondary-only).
+- Casting talent without vetting bios for Israeli military service (Adidas Arabia, Sept 2026; **secondary-only**).
 
 In these seven, applying the evidence to the mistake is **inferred**:
 - Fake strike-through prices, resetting countdowns and unlicensed discounts (MoC licensing, **verify**).
 - Sizing a "Western expat" market from the ~44% non-Saudi share; Western residents are a small headcount (census, **verify**).
 - Presenting women driving, cinema or mixed venues as novel, or citing a "surging" participation rate the latest series does not support.
 - Arguing from Hofstede or GLOBE scores (`cultural-differences.md` cultural-dimension research).
-- Quoting stated survey answers (boycott shares, "prefer Saudi-made") as sales impact (secondary-only).
-- Treating «إن شاء الله» or a warm meeting as a commitment, or sending a recap that reads as distrust (secondary-only).
+- Quoting stated survey answers (boycott shares, "prefer Saudi-made") as sales impact (**secondary-only**).
+- Treating «إن شاء الله» or a warm meeting as a commitment, or sending a recap that reads as distrust (**secondary-only**).
 - Treating gifts to bank or listed-company staff as private-sector hospitality (Anti-Bribery Law Art. 8, **verify**).
 
 ## Check before delivering
@@ -148,7 +148,7 @@ Verify on MISA (misa.gov.sa), the Ministry of Commerce and Saudi Business Center
 - Commercial Courts Law (BOE): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/38334008-3b70-4c6c-b3af-aba3016a8061/1 ; SCCA 2023 Rules: https://sadr.org/arbitration-rules/2023-arbitration-rules
 - Competition Law (BOE): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e3605c0d-ef87-4cff-b5da-aa3f0102bbb4/1 ; Telecom and IT Act (BOE): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae610645-e094-48ef-814e-aeb4009d244f/1
 - CR Law circular (annual confirmation, 90-day suspension): https://rulebook.sama.gov.sa/en/node/10428
-- Commercial agency (secondary-only): Vanzbon https://www.vanzbonsa.com/en/saudi-arabia-trade-distribution-guide/ ; Bremer via Mondaq https://www.mondaq.com/saudiarabia/contracts-and-commercial-law/1598058/amendments-to-the-saudi-commercial-agency-law
+- Commercial agency (**secondary-only**): Vanzbon https://www.vanzbonsa.com/en/saudi-arabia-trade-distribution-guide/ ; Bremer via Mondaq https://www.mondaq.com/saudiarabia/contracts-and-commercial-law/1598058/amendments-to-the-saudi-commercial-agency-law
 - Istitlaa: https://istitlaa.ncc.gov.sa/en/Pages/default.aspx
 - Nitaqat and productivity (BU GDP Center): https://www.bu.edu/gdp/2021/10/19/the-costs-of-using-quotas-to-nationalize-the-labor-force-evidence-from-saudi-arabia
 - MoC complaints, Q3 2026 (Sabq): https://sabq.org/article/7omswt4

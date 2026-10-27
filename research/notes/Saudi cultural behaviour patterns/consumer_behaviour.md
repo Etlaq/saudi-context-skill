@@ -63,7 +63,7 @@ Stated trust leans toward local, third-party and endorsed products. Whether crea
 
 ### Gaps
 - No 2024–26 representative survey of household decision roles (who decides on cars, furniture, groceries or electronics by sex or generation).
-- No measured data on majlis talk or WhatsApp-group word of mouth as a driver of purchases. The WhatsApp usage figures (CST 2025) are in the sibling `everyday_norms_identity.md`.
+- No measured data on majlis talk or WhatsApp-group word of mouth as a driver of purchases. The WhatsApp usage figures (CST 2025) are in the sibling `../Saudi culture and differences 2026/everyday_norms_identity.md`.
 - The YouGov Oct 2025 sample, question wording and influencer-trust percentages are not public.
 
 ---
@@ -140,7 +140,7 @@ Stated trust leans toward local, third-party and endorsed products. Whether crea
   - Planned switching: 31% to cheaper dining options; only 15% plan to change where they buy fresh produce. — [Oliver Wyman](https://www.oliverwyman.com/middle-east/our-expertise/insights/2025/may/successfully-adapt-to-saudi-evolving-retail-consumer-trends.html)
   - PwC's "92% financially secure" and Oliver Wyman's "41% lower savings" are in tension. They used different samples, questions and timing.
 - **AlixPartners 2025 Global Consumer Outlook:** a 6pp net positive shift in Saudi spending intentions, with value-seeking and discount exploration. **secondary-only.** — [Gulf Business](https://gulfbusiness.com/2025/insights/saudi-arabias-consumer-spending-resilience-survey/)
-- **Gifting:** Eid and Ramadan gifting survey data (TGM's 17% of Ramadan spend; Tolouna's 91% plan to give Eid gifts; 51% expect to spend more for Eid al-Fitr 2026) is in the sibling `everyday_norms_identity.md` §2. Not re-researched here.
+- **Gifting:** Eid and Ramadan gifting survey data (TGM's 17% of Ramadan spend; Tolouna's 91% plan to give Eid gifts; 51% expect to spend more for Eid al-Fitr 2026) is in the sibling `../Saudi culture and differences 2026/everyday_norms_identity.md` §2. Not re-researched here.
 - **Private label:** the only source is an older analyst view: private label is in the low single digits by Western standards, with Panda leading. **unverified**, undated. — [Agriland](https://www.agriland.ie/?p=39334)
 
 ### Inferences
@@ -203,7 +203,7 @@ Stated trust leans toward local, third-party and endorsed products. Whether crea
 - **PwC 2025:** 56% would pick a cheaper import over a dearer local product; more than a third prefer locally made food. **secondary-only.** — [PwC](https://www.pwc.com/m1/en/media-centre/2025/cost-technology-and-local-food-trends-reshape-consumer-choices-in-saudi-arabia.html)
 - **PwC 2025, Middle East-wide:** 38% shop regularly at local retailers, against 34% globally. This is not a Saudi figure. — [PwC ME](https://www.pwc.com/m1/en/media-centre/2025/middle-east-consumers-are-reshaping-the-future-of-food.html)
 - **Nielsen (Jan 2018), local preference by category:** dairy 69% (global 54%); water and snacks 33%; vitamins and pet food 7–8%; personal care and baby products skew global. **secondary-only**, dated. — [Arab News PK](https://www.arabnews.pk/node/1218606)
-- **Most recent incident:** the Adidas Arabia "Single Shoe" campaign (early Sept 2026) drew boycott calls and apologies. See sibling `content_adaptation_pitfalls.md`.
+- **Most recent incident:** the Adidas Arabia "Single Shoe" campaign (early Sept 2026) drew boycott calls and apologies. See sibling `../Saudi culture and differences 2026/content_adaptation_pitfalls.md`.
 
 ### Inferences
 - "Saudi Made" preference is strongest in fresh and dairy categories (Nielsen 2018; Worldpanel's top 5 are all dairy, juice or food). It is weakest in personal care, baby and supplements. Price overrides preference for a majority (PwC). **inferred.**

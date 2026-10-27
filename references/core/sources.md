@@ -11,8 +11,8 @@ Source precedence, labels and authorities. Each reference lists its sources; res
   - **unverified**: the official source could not be reached or does not confirm the claim.
   - **secondary-only**: supported only by news, vendors, libraries, law-firm summaries or other secondary sources.
   - **inferred**: derived here from a source, not stated by it.
-  - **de facto**: common practice with no official basis. The National ID Luhn check is de facto.
-  - **product default**: a shipped Saudi product's specification or review supplies the value or pattern, with no official source. Make it configurable. Research notes may call recommendations "product default"; relabel these inferred in references unless sourced from a shipped product.
+  - **de facto**: common practice with no official basis. The National ID Luhn check is **de facto**.
+  - **product default**: a shipped Saudi product's specification or review supplies the value or pattern, with no official source. Make it configurable. Research notes may call recommendations "**product default**"; relabel these inferred in references unless sourced from a shipped product.
   - **not publicly documented**: no public format exists; keep the field free text.
   - **[verify]**: a copy line whose naturalness a native Saudi copywriter should check; **[verify meter]** is the same for verse (`../language/poetry.md`).
   - **general knowledge**: widely known, not tied to a fetched source.

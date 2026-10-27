@@ -168,10 +168,10 @@ Usage rules (where it is allowed): `copywriting.md`; keyword variants: `../local
 | 2 | ء / أ | so2al (سؤال) | Pan-Arab |
 | 3 | ع | 3ndna (عندنا) | Pan-Arab; 3' = غ in some writers |
 | 5 | خ | 5alas (خلاص) | Gulf and Saudi; Levantine writers use kh |
-| 6 | ط | ta6beeq (تطبيق) | Gulf and Saudi (secondary-only); 6' = ظ |
+| 6 | ط | ta6beeq (تطبيق) | Gulf and Saudi (**secondary-only**); 6' = ظ |
 | 7 | ح | 7ayak (حيّاك) | Pan-Arab |
-| 8 | ق said /g/, or غ | 8al (قال) | Writers differ: a Saudi corpus study records 8 for ق said /g/ and 3' for غ (secondary-only). Accept both readings in search |
-| 9 | ص | 9a7 (صح) | Gulf and Saudi (secondary-only); 9' = ض |
+| 8 | ق said /g/, or غ | 8al (قال) | Writers differ: a Saudi corpus study records 8 for ق said /g/ and 3' for غ (**secondary-only**). Accept both readings in search |
+| 9 | ص | 9a7 (صح) | Gulf and Saudi (**secondary-only**); 9' = ض |
 
 Appears in usernames, hashtags, gaming, youth chat and search queries; never in UI, customer service or official text.
 

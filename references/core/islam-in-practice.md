@@ -41,7 +41,7 @@ The Basic Law makes the Quran and Sunnah the constitution. Courts apply Sharia; 
 | The five daily prayer times | Religious duty; the times are calculated | Umm al-Qura method for the timetable | `calendar-time.md` |
 | Shops closing at prayer time | Was enforced; since July 2021 shops may stay open (**secondary-only**; not a law). Permission, not an obligation | The business | `calendar-time.md`, Prayer in daily life |
 | Music played at prayer times in public | Legal: a Public Decency violation with a fine | The state | `../business/business-culture.md`, Etiquette |
-| Eating, drinking or smoking in public in Ramadan daylight | Conduct norm: do it in private (business-culture). No current penalty was found (**unverified**); that is not a finding that it is lawful. The Public Decency regulation does not name it (its Art. 8 is a general fine of up to SAR 5,000 by schedule). MOI warnings of deportation for non-Muslims date from 2013 (**secondary-only**, historical). Daytime dine-in closure is **de facto** | Custom and practice; any penalty is the state's | `../business/business-culture.md`; `../sectors/food-and-beverage.md` |
+| Eating, drinking or smoking in public in Ramadan daylight | Conduct norm: do it in private (business-culture). No current penalty was found (**unverified**); that is not a finding that it is lawful. The Public Decency regulation does not name it (its Art. 8 is a general fine of up to SAR 5,000 by schedule, **verify**). MOI warnings of deportation for non-Muslims date from 2013 (**secondary-only**, historical). Daytime dine-in closure is **de facto** | Custom and practice; any penalty is the state's | `../business/business-culture.md`; `../sectors/food-and-beverage.md` |
 | Fasting in Ramadan | Religious duty for adult Muslims; personal | The individual and their scholars | Not inferred, not stored without consent |
 | Modest dress in public | Legal floor: the Public Decency regulation (2019). Abaya and hijab: personal religious choice and custom, not legally required | The state for the floor; the individual above it | `../business/business-culture.md`, Etiquette |
 | Wardrobe in published content | Legal: GAMR's Sept 2025 rules (**secondary-only**) | GAMR | `../business/business-culture.md` |
@@ -50,7 +50,7 @@ The Basic Law makes the Quran and Sunnah the constitution. Courts apply Sharia; 
 | Halal food | Religious rule; halal is the market baseline (**product default** for apps). Legal for imports: SFDA's food-clearance requirements name meat, poultry and raw gelatine intended for food as requiring a halal-slaughter certificate from a body recognised by the Saudi Halal Center (General Notes 6, read 26 Oct 2026; **verify**). From 1 Jan 2027 any halal mark on food must come from the Center or a body it recognises (SFDA circular, 6 Sep 2026; announced, not yet in force). Composite foods with any animal fat, gelatin, collagen, rennet or animal enzymes also need a certificate, and a halal mark on the pack triggers one (SFDA clarification, Feb 2025, **verify**) | Scholars for the rule; SFDA for import and labelling | `../business/business-culture.md`; `../sectors/food-and-beverage.md` |
 | Riba (interest) in contracts | Religious rule that is also law: the CTL keeps riba banned, and enforcement of interest awards is at risk | Courts | `../compliance/legal-system.md` |
 | Religious symbols in advertising | Legal: MoC Decision 136 bans commercial use of religious and sectarian symbols (**verify**) | Ministry of Commerce | `../business/business-culture.md`, Religious symbols |
-| Property ownership in Makkah and Madinah | Legal: REGA says ownership there is limited to Saudi companies and Muslim individuals (verify) | REGA | `../sectors/real-estate.md` |
+| Property ownership in Makkah and Madinah | Legal: REGA says ownership there is limited to Saudi companies and Muslim individuals (**verify**) | REGA | `../sectors/real-estate.md` |
 | Separate women's and men's wedding halls | Custom (**de facto**) | Families | `../business/business-culture.md`, Values |
 | Shaking hands between men and women | Custom and personal religious view: follow the woman's lead | The individual | `../business/business-culture.md`, Etiquette |
 
@@ -82,7 +82,7 @@ Definitions for fields and copy (**general knowledge**). The product's Sharia co
 | Ijara | إجارة | Lease: the financier owns the asset and the client pays rent; often ends in ownership transfer («إجارة منتهية بالتمليك») |
 | Tawarruq | تورق | The client buys a commodity on deferred payment and sells it for cash to a third party; widely used for personal finance |
 | Sukuk | صكوك | Certificates giving holders a share in an asset or venture and its returns, used where a bond would pay interest |
-| Takaful | تكافل | Mutual insurance on a cooperative model; Saudi insurance runs as cooperative insurance («تأمين تعاوني») under the Insurance Authority |
+| Takaful | تكافل | Mutual insurance on a cooperative model; Saudi insurance runs as cooperative insurance («تأمين تعاوني») under the Insurance Authority (**verify**) |
 | Sharia board / committee | هيئة شرعية / لجنة شرعية | Scholars who approve a firm's products and documents |
 | AAOIFI | هيئة المحاسبة والمراجعة للمؤسسات المالية الإسلامية | Bahrain-based standard setter for Islamic finance accounting and Sharia standards |
 
@@ -142,13 +142,13 @@ Response (**inferred**): halal is the baseline; a badge adds little and needs ce
 - [ ] Finance copy uses the product's contract names and leaves compliance claims to its Sharia committee.
 - [ ] Holy-site content follows non-Muslim access, permit and imagery rules.
 - [ ] Religious dates come from announcements; Arafah, Ashura and Mawlid carry no sales campaigns.
-- [ ] Madinah boundary, Ramadan public-eating penalty, worship/proselytising rules and AAOIFI mandate stay unverified.
+- [ ] Madinah boundary, Ramadan public-eating penalty, worship/proselytising rules and AAOIFI mandate stay **unverified**.
 
 ## Sources
 
 Rulings: the General Presidency of Scholarly Research and Ifta. Laws: Bureau of Experts and the Umm al-Qura gazette (`sources.md`). Finance terms: AAOIFI and SAMA.
 
-- General Presidency of Scholarly Research and Ifta: https://www.alifta.gov.sa (structure stated here is general knowledge)
+- General Presidency of Scholarly Research and Ifta: https://www.alifta.gov.sa (structure stated here is **general knowledge**)
 - Basic Law, CTL and court hierarchy: `../compliance/legal-system.md`
 - AAOIFI: https://aaoifi.com ; SAMA Rulebook (Shariah governance): https://rulebook.sama.gov.sa/en ; Insurance Authority: https://www.ia.gov.sa/en
 - Ministry of Hajj and Umrah: https://haj.gov.sa/en ; Nusuk: https://www.nusuk.sa
@@ -160,4 +160,4 @@ Rulings: the General Presidency of Scholarly Research and Ifta. Laws: Bureau of 
 - Madinah: Saudi eVisa terms §12.2 https://visa.visitsaudi.com/Home/TermsConditions (read 26 Oct 2026). The page gives no commencement date or mapped perimeter.
 - Worship and proselytising (foreign governments, not Saudi law): UK written answer HL2900 (2015) https://questions-statements.parliament.uk/written-questions/detail/2015-10-22/HL2900/ ; US travel advisory https://travel.state.gov/en/international-travel/travel-advisories/destination.sau.html
 - Access notes: `research/reports/source-access-log-D.md`.
-- Unverified: the Madinah restricted-area perimeter; any current legal penalty for eating in public in Ramadan; a Saudi legal basis for the rules on non-Muslim worship and proselytising; any SAMA mandate for AAOIFI standards. Secondary-only: the 2010 order's /ب suffix and exception text.
+- **Unverified**: the Madinah restricted-area perimeter; any current legal penalty for eating in public in Ramadan; a Saudi legal basis for the rules on non-Muslim worship and proselytising; any SAMA mandate for AAOIFI standards. Secondary-only: the 2010 order's /ب suffix and exception text.

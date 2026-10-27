@@ -11,7 +11,7 @@ Bilingual option lists for Saudi forms.
 
 ### Regions
 
-The 13 administrative regions by ISO 3166-2:SA (there is no SA-13). What each region and city is known for: `../../core/country-primer.md`. The postal first digit is an **unofficial** mapping: a soft hint only. Region codes, Arabic and English names and capitals as CSV: `../../../data/regions.csv`.
+The 13 administrative regions by ISO 3166-2:SA (there is no SA-13). What each region and city is known for: `../../core/country-primer.md`. The postal first digit is an **unofficial** mapping: a soft hint only.
 
 | ID | Arabic | English | Capital | Postal first digit |
 |---|---|---|---|---|
@@ -158,6 +158,8 @@ Unified Undergraduate Study and Examinations Regulation (Council of Universities
 | D+ | د+ | مقبول مرتفع | High Pass | 65 | 2.5 | 1.5 |
 | D | د | مقبول | Pass | 60 | 2.0 | 1.0 |
 | F | هـ | راسب | Fail | 0 | 1.0 | 0 |
+
+The F row's Arabic code is heh with a tatweel, the shape Saudi transcripts print for a fail grade. Keep the code as the document shows it, and do not read it as the Hijri-year abbreviation, which uses the same glyph (`../../language/glossary.md`). Tatweel is otherwise logos and display art only (`../../language/copywriting.md`); a verbatim document code is the exception.
 
 Graduation classification (Art. 37), lower bounds inclusive:
 

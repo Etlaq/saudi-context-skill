@@ -1,6 +1,6 @@
 # Saudi interpersonal, workplace and social behaviour (researched 24 Oct 2026)
 
-Scope: material that is missing from, or needs checking against, `references/business/business-culture.md` (Etiquette, Business practice), `references/language/communication-defaults.md`, `references/business/operations.md` and `research_notes/Saudi culture and differences 2026/` (especially `everyday_norms_identity.md`). Those files already cover the following, so they are not repeated here:
+Scope: material that is missing from, or needs checking against, `references/business/business-culture.md` (Etiquette, Business practice), `references/language/communication-defaults.md`, `references/business/operations.md` and `notes/Saudi culture and differences 2026/` (especially `../Saudi culture and differences 2026/everyday_norms_identity.md`). Those files already cover the following, so they are not repeated here:
 - indirect refusal studies;
 - «إن شاء الله» as a possible "not yet";
 - confirm in writing; ask before sending voice notes;
@@ -221,7 +221,7 @@ Most claims about Saudi negotiation (relationship-first, slow then fast, the sen
 - **Meyer (HBR 2015)** places Saudi Arabia as expressive but avoiding open disagreement. Her anecdote shows a written-style recap read as distrust of one's word. **verify.** See §1.
 - **Practitioner sources** say outcomes are "based on trust" and that relationships come before any deal. **secondary-only (consultancy and mediation commentary).** [Commisceo](https://commisceo-global.com/blog/how-do-businesses-negotiate-in-saudi-arabia); [Mediate.com, Alsugair](https://www2.mediate.com/articles/alsugairn1.cfm)
 - **Retail bargaining.** Bargaining is expected in traditional souqs, and paying the first price can signal an uninformed buyer. Bargaining is not done at malls, supermarkets or pharmacies. For gold, the price follows weight and benchmark and only the making charge is negotiable. AP describes haggling as "unacceptably un-chic in upscale malls". **secondary-only (travel guides + AP).** [Fox/AP](https://www.foxnews.com/world/swords-incense-and-jewelry-draw-bargain-hunters-and-auction-bidders-to-outdoor-saudi-market); [arabiconline](https://arabiconline.eu/visiting-arabic-bazaar-suuq/)
-- **Discount rules.** Discounts need a Ministry of Commerce licence and must show before and after prices. This limits the theatre of fake mark-downs. Already in `content_adaptation_pitfalls.md`; **secondary-only.**
+- **Discount rules.** Discounts need a Ministry of Commerce licence and must show before and after prices. This limits the theatre of fake mark-downs. Already in `../Saudi culture and differences 2026/content_adaptation_pitfalls.md`; **secondary-only.**
 - **Insha'Allah as a softener** for refusals (IJELLR 2025, n=20). **secondary-only.** See §2.
 
 ### Inferences

@@ -77,7 +77,6 @@ Load only what the task needs; start with `core/country-primer.md` for a general
 - `localization/fields/*.md`: one field's shape (ID, contact, address, CR/VAT/IBAN, sector records, lists)
 - `localization/license-plates.md`: reading, entry, storage, ALPR
 - `scripts/README.md` (repo root): tested validators and normalisers
-- `data/README.md` (repo root): CSVs of regions, IBAN bank codes and public holidays 2026–2028 (future Eids provisional)
 - `core/tools.md`: live tools and MCP servers (Quran, hadith, poetry, Hijri, statistics, company and address data)
 
 **Examples** (`examples/*.md`): Ramadan campaign, landing page, sign-up flow, B2G letter, store policies, product brief.
