@@ -4,6 +4,8 @@ Licensing and driver rules for delivery apps, last-mile fleets and couriers. Del
 
 The Transport General Authority (TGA, الهيئة العامة للنقل) licenses order delivery. Re-check licence conditions and phased regional driver rules for each deliverable. Commencement and rollout remain unconfirmed.
 
+For delivered-meal safety, container duties and meal temperature questions, use [food delivery safety](food-delivery-safety.md). Climate context remains in the country primer.
+
 ## Defaults
 
 - Order delivery needs a TGA licence under the implementing regulation (اللائحة التنفيذية لنشاط توصيل الطلبات; verify on the current regulation). A CR, app-store listing or restaurant contract does not replace it.

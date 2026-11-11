@@ -365,3 +365,11 @@ Reviewer: ______  Region / city: ______  Date: ______
 - Register right: ☐ yes ☐ no
 - Change to: ______________________
 
+
+## Food delivery safety, added 11 November 2026
+
+Source: [Saudi Arabic example](../references/sectors/food-delivery-safety.md#saudi-arabic-phrasing), marked **[verify]**. Model editing only; native review pending. Check neutral Saudi consumer register, clarity of uncontrolled exposure, and Western-digit digital-text convention.
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________

@@ -36,6 +36,7 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 - Country and daily life: history and government structure, regions and cities, climate, everyday life (utilities, telecom, housing, transport, healthcare, schools, leisure, football), government services for individuals, Islam in daily life and products, Saudi terminology and slang.
 - Markets: consumer apps by category, Vision 2030 programmes and giga-projects, regional assortment.
 - Sectors: food and beverage, real estate, tourism and hospitality, fintech, capital markets (Saudi Exchange, foreign access, investing abroad, investment content), healthcare, education, transport and logistics, media.
+- Food delivery safety: Saudi transport requirements, extreme heat, delayed meals, cold food, leftovers, poisoning reports and Arabic consumer questions. Evidence and legal-status register: `research/notes/food-delivery-safety/claims.md`.
 - Worked examples: Ramadan campaign, landing page, sign-up flow, B2G letter, store policies, product brief.
 - Sources and tools: precedence, claim labels, which authority to check; MCP servers and APIs to query instead of memory.
 
@@ -49,7 +50,7 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 | `references/core/` | Country primer, everyday life, government services, government directory, Islam in practice, calendar and time, sources, tools and MCP servers |
 | `references/localization/` | Arabic UI, digital product launch, search and discovery, forms and fields, license plates, field shapes, developer resources |
 | `references/compliance/` | Tax and e-invoicing, data protection, legal system |
-| `references/sectors/` | Food and beverage, real estate, tourism and hospitality, fintech, capital markets, healthcare, education, transport and logistics, media |
+| `references/sectors/` | Food delivery safety, food and beverage, real estate, tourism and hospitality, fintech, capital markets, healthcare, education, transport and logistics, media |
 | `references/examples/` | Complete worked examples to adapt |
 | `references/assets/saudi-riyal-symbol.svg` | A copy of SAMA's riyal-sign artwork |
 | `scripts/` | Reference validators and normalisers with self-tests |

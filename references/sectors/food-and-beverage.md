@@ -18,6 +18,7 @@ Licences, food-handler records and menu disclosures for restaurants, cafés, clo
 |---|---|
 | Opening an outlet: CR, MISA, Qiwa, Saudization basics | `../business/operations.md`, then the licence stack below |
 | Selling through HungerStation, Jahez, Keeta and similar | Channel pricing and commissions: `../business/sales-ecommerce.md`; marketing levers: `../business/marketing.md` |
+| Delivery food safety, summer heat, courier bags, temperature limits or suspected poisoning | `food-delivery-safety.md` owns consumer decisions and delivery safety requirements |
 | Running a promotion, discount or influencer campaign | MoC discount licence and Mawthooq: `../business/marketing.md` |
 | Health or nutrition claims ("low fat", "high protein", "healthy") | SFDA.FD 2333 on health and nutrition claims (cited in the MOMAH requirements; **verify**); ad rules in `../business/marketing.md` |
 | Menu, ordering or nutrition app fields | Food data and dish names: `../localization/fields/sector-records.md`; health data privacy: `../compliance/data-protection.md` |
@@ -39,6 +40,7 @@ Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packa
   - CCTV per the Security Surveillance Cameras Law; no sleeping on premises; smoking only in designated areas.
   - Cloud kitchens need a seated waiting and hand-over area (minimum sizes given for single kitchens and complexes; **verify**) and must manage courier traffic.
   - Labels on prepared food are in Arabic, another language only beside Arabic.
+- Home delivery also needs the municipal delivery permit. Current source/status and courier/temperature duties: [food delivery safety](food-delivery-safety.md#operator-duties), **verify**.
 - Extra permits on Balady cover 24-hour operation and a tobacco permit for shisha or other tobacco products (Monsha'at store manual; conditions on Balady).
 - Live music, singing or stand-up needs a GEA permit through Tarfeeh. A separate recorded-background-music licence remains **unverified**; check GEA and the Music Commission.
 

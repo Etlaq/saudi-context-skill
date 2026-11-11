@@ -2,6 +2,12 @@
 
 One entry per change set, newest first. Several agents (Claude, Codex, GPT) work on this repo: run one editing session at a time, read this file and `git log` before starting, and add an entry when you finish.
 
+## 2026-11-11
+
+- Extended the existing skill with `references/sectors/food-delivery-safety.md`, routed from `SKILL.md` and the food-and-beverage playbook. Covers Saudi summer deliveries, restaurant waiting, multi-stop routes, cold food, home delay, food-category hazards, reheating limits, courier/container duties and official poisoning reports. Keeps platform-specific allegations and unmeasured scenario outcomes out of safety advice.
+- Added a dated source/claim register and research report. Recorded vehicle/container 63°C/4°C categories with measuring point unresolved, consumer 60°C/5°C and one-hour heat advice, restaurant 2/4/6-hour overlap and the SFDA Arabic/English exception. Added in-force municipal over 60 minute violation with clock start unresolved, TGA duties with exact status, and verified motorcycle Gazette commencement. Source dates, legal status and unavailable evidence stay explicit.
+- Added 21 bilingual scenarios. Claude Opus reviewed the full initial change, found regulatory and medical gaps, and prompted corrections plus fresh validation. Initial 11-test summaries are development evidence, not final qualification. Review/result record: `research/reports/food-delivery-safety-opus-review-2026-11-11.md`. No separate skill or application-code changes.
+
 ## 2026-10-27
 
 - Removed the machine-readable lookup tables and every pointer to them, in `SKILL.md`, `README.md`, `references/core/calendar-time.md`, `references/localization/fields/lists.md`, `references/localization/fields/business-and-money.md`, the `research/` reports and prompts, and earlier entries in this file. The facts stay in their owner reference files (region table, bank-code table, holiday table); only the machine-readable copies are gone. `scripts/saudi_fields.py` keeps its own embedded bank-code map and does not read the removed files, so no validator code changed.

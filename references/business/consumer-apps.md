@@ -50,7 +50,7 @@ Haraj culture (**general knowledge**; Arabic phrasing [verify]):
 
 | App | Arabic | Used for | Why it matters | Label |
 |---|---|---|---|---|
-| HungerStation | هنقرستيشن | Restaurant and grocery delivery | One of the main F&B channels; wholly owned by Delivery Hero since Jul 2023; brand line in `../language/copywriting.md` | **secondary-only** |
+| HungerStation | هنقرستيشن | Restaurant and grocery delivery | One of the main F&B channels; wholly owned by Delivery Hero since Jul 2023; brand line in `../language/copywriting.md`; meal-safety questions: [food delivery safety](../sectors/food-delivery-safety.md) | **secondary-only** |
 | Jahez | جاهز | Restaurant delivery | Saudi-founded; listed company, check `../sectors/capital-markets.md` sources before citing financials | **secondary-only** |
 | Keeta | كيتا | Restaurant delivery | Meituan's international brand, launched in KSA Sep 2024; share figures: `sales-ecommerce.md` | **secondary-only** |
 | Mrsool | مرسول | Courier for "anything from anywhere": food, pharmacy, groceries, parcels (Send It), a «معقّب» agent for government and commercial errands; tagline «مرسولك جاهز» | The "send someone to fetch it" habit. Users order from shops with no app of their own | **secondary-only** |
