@@ -72,14 +72,14 @@ Load only what the task needs; start with `references/core/country-primer.md` fo
 
 **Sectors**
 - `references/sectors/food-and-beverage.md`: licences, food-handler records and menu disclosures for restaurants, cafés, cloud kitchens
-- `references/sectors/food-delivery-safety.md`: HungerStation/هنقرستيشن and other delivered meals, heat, delays, reheating, courier rules, poisoning reports. Read before judging a meal's safety; use its Quick answer and decision guide. Outdoor temperature, smell and arrival warmth cannot establish safety. Keep Saudi delivery requirements separate from consumer guidance and unknown handling history.
+- `references/sectors/food-delivery-safety.md`: HungerStation/هنقرستيشن and other delivered meals, heat, delays, reheating, courier rules, poisoning reports. Read before judging a meal's safety, not for menu, promo or push copy that only names a delivery app; use its Quick answer and decision guide. Outdoor temperature, smell and arrival warmth cannot establish safety. Keep Saudi delivery requirements separate from consumer guidance and unknown handling history.
 - `references/sectors/real-estate.md`: REGA rules for listings, brokerage, leasing (Ejar), off-plan sales, non-Saudi ownership
 - `references/sectors/tourism-hospitality.md`: licensing, visas and operations for stays, tours, Umrah and Hajj, seasons
 - `references/sectors/fintech.md`: SAMA licensing, payments, BNPL, open banking, finance marketing
 - `references/sectors/capital-markets.md`: Tadawul, IPOs, foreign ownership caps, investing abroad, investment content
 - `references/sectors/healthcare.md`: regulators and licences for clinics, hospitals, telehealth, health apps
 - `references/sectors/education.md`: licensing for private schools, e-learning, edtech, testing
-- `references/sectors/logistics.md`: TGA delivery licences, drivers, couriers, fleets
+- `references/sectors/logistics.md`: TGA delivery licences, drivers, couriers, fleets (food couriers' batching, bags and delivery-time rules: `references/sectors/food-delivery-safety.md`, Operator duties)
 - `references/sectors/media.md`: media licences, podcasts, filming permits, films and games
 
 **Law and compliance**
@@ -97,7 +97,7 @@ Load only what the task needs; start with `references/core/country-primer.md` fo
 - `references/localization/forms-and-fields.md`: cross-field entry, validation, storage, masking
 - `references/localization/fields/identity.md`, `contact-and-address.md`, `business-and-money.md`, `sector-records.md`, `lists.md` (all in `references/localization/fields/`): one field's shape (ID, contact, address, CR/VAT/IBAN, sector records, option lists)
 - `references/localization/license-plates.md`: reading, entry, storage, ALPR
-- `scripts/README.md`: tested validators and normalisers. Check one value from the shell, e.g. `python3 -I -B scripts/saudi_fields.py iban SA0380000000608010167519` (JSON out; `--help` lists fields)
+- `scripts/README.md`: tested validators and normalisers. Check one value from the shell, e.g. `python3 -I -B scripts/saudi_fields.py iban SA0380000000608010167519` (JSON out; `--help` lists fields, including `plate`)
 - `references/core/tools.md`: live tools and MCP servers (Quran, hadith, poetry, Hijri, statistics, company and address data)
 
 **Examples**: `references/examples/ramadan-campaign.md`, `signup-flow.md`, `b2g-letter.md`, `landing-page.md`, `store-policies.md` (returns, privacy, terms), `product-brief.md` (all in `references/examples/`).

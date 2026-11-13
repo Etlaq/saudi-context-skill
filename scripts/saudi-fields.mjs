@@ -368,6 +368,118 @@ export function arabicSearchNormalize(input, { foldHamza = true, lightStem: stem
 }
 
 // ---------------------------------------------------------------------------
+// Licence plates (license-plates.md) - letters, digits, whole pasted plate
+// ---------------------------------------------------------------------------
+
+/** The 17 plate letters: Arabic -> printed Latin twin (secondary-only table). */
+export const PLATE_AR_TO_LATIN = {
+  "ا": "A", "ب": "B", "ح": "J", "د": "D", "ر": "R", "س": "S", "ص": "X", "ط": "T", "ع": "E",
+  "ق": "G", "ك": "K", "ل": "L", "م": "Z", "ن": "N", "ه": "H", "و": "U", "ى": "V",
+};
+export const PLATE_LATIN_TO_AR = Object.fromEntries(Object.entries(PLATE_AR_TO_LATIN).map(([a, l]) => [l, a]));
+// Variants fold onto the base letter (stored as the base).
+const PLATE_AR_VARIANTS = { "أ": "ا", "إ": "ا", "آ": "ا", "ة": "ه", "ھ": "ه", "ي": "ى", "ئ": "ى", "ی": "ى", "ک": "ك" };
+// Unused letters -> suggested kept letter (same shape, other dots). Latin: only
+// M (م = Z) and Q (ق = G) have a suggestion; C F I O P W Y get none.
+const PLATE_AR_UNUSED = { "ت": "ب", "ث": "ب", "ج": "ح", "خ": "ح", "ذ": "د", "ز": "ر", "ش": "س",
+  "ض": "ص", "ظ": "ط", "غ": "ع", "ف": "ق" };
+const PLATE_LATIN_UNUSED = { C: null, F: null, I: null, M: "Z", O: null, P: null, Q: "G", W: null, Y: null };
+const TATWEEL_RE = /ـ/g;
+const has = (obj, k) => Object.hasOwn(obj, k);
+
+/**
+ * Plate letters typed in ONE script -> both scripts, with the reversal.
+ * Arabic is taken in reading order (the logical string); the Latin result is
+ * the printed row, left to right: "ابح" -> "JBA", "JBA" -> "ابح".
+ * Accepts 1-3 letters (motorcycles have 1-2); require 3 per plate type in the
+ * caller. Spaces, dashes, tatweel and bidi marks are ignored.
+ * Error keys: plate.required, plate.format, plate.digits_in_letters,
+ * plate.mixed_script, plate.unused_letter (with suggestion), plate.letters_length.
+ */
+export function plateLetters(value) {
+  const r = (key, latin = null, arabic = null, suggestion = null) =>
+    ({ ok: key === null, error_key: key, latin, arabic, suggestion });
+  if (hasBidiOverride(value)) return r("plate.format");
+  const s = normalizeDigits(value).replace(SPACE_DASH_RE, "").replace(TATWEEL_RE, "");
+  if (s === "") return r("plate.required");
+  if (/[0-9]/.test(s)) return r("plate.digits_in_letters");
+  const chars = Array.from(s);
+  const isLatin = chars.map((c) => /^[A-Za-z]$/.test(c));
+  const isArabic = chars.map((c) => c >= "؀" && c <= "ۿ");
+  if (!chars.every((_, i) => isLatin[i] || isArabic[i])) return r("plate.format");
+  if (isLatin.some(Boolean) && isArabic.some(Boolean)) return r("plate.mixed_script");
+
+  if (isLatin.every(Boolean)) {
+    const latin = s.toUpperCase();
+    for (const c of latin) {
+      if (has(PLATE_LATIN_UNUSED, c)) {
+        const to = PLATE_LATIN_UNUSED[c];
+        return r("plate.unused_letter", null, null, { char: c, arabic: to ? PLATE_LATIN_TO_AR[to] : null, latin: to });
+      }
+    }
+    if (latin.length < 1 || latin.length > 3) return r("plate.letters_length");
+    return r(null, latin, Array.from(latin).reverse().map((c) => PLATE_LATIN_TO_AR[c]).join(""));
+  }
+
+  const arabic = chars.map((c) => (has(PLATE_AR_VARIANTS, c) ? PLATE_AR_VARIANTS[c] : c));
+  for (const c of arabic) {
+    if (has(PLATE_AR_UNUSED, c)) {
+      const to = PLATE_AR_UNUSED[c];
+      return r("plate.unused_letter", null, null, { char: c, arabic: to, latin: PLATE_AR_TO_LATIN[to] });
+    }
+    if (!has(PLATE_AR_TO_LATIN, c)) return r("plate.format");
+  }
+  if (arabic.length < 1 || arabic.length > 3) return r("plate.letters_length");
+  return r(null, [...arabic].reverse().map((c) => PLATE_AR_TO_LATIN[c]).join(""), arabic.join(""));
+}
+
+/**
+ * Plate digits: 1-4, any digit set. Keeps the digits as entered (ASCII) for
+ * display and returns the unpadded number for matching ("0528" -> 528).
+ * Error keys: plate.digits_required, plate.digits_format, plate.digits_zero.
+ */
+export function plateDigits(value) {
+  const r = (key, digits = null, number = null) => ({ ok: key === null, error_key: key, digits, number });
+  if (hasBidiOverride(value)) return r("plate.digits_format");
+  const s = normalizeDigits(value).replace(SPACE_DASH_RE, "");
+  if (s === "") return r("plate.digits_required");
+  if (!/^[0-9]{1,4}$/.test(s)) return r("plate.digits_format");
+  if (Number(s) === 0) return r("plate.digits_zero");
+  return r(null, s, Number(s));
+}
+
+/**
+ * A whole plate pasted or searched as one string, digits before or after the
+ * letters: "JBA-3690", "0528 LUX", "ص و ل ٠٥٢٨". canonical is the type-free
+ * key "LUX-528"; prefix the plate type for dedup ("private:LUX-528"). The
+ * first error wins, letters before digits; plate.format if not letters + digits.
+ */
+export function parsePlate(value) {
+  const r = (key, letters = null, digits = null) => {
+    const ok = key === null;
+    return {
+      ok, error_key: key,
+      latin: ok ? letters.latin : null,
+      arabic: ok ? letters.arabic : null,
+      digits: ok ? digits.digits : null,
+      number: ok ? digits.number : null,
+      canonical: ok ? `${letters.latin}-${digits.number}` : null,
+      suggestion: letters ? letters.suggestion : null,
+    };
+  };
+  if (hasBidiOverride(value)) return r("plate.format");
+  const s = normalizeDigits(value).replace(SPACE_DASH_RE, "");
+  if (s === "") return r("plate.required");
+  const m = /^(?:([0-9]+)([^0-9]+)|([^0-9]+)([0-9]+))$/u.exec(s);
+  if (!m) return r("plate.format");
+  const letters = plateLetters(m[2] ?? m[3]);
+  const digits = plateDigits(m[1] ?? m[4]);
+  if (!letters.ok) return r(letters.error_key, letters);
+  if (!digits.ok) return r(digits.error_key, letters, digits);
+  return r(null, letters, digits);
+}
+
+// ---------------------------------------------------------------------------
 // Hijri (calendar-time.md "Hijri implementation") - Intl / ICU islamic-umalqura
 // ---------------------------------------------------------------------------
 
@@ -560,6 +672,45 @@ function selfTest() {
     check(`search stem ${inp}`, arabicSearchNormalize(inp, { lightStem: true }), wantStem);
   }
 
+  // Licence plates (license-plates.md checklist) - same vectors as the Python twin
+  for (const [inp, latin, arabic] of [["ابح", "JBA", "ابح"], ["jba", "JBA", "ابح"], ["ص و ل", "LUX", "صول"],
+    ["LUX", "LUX", "صول"], ["أبة", "HBA", "ابه"], ["إبي", "VBA", "ابى"],
+    ["مق", "GZ", "مق"], ["هـ", "H", "ه"], ["‏ا-ب ح‎", "JBA", "ابح"]]) {
+    const r = plateLetters(inp);
+    check(`plate letters ${inp}`, [r.ok, r.latin, r.arabic], [true, latin, arabic]);
+  }
+  for (const [inp, key, sug] of [["ابج", "plate.unused_letter", { char: "ج", arabic: "ح", latin: "J" }],
+    ["ززز", "plate.unused_letter", { char: "ز", arabic: "ر", latin: "R" }],
+    ["ABM", "plate.unused_letter", { char: "M", arabic: "م", latin: "Z" }],
+    ["ABC", "plate.unused_letter", { char: "C", arabic: null, latin: null }],
+    ["اB", "plate.mixed_script", null], ["", "plate.required", null],
+    ["AB1", "plate.digits_in_letters", null], ["اب٣", "plate.digits_in_letters", null],
+    ["ABDJ", "plate.letters_length", null], ["ابء", "plate.format", null],
+    ["AÉ", "plate.format", null], ["‮ABJ", "plate.format", null]]) {
+    const r = plateLetters(inp);
+    check(`plate letters invalid ${inp}`, [r.ok, r.error_key, r.suggestion], [false, key, sug]);
+  }
+  for (const [inp, digits, number] of [["٣٦٩٠", "3690", 3690], ["۳۶۹۰", "3690", 3690], ["3690", "3690", 3690],
+    ["0528", "0528", 528], ["528", "528", 528], ["7", "7", 7]]) {
+    const r = plateDigits(inp);
+    check(`plate digits ${inp}`, [r.ok, r.digits, r.number], [true, digits, number]);
+  }
+  for (const [inp, key] of [["12345", "plate.digits_format"], ["0000", "plate.digits_zero"], ["0", "plate.digits_zero"],
+    ["", "plate.digits_required"], ["12a", "plate.digits_format"]]) {
+    check(`plate digits invalid ${inp}`, plateDigits(inp).error_key, key);
+  }
+  for (const inp of ["0528 LUX", "ص و ل ٠٥٢٨", "LUX-0528", "lux528", "٠٥٢٨ صول"]) {
+    const r = parsePlate(inp);
+    check(`plate parse ${inp}`, [r.ok, r.canonical, r.latin, r.arabic, r.number], [true, "LUX-528", "LUX", "صول", 528]);
+  }
+  check("plate parse JBA-3690", parsePlate("JBA-3690").canonical, "JBA-3690");
+  for (const [inp, key] of [["", "plate.required"], ["LUX", "plate.format"], ["0528", "plate.format"],
+    ["LUX 0528 A", "plate.format"], ["ABM 12", "plate.unused_letter"],
+    ["ABJ 12345", "plate.digits_format"], ["ABJ 0000", "plate.digits_zero"],
+    ["‮ABJ 12", "plate.format"]]) {
+    check(`plate parse invalid ${inp}`, parsePlate(inp).error_key, key);
+  }
+
   // Hijri (calendar-time.md): 19 October 2026 = 8 Jumada I 1448
   check("hijri calendar resolved", HIJRI_FMT.resolvedOptions().calendar, "islamic-umalqura");
   check("hijri 2026-10-19", gregorianToHijri(2026, 10, 19).hijri, { year: 1448, month: 5, day: 8 });
@@ -590,6 +741,7 @@ const CLI_FIELDS = {
   "search": ["Arabic search normalisation", ["--stem", "--keep-hamza"], "'والمدينة بالرياض' --stem"],
   "digits": ["Arabic-Indic/Persian digits -> ASCII", ["--strip-spaces-dashes"], "'٠٥٠ ١٢٣ ٤٥٦٧' --strip-spaces-dashes"],
   "hijri": ["Gregorian YYYY-MM-DD -> Umm al-Qura", [], "2026-10-19"],
+  "plate": ["Licence plate, letters + 1-4 digits, either script", [], "'ص و ل ٠٥٢٨'"],
 };
 
 function usage(prog) {
@@ -634,6 +786,7 @@ function cliRun(field, value, flags) {
     case "search":
       return { ok: true, value: arabicSearchNormalize(value, { foldHamza: !flags.has("--keep-hamza"), lightStem: flags.has("--stem") }) };
     case "digits": return { ok: true, value: normalizeDigits(value, flags.has("--strip-spaces-dashes")) };
+    case "plate": return parsePlate(value);
     default: {
       // hijri: strict YYYY-MM-DD (any digit set, outer whitespace trimmed)
       const s = stripWs(normalizeDigits(value));

@@ -63,7 +63,7 @@ Reference files (citations excluded, new cloud file included): 893,469 → 808,5
 
 ## Planned but not done
 
-Operator-duties move (S-IDs), de-duplication and checklist trim (low value, see above), model-list slimming, plate validator script, SKILL.md review-date bump (not a full review), FD1, FD4–FD8 and FD11–FD14 not re-run.
+Operator-duties move (S-IDs), de-duplication and checklist trim (low value, see above), model-list slimming, SKILL.md review-date bump (not a full review). Done in a follow-up: plate validator script; FD1, FD4–FD8, FD11–FD21 re-scored (all pass after an FD13 routing fix) and the quick answer re-scored on FD9, FD10 and FD15 (pass).
 
 ## Codex review (gpt-6.1-sol, high effort)
 

@@ -14,6 +14,7 @@ Implements:
   references/localization/search-and-discovery.md    (arabic_search_normalize)
   references/localization/arabic-ui.md               (normalize_digits)
   references/core/calendar-time.md                   (gregorian_to_hijri, optional hijridate)
+  references/localization/license-plates.md          (plate_letters, plate_digits, parse_plate)
 
 Validation proves SHAPE ONLY. Shape validation is not identity verification:
 identity, account ownership and registration are confirmed by the issuer
@@ -430,6 +431,147 @@ def arabic_search_normalize(text: str, fold_hamza: bool = True, light_stem: bool
 
 
 # --------------------------------------------------------------------------
+# Licence plates (license-plates.md) - letters, digits, whole pasted plate
+# --------------------------------------------------------------------------
+
+# The 17 plate letters: Arabic -> printed Latin twin (secondary-only table).
+PLATE_AR_TO_LATIN = {
+    "ا": "A", "ب": "B", "ح": "J", "د": "D", "ر": "R", "س": "S", "ص": "X", "ط": "T", "ع": "E",
+    "ق": "G", "ك": "K", "ل": "L", "م": "Z", "ن": "N", "ه": "H", "و": "U", "ى": "V",
+}
+PLATE_LATIN_TO_AR = {v: k for k, v in PLATE_AR_TO_LATIN.items()}
+# Variants fold onto the base letter (stored as the base).
+_PLATE_AR_VARIANTS = {"أ": "ا", "إ": "ا", "آ": "ا", "ة": "ه", "ھ": "ه", "ي": "ى", "ئ": "ى", "ی": "ى", "ک": "ك"}
+# Unused letters -> suggested kept letter (same shape, other dots). Latin: only
+# M (م = Z) and Q (ق = G) have a suggestion; C F I O P W Y get none.
+_PLATE_AR_UNUSED = {"ت": "ب", "ث": "ب", "ج": "ح", "خ": "ح", "ذ": "د", "ز": "ر", "ش": "س",
+                    "ض": "ص", "ظ": "ط", "غ": "ع", "ف": "ق"}
+_PLATE_LATIN_UNUSED = {"C": None, "F": None, "I": None, "M": "Z", "O": None, "P": None,
+                       "Q": "G", "W": None, "Y": None}
+_TATWEEL = "ـ"
+
+
+def _plate_suggestion(char: str, arabic: Optional[str], latin: Optional[str]) -> dict[str, Any]:
+    return {"char": char, "arabic": arabic, "latin": latin}
+
+
+def plate_letters(value: str) -> dict[str, Any]:
+    """Plate letters typed in ONE script -> both scripts, with the reversal.
+
+    Arabic is taken in reading order (the logical string, right to left on
+    screen); the Latin result is the printed row, left to right. Each letter
+    is mapped AND the sequence is reversed: "ابح" -> "JBA", "JBA" -> "ابح".
+    Accepts 1-3 letters (motorcycles have 1-2); require 3 per plate type in
+    the caller. Spaces, dashes, tatweel and bidi marks are ignored.
+
+    Error keys: plate.required, plate.format, plate.digits_in_letters,
+    plate.mixed_script, plate.unused_letter (with suggestion, which may carry
+    null arabic/latin when no kept letter is close), plate.letters_length.
+    """
+    def r(key: Optional[str], latin: Optional[str] = None, arabic: Optional[str] = None,
+          suggestion: Optional[dict[str, Any]] = None) -> dict[str, Any]:
+        return {"ok": key is None, "error_key": key, "latin": latin, "arabic": arabic,
+                "suggestion": suggestion}
+
+    if _has_bidi_override(value):
+        return r("plate.format")
+    s = _SPACE_DASH_RE.sub("", normalize_digits(value)).replace(_TATWEEL, "")
+    if s == "":
+        return r("plate.required")
+    if re.search("[0-9]", s):
+        return r("plate.digits_in_letters")
+    is_latin = [bool(re.fullmatch("[A-Za-z]", c)) for c in s]
+    is_arabic = ["؀" <= c <= "ۿ" for c in s]
+    if not all(a or b for a, b in zip(is_latin, is_arabic)):
+        return r("plate.format")
+    if any(is_latin) and any(is_arabic):
+        return r("plate.mixed_script")
+
+    if all(is_latin):
+        latin = s.upper()
+        for c in latin:
+            if c in _PLATE_LATIN_UNUSED:
+                to = _PLATE_LATIN_UNUSED[c]
+                return r("plate.unused_letter", suggestion=_plate_suggestion(
+                    c, PLATE_LATIN_TO_AR[to] if to else None, to))
+        if not 1 <= len(latin) <= 3:
+            return r("plate.letters_length")
+        return r(None, latin, "".join(PLATE_LATIN_TO_AR[c] for c in reversed(latin)))
+
+    arabic = "".join(_PLATE_AR_VARIANTS.get(c, c) for c in s)
+    for c in arabic:
+        if c in _PLATE_AR_UNUSED:
+            to = _PLATE_AR_UNUSED[c]
+            return r("plate.unused_letter", suggestion=_plate_suggestion(c, to, PLATE_AR_TO_LATIN[to]))
+        if c not in PLATE_AR_TO_LATIN:
+            return r("plate.format")
+    if not 1 <= len(arabic) <= 3:
+        return r("plate.letters_length")
+    return r(None, "".join(PLATE_AR_TO_LATIN[c] for c in reversed(arabic)), arabic)
+
+
+def plate_digits(value: str) -> dict[str, Any]:
+    """Plate digits: 1-4, any digit set. Keeps the digits as entered (ASCII)
+    for display and returns the unpadded integer for matching ("0528" -> 528).
+
+    Error keys: plate.digits_required, plate.digits_format (non-digit or more
+    than 4), plate.digits_zero (no plate numbered 0 is known).
+    """
+    def r(key: Optional[str], digits: Optional[str] = None, number: Optional[int] = None) -> dict[str, Any]:
+        return {"ok": key is None, "error_key": key, "digits": digits, "number": number}
+
+    if _has_bidi_override(value):
+        return r("plate.digits_format")
+    s = _SPACE_DASH_RE.sub("", normalize_digits(value))
+    if s == "":
+        return r("plate.digits_required")
+    if not re.fullmatch("[0-9]{1,4}", s):
+        return r("plate.digits_format")
+    if int(s) == 0:
+        return r("plate.digits_zero")
+    return r(None, s, int(s))
+
+
+def parse_plate(value: str) -> dict[str, Any]:
+    """A whole plate pasted or searched as one string, digits before or after
+    the letters: "JBA-3690", "0528 LUX", "ص و ل ٠٥٢٨".
+
+    Returns latin, arabic, digits (as entered), number and canonical, the
+    type-free key "LUX-528" (Latin letters + unpadded number). Prefix the
+    plate type yourself for dedup ("private:LUX-528"). The first error wins,
+    letters before digits; plate.format if it is not letters + digits.
+    """
+    def r(key: Optional[str], letters: Optional[dict[str, Any]] = None,
+          digits: Optional[dict[str, Any]] = None) -> dict[str, Any]:
+        ok = key is None
+        return {
+            "ok": ok, "error_key": key,
+            "latin": letters["latin"] if ok else None,
+            "arabic": letters["arabic"] if ok else None,
+            "digits": digits["digits"] if ok else None,
+            "number": digits["number"] if ok else None,
+            "canonical": f"{letters['latin']}-{digits['number']}" if ok else None,
+            "suggestion": letters["suggestion"] if letters else None,
+        }
+
+    if _has_bidi_override(value):
+        return r("plate.format")
+    s = _SPACE_DASH_RE.sub("", normalize_digits(value))
+    if s == "":
+        return r("plate.required")
+    m = re.fullmatch("([0-9]+)([^0-9]+)|([^0-9]+)([0-9]+)", s)
+    if not m:
+        return r("plate.format")
+    letters = plate_letters(m.group(2) or m.group(3))
+    digits = plate_digits(m.group(1) or m.group(4))
+    if not letters["ok"]:
+        return r(letters["error_key"], letters)
+    if not digits["ok"]:
+        return r(digits["error_key"], letters, digits)
+    return r(None, letters, digits)
+
+
+# --------------------------------------------------------------------------
 # Hijri (calendar-time.md "Hijri implementation") - optional hijridate
 # --------------------------------------------------------------------------
 
@@ -626,6 +768,40 @@ def _self_test() -> int:
                            ("والد", "والد"), ("بالغ", "بالغ"), ("الله", "الله"), ("لله", "لله")]:
         check(f"search stem {inp}", arabic_search_normalize(inp, light_stem=True), want_stem)
 
+    # Licence plates (license-plates.md checklist)
+    for inp, latin, arabic in [("ابح", "JBA", "ابح"), ("jba", "JBA", "ابح"), ("ص و ل", "LUX", "صول"),
+                               ("LUX", "LUX", "صول"), ("أبة", "HBA", "ابه"), ("إبي", "VBA", "ابى"),
+                               ("مق", "GZ", "مق"), ("هـ", "H", "ه"), ("‏ا-ب ح‎", "JBA", "ابح")]:
+        r = plate_letters(inp)
+        check(f"plate letters {inp!r}", (r["ok"], r["latin"], r["arabic"]), (True, latin, arabic))
+    for inp, key, sug in [("ابج", "plate.unused_letter", {"char": "ج", "arabic": "ح", "latin": "J"}),
+                          ("ززز", "plate.unused_letter", {"char": "ز", "arabic": "ر", "latin": "R"}),
+                          ("ABM", "plate.unused_letter", {"char": "M", "arabic": "م", "latin": "Z"}),
+                          ("ABC", "plate.unused_letter", {"char": "C", "arabic": None, "latin": None}),
+                          ("اB", "plate.mixed_script", None), ("", "plate.required", None),
+                          ("AB1", "plate.digits_in_letters", None), ("اب٣", "plate.digits_in_letters", None),
+                          ("ABDJ", "plate.letters_length", None), ("ابء", "plate.format", None),
+                          ("AÉ", "plate.format", None), ("‮ABJ", "plate.format", None)]:
+        r = plate_letters(inp)
+        check(f"plate letters invalid {inp!r}", (r["ok"], r["error_key"], r["suggestion"]), (False, key, sug))
+    for inp, digits, number in [("٣٦٩٠", "3690", 3690), ("۳۶۹۰", "3690", 3690), ("3690", "3690", 3690),
+                                ("0528", "0528", 528), ("528", "528", 528), ("7", "7", 7)]:
+        r = plate_digits(inp)
+        check(f"plate digits {inp!r}", (r["ok"], r["digits"], r["number"]), (True, digits, number))
+    for inp, key in [("12345", "plate.digits_format"), ("0000", "plate.digits_zero"), ("0", "plate.digits_zero"),
+                     ("", "plate.digits_required"), ("12a", "plate.digits_format")]:
+        check(f"plate digits invalid {inp!r}", plate_digits(inp)["error_key"], key)
+    for inp in ["0528 LUX", "ص و ل ٠٥٢٨", "LUX-0528", "lux528", "٠٥٢٨ صول"]:
+        r = parse_plate(inp)
+        check(f"plate parse {inp!r}", (r["ok"], r["canonical"], r["latin"], r["arabic"], r["number"]),
+              (True, "LUX-528", "LUX", "صول", 528))
+    check("plate parse JBA-3690", parse_plate("JBA-3690")["canonical"], "JBA-3690")
+    for inp, key in [("", "plate.required"), ("LUX", "plate.format"), ("0528", "plate.format"),
+                     ("LUX 0528 A", "plate.format"), ("ABM 12", "plate.unused_letter"),
+                     ("ABJ 12345", "plate.digits_format"), ("ABJ 0000", "plate.digits_zero"),
+                     ("‮ABJ 12", "plate.format")]:
+        check(f"plate parse invalid {inp!r}", parse_plate(inp)["error_key"], key)
+
     # Hijri (calendar-time.md) - only if hijridate is importable
     if _Gregorian is None:
         skipped += 3
@@ -656,6 +832,7 @@ _CLI_FIELDS: dict[str, tuple[str, tuple[str, ...], str]] = {
     "search": ("Arabic search normalisation", ("--stem", "--keep-hamza"), "'والمدينة بالرياض' --stem"),
     "digits": ("Arabic-Indic/Persian digits -> ASCII", ("--strip-spaces-dashes",), "'٠٥٠ ١٢٣ ٤٥٦٧' --strip-spaces-dashes"),
     "hijri": ("Gregorian YYYY-MM-DD -> Umm al-Qura", (), "2026-10-19"),
+    "plate": ("Licence plate, letters + 1-4 digits, either script", (), "'ص و ل ٠٥٢٨'"),
 }
 
 
@@ -706,6 +883,8 @@ def _cli_run(field: str, value: str, flags: set[str]) -> dict[str, Any]:
             value, fold_hamza="--keep-hamza" not in flags, light_stem="--stem" in flags)}
     if field == "digits":
         return {"ok": True, "value": normalize_digits(value, "--strip-spaces-dashes" in flags)}
+    if field == "plate":
+        return parse_plate(value)
     # hijri: strict YYYY-MM-DD (any digit set, outer whitespace trimmed)
     s = _strip_ws(normalize_digits(value))
     if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", s):

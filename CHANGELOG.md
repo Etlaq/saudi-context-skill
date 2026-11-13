@@ -12,6 +12,7 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 - **Scripts:** single-value CLI with JSON output and exit codes in both twins; light stemming strips only article prefixes; `phone.not_mobile` for 920… numbers. Python 152 passed (3 skipped), Node 156 passed.
 - **Cleanup:** one duplicated market statistic replaced with a pointer to `marketing.md`; two body references to the moved Sources sections repointed to `references/citations/`; stale own-fleet checklist line in `logistics.md` updated. A duplicate scan found no sentence repeated across files.
 - Record: `research/reports/fable-review-fixes-2026-11-13.md`.
+- **Follow-up:** plate validator (`plate_letters`, `plate_digits`, `parse_plate` and CLI `plate`) in both twins, tested against the `license-plates.md` checklist; Python 198 passed (3 skipped), Node 202 passed; 3,000 random inputs gave identical twin output. Remaining food-delivery scenarios re-scored: FD1, FD4–FD8, FD11, FD12, FD14 and FD17–FD21 pass; FD13 was partial on routing, fixed by pointing `logistics.md` and SKILL.md's logistics line to the operator duties. The quick answer alone passes FD9, FD10 and FD15; it now also says not to name a cause from symptoms, and SKILL.md says the safety file is not for promo copy that only names a delivery app.
 
 ## 2026-11-11
 

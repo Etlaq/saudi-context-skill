@@ -62,6 +62,7 @@ From the Traffic Law Executive Regulations, art. 7/1 (primary): private; private
 
 - A two-button toggle (`role="group"`, `aria-pressed`) `عربي | English` sets the script; the first letter typed also selects it, and the field's `dir` and `lang` follow.
 - The derived script shows under the field, linked by `aria-describedby`. Toggling converts the letters already typed, with the reversal.
+- Reference implementation: `plate_letters`, `plate_digits` and `parse_plate` in `scripts/saudi_fields.py` (JS twin `saudi-fields.mjs`; CLI `plate 'ص و ل ٠٥٢٨'`), tested against this checklist.
 - Mixed scripts (`ا B ح`) are rejected. Digits typed in the letters field get a "digits go in the digits field" message. Pasting a whole plate into either field fills both.
 - The digits field takes `inputmode="numeric"` (`inputMode="numeric"` in JSX) and accepts ٠-٩, ۰-۹ and 0-9; the schema normalizes, not the input.
 - One letters field, not three boxes: boxes break paste, are announced unlabelled, and in an RTL page a user copying `JBA` types J into the rightmost box, giving a different plate.
