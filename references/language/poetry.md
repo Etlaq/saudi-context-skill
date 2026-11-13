@@ -16,7 +16,7 @@ Saudi verse forms, quoting and display, and the limits of generated verse. Check
 |---|---|
 | National Day, Founding Day, heritage campaign | One or two real Nabati lines with permission (Qafiyah can help find them, below), or a commissioned poet; a شيلة for video |
 | Formal speech, institutional report, award | A classical or modern فصيح line, attributed; find and check it in Qafiyah (below) |
-| Brand slogan that should "sound poetic" | Rhymed prose (سجع), see `copywriting.md`, rather than a claimed poem |
+| Brand slogan that should "sound poetic" | Rhymed prose (سجع), see `references/language/copywriting.md`, rather than a claimed poem |
 | User asks AI for a metered فصيح poem (عمودي or تفعيلة) | Draft it with full tashkeel, scan it with a tool (below), and label it a draft with **[verify meter]** |
 | User asks AI for a قصيدة نثر | Draft it without meter or fixed rhyme; check imagery, rhythm and language instead (below) |
 | User asks AI for a Nabati poem or شيلة | Draft it as «كلمات» for a poet; a developer Nabati scanner exists (below) but is unvalidated, so a poet checks the meter |
@@ -85,7 +85,7 @@ Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic 
 ### Displaying verse
 
 - Lay each بيت out as two hemistichs side by side, صدر on the right and عجز on the left, with a clear gap; on narrow screens stack the صدر above the عجز and indent the عجز. This is print convention; no web standard defines it.
-- Justify each hemistich to a common width. Kashida (ـ) stretching is the traditional way in print and display art; in live web text, prefer layout (CSS grid, or `text-align: justify` per hemistich) so search and copy-paste keep working (`../localization/arabic-ui.md`).
+- Justify each hemistich to a common width. Kashida (ـ) stretching is the traditional way in print and display art; in live web text, prefer layout (CSS grid, or `text-align: justify` per hemistich) so search and copy-paste keep working (`references/localization/arabic-ui.md`).
 - Add tashkeel to فصيح verse where pronunciation or meter depends on it. Write Nabati in dialect spelling, keeping ق as ق even when said as /g/.
 - Credit the poet under the verse: «— [اسم الشاعر]». For a commissioned شيلة, credit the poet and the منشد.
 
@@ -105,16 +105,4 @@ Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/144
 
 ## Sources
 
-Nabati meter names and mappings vary by source and region; confirm with the poet. Confirm competition names and seasons before citing them, and read Article 27 of the 2026 Copyright Law before relying on the quotation exception. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
-
-- Year of Arabic Poetry 2023: https://www.aljazeera.net/culture/2023/2/9/احتفاء-بقيمته-المحورية-في-الثقافة ; https://aawsat.com/node/4761411
-- Nabati poetry and meters: https://ar.wikipedia.org/wiki/شعر_نبطي ; https://sotor.com/بحور-الشعر-النبطي/ (**secondary-only**) ; Asian Ethnology: https://asianethnology.org/article/1016/download
-- شيلة definition: https://www.su.edu.sa/ar/colleges/college-science-and-humanities-shaqra/%D8%A7%D9%84%D8%B4%D9%8A%D9%84%D8%A9
-- العرضة النجدية, UNESCO decision 10.COM: https://ich.unesco.org/en/Decisions/10.COM/10.b.26
-- Competitions: https://sabq.org/article/nVFtZ9N ; https://aawsat.com/node/4894851 ; https://www.almowaten.net/?p=1817818
-- Qafiyah (فصيح and Nabati reference, API and MCP server): https://qafiyah.com ; https://qafiyah.com/llms.txt ; https://mcp.qafiyah.com/mcp ; poem types: https://api.qafiyah.com/v1/poem-types
-- Ashaar paper (meter classification §4.1 Table 2, diacritization §5, generation 64.4% §7.3 Table 7): https://arxiv.org/html/2307.06218v1 ; repository: https://github.com/ARBML/Ashaar ; Fann or Flop (EMNLP 2025): https://aclanthology.org/2025.emnlp-main.1023/ ; instruction-guided Arabic poetry generation (ACL Findings 2026; no comparable meter-breakage rate): https://arxiv.org/abs/2604.27766
-- Nabati scanner (self-reported evaluation): https://elyoxe.com/en/tools/heritage/nabati-meter/
-- Prince-poets: https://saudipedia.com/خالد-الفيصل ; https://saudipedia.com/بدر-بن-عبدالمحسن
-- Copyright Law 2026 (Umm Al-Qura text): https://www.uqn.gov.sa/details?p=28845 ; Council of Ministers decision 560: https://www.uqn.gov.sa/details?p=28844 ; Royal Decree م/169 on the gazette: https://www.uqn.gov.sa/decisions-and-regulations/4000304
-- Misattribution: https://doaj.org/article/bb28dadfddc443acaf27a42c9695b7bd ; https://www.aljazeera.net/news/2023/3/28/%d8%b4%d8%a7%d8%b9%d8%b1-%d8%b3%d9%88%d8%b1%d9%8a-%d9%8a%d8%aa%d9%87%d9%85-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%a8%d8%b9%d8%b1%d8%b6
+Citations: `references/citations/language/poetry.md`. Open only to verify or cite a claim.

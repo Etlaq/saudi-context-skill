@@ -1,6 +1,6 @@
 # Sector: Media and entertainment content (KSA)
 
-Licences and permits for media outlets, audiovisual production, podcasts, filming, films and games. Advertising content and the Mawthooq influencer licence: `../business/marketing.md`. Creator briefs, disclosure, shot lists and community moderation: `../business/content-production.md`. Dress, symbols, sect and tribe in published content (GAMR's Sept 2025 rules): `../business/business-culture.md`. Filming members of the public: `../business/business-culture.md` (Public Decency). Authority names and domains: `../core/government-directory.md`.
+Licences and permits for media outlets, audiovisual production, podcasts, filming, films and games. Advertising content and the Mawthooq influencer licence: `references/business/marketing.md`. Creator briefs, disclosure, shot lists and community moderation: `references/business/content-production.md`. Dress, symbols, sect and tribe in published content (GAMR's Sept 2025 rules): `references/business/business-culture.md`. Filming members of the public: `references/business/business-culture.md` (Public Decency). Authority names and domains: `references/core/government-directory.md`.
 
 The General Authority for Media Regulation (GAMR, الهيئة العامة لتنظيم الإعلام) regulates media; the Ministry of Culture's Abdea platform (أبدع) handles cultural licences. Re-check service conditions and fees for each deliverable; details below carry **verify**.
 
@@ -10,7 +10,7 @@ The General Authority for Media Regulation (GAMR, الهيئة العامة لت
 - GAMR registers audio and video podcast channels and programmes (تسجيل قنوات وبرامج البودكاست الصوتية والمرئية). This differs from the Mawthooq advertising licence.
 - Check separate permissions for cinematic shoots, public-place commercial or media shoots, government sites, private property and aerial filming.
 - Saudi film and game releases need GAMR clearance and Saudi age classification.
-- Public guidance sits on gmedia.gov.sa; licensing and registration run on the E'lam platform (منصة إعلام, elaam.gamr.gov.sa). Both are official (`../business/marketing.md`).
+- Public guidance sits on gmedia.gov.sa; licensing and registration run on the E'lam platform (منصة إعلام, elaam.gamr.gov.sa). Both are official (`references/business/marketing.md`).
 
 ## Decision guide
 
@@ -19,7 +19,7 @@ The General Authority for Media Regulation (GAMR, الهيئة العامة لت
 | News site, magazine, channel or other media outlet | GAMR activity-specific media licence (**verify** which one) | What is published, in what format, by whom? |
 | Audiovisual production company or service | GAMR audiovisual production services (**verify**) | Production, post-production or equipment? |
 | Podcast channel or programme | GAMR podcast registration via E'lam (**verify**) | Natural or legal person? Which platforms? |
-| Sponsored episode or paid creator post | Podcast registration does not cover ads; Mawthooq and ad rules in `../business/marketing.md` | Is there a paid promotion? |
+| Sponsored episode or paid creator post | Podcast registration does not cover ads; Mawthooq and ad rules in `references/business/marketing.md` | Is there a paid promotion? |
 | Feature film, series or cinematic shoot | Ministry of Culture Abdea no-objection certificate for cinematic shooting (**verify**) | Screenplay ready? Crew list and nationalities? Schedule? |
 | Commercial or media shoot in a public place | GAMR no-objection certificate for filming, for licensed audiovisual producers (**verify**) | Is the producer GAMR-licensed? |
 | Government site, private property, drone | Site owner or the relevant authority, separately (aerial-permit route **unverified**) | Who owns or controls the location? |
@@ -69,9 +69,4 @@ Ask whether content mixes editorial and paid promotion or filming covers several
 
 ## Sources
 
-Verify on gmedia.gov.sa (services), elaam.gamr.gov.sa (applications) and abdea.moc.gov.sa (cultural licences). Pages render in JavaScript; open them in a browser.
-
-- GAMR services: https://gmedia.gov.sa/ar/services ; podcast registration: https://gmedia.gov.sa/ar/services/registration-of-audio-and-video-podcast-channels-and-programs
-- GAMR filming NOC: https://gmedia.gov.sa/ar/services/no-objection-certificate-for-filming-permit ; film clearance and classification: https://gmedia.gov.sa/ar/services/film-content-classification-and-clearance ; games notice: https://gmedia.gov.sa/ar/news/news-0020
-- Abdea, cinematic shooting NOC: https://abdea.moc.gov.sa/film-request/cinematic-shooting-certificate ; Film Saudi FAQ: https://film.sa/faq/?lang=ar
-- **Unverified**: fees and documents for each service, aerial-filming permits, start dates of the podcast and games services.
+Citations: `references/citations/sectors/media.md`. Open only to verify or cite a claim.

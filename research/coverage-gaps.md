@@ -53,3 +53,9 @@ All Arabic examples, dialect tables, glossary terms and seasonal lines marked [v
 ## Validation
 
 Scenario tests live in `tests/agent-scenarios.md`. Script tests run with the scripts' `--test` flags. Record each run's results under `research/reports/`.
+
+
+## Added 13 Nov 2026
+
+- Thin files to deepen in a later pass: `business/product-research.md`, `localization/search-and-discovery.md`, `sectors/media.md`, `sectors/education.md`, `sectors/logistics.md`.
+- Open items from the review fixes: `reports/fable-review-fixes-2026-11-13.md`, "Still open".

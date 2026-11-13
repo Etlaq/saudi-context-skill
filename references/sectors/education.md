@@ -1,6 +1,6 @@
 # Sector: Education (KSA)
 
-Licensing for private schools, e-learning, edtech, testing and university admission. School calendar, public and private school basics, Madrasati and scholarships: `../core/everyday-life.md`. Back-to-school timing in campaigns: `../business/marketing.md`. Qiyas, Tahsili and grade fields: `../localization/fields/sector-records.md`. Children's data and hosting: `../compliance/data-protection.md`. Saudization for teachers and staff: `../business/operations.md`.
+Licensing for private schools, e-learning, edtech, testing and university admission. School calendar, public and private school basics, Madrasati and scholarships: `references/core/everyday-life.md`. Back-to-school timing in campaigns: `references/business/marketing.md`. Qiyas, Tahsili and grade fields: `references/localization/fields/sector-records.md`. Children's data and hosting: `references/compliance/data-protection.md`. Saudization for teachers and staff: `references/business/operations.md`.
 
 Re-check licensing steps, e-learning articles, admission cycles and test rules for each deliverable.
 
@@ -29,7 +29,7 @@ Ask whether the product mixes courses and software or serves public and private 
 
 ### Private schools (MOE)
 - Apply for the MOE operating licence for private general-education facilities (الترخيص التشغيلي لمنشآت التعليم العام الأهلي) on the business platform. Prerequisites: an existing initial licence, a Civil Defense safety licence, and an educational-building licence when opening a private school.
-- Fee rules, curriculum approvals for international schools and who may enrol where were not checked (**unverified**; `../core/everyday-life.md`).
+- Fee rules, curriculum approvals for international schools and who may enrol where were not checked (**unverified**; `references/core/everyday-life.md`).
 
 ### E-learning (NeLC)
 - The eLearning Regulation applies to local and international governmental, private and nonprofit institutions engaged in e-learning and training in the Kingdom (Art. 3).
@@ -40,7 +40,7 @@ Ask whether the product mixes courses and software or serves public and private 
 - ETEC runs standardised higher-education admission tests, including scientific Tahsili (biology, chemistry, physics and mathematics). Test fees, dates and score scales: take them from ETEC each cycle (**verify**).
 - MOE's National Unified Admission Platform covers government universities and Saudi technical colleges. Each institution sets weighted or composite percentages; some add aptitude or achievement tests or interviews. The platform's rollout date was not established.
 - Don't send users to older regional admission portals or present one weighted-score formula as national.
-- Scholarship programmes and where to apply: `../core/everyday-life.md` (Universities).
+- Scholarship programmes and where to apply: `references/core/everyday-life.md` (Universities).
 
 ### Terms for copy and forms
 
@@ -56,21 +56,15 @@ Ask whether the product mixes courses and software or serves public and private 
 
 ### Common mistakes
 - Treating a CR as a school licence. Check the MOE and NeLC routes above.
-- Reusing admission formulas or last year's school calendar (`../core/everyday-life.md`).
+- Reusing admission formulas or last year's school calendar (`references/core/everyday-life.md`).
 
 ## Check before delivering
 
 - [ ] MOE, NeLC or ETEC is named for the part of the product it governs.
 - [ ] School projects list all three licences (initial, Civil Defense, educational building) before an opening date; online-course products show the NeLC licence route and FutureX integration plan.
 - [ ] No hard-coded admission cutoffs, weights or test fees; each is a setting with a source and date.
-- [ ] Children's data handling follows `../compliance/data-protection.md`; term dates and admission windows come from the current year's MOE announcement, labelled with their source.
+- [ ] Children's data handling follows `references/compliance/data-protection.md`; term dates and admission windows come from the current year's MOE announcement, labelled with their source.
 
 ## Sources
 
-Verify on moe.gov.sa (licences, admission), nelc.gov.sa (regulation text) and etec.gov.sa (tests).
-
-- MOE, private-school operating licences: https://www.moe.gov.sa/ar/knowledgecenter/eservices/Pages/tarakhees.aspx
-- MOE, unified admission: https://www.moe.gov.sa/ar/knowledgecenter/eservices/pages/unified-admission.aspx
-- NeLC eLearning Regulation: https://nelc.gov.sa/en/regulations-and-standards/elearning-regulation ; official text (PDF): https://nelc.gov.sa/sites/default/files/nelc-block/button-icon/elearning-regulations_0.pdf
-- ETEC, scientific Tahsili test: https://etec.gov.sa/ar/eservices-catalogue/individual/p-506bbdad-97c6-4331-99e6-a333b54f7c9a
-- **Unverified**: NeLC commencement date, private-school fee rules, international-school curriculum approval, licensing scope for school software and tutoring marketplaces.
+Citations: `references/citations/sectors/education.md`. Open only to verify or cite a claim.

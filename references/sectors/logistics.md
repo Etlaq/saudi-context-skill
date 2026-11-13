@@ -1,6 +1,6 @@
 # Sector: Transport and logistics (KSA)
 
-Licensing and driver rules for delivery apps, last-mile fleets and couriers. Delivery promises, checkout and return logistics: `../business/sales-ecommerce.md`. Delivery and courier apps by name: `../business/consumer-apps.md`. A restaurant's delivery channel: `food-and-beverage.md`. National Address and short-address fields: `../localization/fields/contact-and-address.md`. Plates: `../localization/license-plates.md`. Summer midday work ban and HR for drivers: `../business/operations.md`. Heat and cold chain: `../core/country-primer.md`. Customs and VAT: `../compliance/tax-einvoicing.md`.
+Licensing and driver rules for delivery apps, last-mile fleets and couriers. Delivery promises, checkout and return logistics: `references/business/sales-ecommerce.md`. Delivery and courier apps by name: `references/business/consumer-apps.md`. A restaurant's delivery channel: `references/sectors/food-and-beverage.md`. National Address and short-address fields: `references/localization/fields/contact-and-address.md`. Plates: `references/localization/license-plates.md`. Summer midday work ban and HR for drivers: `references/business/operations.md`. Heat and cold chain: `references/core/country-primer.md`. Customs and VAT: `references/compliance/tax-einvoicing.md`.
 
 The Transport General Authority (TGA, الهيئة العامة للنقل) licenses order delivery. Re-check licence conditions and phased regional driver rules for each deliverable. Commencement and rollout remain unconfirmed.
 
@@ -11,8 +11,8 @@ For delivered-meal safety, container duties and meal temperature questions, use 
 - Order delivery needs a TGA licence under the implementing regulation (اللائحة التنفيذية لنشاط توصيل الطلبات; verify on the current regulation). A CR, app-store listing or restaurant contract does not replace it.
 - Check driver rules for the target city and launch date; announcements may precede phased rollout.
 - A January 2024 TGA announcement reportedly moved non-Saudi drivers to light-transport companies (شركات النقل الخفيف) in phases (**secondary-only**). Saudis have a separate freelance route (**unverified** details below).
-- Promise delivery windows by region and season, from measured times (`../business/sales-ecommerce.md`). Plan summer midday work around the ban in `../business/operations.md`.
-- Integrate the National Address (SPL) only through its documented API; otherwise collect components (`../localization/fields/contact-and-address.md`).
+- Promise delivery windows by region and season, from measured times (`references/business/sales-ecommerce.md`). Plan summer midday work around the ban in `references/business/operations.md`.
+- Integrate the National Address (SPL) only through its documented API; otherwise collect components (`references/localization/fields/contact-and-address.md`).
 
 ## Decision guide
 
@@ -20,7 +20,7 @@ For delivered-meal safety, container duties and meal temperature questions, use 
 |---|---|---|
 | Delivery app or platform (food, grocery, parcels) | TGA order-delivery licence under the implementing regulation | Is the licence issued, or only a restricted interim licence? |
 | Merchant or restaurant using a licensed app | The app holds the TGA licence; the merchant checks its carrier is licensed (**inferred**) | Does the merchant run any own fleet? |
-| Merchant's own delivery fleet | TGA route to be checked; whether own-fleet delivery needs the same licence is **unverified** | How many vehicles and drivers? Saudi or non-Saudi drivers? |
+| Merchant's own delivery fleet | Food: the MOMAH home-delivery requirements cover the establishment's own vehicles and couriers through a municipal delivery permit, while third-party delivery companies need TGA licensing (**verify**; `references/sectors/food-delivery-safety.md`, Operator duties). Other goods: whether own-fleet delivery needs the TGA licence is **unverified** | How many vehicles and drivers? Saudi or non-Saudi drivers? |
 | Non-Saudi drivers | Employed through a licensed light-transport company per the 2024 announcement (**unverified** current stage per region) | Which company employs them? Which region? |
 | Saudi freelance drivers | Separate freelance route (**unverified** registration steps) | Is the driver registered on the route TGA accepts? |
 | Parcel courier, postal or freight | Licensing body and route not verified in this review (**unverified**) | Does the service carry parcels, mail or freight? |
@@ -51,13 +51,13 @@ Ask whether the business runs its own drivers or mixes Saudi freelancers with co
 | العنوان الوطني، العنوان المختصر | National Address, short address (SPL) |
 
 ### Operations that touch other files
-- Peaks: evenings, weekends and Ramadan nights; Ramadan and Eid order windows in Riyadh time (`../business/sales-ecommerce.md`, `../core/calendar-time.md`).
-- Cash on delivery: shown with any fee up front and confirmed by WhatsApp (`../business/sales-ecommerce.md`).
-- Drivers' employment, GOSI, Saudization and heat rules: `../business/operations.md`.
-- Delivery volumes and app share: `../business/sales-ecommerce.md` and `../business/consumer-apps.md`.
+- Peaks: evenings, weekends and Ramadan nights; Ramadan and Eid order windows in Riyadh time (`references/business/sales-ecommerce.md`, `references/core/calendar-time.md`).
+- Cash on delivery: shown with any fee up front and confirmed by WhatsApp (`references/business/sales-ecommerce.md`).
+- Drivers' employment, GOSI, Saudization and heat rules: `references/business/operations.md`.
+- Delivery volumes and app share: `references/business/sales-ecommerce.md` and `references/business/consumer-apps.md`.
 
 ### Common mistakes
-- Promising same-hour delivery at summer midday or breaching the outdoor-work ban (`../business/operations.md`).
+- Promising same-hour delivery at summer midday or breaching the outdoor-work ban (`references/business/operations.md`).
 - Collecting addresses without a short address or map pin.
 
 ## Check before delivering
@@ -66,14 +66,10 @@ Ask whether the business runs its own drivers or mixes Saudi freelancers with co
 - [ ] Driver model states Saudi freelance versus company-employed non-Saudi drivers, with the region's current stage checked.
 - [ ] Driver-rule details (uniform, face verification, vehicle type) are settings with a source and date, not hard-coded.
 - [ ] Delivery windows are measured per region and adjusted for summer and Ramadan.
-- [ ] No integration with TGA, SPL or a carrier is claimed unless it is live (`../core/sources.md`).
-- [ ] Address capture follows `../localization/fields/contact-and-address.md`.
-- [ ] Licence term and interim-licence restrictions carry **verify**; own-fleet and courier licensing remain **unverified** in the deliverable.
+- [ ] No integration with TGA, SPL or a carrier is claimed unless it is live (`references/core/sources.md`).
+- [ ] Address capture follows `references/localization/fields/contact-and-address.md`.
+- [ ] Licence term and interim-licence restrictions carry **verify**; own-fleet food delivery follows the municipal permit route (`references/sectors/food-delivery-safety.md`); other own-fleet and courier licensing remain **unverified** in the deliverable.
 
 ## Sources
 
-Verify on tga.gov.sa (regulations, licences) and spa.gov.sa (announcements). Ask TGA or a licensed adviser about commencement, transition rules and any route not confirmed here.
-
-- TGA, implementing regulation for order delivery, board decision dated 24 Aug 2025 (scanned PDF; Art. 3 on p. 6: licensing conditions, 60-day restricted licence and 3-year term): https://www.tga.gov.sa/WebSiteFile/f1711830-fb1b-4569-a6c1-7f4778f9e02c
-- SPA, six regulatory decisions for the delivery sector (Jan 2024): https://spa.gov.sa/N2034788
-- **Unverified**: commencement date, regional rollout of driver rules, own-fleet and parcel-courier licensing, freight.
+Citations: `references/citations/sectors/logistics.md`. Open only to verify or cite a claim.

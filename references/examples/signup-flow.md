@@ -102,7 +102,7 @@ Keep a versioned record of terms acceptance and privacy-notice acknowledgement. 
 ## Privacy-notice summary (Arabic, MSA)
 
 > **ملخص إشعار الخصوصية في تطبيق دبّرها**
-> **المسؤول عن البيانات:** شركة دبّرها للخدمات المنزلية، الرقم الموحد 7000000000 (مثال)، للتواصل: privacy@dabbirha.example
+> **جهة التحكم (المسؤول عن بياناتك):** شركة دبّرها للخدمات المنزلية، الرقم الموحد 7000000000 (مثال)، للتواصل: privacy@dabbirha.example
 > **الأغراض:** إنشاء حسابك وتسجيل دخولك، وتنفيذ طلبات الخدمة في عنوانك، والتحقق من هوية مقدّمي الخدمة قبل تحويل مستحقاتهم، وإرسال العروض لمن وافق عليها.
 > **الأساس النظامي:** تنفيذ الاتفاقية بيننا (الشروط والأحكام) للحساب والطلبات والتحقق، وموافقتك للعروض التسويقية والتحليلات.
 > **مدة الاحتفاظ:** نحتفظ ببيانات الحساب ما دام حسابك قائمًا، ونحذفها خلال [fill] يومًا من إغلاقه، ونحتفظ بالفواتير 6 سنوات على الأقل وفق متطلبات هيئة الزكاة والضريبة والجمارك.
@@ -110,7 +110,7 @@ Keep a versioned record of terms acceptance and privacy-notice acknowledgement. 
 > **حقوقك:** العلم، والوصول إلى بياناتك، والحصول على نسخة منها، وتصحيحها، وإتلافها، وسحب موافقتك في أي وقت. نرد على طلبك خلال 30 يومًا من «الإعدادات ← الخصوصية»، ويحق لك تقديم شكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا).
 > [إشعار الخصوصية كاملًا]
 
-The transfer paragraph is a placeholder. Analytics consent plus signed standard clauses do not meet every transfer condition on their own. Before filling it, confirm the transfer route, any Article 4 exemption, safeguards and risk-assessment duties under `../compliance/data-protection.md`.
+The transfer paragraph is a placeholder. Analytics consent plus signed standard clauses do not meet every transfer condition on their own. Before filling it, confirm the transfer route, any Article 4 exemption, safeguards and risk-assessment duties under `references/compliance/data-protection.md`.
 
 English mirrors it section for section. Retention, hosting and the sub-processor list are `[fill]` from the real data map (**verify** the 30-day response, invoice retention and the SDAIA complaint route).
 

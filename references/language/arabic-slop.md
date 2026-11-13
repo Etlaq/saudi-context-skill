@@ -1,6 +1,6 @@
 # Editing generated Arabic
 
-Tells to check in generated or translated Arabic page content, UI and copy. Register: `dialects.md`; formulas: `copywriting.md`; UI mechanics: `../localization/arabic-ui.md`.
+Tells to check in generated or translated Arabic page content, UI and copy. Register: `references/language/dialects.md`; formulas: `references/language/copywriting.md`; UI mechanics: `references/localization/arabic-ui.md`.
 
 Practitioner observation (a Saudi agency and a press columnist, not reader research): AI Arabic draws complaints less for grammar than tone: correct but cold, «ركيك», translated in feel. Likely causes: English structures carried into Arabic, and register drift.
 
@@ -11,7 +11,7 @@ Evidence tags: **[A]** Arabic language authority, error manual or the Microsoft 
 - Draft from the facts: what the product does, for whom, with which numbers. Never invent numbers, features, customers or reviews to fill a template; models do.
 - Check sentence order. A verb-first sentence often makes an announcement direct: «أعلنت الشركة اليوم إطلاق…». Subject-first order is also valid when the subject is the topic or emphasis. Judge in context; neither order proves translation [A].
 - Concrete over grand. A number, a place, a time or a named feature beats abstract praise.
-- Hold the register. Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English; frontier models scored about half on an expert Saudi-dialect rubric in one 31-prompt benchmark [D], which measures models, not readers. Name the region, then re-read every line for register (`dialects.md`).
+- Hold the register. Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English; frontier models scored about half on an expert Saudi-dialect rubric in one 31-prompt benchmark [D], which measures models, not readers. Name the region, then re-read every line for register (`references/language/dialects.md`).
 - **Judge clusters, not single words.** «تم»، «خلال»، «تواجد»، «اعتبر» and «يمكن» are normal in human Gulf prose. Review patterns in context; don't reject a word on sight.
 - Run the slop pass below on every Arabic page, screen or post, then have a native Saudi writer read anything published.
 
@@ -43,7 +43,7 @@ English grammar in Arabic words: the tells Arabic editors name first, plus a cri
 | Padding | «في تمام الساعة العاشرة»؛ «بقية الدول الأخرى» | «الساعة العاشرة»؛ «بقية الدول» | [A] |
 | «يلعب دورًا محوريًا» | «تلعب التقنية دورًا محوريًا في…» | Say what it does; or «أسهمت التقنية في…» / «أدّت دورًا» | [A], contested: the Cairo Academy is reported as both rejecting and permitting «لعب دورًا» |
 
-Short UI status lines are not chains: «تم الحفظ» and «تم الإرسال» are the standard confirmation pattern (`../localization/arabic-ui.md`). Flag «يتم» in running prose.
+Short UI status lines are not chains: «تم الحفظ» and «تم الإرسال» are the standard confirmation pattern (`references/localization/arabic-ui.md`). Flag «يتم» in running prose.
 
 ### Formal filler
 
@@ -99,9 +99,9 @@ Generated landing pages share a template; Saudi brand sites use the clichés too
 | About | «نحن شركة رائدة تسعى جاهدة لتقديم أفضل الحلول» | Founding date, location, verified customer count and relevant registration or licence; CR and VAT numbers are identifiers |
 | Testimonials | Invented names and quotes | Real, attributed reviews only |
 | FAQ | Questions nobody asks | What support actually gets: delivery, returns, payment, VAT invoice |
-| Closing CTA | «انضم إلينا في هذه الرحلة» | One verb from the CTA set in `copywriting.md` |
+| Closing CTA | «انضم إلينا في هذه الرحلة» | One verb from the CTA set in `references/language/copywriting.md` |
 
-Forms: imperative for marketing CTAs («حمّل التطبيق»، «تسوّق الحين»), verbal noun for system labels, navigation and tooltips («تسجيل الدخول»، «عرض الصفحات بأكملها»). Counts follow Arabic number grammar: «لا يوجد طلاب»، «طالب واحد»، «طالبان», then CLDR plurals (`../localization/arabic-ui.md`).
+Forms: imperative for marketing CTAs («حمّل التطبيق»، «تسوّق الحين»), verbal noun for system labels, navigation and tooltips («تسجيل الدخول»، «عرض الصفحات بأكملها»). Counts follow Arabic number grammar: «لا يوجد طلاب»، «طالب واحد»، «طالبان», then CLDR plurals (`references/localization/arabic-ui.md`).
 
 ### Example
 
@@ -127,19 +127,9 @@ Run this on every Arabic deliverable:
 
 - [ ] The slop pass ran; every remaining tell has a reason.
 - [ ] Every claim is concrete and sourced; nothing invented.
-- [ ] Register, gender and dialect follow the request and `dialects.md` in every line; digits follow `../localization/arabic-ui.md` (Western by default in digital).
+- [ ] Register, gender and dialect follow the request and `references/language/dialects.md` in every line; digits follow `references/localization/arabic-ui.md` (Western by default in digital).
 - [ ] Published copy has been read by a native Saudi writer, or the delivery says it still needs that review.
 
 ## Sources
 
-The [A] calques rest on published Arabic usage guidance and the Microsoft Saudi guide; the [D] words on 2025 detection papers whose lists vary by model. Re-check the [W] items as Arabic sources appear. Full evidence: `research/reports/arabic-ai-slop-and-poetry.md`.
-
-- «العربية الأعجمية.. خطيئة لغة الترجمة» (2023), criticism essay hosted on the Ministry of Culture's Saudi Criticism Lab: https://engage.moc.gov.sa/saudi-criticism-lab/library-page/article-44/
-- Microsoft Arabic (Saudi Arabia) Style Guide: https://download.microsoft.com/download/5/6/d/56d1774f-ac3f-4ad9-80af-a6dfd5df419d/ara-sau-StyleGuide.pdf
-- Common-error manuals: https://saaid.org/Minute/89.htm ; https://www.diwanalarab.com/%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-%D9%84%D8%BA%D9%88%D9%8A%D8%A9-%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9-10350.html
-- «لعب دورًا» dispute: https://www.aleqt.com/2009/11/10/article_299441.html
-- Al-Shaibani & Ahmed, Arabic AI-text detection (2025): https://arxiv.org/abs/2505.23276 ; Khairallah & Zubiaga, ALHD (2025): https://www.arxiv.org/pdf/2510.03502
-- Saudi dialect evaluation: "Beyond Fluency" https://arxiv.org/abs/2608.29990v1 ; Absher benchmark https://arxiv.org/html/2507.10216v2
-- Arabic press on AI writing tells: https://www.albayan.ae/technology/science-technology/artificial-intelligence/30879
-- AI Arabic marketing tone (agency practitioner view): https://origami.sa/blog/generative-ai-arabic-marketing-content/ ; Okaz column: https://www.okaz.com.sa/articles/authors/2176377
-- DGA 404 template: https://design.dga.gov.sa/guidelines/templates/page-not-found
+Citations: `references/citations/language/arabic-slop.md`. Open only to verify or cite a claim.

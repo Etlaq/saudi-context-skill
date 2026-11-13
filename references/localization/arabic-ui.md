@@ -20,7 +20,7 @@ Arabic-first, bilingual (`ar-SA` / `en-SA`) interfaces: direction, bidi, digits,
 - the digit system isn't set, or the brand prints Arabic-Indic digits;
 - the locale strategy isn't set: static `dir`, a saved choice, or `/ar` and `/en` routes;
 - the riyal renderer isn't set: SVG (default), a verified self-hosted glyph font, or text;
-- the copy register isn't set (`../language/dialects.md`); UI chrome defaults to plain MSA.
+- the copy register isn't set (`references/language/dialects.md`); UI chrome defaults to plain MSA.
 
 **Depends on context:**
 - **Mirroring:** mirror what points along the reading direction (back and next arrows, chevrons, breadcrumbs, pagination, send, reply, undo and redo, progress and steppers, sidebar collapse). Keep these unmirrored: logos and payment marks (mada, Apple Pay, Visa), the riyal sign, flags, media controls, clocks, timers, refresh, checkmarks, close, plus and minus, search, the settings gear, charts and axes, maps, numbers, code and photos of real objects. The test: does the icon point "forward in reading"?
@@ -72,7 +72,7 @@ Tests that compare formatted strings strip U+200E, U+200F and U+061C and turn U+
 | Data and APIs | ISO `SAR` plus the amount; halalas where the provider wants minor units |
 | Accessible name | `ريال سعودي` / `Saudi riyals` |
 
-`ر.س` versus CLDR's `ر.س.`: pick one form per product. Formal or financial documents use that form or `SAR`, not a bare "SR". Money storage (integer halalas): `fields/business-and-money.md`.
+`ر.س` versus CLDR's `ر.س.`: pick one form per product. Formal or financial documents use that form or `SAR`, not a bare "SR". Money storage (integer halalas): `references/localization/fields/business-and-money.md`.
 
 ### Typography
 
@@ -85,7 +85,7 @@ Tests that compare formatted strings strip U+200E, U+200F and U+061C and turn U+
 
 ### UI copy mechanics
 
-Tone and register: `../language/dialects.md`, `../language/communication-defaults.md`, `../language/copywriting.md`.
+Tone and register: `references/language/dialects.md`, `references/language/communication-defaults.md`, `references/language/copywriting.md`.
 
 - Write Arabic from the meaning, not English word order: "Your order has been placed" → `تم استلام طلبك`.
 - Buttons and menu items take the verbal noun (مصدر), which is short and gender-neutral: `حفظ`, `إلغاء`, `متابعة`, `إرسال`. Keep one verb per action across a flow.
@@ -93,12 +93,12 @@ Tone and register: `../language/dialects.md`, `../language/communication-default
 - Validation says what is wrong and how to fix it: `رقم الجوال غير صحيح. مثال: 0501234567`, not a bare `خطأ!` or `إدخال غير صالح`.
 - Arabic punctuation: `،` U+060C, `؛` U+061B, `؟` U+061F. Buttons, labels and titles end without a full stop.
 - Saudi UI vocabulary, as common usage: رقم الجوال (not المحمول or الموبايل), رمز التحقق (OTP), تسجيل الدخول, السلة, إتمام الطلب, العنوان الوطني, الرقم الضريبي.
-- **Plurals:** Arabic has six CLDR categories: `zero` (0), `one` (1), `two` (2), `few` (n % 100 in 3–10: 3–10, 103–110…), `many` (n % 100 in 11–99: 11–99, 111…), `other` (100–102, 200–202…, and decimals). Worked ICU example: `../language/transcreation.md`. Use CLDR plural rules (`Intl.PluralRules("ar")` in JS, or your i18n library's ICU plurals) with a full message per form, not one `${n} منتج` for every n.
+- **Plurals:** Arabic has six CLDR categories: `zero` (0), `one` (1), `two` (2), `few` (n % 100 in 3–10: 3–10, 103–110…), `many` (n % 100 in 11–99: 11–99, 111…), `other` (100–102, 200–202…, and decimals). Worked ICU example: `references/language/transcreation.md`. Use CLDR plural rules (`Intl.PluralRules("ar")` in JS, or your i18n library's ICU plurals) with a full message per form, not one `${n} منتج` for every n.
 - **One catalog key per sentence**, with placeholders, instead of concatenated fragments: gender and agreement change. Same keys in `ar` and `en`, parity checked in a test.
 - Turn off native form validation (the `novalidate` attribute; `noValidate` in JSX) and render your own messages; native bubbles follow the browser language, not the page.
 - **Units:** metric throughout. Arabic labels: كم، م، سم، كجم، جم، لتر، °م، م². Put the number, isolated, before the unit: `<bdi>120</bdi> م²`.
 - Sort with an Arabic collator (`Intl.Collator('ar')` in JS, or ICU collation for `ar` elsewhere), not code-point order.
-- **Review** per `../language/dialects.md`; list the strings that most need it (legal, payment, error, dialect) and label machine-translated Arabic unreviewed.
+- **Review** per `references/language/dialects.md`; list the strings that most need it (legal, payment, error, dialect) and label machine-translated Arabic unreviewed.
 - **Status and dialog patterns** (**product default** from a Saudi app's specification or UX review): confirmation «تم + verbal noun» (e.g. «تم الحفظ»), progress «جارٍ + verbal noun» (e.g. «جارٍ الحفظ»), dialog titles as a verbal noun with «؟» («إيقاف التجديد؟»). Buttons on sensitive confirmations name the exact effect («أوقف تذكيرات هذا الجهاز») rather than «موافق». Errors say what happened, what didn't change and what to do: «لم يُحفظ. لم يتغير شيء. أعد المحاولة.»
 - **Gender in UI strings** (**product default** from a Saudi app's specification or UX review): generic masculine is acceptable for second-person address only. First-person strings are written neutrally; strings about a named third person carry masculine and feminine variants (يأكل / تأكل، انضمّ / انضمّت) chosen by that person's declared gender.
 - **Separators:** in Arabic running text, use «،» and words; "·" and dash-separated lists read as untranslated layout.
@@ -114,7 +114,7 @@ Only a backend or provider confirmation marks a payment, booking, OTP or identit
 
 - **Native language switch:** a restart into a blank spinner reads as a crash. Restart into a branded splash, or switch in place.
 - **On-device `Intl`:** some mobile JS engines ship partial `Intl` data. Probe the numbering system, calendar and hour cycle on real devices, especially Android, before relying on them.
-- **Bilingual websites:** URL structure, hreflang and structured data: `search-and-discovery.md` (Web SEO).
+- **Bilingual websites:** URL structure, hreflang and structured data: `references/localization/search-and-discovery.md` (Web SEO).
 
 ## Check before delivering
 
@@ -125,7 +125,7 @@ Test in a real browser, not by reading the source: Arabic RTL at 320, 375, 768 a
 - [ ] Mirroring follows the Decision guide list (back and next arrows mirror; logos, riyal sign, play buttons, clocks, checkmarks and charts do not). Overlay components (Dialog, DropdownMenu, Select, Popover, Sheet, Toast) open on the correct side and arrow keys move the right way.
 - [ ] Digits and calendar come from pinned `-u-nu-` and `-u-ca-` tags, not bare `ar-SA`; the UI uses one digit system.
 - [ ] Bidi fixtures read correctly in RTL: `+966 50 123 4567`, `name.surname@example.sa`, `INV-2026-0042`, `SA03 8000 0000 6080 1016 7519`, `300000000000003`, a Latin name in an Arabic list and the reverse, negative and zero amounts, `15%`, `10–20`.
-- [ ] Forms: text inputs, not `type="number"` (`forms-and-fields.md`). `٠٥٠١٢٣٤٥٦٧`, `0501234567`, `+966501234567` and `501234567` all store as `+966501234567`; the first invalid field takes focus; errors are in the page language and announced.
+- [ ] Forms: text inputs, not `type="number"` (`references/localization/forms-and-fields.md`). `٠٥٠١٢٣٤٥٦٧`, `0501234567`, `+966501234567` and `501234567` all store as `+966501234567`; the first invalid field takes focus; errors are in the page language and announced.
 - [ ] Riyal: the SAMA shape (never U+FDFC `﷼`) sits left of the number with a space in both languages, stays on one line with the number, and reads as `ريال سعودي` / `Saudi riyals`; `style:'currency'` output is reformatted, not pasted into the UI. In glyph mode, confirm which font painted the sign (Chromium DevTools Protocol `CSS.getPlatformFontsForNode`) and that blocking the font file falls back to the SVG or text, not tofu.
 - [ ] Arabic has zero letter spacing, no uppercase, italic or faux bold; body line height 1.6–1.8 and headings 1.3–1.4, never `leading-none` or `leading-tight`; headings show complete dots and marks.
 - [ ] Ranges are written in words or isolated as one run; no Arabic-Indic digit leaks into a Western-digit product.
@@ -135,10 +135,4 @@ Test in a real browser, not by reading the source: Arabic RTL at 320, 375, 768 a
 
 ## Sources
 
-Before a release, re-read SAMA's guidelines PDF and check the bundled SVG against SAMA's current file. Re-check U+20C1 support in the fonts users get, and re-probe the `Intl` table after runtime or CLDR upgrades. Accessed 2026-10-19 unless noted.
-
-- SAMA, riyal symbol: https://www.sama.gov.sa/en-US/Currency/SRS/Pages/default.aspx ; guidelines PDF: https://www.sama.gov.sa/ar-sa/Currency/SRS/Documents/Guidelines.pdf ; SVG: https://www.sama.gov.sa/ar-sa/Currency/Documents/Saudi_Riyal_Symbol-2.svg
-- Unicode 17.0 UnicodeData (U+20C1, U+FDFC): https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt ; riyal announcement: https://blog.unicode.org/2025/03/support-for-new-saudi-riyal-currency.html ; UAX #9: https://www.unicode.org/reports/tr9/
-- CLDR: https://cldr.unicode.org/ ; W3C, direction in HTML: https://www.w3.org/International/techniques/authoring-html#direction ; Arabic layout requirements (ALReq): https://www.w3.org/TR/alreq/
-- `Intl` probe: Bun 1.4.2 and Chromium, 2026-10-19.
-- **Unverified**: how often Saudi apps use Western digits (an observation, not a survey); per-platform system-font support for U+20C1. Cross-source notes: `research/sources-and-research.md`.
+Citations: `references/citations/localization/arabic-ui.md`. Open only to verify or cite a claim.

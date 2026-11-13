@@ -3,6 +3,8 @@
 
 Stdlib only. Twin of saudi-fields.mjs; both must return the same results.
 Run the self-test with:  python3 -I -B scripts/saudi_fields.py --test
+Validate one value:      python3 -I -B scripts/saudi_fields.py <field> <value> [--flags]
+                         (--help lists fields, flags and exit codes)
 
 Implements:
   references/localization/forms-and-fields.md       (cross-field rules, Wiring: message keys)
@@ -183,6 +185,11 @@ def mobile(value: str) -> dict[str, Any]:
       "complete" - e164 holds the stored form.
       "invalid"  - can no longer become valid (e.g. "95...", a foreign
                    country code, too many digits, stray characters).
+
+    Saudi numbers that are not mobiles get "phone.not_mobile": landlines
+    (011..., +966 11...), 800 toll-free and 920 unified numbers (920033360).
+    A bare 920... is read as a Saudi unified number, not as +92 (Pakistan);
+    "+92..." and "0092..." stay "phone.country".
     """
     def r(state: str, key: Optional[str], e164: Optional[str] = None) -> dict[str, Any]:
         return {"ok": state == "complete", "state": state, "e164": e164, "error_key": key}
@@ -204,6 +211,9 @@ def mobile(value: str) -> dict[str, Any]:
         intl = s[1:]
     elif s.startswith("00"):
         intl = s[2:]
+    elif s.startswith("920"):
+        # Saudi unified number (9200xxxxx), dialled without a country code.
+        return r("invalid", "phone.not_mobile")
     elif s.startswith("9"):
         intl = s
     else:
@@ -381,13 +391,17 @@ _FOLD_NO_HAMZA = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", 
 STEM_MIN_REMAINDER = 3
 
 
+# Longest first; the first prefix that matches is the only one tried. A bare
+# letter (و ف ب ك ل) is never stripped unless «ال» follows it, so roots such as
+# فندق، بطاقة، وزارة، فيصل، لبنان keep their first letter. ل + ال is written «لل».
+_STEM_PREFIX_RE = re.compile("^(?:[وف]?[بك]ال|[وف]?لل|[وف]ال|ال)")
+
+
 def _light_stem(token: str) -> str:
-    if token[:1] in ("و", "ف") and len(token) - 1 >= STEM_MIN_REMAINDER:
-        token = token[1:]
-    if token[:1] in ("ب", "ل") and len(token) - 1 >= STEM_MIN_REMAINDER:
-        token = token[1:]
-    if token.startswith("ال") and len(token) - 2 >= STEM_MIN_REMAINDER:
-        token = token[2:]
+    m = _STEM_PREFIX_RE.match(token)
+    # The remainder rule applies to the whole prefix; if it fails, strip nothing.
+    if m and len(token) - m.end() >= STEM_MIN_REMAINDER:
+        return token[m.end():]
     return token
 
 
@@ -400,8 +414,10 @@ def arabic_search_normalize(text: str, fold_hamza: bool = True, light_stem: bool
     3. Fold أ إ آ ٱ -> ا; ى ی -> ي; ک -> ك; ة -> ه; ؤ -> و and ئ -> ي
        (fold_hamza=False keeps ؤ/ئ, for a second, more precise field).
     4. Lowercase Latin; strip bidi marks.
-    5. Optional light stemming of «ال», «و», «ب», «ل», «ف» prefixes when the
-       remainder is at least STEM_MIN_REMAINDER letters. Don't use it for names.
+    5. Optional light stemming: strip one leading prefix, longest first:
+       «وبال/فبال/وكال/فكال/بال/كال», «ولل/فلل/لل», «وال/فال», «ال», only when
+       at least STEM_MIN_REMAINDER letters remain (else strip nothing). A lone
+       و ف ب ك ل is never stripped. Don't use it for names.
     """
     s = unicodedata.normalize("NFKC", _text(text))
     s = normalize_digits(s)  # also strips bidi marks (step 4), harmless here
@@ -510,7 +526,13 @@ def _self_test() -> int:
         check(f"mobile partial {inp!r}", mobile(inp)["state"], "partial")
     for inp, key in [("95", "phone.country"), ("+44 7700 900123", "phone.country"),
                      ("0112345678", "phone.not_mobile"), ("05012345678", "phone.too_long"),
-                     ("05o1234567", "phone.format"), ("+9675", "phone.country")]:
+                     ("05o1234567", "phone.format"), ("+9675", "phone.country"),
+                     ("920033360", "phone.not_mobile"), ("9200 33360", "phone.not_mobile"),
+                     ("966920033360", "phone.not_mobile"), ("+966 9200 33360", "phone.not_mobile"),
+                     ("8001244444", "phone.not_mobile"), ("800 124 4444", "phone.not_mobile"),
+                     ("+966 11 234 5678", "phone.not_mobile"), ("00966112345678", "phone.not_mobile"),
+                     ("92", "phone.country"), ("+92 300 1234567", "phone.country"),
+                     ("0092 300 1234567", "phone.country")]:
         r = mobile(inp)
         check(f"mobile invalid {inp!r}", (r["state"], r["error_key"]), ("invalid", key))
 
@@ -598,6 +620,11 @@ def _self_test() -> int:
     check("search latin+digits", arabic_search_normalize("‏iPhone ١٦"), "iphone 16")
     check("search stem", arabic_search_normalize("والمدينة بالرياض", light_stem=True), "مدينه رياض")
     check("search stem short", arabic_search_normalize("باب", light_stem=True), "باب")
+    for inp, want_stem in [("فندق", "فندق"), ("بطاقة", "بطاقه"), ("وزارة", "وزاره"), ("فيصل", "فيصل"),
+                           ("لبنان", "لبنان"), ("كتاب", "كتاب"), ("الفندق", "فندق"), ("للمدينة", "مدينه"),
+                           ("كالعادة", "عاده"), ("فالبيت", "بيت"), ("وبالرياض", "رياض"), ("وللمدينة", "مدينه"),
+                           ("والد", "والد"), ("بالغ", "بالغ"), ("الله", "الله"), ("لله", "لله")]:
+        check(f"search stem {inp}", arabic_search_normalize(inp, light_stem=True), want_stem)
 
     # Hijri (calendar-time.md) - only if hijridate is importable
     if _Gregorian is None:
@@ -612,7 +639,117 @@ def _self_test() -> int:
     return 1 if failed else 0
 
 
+# --------------------------------------------------------------------------
+# Command line (one value -> one JSON object; same output as the .mjs twin)
+# --------------------------------------------------------------------------
+
+_PROG = "python3 -I -B scripts/saudi_fields.py"
+
+# field -> (description, allowed flags, example arguments)
+_CLI_FIELDS: dict[str, tuple[str, tuple[str, ...], str]] = {
+    "national-id": ("National ID / Iqama, 10 digits", ("--citizen-only",), "1000000008"),
+    "mobile": ("Saudi mobile -> E.164; partial counts as invalid", (), "'050 123 4567'"),
+    "vat": ("VAT registration number, 15 digits", (), "300000000000003"),
+    "unified-number": ("Unified National Number, 7 + 9 digits", ("--legacy-cr", "--relax-length"), "7001234567"),
+    "iban": ("Saudi IBAN, SA + 22 characters", (), "'SA03 8000 0000 6080 1016 7519'"),
+    "amount": ("SAR amount -> halalas (a string)", (), "'1,234.50'"),
+    "search": ("Arabic search normalisation", ("--stem", "--keep-hamza"), "'والمدينة بالرياض' --stem"),
+    "digits": ("Arabic-Indic/Persian digits -> ASCII", ("--strip-spaces-dashes",), "'٠٥٠ ١٢٣ ٤٥٦٧' --strip-spaces-dashes"),
+    "hijri": ("Gregorian YYYY-MM-DD -> Umm al-Qura", (), "2026-10-19"),
+}
+
+
+def _usage(prog: str) -> str:
+    lines = [
+        f"usage: {prog} <field> <value> [--flags]",
+        f"       {prog} --test | --help",
+        "",
+        "Validates or normalises one value. Prints the result as one JSON object",
+        "on stdout; usage errors go to stderr. search and digits print",
+        '{"ok":true,"value":"..."}; amount prints halalas as a string.',
+        "",
+        "fields:",
+    ]
+    for name, (desc, flags, _) in _CLI_FIELDS.items():
+        lines.append(f"  {name:<15} {desc}" + (f"  [{' '.join(flags)}]" if flags else ""))
+    lines += ["", "examples:"]
+    lines += [f"  {prog} {name} {ex}" for name, (_, _, ex) in _CLI_FIELDS.items()]
+    lines += [
+        "",
+        "exit codes:",
+        "  0  valid / ok (national-id with the soft id.checksum warning is 0)",
+        "  1  invalid value: ok is false, see error_key (also date.converter_missing)",
+        "  2  usage error: unknown field or flag, missing value",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def _cli_run(field: str, value: str, flags: set[str]) -> dict[str, Any]:
+    if field == "national-id":
+        return dict(national_id(value, citizen_only="--citizen-only" in flags))
+    if field == "mobile":
+        return mobile(value)
+    if field == "vat":
+        return vat_number(value)
+    if field == "unified-number":
+        return unified_number(value, accept_legacy_cr="--legacy-cr" in flags,
+                              relax_length="--relax-length" in flags)
+    if field == "iban":
+        return iban(value)
+    if field == "amount":
+        out = parse_amount(value)
+        if out["halalas"] is not None:
+            out["halalas"] = str(out["halalas"])  # matches the JS twin's BigInt
+        return out
+    if field == "search":
+        return {"ok": True, "value": arabic_search_normalize(
+            value, fold_hamza="--keep-hamza" not in flags, light_stem="--stem" in flags)}
+    if field == "digits":
+        return {"ok": True, "value": normalize_digits(value, "--strip-spaces-dashes" in flags)}
+    # hijri: strict YYYY-MM-DD (any digit set, outer whitespace trimmed)
+    s = _strip_ws(normalize_digits(value))
+    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", s):
+        return _res(False, "date.invalid", hijri=None)
+    return gregorian_to_hijri(int(s[0:4]), int(s[5:7]), int(s[8:10]))
+
+
+def main(argv: list[str]) -> int:
+    import json
+
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")  # -I ignores PYTHONIOENCODING
+        except (AttributeError, ValueError):
+            pass
+    if not argv:
+        sys.stderr.write(_usage(_PROG))
+        return 2
+    if argv[0] == "--test":
+        return _self_test()
+    if argv[0] in ("-h", "--help"):
+        sys.stdout.write(_usage(_PROG))
+        return 0
+    field = argv[0]
+    if field not in _CLI_FIELDS:
+        sys.stderr.write(f"error: unknown field {field!r}\n\n" + _usage(_PROG))
+        return 2
+    if len(argv) < 2:
+        sys.stderr.write(f"error: missing value for {field}\n\n" + _usage(_PROG))
+        return 2
+    value, flags = argv[1], argv[2:]
+    if "-h" in flags or "--help" in flags:
+        sys.stdout.write(_usage(_PROG))
+        return 0
+    allowed = _CLI_FIELDS[field][1]
+    for f in flags:
+        if f not in allowed:
+            sys.stderr.write(f"error: unknown flag {f!r} for {field}"
+                             + (f" (allowed: {' '.join(allowed)})" if allowed else " (takes no flags)") + "\n")
+            return 2
+    out = _cli_run(field, value, set(flags))
+    sys.stdout.write(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
+    return 0 if out["ok"] else 1
+
+
 if __name__ == "__main__":
-    if "--test" in sys.argv[1:]:
-        sys.exit(_self_test())
-    print("usage: python3 -I -B saudi_fields.py --test")
+    sys.exit(main(sys.argv[1:]))

@@ -1,6 +1,6 @@
 # Saudi legal system
 
-Cite law, check status, route disputes and draft B2B contracts. Dated 24 Oct 2026. Other owners: PDPL `data-protection.md`; VAT, zakat and e-invoicing `tax-einvoicing.md`; E-Commerce Law, consumer terms and procurement `../business/sales-ecommerce.md`; labour and the CR rules `../business/operations.md`; Evidence Law and online content `../business/business-culture.md`; copyright term `../language/poetry.md`; entity names and domains `../core/government-directory.md`; documents and attestation `../business/official-documents.md`; capital markets and CRSD detail `../sectors/capital-markets.md`; the Companies Law and ownership `../business/company-ownership.md`.
+Cite law, check status, route disputes and draft B2B contracts. Dated 24 Oct 2026. Other owners: PDPL `references/compliance/data-protection.md`; VAT, zakat and e-invoicing `references/compliance/tax-einvoicing.md`; E-Commerce Law, consumer terms and procurement `references/business/sales-ecommerce.md`; labour and the CR rules `references/business/operations.md`; Evidence Law and online content `references/business/business-culture.md`; copyright term `references/language/poetry.md`; entity names and domains `references/core/government-directory.md`; documents and attestation `references/business/official-documents.md`; capital markets and CRSD detail `references/sectors/capital-markets.md`; the Companies Law and ownership `references/business/company-ownership.md`.
 
 ## Defaults
 
@@ -32,8 +32,8 @@ Arbitration or court: for Saudi counterparties and Saudi assets, SCCA arbitratio
 
 Clarify these cases:
 - a dispute is live or a claim has been served: give the routing and refer to counsel;
-- the counterparty is a government body: Board of Grievances and the procurement law in `../business/sales-ecommerce.md`;
-- the deal is above SAR 100,000: the writing rule in `../business/business-culture.md` (Evidence Law Art. 66) applies;
+- the counterparty is a government body: Board of Grievances and the procurement law in `references/business/sales-ecommerce.md`;
+- the deal is above SAR 100,000: the writing rule in `references/business/business-culture.md` (Evidence Law Art. 66) applies;
 - the business may be a DNFBP under the AML Law: see AML under Compliance map.
 
 ## Core knowledge
@@ -90,7 +90,7 @@ The fourth, a Penal Code for discretionary (ta'zir) crimes, is not on BOE: call 
 
 ### Enforcement Law 2026
 
-As of 26 Oct 2026, the new Enforcement Law (نظام التنفيذ), Royal Decree M/237 of 3/11/1447H (20 Apr 2026), was published 1 May 2026 and takes effect 180 days after publication (Art. 65(2)). It supersedes the 1433H Enforcement Law (M/53 of 13/8/1433H) (**verify**). SPA's announcement of its implementing regulation (54 articles, published in Umm al-Qura on 23 Oct 2026) gives commencement as **29 Oct 2026**. Apply M/53 until then. From 29 Oct 2026 cite M/237, keeping M/53 only for these transition items:
+The new Enforcement Law (نظام التنفيذ; Umm al-Qura, 1 May 2026; decree no. M/237 of 3/11/1447H, **secondary-only**) has applied since **29 Oct 2026** (Art. 65(2): 180 days after publication), with its 54-article implementing regulation (Umm al-Qura, 23 Oct 2026). It replaces the 1433H Enforcement Law (M/53 of 13/8/1433H; Art. 65(1)). Cite the new law; keep M/53 only for these transition items:
 - Earlier judgments, orders and decisions stay valid.
 - Enforcement courts execute quasi-judicial committee decisions.
 - The old chapters on precautionary attachment and insolvency continue until replacement laws arrive.
@@ -140,7 +140,7 @@ Court language: the certified Arabic translation rule above (Sharia Procedure Ar
 
 Commercial agency follows the 1962 law (M/11 of 1382H): Saudi agent, Ministry of Commerce registration within three months; courts read exclusivity broadly and termination narrowly against the principal (**secondary-only**). Treat the 2022–23 amendments as a draft; sources conflict, two against one.
 
-The Commercial Register Law and Trade Names Law are in force (Royal Decree M/83 of 19/03/1446H per SAMA circular 106900951; verify on Umm al-Qura: Clyde & Co's "enacted 21 Jan 2025" conflicts). Rules: `../business/operations.md`. Verifying a CR: `../business/official-documents.md`.
+The Commercial Register Law and Trade Names Law are in force (Royal Decree M/83 of 19/03/1446H per SAMA circular 106900951; verify on Umm al-Qura: Clyde & Co's "enacted 21 Jan 2025" conflicts). Rules: `references/business/operations.md`. Verifying a CR: `references/business/official-documents.md`.
 
 ### Arbitration (SCCA)
 
@@ -153,11 +153,11 @@ Small Claims Appendix IV replaced the 2018 e-arbitration rules on 1 Aug 2026: cl
 
 New York Convention: Saudi accession 19 Apr 1994, in force 18 Jul 1994. Its sole reservation limits coverage to awards from another contracting state, reciprocally (WIPO treaty record). No commercial-only reservation is recorded.
 
-Foreign judgments, until 28 Oct 2026 (1433H Enforcement Law Art. 11, **verify**): treaties apply; otherwise reciprocity, no Saudi jurisdiction over the dispute and jurisdiction in the foreign court, proper summons and a chance to defend, finality, no conflict with a Saudi judgment or order on the matter, and compatibility with public policy. Art. 12 applies the same conditions to foreign arbitral awards, subject to treaties. Re-check the corresponding articles of M/237 for matters from 29 Oct 2026.
+Foreign judgments, from 29 Oct 2026 (Enforcement Law 1447H **Art. 9**; Art. 7(1)(ز) makes them executory, **verify**): treaties first. Otherwise reciprocity, and (a) not within exclusive Saudi jurisdiction, (b) no earlier similar case pending in KSA, (c) proper summons, representation and defence, (d) final under the issuing court's rules, (e) no conflict with a prior Saudi judgment on the same subject, (f) no breach of Saudi public order. Art. 9(2) applies the same conditions to foreign arbitral awards and settlement agreements, subject to treaties; Art. 9(3) covers foreign notarised instruments (reciprocity). Requests filed before 29 Oct 2026 followed old Arts. 11–12 (transition **verify**).
 
 ### Compliance map
 
-All rows: BOE text, **verify**. The Copyright row is from the Umm al-Qura text, also **verify**; the safe-harbour, click-wrap and employee-works points and repeat doubling come from law firms (**secondary-only**; `../language/poetry.md` owns the copyright term).
+All rows: BOE text, **verify**. The Copyright row is from the Umm al-Qura text, also **verify**; the safe-harbour, click-wrap and employee-works points and repeat doubling come from law firms (**secondary-only**; `references/language/poetry.md` owns the copyright term).
 
 | Law (instrument, Hijri date) | Who it binds | Headline duty or offence | Ceiling | Naming |
 |---|---|---|---|---|
@@ -178,7 +178,7 @@ Most listed laws allow public naming (التشهير) at the violator's cost; th
 - AML: M/223 removed non-profits from Arts. 15 and 18 and rewrote the confiscation and travel-ban articles. Updated implementing regulations (Umm al-Qura, published 26 Jun 2026, **verify**) cover these DNFBPs: real-estate brokers when dealing in sales and purchases; dealers in gold, precious stones and metals for cash transactions with a customer of SAR 50,000 or more, single or linked; and lawyers and others providing legal or accounting services when preparing or carrying out property purchases or sales, managing client funds including bank accounts or other assets, establishing, operating or managing legal persons or legal arrangements or organising their subscriptions, or buying or selling commercial companies (Art. 1/3, full list read 26 Oct 2026). Suspicions, including attempted transactions, go directly to the General Directorate of Financial Intelligence (الإدارة العامة للتحريات المالية) whatever the amount (Art. 15/1–15/2); the current reporting channel was not verified. MoJ supervises lawyers and licensed notaries for AML; the supervisor for each other DNFBP sector is **unverified**.
 - Mergers: GAC's Economic Concentration Review Guidelines (v5, Apr 2025) reportedly set cumulative thresholds. Acquisition: combined worldwide sales above SAR 200m, the target's worldwide sales above SAR 40m, and combined Saudi sales above SAR 40m. Merger or JV: combined worldwide sales above SAR 200m, at least two parties above SAR 40m each worldwide, and combined Saudi sales above SAR 40m (**unverified**: GAC PDF not read). File at least 90 days before closing; GAC starts the review clock on confirming a complete filing and may suspend it. Elapsed time alone is no clearance.
 - Product builders: the Product Safety Law covers online and social-commerce sellers; advertising unsafe products violates it. Route "can I sell X online" to SASO technical regulations and SABER first (**inferred**). CST can block an offshore content platform without an authorisation; which platforms need one is **unverified**. For copyright safe harbour, user-generated-content platforms need a rights-holder report form and prompt-removal SLA. The AI exception (Art. 26(4)) needs a lawfully published work and a lawfully acquired copy, copied only for AI development. The implementing regulation (31 Jul 2026, Art. 30, **verify**) limits copying and analysis to development needs. It bars republication, distribution and direct exploitation. Developers must record each work's type, source, purpose and use date for competent authorities on request. It does not license scraping. The safe-harbour and AI-exception points are **inferred**. Gowling's "settlement with SAIP up to SAR 2m" exceeds the SAR 1m maximum fine; check it against the text.
-- Online content: rules on reviews, reposts and defamation: `../business/business-culture.md`.
+- Online content: rules on reviews, reposts and defamation: `references/business/business-culture.md`.
 
 ### Not found, status unknown
 
@@ -188,7 +188,7 @@ Absent from BOE on 24 Oct 2026. Until BOE or Umm al-Qura shows them, call these 
 - the ta'zir Penal Code (النظام الجزائي للعقوبات التعزيرية), announced 2021;
 - the Commercial Agencies amendments.
 
-Government Tenders and Procurement Law (about Jan 2027): `../business/sales-ecommerce.md`.
+Government Tenders and Procurement Law (about Jan 2027): `references/business/sales-ecommerce.md`.
 
 ### Re-check dates
 
@@ -216,22 +216,4 @@ Government Tenders and Procurement Law (about Jan 2027): `../business/sales-ecom
 
 ## Sources
 
-Check status on BOE (laws.boe.gov.sa) and text on Umm al-Qura (uqn.gov.sa) before relying on any article. Law-firm summaries are **secondary-only**.
-
-- Basic Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/16b97fcb-4833-4f66-8531-a9a700f161b6/1 ; Council of Ministers Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/93e87aa7-f344-4711-b97c-a9a700f1662b/1 ; Shura Council Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b5cf540a-e6ac-426a-b348-a9a700f163de/1
-- Judiciary Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea1765a3-dec3-41a0-a32f-a9a700f26d58/1 ; Board of Grievances Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5d3379bd-3547-494e-9fbd-a9a700f26e24/1 ; Commercial Courts Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/38334008-3b70-4c6c-b3af-aba3016a8061/1 ; Sharia Procedure Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f0eaae46-9f84-40ee-815e-a9a700f268b3/1
-- Evidence Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2716057c-c097-4bad-8e1e-ae1400c678d5/1 ; Personal Status Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4d72d829-947b-45d5-b9b5-ae5800d6bac2/1 ; Civil Transactions Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/655fdb42-8c96-422b-b8c4-b04f0095c94c/1
-- Enforcement Law 1447H: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/67dd54bc-c33a-48c8-8356-b44700a9ab55/1 ; UQN decree https://www.uqn.gov.sa/decisions-and-regulations/royal-decrees/4000866 and text https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4000869 ; SPA, regulation and 29 Oct start (rechecked 26 Oct 2026, no delay found) https://spa.gov.sa/N2708525 ; Enforcement Law 1433H (Arts. 11–12): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c81ba2f1-1bf1-443b-9b1c-a9a700f27110/1 ; Law Practice Code: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f42655be-79b0-4fd4-bb90-a9a700f26a3e/1
-- Anti-Bribery: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/75e963c8-9ff3-4d10-88a4-a9a700f17f21/1 ; Nazaha Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a8ebff8e-412c-4f67-ac5f-b1ca008d18d9/1 ; AML: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0657dfce-95f8-463a-9d87-aa3900ec7b51/1
-- Product Safety: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7f147afb-5a81-4744-a4bf-b1cd00b831ea/1 ; Standards and Quality: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c487b0ff-8e52-442d-bf62-b1cd009fdc57/1 ; Anti-Commercial Fraud: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/85eb2897-bec6-4c0c-b1d7-ac7c008ec09c/1
-- Anti-Cyber Crime: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/25df73d6-0f49-4dc5-b010-a9a700f2ec1d/1 ; Telecom and IT Act: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae610645-e094-48ef-814e-aeb4009d244f/1 ; Competition: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e3605c0d-ef87-4cff-b5da-aa3f0102bbb4/1 ; Whistleblower Protection: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/6c421c5c-c137-442e-a854-b12200c46ffe/1
-- Copyright Law 2026 (UQN): https://www.uqn.gov.sa/details?p=28845 ; decree https://www.uqn.gov.sa/decisions-and-regulations/4000304 ; implementing regulation https://www.uqn.gov.sa/decisions-and-regulations/4001498 ; Copyright Law 2003 still listed on BOE: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/67d159e6-ee98-4efc-a2ee-a9a700f17083/1
-- Najiz: https://www.najiz.sa/applications/landing ; developers: https://developers.najiz.sa/ ; MoJ e-services: https://www.moj.gov.sa/en/eServices/Pages/default.aspx ; MoJ translation note: https://www.moj.gov.sa/Documents/Regulations/pdf/En/Implementing%20Regulation%20for%20Regulating%20the%20Licensing%20of%20Foreign%20Law%20Firms.pdf
-- Istitlaa: https://istitlaa.ncc.gov.sa/en/Pages/default.aspx ; CRSD: https://crsd.gov.sa/en/Pages/default.aspx ; GSTC: https://gstc.gov.sa/en
-- Arbitration Law: https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5535039e-13da-43f6-8f53-a9a700f26485/1 ; New York Convention, Saudi declaration: https://www.wipo.int/wipolex/en/treaties/parties/remarks/SA/973
-- AML implementing regulations (2026; published 26 Jun 2026, commencement not established): https://www.uqn.gov.sa/decisions-and-regulations/4001243 ; MoJ lawyers department: https://www.moj.gov.sa/ar/Ministry/Departments/Mohammah/Pages/default.aspx ; GAC guidelines v5: https://gacbep.gac.gov.sa/cms/b9376edc-79a1-4573-a36d-4f3effaba838.pdf
-- Drafts: MoC legislation update (23 Sep 2026, checked 25 Oct 2026) https://mc.gov.sa/ar/mediacenter/News/Pages/23-09-26-01.aspx ; MoC consumer-protection consultation https://mc.gov.sa/ar/mediacenter/News/Pages/31-03-22-01.aspx ; Global AI Hub Law draft https://istitlaa.ncc.gov.sa/en/transportation/citc/globalailaw/Documents/Global%20AI%20Hub%20Law%20EN-AR%20-%20Final%20Draft%20for%20PC.pdf ; SPA https://www.spa.gov.sa/en/N2303019
-- SCCA: https://sadr.org/ ; Small Claims Procedures (1 Aug 2026, checked 25 Oct 2026): https://www.sadr.org/index.php/en/services/arbitration-services/small-claims-procedures ; 2023 Rules: https://sadr.org/arbitration-rules/2023-arbitration-rules ; model clauses: https://sadr.org/model-clauses
-- SAMA circular 106900951 (CR Law): https://rulebook.sama.gov.sa/en/node/10428
-- Secondary: Covington https://www.cov.com/-/media/files/corporate/publications/2023/12/key-features-of-the-new-saudi-civil-transactions-law.pdf ; IBA https://www.ibanet.org/clint-june-2024-feature-3 and https://www.ibanet.org/saudi-civil-transactions-law ; Gibson Dunn https://www.gibsondunn.com/liquidated-damages-made-simple-what-saudi-arabia-civil-transactions-law-says/ ; Mahami https://www.mahamisaudi.com/en/legal-education/force-majeure/ ; Clyde & Co https://www.clydeco.com/en/insights/2025/09/ksa-commercial-registration-law-and-trade-name-law ; Vanzbon https://www.vanzbonsa.com/en/saudi-arabia-trade-distribution-guide/ ; Bremer via Mondaq https://www.mondaq.com/saudiarabia/contracts-and-commercial-law/1598058/amendments-to-the-saudi-commercial-agency-law ; F1000Research https://pmc.ncbi.nlm.nih.gov/articles/PMC12673251/ ; Lexis Middle East https://www.lexis.ae/2025/01/21/ksa-new-executive-regulations-for-law-practice-come-into-force/ ; Baker McKenzie https://www.bakermckenzie.com/en/insight/publications/2026/07/saudi-arabia-new-copyright-law-modernises-ksa-ip-framework ; Trowers https://www.trowers.com/insights/2026/july/saudi-arabias-new-copyright-law ; Gowling https://gowlingwlg.com/en/insights-resources/articles/2026/saudi-arabia-copyright-law-2026 ; Al-Rasheed blog (ta'zir code, low weight) https://aaaa.com.sa/%D9%83%D9%8A%D9%81-%D9%8A%D8%BA%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF/
-- **Unverified** gaps: the SAMA banking committee; Taradhi's scope; GAC merger thresholds; DNFBP commencement, sector supervisors and reporting channel; CST's authorisation rules; the SBA 2025 regulations text. Full record: `research/reports/Saudi legal system and business law.md`.
+Citations: `references/citations/compliance/legal-system.md`. Open only to verify or cite a claim.

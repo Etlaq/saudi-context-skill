@@ -3,6 +3,8 @@
 //
 // ESM, no dependencies. Twin of saudi_fields.py; both must return the same results.
 // Run the self-test with:  node scripts/saudi-fields.mjs --test
+// Validate one value:      node scripts/saudi-fields.mjs <field> <value> [--flags]
+//                          (--help lists fields, flags and exit codes)
 //
 // Implements:
 //   references/localization/forms-and-fields.md          (cross-field rules, Wiring: message keys)
@@ -144,6 +146,11 @@ const PHONE_SEP_RE = new RegExp(`[${WS_CLASS}${DASH_CLASS}().]+`, "g");
  *   "complete" - e164 holds the stored form.
  *   "invalid"  - can no longer become valid (e.g. "95...", a foreign country
  *                code, too many digits, stray characters).
+ *
+ * Saudi numbers that are not mobiles get "phone.not_mobile": landlines
+ * (011..., +966 11...), 800 toll-free and 920 unified numbers (920033360).
+ * A bare 920... is read as a Saudi unified number, not as +92 (Pakistan);
+ * "+92..." and "0092..." stay "phone.country".
  */
 export function mobile(value) {
   const r = (state, key, e164 = null) => ({ ok: state === "complete", state, e164, error_key: key });
@@ -158,6 +165,8 @@ export function mobile(value) {
   let intl = null;
   if (s.startsWith("+")) intl = s.slice(1);
   else if (s.startsWith("00")) intl = s.slice(2);
+  // Saudi unified number (9200xxxxx), dialled without a country code.
+  else if (s.startsWith("920")) return r("invalid", "phone.not_mobile");
   else if (s.startsWith("9")) intl = s;
 
   let national;
@@ -321,12 +330,16 @@ const FOLD_NO_HAMZA_RE = /[أإآٱىیکة]/g;
 // "Long enough" is not defined by the reference; this minimum is a choice.
 export const STEM_MIN_REMAINDER = 3;
 
+// Longest first; the first prefix that matches is the only one tried. A bare
+// letter (و ف ب ك ل) is never stripped unless «ال» follows it, so roots such as
+// فندق، بطاقة، وزارة، فيصل، لبنان keep their first letter. ل + ال is written «لل».
+const STEM_PREFIX_RE = /^(?:[وف]?[بك]ال|[وف]?لل|[وف]ال|ال)/;
+
 function lightStem(token) {
-  // Array.from counts code points, like Python len().
-  const len = (t) => Array.from(t).length;
-  if ((token[0] === "و" || token[0] === "ف") && len(token) - 1 >= STEM_MIN_REMAINDER) token = token.slice(1);
-  if ((token[0] === "ب" || token[0] === "ل") && len(token) - 1 >= STEM_MIN_REMAINDER) token = token.slice(1);
-  if (token.startsWith("ال") && len(token) - 2 >= STEM_MIN_REMAINDER) token = token.slice(2);
+  const m = STEM_PREFIX_RE.exec(token);
+  // The remainder rule applies to the whole prefix; if it fails, strip nothing.
+  // The prefix is BMP-only; Array.from counts code points, like Python len().
+  if (m && Array.from(token).length - m[0].length >= STEM_MIN_REMAINDER) return token.slice(m[0].length);
   return token;
 }
 
@@ -339,8 +352,10 @@ function lightStem(token) {
  * 3. Fold أ إ آ ٱ -> ا; ى ی -> ي; ک -> ك; ة -> ه; ؤ -> و and ئ -> ي
  *    (foldHamza=false keeps ؤ/ئ, for a second, more precise field).
  * 4. Lowercase Latin; strip bidi marks.
- * 5. Optional light stemming of «ال», «و», «ب», «ل», «ف» prefixes when the
- *    remainder is at least STEM_MIN_REMAINDER letters. Don't use it for names.
+ * 5. Optional light stemming: strip one leading prefix, longest first:
+ *    «وبال/فبال/وكال/فكال/بال/كال», «ولل/فلل/لل», «وال/فال», «ال», only when
+ *    at least STEM_MIN_REMAINDER letters remain (else strip nothing). A lone
+ *    و ف ب ك ل is never stripped. Don't use it for names.
  */
 export function arabicSearchNormalize(input, { foldHamza = true, lightStem: stem = false } = {}) {
   let s = text(input).normalize("NFKC");
@@ -440,7 +455,13 @@ function selfTest() {
   }
   for (const [inp, key] of [["95", "phone.country"], ["+44 7700 900123", "phone.country"],
     ["0112345678", "phone.not_mobile"], ["05012345678", "phone.too_long"],
-    ["05o1234567", "phone.format"], ["+9675", "phone.country"]]) {
+    ["05o1234567", "phone.format"], ["+9675", "phone.country"],
+    ["920033360", "phone.not_mobile"], ["9200 33360", "phone.not_mobile"],
+    ["966920033360", "phone.not_mobile"], ["+966 9200 33360", "phone.not_mobile"],
+    ["8001244444", "phone.not_mobile"], ["800 124 4444", "phone.not_mobile"],
+    ["+966 11 234 5678", "phone.not_mobile"], ["00966112345678", "phone.not_mobile"],
+    ["92", "phone.country"], ["+92 300 1234567", "phone.country"],
+    ["0092 300 1234567", "phone.country"]]) {
     r = mobile(inp);
     check(`mobile invalid ${JSON.stringify(inp)}`, [r.state, r.error_key], ["invalid", key]);
   }
@@ -532,6 +553,12 @@ function selfTest() {
   check("search latin+digits", arabicSearchNormalize("‏iPhone ١٦"), "iphone 16");
   check("search stem", arabicSearchNormalize("والمدينة بالرياض", { lightStem: true }), "مدينه رياض");
   check("search stem short", arabicSearchNormalize("باب", { lightStem: true }), "باب");
+  for (const [inp, wantStem] of [["فندق", "فندق"], ["بطاقة", "بطاقه"], ["وزارة", "وزاره"], ["فيصل", "فيصل"],
+    ["لبنان", "لبنان"], ["كتاب", "كتاب"], ["الفندق", "فندق"], ["للمدينة", "مدينه"],
+    ["كالعادة", "عاده"], ["فالبيت", "بيت"], ["وبالرياض", "رياض"], ["وللمدينة", "مدينه"],
+    ["والد", "والد"], ["بالغ", "بالغ"], ["الله", "الله"], ["لله", "لله"]]) {
+    check(`search stem ${inp}`, arabicSearchNormalize(inp, { lightStem: true }), wantStem);
+  }
 
   // Hijri (calendar-time.md): 19 October 2026 = 8 Jumada I 1448
   check("hijri calendar resolved", HIJRI_FMT.resolvedOptions().calendar, "islamic-umalqura");
@@ -546,6 +573,110 @@ function selfTest() {
   return failed ? 1 : 0;
 }
 
-if (process.argv.includes("--test")) {
-  process.exitCode = selfTest();
+// ---------------------------------------------------------------------------
+// Command line (one value -> one JSON object; same output as the Python twin)
+// ---------------------------------------------------------------------------
+
+const PROG = "node scripts/saudi-fields.mjs";
+
+// field -> [description, allowed flags, example arguments]
+const CLI_FIELDS = {
+  "national-id": ["National ID / Iqama, 10 digits", ["--citizen-only"], "1000000008"],
+  "mobile": ["Saudi mobile -> E.164; partial counts as invalid", [], "'050 123 4567'"],
+  "vat": ["VAT registration number, 15 digits", [], "300000000000003"],
+  "unified-number": ["Unified National Number, 7 + 9 digits", ["--legacy-cr", "--relax-length"], "7001234567"],
+  "iban": ["Saudi IBAN, SA + 22 characters", [], "'SA03 8000 0000 6080 1016 7519'"],
+  "amount": ["SAR amount -> halalas (a string)", [], "'1,234.50'"],
+  "search": ["Arabic search normalisation", ["--stem", "--keep-hamza"], "'والمدينة بالرياض' --stem"],
+  "digits": ["Arabic-Indic/Persian digits -> ASCII", ["--strip-spaces-dashes"], "'٠٥٠ ١٢٣ ٤٥٦٧' --strip-spaces-dashes"],
+  "hijri": ["Gregorian YYYY-MM-DD -> Umm al-Qura", [], "2026-10-19"],
+};
+
+function usage(prog) {
+  const lines = [
+    `usage: ${prog} <field> <value> [--flags]`,
+    `       ${prog} --test | --help`,
+    "",
+    "Validates or normalises one value. Prints the result as one JSON object",
+    "on stdout; usage errors go to stderr. search and digits print",
+    '{"ok":true,"value":"..."}; amount prints halalas as a string.',
+    "",
+    "fields:",
+  ];
+  for (const [name, [desc, flags]] of Object.entries(CLI_FIELDS)) {
+    lines.push(`  ${name.padEnd(15)} ${desc}` + (flags.length ? `  [${flags.join(" ")}]` : ""));
+  }
+  lines.push("", "examples:");
+  for (const [name, [, , ex]] of Object.entries(CLI_FIELDS)) lines.push(`  ${prog} ${name} ${ex}`);
+  lines.push(
+    "",
+    "exit codes:",
+    "  0  valid / ok (national-id with the soft id.checksum warning is 0)",
+    "  1  invalid value: ok is false, see error_key (also date.converter_missing)",
+    "  2  usage error: unknown field or flag, missing value",
+  );
+  return lines.join("\n") + "\n";
+}
+
+function cliRun(field, value, flags) {
+  switch (field) {
+    case "national-id": return nationalId(value, { citizenOnly: flags.has("--citizen-only") });
+    case "mobile": return mobile(value);
+    case "vat": return vatNumber(value);
+    case "unified-number":
+      return unifiedNumber(value, { acceptLegacyCr: flags.has("--legacy-cr"), relaxLength: flags.has("--relax-length") });
+    case "iban": return iban(value);
+    case "amount": {
+      const out = parseAmount(value);
+      if (out.halalas !== null) out.halalas = out.halalas.toString(); // BigInt -> string
+      return out;
+    }
+    case "search":
+      return { ok: true, value: arabicSearchNormalize(value, { foldHamza: !flags.has("--keep-hamza"), lightStem: flags.has("--stem") }) };
+    case "digits": return { ok: true, value: normalizeDigits(value, flags.has("--strip-spaces-dashes")) };
+    default: {
+      // hijri: strict YYYY-MM-DD (any digit set, outer whitespace trimmed)
+      const s = stripWs(normalizeDigits(value));
+      if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(s)) return { ok: false, error_key: "date.invalid", hijri: null };
+      return gregorianToHijri(Number(s.slice(0, 4)), Number(s.slice(5, 7)), Number(s.slice(8, 10)));
+    }
+  }
+}
+
+export function main(argv) {
+  const out = (t) => process.stdout.write(t);
+  const err = (t) => process.stderr.write(t);
+  if (argv.length === 0) { err(usage(PROG)); return 2; }
+  if (argv[0] === "--test") return selfTest();
+  if (argv[0] === "-h" || argv[0] === "--help") { out(usage(PROG)); return 0; }
+  const field = argv[0];
+  if (!Object.hasOwn(CLI_FIELDS, field)) { err(`error: unknown field ${JSON.stringify(field)}\n\n` + usage(PROG)); return 2; }
+  if (argv.length < 2) { err(`error: missing value for ${field}\n\n` + usage(PROG)); return 2; }
+  const [value, ...flags] = argv.slice(1);
+  if (flags.includes("-h") || flags.includes("--help")) { out(usage(PROG)); return 0; }
+  const allowed = CLI_FIELDS[field][1];
+  for (const f of flags) {
+    if (!allowed.includes(f)) {
+      err(`error: unknown flag ${JSON.stringify(f)} for ${field}` +
+        (allowed.length ? ` (allowed: ${allowed.join(" ")})` : " (takes no flags)") + "\n");
+      return 2;
+    }
+  }
+  const result = cliRun(field, value, new Set(flags));
+  out(JSON.stringify(result) + "\n");
+  return result.ok ? 0 : 1;
+}
+
+// Run the CLI only when executed directly, not when imported. No top-level
+// await, so require() of this module keeps working in Node.
+if (typeof process !== "undefined" && process.argv?.[1]) {
+  Promise.all([import("node:fs"), import("node:url")]).then(([{ realpathSync }, { fileURLToPath }]) => {
+    let isMain = false;
+    try {
+      isMain = realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url));
+    } catch {
+      isMain = false;
+    }
+    if (isMain) process.exitCode = main(process.argv.slice(2));
+  });
 }

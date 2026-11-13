@@ -1,27 +1,27 @@
 # Transcreation, brand voice and terminology
 
-When to transcreate, translate faithfully or skip English; brand voice guide, termbase, UI string catalogs, machine drafts. Register: `dialects.md`; channel tone: `communication-defaults.md`; lines and formulas: `copywriting.md`; tells: `arabic-slop.md`; RTL, digits and bidi: `../localization/arabic-ui.md`.
+When to transcreate, translate faithfully or skip English; brand voice guide, termbase, UI string catalogs, machine drafts. Register: `references/language/dialects.md`; channel tone: `references/language/communication-defaults.md`; lines and formulas: `references/language/copywriting.md`; tells: `references/language/arabic-slop.md`; RTL, digits and bidi: `references/localization/arabic-ui.md`.
 
 ## Defaults
 
 - Pick the mode before writing (Decision guide). One asset can mix modes: a transcreated ad over a faithfully translated offer condition.
 - **Transcreate from a brief, not from the English sentence.** The writer gets audience, register and the one feeling or action; the English line is reference only.
-- Every Arabic deliverable ships with a back-gloss for non-Arabic reviewers, and native Saudi review before launch (`dialects.md`).
+- Every Arabic deliverable ships with a back-gloss for non-Arabic reviewers, and native Saudi review before launch (`references/language/dialects.md`).
 - Fill the brand voice guide and the termbase once per brand, before the first batch of copy; every later string follows them.
-- UI strings use one catalog key per complete message with ICU plurals and placeholders (`../localization/arabic-ui.md`).
-- **Machine and LLM output is a first draft only.** It passes `arabic-slop.md` and a native check; legal text never ships from it without qualified review.
+- UI strings use one catalog key per complete message with ICU plurals and placeholders (`references/localization/arabic-ui.md`).
+- **Machine and LLM output is a first draft only.** It passes `references/language/arabic-slop.md` and a native check; legal text never ships from it without qualified review.
 
 ## Decision guide
 
 | Content | Mode | Why |
 |---|---|---|
 | Ads, slogans, social, push, OOH, video scripts | Transcreate | The feeling and the action must land; the words can change |
-| Landing-page heroes, app-store subtitles, email subjects | Transcreate, keep the keyword | Search terms and field limits still bind (`copywriting.md`) |
-| T&Cs, privacy policy, contracts, refund policy, consent text | Translate faithfully, then legal review | Preserve meaning clause by clause. Confirm the governing version for the document; official Arabic legal sources control over their unofficial translations (`../core/sources.md`) |
-| Tax invoices, receipts, statements | Faithful, fixed terms | Titles and fields are set (`../compliance/tax-einvoicing.md`) |
-| UI strings tied to a flow, help articles, error codes | Faithful in meaning, natural Arabic order | Must match the screen and support scripts; still no word-for-word order (`../localization/arabic-ui.md`) |
+| Landing-page heroes, app-store subtitles, email subjects | Transcreate, keep the keyword | Search terms and field limits still bind (`references/language/copywriting.md`) |
+| T&Cs, privacy policy, contracts, refund policy, consent text | Translate faithfully, then legal review | Preserve meaning clause by clause. Confirm the governing version for the document; official Arabic legal sources control over their unofficial translations (`references/core/sources.md`) |
+| Tax invoices, receipts, statements | Faithful, fixed terms | Titles and fields are set (`references/compliance/tax-einvoicing.md`) |
+| UI strings tied to a flow, help articles, error codes | Faithful in meaning, natural Arabic order | Must match the screen and support scripts; still no word-for-word order (`references/localization/arabic-ui.md`) |
 | Ramadan, Eid, National Day, local promos, community replies, Saudi-only campaigns | Write Arabic first; skip English | The idea starts in Saudi culture; write the English gloss afterwards if a reviewer needs it |
-| Regulated claims (health, finance, discounts) | Faithful to the approved claim | The approved wording is the claim; licences in `../business/marketing.md` |
+| Regulated claims (health, finance, discounts) | Faithful to the approved claim | The approved wording is the claim; licences in `references/business/marketing.md` |
 
 **Ask the user when:** no brand voice guide exists and the copy is customer-facing; the legal owner of a bilingual document is unclear (which language governs); the termbase conflicts with a term the client already uses in its live product.
 
@@ -40,9 +40,9 @@ When to transcreate, translate faithfully or skip English; brand voice guide, te
    Must not:        claims we can't substantiate, banned words from the voice guide
    Limits:          characters per field, seconds of VO
    ```
-3. Write the Arabic fresh from the brief, two or three options per headline. Apply the voice guide and termbase, then the `arabic-slop.md` pass.
+3. Write the Arabic fresh from the brief, two or three options per headline. Apply the voice guide and termbase, then the `references/language/arabic-slop.md` pass.
 4. Back-gloss for non-Arabic reviewers: per line, a literal English gloss, then a note on what changed and why («سفرتك جاهزة قبل الأذان» → *Your table is ready before the call to prayer*; note: "dinner" became iftar timing; the offer is unchanged). The back-gloss explains. Reviewers don't approve it word by word.
-5. A Saudi writer from the target region reviews naturalness, register, gender and the [verify] lines, then checks a screenshot or layout. No reviewer: follow `dialects.md` Defaults.
+5. A Saudi writer from the target region reviews naturalness, register, gender and the [verify] lines, then checks a screenshot or layout. No reviewer: follow `references/language/dialects.md` Defaults.
 
 ### Brand voice guide template
 
@@ -92,12 +92,12 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 
 ### Termbase
 
-"Avoid" lists calques, loanwords and non-Saudi forms for UI and written copy; some are fine in speech. **[verify]** marks a term for native review. Where `../localization/arabic-ui.md` (Saudi UI vocabulary) covers a term, that file wins.
+"Avoid" lists calques, loanwords and non-Saudi forms for UI and written copy; some are fine in speech. **[verify]** marks a term for native review. Where `references/localization/arabic-ui.md` (Saudi UI vocabulary) covers a term, that file wins.
 
 | English | Saudi product Arabic | Avoid | Note |
 |---|---|---|---|
 | Cart | السلة / سلة التسوق | الكارت، العربة | العربة appears on some Gulf sites; Saudi apps use السلة |
-| Add to cart | إضافة إلى السلة | ضيف للعربة | Button rule is مصدر (`dialects.md`); many Saudi stores ship «أضف إلى السلة» **[verify]** |
+| Add to cart | إضافة إلى السلة | ضيف للعربة | Button rule is مصدر (`references/language/dialects.md`); many Saudi stores ship «أضف إلى السلة» **[verify]** |
 | Checkout | إتمام الطلب (button) / الدفع (step) | الخروج، تشيك أوت | "Check out" is not «خروج» |
 | Order | الطلب / طلباتي | الأوردر | |
 | Track order | تتبّع الطلب | تراك | |
@@ -111,7 +111,7 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 | Sign up | إنشاء حساب | اشترك (that is subscribe) | |
 | Sign out | تسجيل الخروج | | |
 | Password | كلمة المرور | الباسورد | كلمة السر is fine in speech |
-| OTP | رمز التحقق | كلمة المرور لمرة واحدة، OTP in Arabic text | Message shape: `communication-defaults.md` |
+| OTP | رمز التحقق | كلمة المرور لمرة واحدة، OTP in Arabic text | Message shape: `references/language/communication-defaults.md` |
 | Mobile number | رقم الجوال | المحمول، الموبايل | |
 | Profile | الملف الشخصي / حسابي | البروفايل | |
 | Settings | الإعدادات | التهيئة | |
@@ -120,10 +120,10 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 | Subscription | الاشتراك | السبسكربشن | |
 | Plan | الباقة | البلان | خطة in SaaS pricing pages **[verify]** |
 | Free trial | تجربة مجانية | ترايل | |
-| Renew / cancel | تجديد / إلغاء الاشتراك | | Dialog: «إيقاف التجديد؟» (`../localization/arabic-ui.md`) |
-| Refund | استرداد المبلغ | ريفاند، إرجاع الفلوس | Promise no timing (`copywriting.md`) |
+| Renew / cancel | تجديد / إلغاء الاشتراك | | Dialog: «إيقاف التجديد؟» (`references/localization/arabic-ui.md`) |
+| Refund | استرداد المبلغ | ريفاند، إرجاع الفلوس | Promise no timing (`references/language/copywriting.md`) |
 | Return / exchange | إرجاع / استبدال | ريترن | |
-| Invoice | فاتورة | إنفويس | Tax titles: فاتورة ضريبية / فاتورة ضريبية مبسطة (`../compliance/tax-einvoicing.md`) |
+| Invoice | فاتورة | إنفويس | Tax titles: فاتورة ضريبية / فاتورة ضريبية مبسطة (`references/compliance/tax-einvoicing.md`) |
 | Receipt | إيصال | ريسيت | Not a tax invoice |
 | VAT | ضريبة القيمة المضافة | الفات | «الإجمالي شامل الضريبة» |
 | VAT number | الرقم الضريبي | | |
@@ -132,9 +132,9 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 | Transfer | تحويل | | Banks also say حوالة (e.g. international) |
 | Beneficiary | المستفيد | | Also the government word for the user |
 | IBAN | رقم الآيبان | | Formal: رقم الحساب الدولي (IBAN) **[verify]** |
-| Card | البطاقة | الكارت، فيزا for any card | «البطاقة المنتهية بـ» (`copywriting.md`) |
-| Pay later / instalments | ادفع لاحقًا / التقسيط | | Timing, not savings (`copywriting.md`) |
-| Transaction | العملية / العمليات | المعاملة | معاملة is a government transaction **[verify]** (`glossary.md`) |
+| Card | البطاقة | الكارت، فيزا for any card | «البطاقة المنتهية بـ» (`references/language/copywriting.md`) |
+| Pay later / instalments | ادفع لاحقًا / التقسيط | | Timing, not savings (`references/language/copywriting.md`) |
+| Transaction | العملية / العمليات | المعاملة | معاملة is a government transaction **[verify]** (`references/language/glossary.md`) |
 | Download / upload | تنزيل / رفع | داونلود | «حمّل التطبيق» is the usual store CTA; some style guides use تحميل for upload; pick one pair per product **[verify]** |
 | Filter / sort | تصفية / ترتيب | فلتر | فلترة acceptable in casual UI |
 | Address | العنوان / العنوان الوطني | | |
@@ -143,7 +143,7 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 
 ### UI string localisation
 
-Rules for plurals, one key per sentence, bidi isolation and digit pinning live in `../localization/arabic-ui.md`. This section shows the catalog form.
+Rules for plurals, one key per sentence, bidi isolation and digit pinning live in `references/localization/arabic-ui.md`. This section shows the catalog form.
 
 Plurals. One key, all six branches, one register (plain MSA for UI). Examples are wrapped here; in a JSON catalog the value is one line (or uses `\n`).
 
@@ -161,7 +161,7 @@ Plurals. One key, all six branches, one register (plain MSA for UI). Examples ar
 - Test values: 0 zero, 1 one, 2 two, 3 and 10 few, 11 and 99 many, 100–102 other, **103 few, 111 many**, 1.5 other. Few and many follow `n % 100`, not a ceiling at 99 (CLDR).
 - Prefer «منتج واحد» and «منتجان» in full sentences. Compact numeric labels need their own grammar and screen review. Don't use one number-plus-singular template for every count.
 - An explicit `=0 {…}` branch overrides `zero`; use one or the other.
-- `#` formats with the locale's numbering system: bare `ar` or `ar-SA` prints ٣. Construct the formatter with `ar-SA-u-nu-latn` or pass a preformatted string (digit default: `../localization/arabic-ui.md`).
+- `#` formats with the locale's numbering system: bare `ar` or `ar-SA` prints ٣. Construct the formatter with `ar-SA-u-nu-latn` or pass a preformatted string (digit default: `references/localization/arabic-ui.md`).
 
 Gender. In order of preference:
 1. Verbal nouns and neutral nouns: «التسجيل مجاني»، «تم حفظ التغييرات».
@@ -174,13 +174,13 @@ Gender. In order of preference:
      other  {أهلًا {name}، حسابك جاهز}
    }"
    ```
-4. Generic masculine for second-person CTAs (`dialects.md`, `../localization/arabic-ui.md` gender default). Avoid slash forms («عزيزي/عزيزتي»، «سجّل/ي») in consumer copy.
+4. Generic masculine for second-person CTAs (`references/language/dialects.md`, `references/localization/arabic-ui.md` gender default). Avoid slash forms («عزيزي/عزيزتي»، «سجّل/ي») in consumer copy.
 
 No concatenation. `"Delivered by " + name + " on " + date` can't agree in Arabic and may need a different order. Write one key with `{name}` and `{date}` so the translator can move them. Keep each plural or gender-dependent message whole.
 
-Placeholders. Named, not positional (`{name}`, not `%s`); describe each one in the key's note. LTR values inside Arabic (codes, emails, order IDs, Latin brand names) need isolation at render time: `../localization/arabic-ui.md` (Bidi).
+Placeholders. Named, not positional (`{name}`, not `%s`); describe each one in the key's note. LTR values inside Arabic (codes, emails, order IDs, Latin brand names) need isolation at render time: `references/localization/arabic-ui.md` (Bidi).
 
-Length. Budget extra width (`copywriting.md`, "Space"); put character limits for buttons, tabs and push titles in the key note.
+Length. Budget extra width (`references/language/copywriting.md`, "Space"); put character limits for buttons, tabs and push titles in the key note.
 
 Keys and context notes. Keys name the place and purpose (`checkout.payButton`, `orders.empty.title`). Each key carries a note for the translator:
 ```
@@ -193,7 +193,7 @@ Screenshots for review. Approve strings on RTL screens at the smallest supported
 ### Machine translation and LLM drafts
 
 - Allowed as a first draft for UI, help content and internal text, and as a source of options for marketing lines.
-- Every draft passes `arabic-slop.md`, the termbase and the voice guide, then a native Saudi check. Label unreviewed machine Arabic as such (`../localization/arabic-ui.md`, Review).
+- Every draft passes `references/language/arabic-slop.md`, the termbase and the voice guide, then a native Saudi check. Label unreviewed machine Arabic as such (`references/localization/arabic-ui.md`, Review).
 - Never ship legal, financial-disclosure, health or tax text from a machine draft without qualified human review. This skill is orientation, not legal advice.
 - Feed the model the brief, the voice guide and the termbase, not only the English line; ask for options, not one "translation".
 - After every machine pass, check numbers, prices, dates and names against the source. Models drop or invent them.
@@ -202,7 +202,7 @@ Screenshots for review. Approve strings on RTL screens at the smallest supported
 
 - [ ] Each asset has a mode matching the Decision guide; legal and invoice text is faithful and reviewed.
 - [ ] Transcreated lines come from an intent brief; each carries a back-gloss and a "what changed" note.
-- [ ] The brand voice guide exists and the copy follows its register, address form, dialect level, emoji, Arabizi and numeral rules; no «حضرتك»; machine drafts passed `arabic-slop.md` and native review.
+- [ ] The brand voice guide exists and the copy follows its register, address form, dialect level, emoji, Arabizi and numeral rules; no «حضرتك»; machine drafts passed `references/language/arabic-slop.md` and native review.
 - [ ] Terms match the termbase; any [verify] term was checked by a native reviewer or stays flagged.
 - [ ] Every count string has all six plural branches in one register, tested at 0, 1, 2, 3, 11, 100, 103, 111; `#` prints the product's digit set.
 - [ ] No concatenated sentences; placeholders named and noted; LTR values isolated.
@@ -211,11 +211,4 @@ Screenshots for review. Approve strings on RTL screens at the smallest supported
 
 ## Sources
 
-Re-check the CLDR plural chart after runtime or CLDR upgrades and your i18n library's ICU support (formatjs, ICU4J, ICU4C differ on `#` formatting and `=0`). Termbase rows are **de facto** Saudi product usage (except invoice and VAT rows, which follow `../compliance/tax-einvoicing.md`), not an official glossary; confirm against the client's live product and a native reviewer.
-
-- CLDR language plural rules (Arabic): https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html
-- ICU User Guide, Formatting Messages: https://unicode-org.github.io/icu/userguide/format_parse/messages/
-- FormatJS, ICU message syntax: https://formatjs.github.io/docs/core-concepts/icu-syntax/
-- ISO 17100:2015, translation services (revision by a second linguist): https://www.iso.org/standard/59149.html
-- Transcreation for the Gulf: [Campaign ME](https://campaignme.com/how-transcreation-fixes-what-translation-breaks-in-global-campaigns/)
-- Microsoft Arabic (Saudi Arabia) Style Guide (terminology conventions): https://download.microsoft.com/download/5/6/d/56d1774f-ac3f-4ad9-80af-a6dfd5df419d/ara-sau-StyleGuide.pdf
+Citations: `references/citations/language/transcreation.md`. Open only to verify or cite a claim.

@@ -9,9 +9,9 @@ Listings, brokerage, leasing, off-plan sales and non-Saudi ownership are regulat
 - Every ad shows the broker's name and licence number (Law Art. 10(7)) and the ad licence number. Link to REGA's public ad-licence inquiry; do not claim "verified".
 - Leases go through Ejar (إيجار) on the unified lease contract; new residential rent is paid through Ejar's digital channels (below).
 - Off-plan sales need a Wafi (وافي) licence with a project escrow account.
-- Property RETT and VAT: `../compliance/tax-einvoicing.md` (RETT 5%, **verify**). Keep RETT, VAT on commercial rent and the non-Saudi ownership fee distinct.
-- Addresses use the SPL National Address (`../localization/fields/contact-and-address.md`); deed, Ejar, FAL and ad-licence numbers follow `../localization/fields/sector-records.md` (trimmed strings, formats not published).
-- Ad copy follows `../business/marketing.md` (regulatory map) and `../language/copywriting.md`; no guaranteed-return or "certain profit" wording.
+- Property RETT and VAT: `references/compliance/tax-einvoicing.md` (RETT 5%, **verify**). Keep RETT, VAT on commercial rent and the non-Saudi ownership fee distinct.
+- Addresses use the SPL National Address (`references/localization/fields/contact-and-address.md`); deed, Ejar, FAL and ad-licence numbers follow `references/localization/fields/sector-records.md` (trimmed strings, formats not published).
+- Ad copy follows `references/business/marketing.md` (regulatory map) and `references/language/copywriting.md`; no guaranteed-return or "certain profit" wording.
 
 ## Decision guide
 
@@ -56,8 +56,8 @@ Ask for advertiser type (broker, developer or owner), location (Riyadh rent free
 ### Non-Saudi ownership
 - The Law of Real Estate Ownership by Non-Saudis entered into force on 22 Jan 2026 (REGA). Non-Saudi individuals (resident or not), companies and entities may own within zones set by Council of Ministers decision. Applications run on REGA's Saudi Properties portal (عقارات السعودية): residents with their Iqama; non-residents after a digital identity from a Saudi mission; foreign entities after MISA registration and a 700 unified number.
 - Makkah and Madinah: REGA says ownership is limited to Saudi companies and Muslim individuals; summaries of the Implementing Regulations differ on non-Saudi-owned companies (**verify** against the text).
-- Listed companies and funds: CMA controls (Jan 2026) limit Makkah and Madinah property to headquarters use unless no foreign strategic investor holds shares and non-Saudi ownership stays at or below 49% (**secondary-only**; `capital-markets.md`).
-- Riyadh and Jeddah: only inside published zones; REGA promised the zones document in Q1 2026. The zones map is on the portal (contents **unverified**).
+- Listed companies and funds: CMA controls (Jan 2026) limit Makkah and Madinah property to headquarters use unless no foreign strategic investor holds shares and non-Saudi ownership stays at or below 49% (**secondary-only**; `references/sectors/capital-markets.md`).
+- Riyadh and Jeddah: only inside published zones (approved June 2026, **secondary-only**). Riyadh zones include Qiddiya, New Murabba, Sports Boulevard, Diriyah Gate, King Salman Park, Sedra, KAFD, King Salman International Airport and the transit-oriented development site; Jeddah covers Downtown Jeddah and development zones 1–55. Check the plot on REGA's map before quoting.
 - Implementing Regulations (**secondary-only**, Deloitte; approved 23 Jun 2026, published 3 Jul 2026; all **verify**): the law sets a 5% ceiling on the ownership fee, and the applied rate is 2% on disposals in Riyadh, Makkah, Madinah and Jeddah governorate and 0% elsewhere. A resident individual may own one residential property for personal use outside Makkah and Madinah. Penalties reach 5% of the right's value, capped at SAR 10m.
 
 ### Sakani housing support
@@ -71,22 +71,9 @@ Ask for advertiser type (broker, developer or owner), location (Riyadh rent free
 - [ ] Leases route to Ejar, with residential rent paid through Ejar channels; Riyadh rent logic honours the freeze.
 - [ ] Off-plan copy names the Wafi licence; reservations ≤ 5% and into escrow.
 - [ ] Non-Saudi buyer flows check zone, city (Makkah/Madinah) and buyer type, and point to Saudi Properties.
-- [ ] RETT, VAT and the ownership fee are separate and routed to `../compliance/tax-einvoicing.md`; every fee, fine and date carries **verify**.
-- [ ] Deed, Ejar, FAL and ad-licence fields stay free-text per `../localization/fields/sector-records.md`.
+- [ ] RETT, VAT and the ownership fee are separate and routed to `references/compliance/tax-einvoicing.md`; every fee, fine and date carries **verify**.
+- [ ] Deed, Ejar, FAL and ad-licence fields stay free-text per `references/localization/fields/sector-records.md`.
 
 ## Sources
 
-Verify on REGA (rega.gov.sa laws and decisions; FAL, Ejar, Wafi platforms), the Saudi Properties portal, Umm al-Qura and MOMAH. Legal or investment decisions need a licensed Saudi adviser.
-
-- REGA, Real Estate Brokerage Law: https://rega.gov.sa/en/laws-and-decisions/regulations-and-by-laws/rules/real-estate-brokerage-law/
-- REGA, Implementing Regulations of the Brokerage Law: https://rega.gov.sa/en/rules-regulations-and-guidelines/regulations/implementing-regulations-of-real-estate-brokerage-law/
-- Real Estate Marketing and Advertising Regulations, gazetted and effective 1 May 2026 (Arts. 3, 5–9, 12): https://www.uqn.gov.sa/decisions-and-regulations/authorities/4000857
-- REGA, FAL: https://rega.gov.sa/en/rega-services/platforms/fal-real-estate-brokerage/ ; ad-licence inquiry: https://rega.gov.sa/en/media-center/news/rega-launches-real-estate-advertisement-license-inquiry-service/
-- REGA, Ejar: https://rega.gov.sa/en/rega-services/platforms/ejar/ ; digital rent payment: https://rega.gov.sa/en/media-center/news/restricting-rent-payment-for-residential-contracts-through-digital-channels-starting-15-january/
-- REGA, Riyadh landlord-tenant provisions (Sep 2025): https://rega.gov.sa/en/media-center/news-announcements/in-line-with-hrh-crown-prince-s-directive-to-take-several-measures-to-achieve-balance-in-the-real-estate-sector-in-riyadh-approval-has-been-issued-for-regulatory-provisions-aimed-at-regulating-the-relationship-between-landlords-and-tenants/
-- REGA, Wafi: https://rega.gov.sa/en/rega-services/platforms/wafi-off-plan-sales-and-lease/
-- REGA, non-Saudi ownership in force: https://rega.gov.sa/en/media-center/news-announcements/rega-non-saudi-property-ownership-system-enters-into-force-as-of-today/ ; overview: https://rega.gov.sa/en/rega-services/platforms/non-saudi-real-estate-ownership-in-saudi-arabia/ ; zones (JS app): https://saudiproperties.rega.gov.sa/zones?lang=en
-- MOMAH, Sakani: https://momah.gov.sa/en/initiatives/sakani
-- Sakani products and support: https://sakani.sa/products?trk=public_post-text ; https://sakani.sa/housingsupport/market-units ; current ready-unit page: https://sakani.sa/services/ready-units ; FAQ: https://sakani.sa/support-and-help/faqs
-- Sakani housing-support policy: https://sakani.sa/housing-subsidy-policy ; MOMAH 1447H implementing regulation: https://momah.gov.sa/sites/default/files/2025-09/allayht%20altnfydhyt%20ltnzym%20ald%60m%20alskny%20l%60am%201447h.pdf . Verification record: `../../research/reports/verification-2026-10-24.md`, rows 2.4a–c; precise commencement not established there.
-- **Secondary-only**: Deloitte on the non-Saudi ownership Implementing Regulations: https://www.deloitte.com/middle-east/en/services/tax/perspectives/implementing-regulations-to-the-non-saudi-real-estate-ownership-law.html ; Argaam on entry into force: https://www.argaam.com/en/article/articledetail/id/1874675 ; White Land Tax 2025 amendments (law-firm summaries).
+Citations: `references/citations/sectors/real-estate.md`. Open only to verify or cite a claim.

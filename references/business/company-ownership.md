@@ -2,7 +2,7 @@
 
 Equity in unlisted LLCs, joint stock companies (JSCs) and simplified joint stock companies (SJSCs): cap tables, share classes, transfers, registers, beneficial ownership, startup instruments, family firms. Facts as of 24 Oct 2026; orientation, not legal or tax advice.
 
-Elsewhere: company setup, MISA registration, the Commercial Register (CR) Law and SVC in `operations.md`; zakat and corporate income tax by ownership in `../compliance/tax-einvoicing.md`; listed shares and foreign caps in `../sectors/capital-markets.md`; SAMA and CMA licensing in `../sectors/fintech.md`.
+Elsewhere: company setup, MISA registration, the Commercial Register (CR) Law and SVC in `references/business/operations.md`; zakat and corporate income tax by ownership in `references/compliance/tax-einvoicing.md`; listed shares and foreign caps in `references/sectors/capital-markets.md`; SAMA and CMA licensing in `references/sectors/fintech.md`.
 
 Article numbers come from an English translation of the Companies Law (Royal Decree M/132, in force 19 Jan 2023). The Arabic text governs.
 
@@ -22,7 +22,7 @@ Entity and ownership unit (both tables, Companies Law: **verify** unless marked)
 | LLC | stakes (حصص) | registration in the commercial register (Art. 25) | none in the statute (**secondary-only**) | none in the law; economics go in the MoA or a side agreement (**inferred**) |
 | Unlisted JSC | shares (أسهم) | entry in the shareholders' register (Art. 25) | SAR 500,000, a quarter paid up (Art. 59) | ordinary, preferred, redeemable (Art. 108) |
 | SJSC | shares (أسهم) | entry in the shareholders' register (Art. 25) | none (Art. 139) | as JSC; articles set classes and rights (Art. 140) |
-| Listed JSC | shares | Capital Market Law rules | n/a | `../sectors/capital-markets.md` |
+| Listed JSC | shares | Capital Market Law rules | n/a | `references/sectors/capital-markets.md` |
 
 All three unlisted forms may have a single owner (Arts. 98, 150, 156). The old 50-partner cap on LLCs appears to be gone (**inferred** from the English text).
 
@@ -38,7 +38,7 @@ Clause and approval threshold:
 | Varying class rights or issuing shares ranking ahead | Art. 110 | special assembly of affected holders, plus EGM |
 | Convertible debt or sukuk | Art. 117 | EGM resolution setting the maximum conversion shares |
 
-Ask the user when: the entity type is unknown; a foreign holder is involved (MISA and income tax, `operations.md`); the company is SAMA- or CMA-regulated (sector rules on ownership changes prevail); an heir is involved.
+Ask the user when: the entity type is unknown; a foreign holder is involved (MISA and income tax, `references/business/operations.md`); the company is SAMA- or CMA-regulated (sector rules on ownership changes prevail); an heir is involved.
 
 ## Core knowledge
 
@@ -80,7 +80,7 @@ Register software, all **inferred** from Arts. 25 and 112 and the UBO Rules:
 - Each transfer stores its effective date (registration or register entry) apart from the signing date.
 - A register change opens a 15-day CR filing task.
 - The UBO register is separate. It computes indirect holdings through holding chains, carries control flags, logs changes and schedules the annual confirmation. Make the change and confirmation deadlines configurable: the 15-day and 30-day figures come from the superseded 2025 rules.
-- Entities key on the Unified National Number (prefix 7; `operations.md`).
+- Entities key on the Unified National Number (prefix 7; `references/business/operations.md`).
 
 ### Beneficial ownership (UBO Rules)
 - Current rules: Minister of Commerce Decision 99 of 5/6/1447H, announced 8 Dec 2025, replacing the rules in force from 3 Apr 2025 (**unverified**: reported from MoC's announcement; gazette publication and commencement not confirmed). Decision 186 below, which is on the gazette, already penalises missing the annual confirmation.
@@ -98,7 +98,7 @@ Register software, all **inferred** from Arts. 25 and 112 and the UBO Rules:
 - Funding: Saudi startups raised $1.72bn across 257 deals in 2025, then $219m across 72 deals in H1 2026, down 74% (MAGNiTT, **secondary-only**).
 
 ### Crowdfunding
-- Licensing sits in `../sectors/fintech.md`: CMA arranging firms run equity crowdfunding, and since Sep 2025 crowdfunding of CMA debt instruments and sukuk (CMA_N_3862, **verify**); SAMA licenses debt-based lending platforms.
+- Licensing sits in `references/sectors/fintech.md`: CMA arranging firms run equity crowdfunding, and since Sep 2025 crowdfunding of CMA debt instruments and sukuk (CMA_N_3862, **verify**); SAMA licenses debt-based lending platforms.
 - The CMA Offer Rules (11/2025) contain a SAR 25,000 per-offering limit for retail clients. Whether it applies to crowdfunding offers is unconfirmed (**verify**). The same rules reportedly limit offers under SAR 10m to 50 offerees and SAR 200,000 per offeree, and bar retail clients from shares of non-Saudi issuers; these look like general private-offer limits (**secondary-only**).
 - A May 2026 CMA draft proposed SAR 2m minimum capital for securities crowdfunding firms that hold client money. It is a proposal, not in force (**secondary-only**).
 - A crowdfunded round adds many small holders to the register, which makes the unanimity clauses above harder to use (**inferred**).
@@ -113,9 +113,9 @@ Article references below: **verify**.
 - Register software needs inheritance transfers that cite the court deed, fractional heir interests, and a frozen status until the deed issues (**inferred**).
 
 ### Nationality and the state
-- Nitaqat governs the workforce, not ownership. When a non-GCC investor buys into a Saudi-owned company, it newly needs MISA registration and income tax on the foreign share (both **inferred**; `operations.md`, `../compliance/tax-einvoicing.md`).
+- Nitaqat governs the workforce, not ownership. When a non-GCC investor buys into a Saudi-owned company, it newly needs MISA registration and income tax on the foreign share (both **inferred**; `references/business/operations.md`, `references/compliance/tax-einvoicing.md`).
 - Privatization runs under the Private Sector Participation Law (Royal Decree M/63, 2021; **secondary-only**). No source on government golden shares or PIF ownership patterns was found.
-- Property-owning companies: `../sectors/real-estate.md`. Personal data in registers: `../compliance/data-protection.md`.
+- Property-owning companies: `references/sectors/real-estate.md`. Personal data in registers: `references/compliance/data-protection.md`.
 
 ### Open questions
 - Buybacks executed within 12 months (Nova Legal, **secondary-only**); the 50% and 10% caps themselves are under Share classes.
@@ -134,12 +134,4 @@ Article references below: **verify**.
 
 ## Sources
 
-Verify on the Arabic Companies Law (Bureau of Experts, laws.boe.gov.sa; MoC, mc.gov.sa), MoC e-services and cma.gov.sa. Research record: `research/reports/Saudi stocks and company ownership.md`.
-
-- Companies Law, English translation: https://gccbdi.org/sites/default/files/content-files/Resources/Governance%20%26%20Director%20Information/KSA/Company%20Law%202022%20-%20(English).pdf ; Bureau of Experts translation (MISA): https://misa.gov.sa/app/uploads/2025/07/Companies-Law.pdf
-- MoC entry-into-force notice: https://mc.gov.sa/en/mediacenter/News/Pages/04-01-23-01.aspx ; shareholder e-service: https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=150 ; SJSC incorporation: https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=94
-- CMA debt crowdfunding (Sep 2025): https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3862.aspx ; Offer Rules 11/2025: https://cma.gov.sa/en/RulesRegulations/Regulations/Documents/Rules_on_the_offer_of_securities_and_continuing_obligations_11_2025_EN.pdf
-- Implementing Regulations (Arts. 34, 51, 52): https://www.uqn.gov.sa/details?p=21325
-- UBO: Decision 99 announcement https://mc.gov.sa/ar/mediacenter/News/Pages/08-12-25-01.aspx ; MoC guide https://mc.gov.sa/ar/guides/Documents/BOG.pdf ; MoC workshop, Feb 2026 https://mc.gov.sa/ar/mediacenter/News/Pages/17-02-26-02.aspx ; portal https://mc.gov.sa/ar/about/pages/rb.aspx ; penalties, Decision 186 https://www.uqn.gov.sa/decisions-and-regulations/4000311
-- **Secondary-only**: Nova Legal on share capital and treasury shares (https://novalegal.sa/en/blog/amending-share-capital-joint-stock-company-treasury-shares-saudi-arabia); Greenberg Traurig on UBO (https://www.gtlaw.com/en/insights/2025/3/ksa-introduces-new-ultimate-beneficial-ownership-rules); Gibson Dunn on UBO (https://www.gibsondunn.com/publication-of-ultimate-beneficial-ownership-rules-in-saudi-arabia/?pdf=display); CMS on family businesses (https://cms.law/en/are/legal-updates/the-legal-framework-for-sustainable-family-businesses-in-the-kingdom); Edaa unlisted-issuer services (https://fi.saudiexchange.sa/wps/portal/edaa/services/unlistedissuersservices?locale=en); OQAL Note (https://oqal.org/en/our-services-and-program/oqal-note/); Wamda (https://www.wamda.com/2021/11/oqal-launches-shariah-compliant-oqal-note-fund-early-stage-startups); VCPEA (https://vcpea.org.sa/en/newsletter/understanding-term-sheets-during-fundraising/); MAGNiTT H1 2026 (https://www.magnitt.com/research/KSA-Venture-Capital-The-H1-2026-Review-51048); Arab News (https://www.arabnews.com/node/2651440/amp ; https://arabnews.com/node/2119721/); TradeArabia on equity crowdfunding (https://www.tradearabia.com/News/298272/Saudi-Arabia-approves-crowdfunding-via-capital-market-institutions-); Batic on faraid (https://baticfirm.com/estate-distribution-saudi-arabia-faraid-law-guide/); SESRIC on waqf companies (https://journal.sesric.org/Article/Detail/ART20120803); Lexology on the transition date.
-- **Gaps** (**unverified** until sourced): ZATCA guidance on ESOPs; golden shares and PIF ownership patterns; Commercial Pledge Law mechanics for share pledges; whether the 2023 regulations required UBO data before April 2025.
+Citations: `references/citations/business/company-ownership.md`. Open only to verify or cite a claim.

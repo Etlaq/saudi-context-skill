@@ -14,11 +14,11 @@ Source precedence, labels and authorities. Each reference lists its sources; res
   - **de facto**: common practice with no official basis. The National ID Luhn check is **de facto**.
   - **product default**: a shipped Saudi product's specification or review supplies the value or pattern, with no official source. Make it configurable. Research notes may call recommendations "**product default**"; relabel these inferred in references unless sourced from a shipped product.
   - **not publicly documented**: no public format exists; keep the field free text.
-  - **[verify]**: a copy line whose naturalness a native Saudi copywriter should check; **[verify meter]** is the same for verse (`../language/poetry.md`).
+  - **[verify]**: a copy line whose naturalness a native Saudi copywriter should check; **[verify meter]** is the same for verse (`references/language/poetry.md`).
   - **general knowledge**: widely known, not tied to a fetched source.
-  - Evidence tiers [A] [D] [P] [W] for Arabic-style tells are defined in `../language/arabic-slop.md`.
+  - Evidence tiers [A] [D] [P] [W] for Arabic-style tells are defined in `references/language/arabic-slop.md`.
 - Keep de facto and secondary rules at their label; only an official source upgrades them.
-- Apply the integration-claim rule (`../../SKILL.md`, default 7) to "approved" and "government-verified" claims, including Nusuk, Etimad, Nafath, Absher, ZATCA and SPL. Mocks, link-outs, login screens and redirects are not integrations.
+- Apply the integration-claim rule (`SKILL.md`, default 7) to "approved" and "government-verified" claims, including Nusuk, Etimad, Nafath, Absher, ZATCA and SPL. Mocks, link-outs, login screens and redirects are not integrations.
 
 ## Decision guide
 
@@ -57,7 +57,7 @@ Starting points; verify current mandates and scope:
 | Food, drugs, cosmetics, medical devices | SFDA |
 | Media, advertising, influencers | General Authority for Media Regulation (GAMR) |
 | Hajj and Umrah | Ministry of Hajj and Umrah, Nusuk |
-| Religious rulings (fatwa) | General Presidency of Scholarly Research and Ifta (alifta.gov.sa); not a legal source (`islam-in-practice.md`) |
+| Religious rulings (fatwa) | General Presidency of Scholarly Research and Ifta (alifta.gov.sa); not a legal source (`references/core/islam-in-practice.md`) |
 | Laws and the official gazette | Bureau of Experts, Umm al-Qura gazette |
 | Statistics | GASTAT |
 
@@ -70,10 +70,4 @@ Starting points; verify current mandates and scope:
 
 ## Sources
 
-Re-fetch laws, circulars, fees, thresholds, holiday dates, officeholders, provider support and statistics for every consequential use. This skill maps authorities and engineering questions; legal, tax and compliance opinions come from a licensed adviser.
-
-- Bureau of Experts (intermittently unreachable from abroad, and it lags: it still listed the 2003 Copyright Law in Oct 2026; use uqn.gov.sa when they differ): https://laws.boe.gov.sa/ ; Umm al-Qura gazette: https://uqn.gov.sa/
-- SDAIA data-protection platform: https://dgp.sdaia.gov.sa/wps/portal/pdp/home/
-- SAMA Rulebook: https://rulebook.sama.gov.sa/en ; ZATCA: https://zatca.gov.sa/en/ ; CST: https://www.cst.gov.sa/en ; DGA: https://dga.gov.sa/en
-- Insurance Authority: https://www.ia.gov.sa/en (FAQ: https://www.ia.gov.sa/en/help-and-supports/faqs)
-- GASTAT: https://www.stats.gov.sa/en ; GAMR: https://gmedia.gov.sa/en ; Ministry of Hajj and Umrah: https://haj.gov.sa/en
+Citations: `references/citations/core/sources.md`. Open only to verify or cite a claim.

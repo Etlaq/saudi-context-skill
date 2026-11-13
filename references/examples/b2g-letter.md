@@ -70,7 +70,7 @@ Notes:
 - **Suffix:** one per recipient. This example uses «المحترم»; many ministries' own correspondence uses «حفظه الله» for the minister [verify against the ministry's usage]. Never both.
 - **Pronoun:** «معاليكم» throughout; the company speaks in the first-person plural («نأمل»، «نتشرف»).
 - **Claims:** a reference customer only with its permission; an NCA or hosting claim only with a certificate in the attachments.
-- **The copy line:** the deputy minister's title and rank are placeholders; «سعادة» is wrong for a deputy at the top grade (`../language/dialects.md`).
+- **The copy line:** the deputy minister's title and rank are placeholders; «سعادة» is wrong for a deputy at the top grade (`references/language/dialects.md`).
 
 ## Cover email (bilingual, Arabic block first)
 
@@ -111,10 +111,10 @@ Chief Executive Officer, Mirqat Digital Solutions
 Mobile: +966 5X XXX XXXX
 ```
 
-Notes: send in Riyadh business hours, Sunday to Thursday, outside Ramadan's last ten days and Eid; attach the signed letter as PDF with the Arabic font embedded. The office director's title («سعادة») is an assumption [verify]. Follow up by phone or email after about two weeks; a voice note is not a confirmation (`../business/business-culture.md`).
+Notes: send in Riyadh business hours, Sunday to Thursday, outside Ramadan's last ten days and Eid; attach the signed letter as PDF with the Arabic font embedded. The office director's title («سعادة») is an assumption [verify]. Follow up by phone or email after about two weeks; a voice note is not a confirmation (`references/business/business-culture.md`).
 
 ## Slop and register pass
 
-- Formulae are the `../language/dialects.md` set («يسرّ… أن تتقدّم»، «نأمل التكرم بالاطلاع»، «وعليه»، «يُرفق طيّه»); no «يتم + مصدر» chains, no «بشكل», no «قام بـ».
+- Formulae are the `references/language/dialects.md` set («يسرّ… أن تتقدّم»، «نأمل التكرم بالاطلاع»، «وعليه»، «يُرفق طيّه»); no «يتم + مصدر» chains, no «بشكل», no «قام بـ».
 - No sales superlatives, slang or emoji; evidence before the request.
 - [verify] «والتوجيه بإحالة المقترح إلى الجهة المختصة» as the request formula; an alternative is «والإيعاز بما يلزم».

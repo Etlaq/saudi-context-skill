@@ -1,0 +1,11 @@
+# Sources: Sector: Healthcare (KSA)
+
+Citations for `references/sectors/healthcare.md`. Open only to verify or cite a claim.
+
+Verify on moh.gov.sa (licensing annexes, telecare), sfda.gov.sa (digital health guidance) and health.sa (clusters).
+
+- MOH corporatisation: https://www.moh.gov.sa/ministry/vro/corporatization/pages/default.aspx ; Health Holding clusters (company site): https://www.health.sa/ar/clusters
+- MOH private health institutions law and regulations (PDF, 2019): https://www.moh.gov.sa/Documents/2019-09-30-002.pdf ; licensing annexes: https://www.moh.gov.sa/eservices/licences/pages/regulations-annexes.aspx
+- MOH annex 30, telecare: https://www.moh.gov.sa/eServices/Licences/Documents/30.pdf
+- SFDA Guidance on Digital Health Products, MDS-G027 (Aug 2025): https://www.sfda.gov.sa/sites/default/files/2025-08/MDS-G027.pdf
+- **Unverified**: per-hospital cluster transfer dates, the telecare annex's commencement date, SCFHS classification steps, health-data hosting rules.

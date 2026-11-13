@@ -1,6 +1,6 @@
 ---
 name: saudi-context
-description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, voice-over or Arabic speech AI, or poetry for Saudi readers; marketing, sales or business in KSA; researching or planning a Saudi app or product; building and launching Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership; Saudi law, contracts, courts and Najiz; ministries, government services (Absher, Iqama, traffic, Sehhaty) and government domains; official documents (POAs, deeds, attestation, Apostille); Vision 2030 and giga-projects; everyday life and Saudi terminology; food delivery safety or suspected food poisoning in KSA; business electricity and water tariffs; Ramadan or holiday scheduling.
+description: Saudi Arabia (KSA) defaults. Use for Arabic writing, copy, social or video content, voice-over or Arabic speech AI, or poetry for Saudi readers; marketing, sales or business in KSA; researching or planning a Saudi app or product; building and launching Saudi-facing websites and apps (RTL, riyal, Hijri, IDs, IBAN, plates, SEO), choosing cloud hosting, data residency or AI providers for Saudi clients, and Saudi developer APIs (payments, shipping, Salla, Zid); quoting Quran, tafsir or hadith; ZATCA, VAT, PDPL or Saudization; stocks, Tadawul, investing abroad or company ownership; Saudi law, contracts, courts and Najiz; ministries, government services (Absher, Iqama, traffic, Sehhaty) and government domains; official documents (POAs, deeds, attestation, Apostille); Vision 2030 and giga-projects; everyday life and Saudi terminology; food delivery safety or suspected food poisoning in KSA; business electricity and water tariffs; Ramadan or holiday scheduling.
 ---
 <!-- Maintenance: last reviewed 2026-10-25. Review procedure: README.md, "Maintenance". -->
 
@@ -20,76 +20,94 @@ Defaults for Saudi-facing work. Follow the user's audience, language and format.
 8. Ask only when the answer changes the output (dialect, B2C vs B2G, hosting for a regulated client). Otherwise pick a default and say which.
 9. Adapt sample copy to the brand and audience. Apply legal and format rules within the scope and evidence labels stated in their reference file. A pattern check does not verify an identity, account or integration.
 
-Dated examples show a format; recheck regulated figures, holiday announcements and deadline counting before use. Review is due a month after the date above: flag it, but verify only the facts the task needs. Run the full review and change the date only when maintenance is requested.
+Dated examples show a format; recheck regulated figures, holiday announcements and deadline counting before use. Review is due a month after the review date in the maintenance comment: verify the facts the task needs, and mention the due review only to someone maintaining the skill, not to end users. Run the full review and change the date only when maintenance is requested.
 
 ## References
 
-Load only what the task needs; start with `core/country-primer.md` for a general or unclear request. Paths are under `references/`. Each file ends with a `## Sources` section (about 14% of the text): read it only to verify or cite a claim.
+Load only what the task needs; start with `references/core/country-primer.md` for a general or unclear request. Paths are relative to this skill's folder. Each reference file's citations (examples have none) sit in `references/citations/` under the same path: open them only to verify or cite a claim.
+
+**Common tasks** (open the worked example first, then the files it names):
+
+| Task | Files |
+|---|---|
+| Ramadan or seasonal campaign | `references/examples/ramadan-campaign.md`, `references/business/marketing.md`, `references/business/content-production.md`, `references/language/copywriting.md`, `references/language/dialects.md`, `references/core/calendar-time.md`, `references/business/business-culture.md`, `references/language/arabic-slop.md`, `references/localization/arabic-ui.md`; for a restaurant or café add `references/sectors/food-and-beverage.md` |
+| Sign-up or KYC form (ID, phone, IBAN) | `references/examples/signup-flow.md`, `references/localization/forms-and-fields.md`, `references/localization/fields/identity.md`, `references/localization/fields/contact-and-address.md`, `references/localization/fields/business-and-money.md`, `references/localization/digital-product-launch.md`, `references/compliance/data-protection.md`, `references/language/communication-defaults.md`, `scripts/README.md` |
+| Letter or proposal to a ministry (B2G) | `references/examples/b2g-letter.md`, `references/language/dialects.md`, `references/language/communication-defaults.md`, `references/business/sales-ecommerce.md`, `references/core/calendar-time.md`, `references/core/government-directory.md`, plus the ministry's sector file (e.g. `references/sectors/healthcare.md`) |
+| "Is my delivered meal safe?" / food poisoning | `references/sectors/food-delivery-safety.md` (Quick answer first) |
+| Foreign founder setting up a company | `references/business/operations.md` (Company setup), `references/business/company-ownership.md`, `references/business/best-practices.md`, `references/compliance/tax-einvoicing.md`, `references/business/official-documents.md` (attested or Apostilled founder documents) |
 
 **Country and daily life**
-- `core/country-primer.md`: history, government, regions, climate, symbols, everyday facts
-- `core/everyday-life.md`: utilities, telecom, housing, transport, healthcare, schools, meals, leisure, money
-- `core/government-services.md`: Absher, Iqama, exit/re-entry, family visas, traffic, Sehhaty, Balady, Tawakkalna
-- `core/government-directory.md`: ministry and authority names, domains, platforms, renames
-- `core/islam-in-practice.md`: ruling vs custom vs law, fatwa authority, Islamic finance terms, holy sites
-- `core/calendar-time.md`: Hijri, holidays, Ramadan, prayer times, scheduling
+- `references/core/country-primer.md`: history, government, regions, climate, symbols, everyday facts
+- `references/core/everyday-life.md`: utilities, telecom, housing, transport, healthcare, schools, meals, leisure, money
+- `references/core/government-services.md`: Absher, Iqama, exit/re-entry, family visas, traffic, Sehhaty, Balady, Tawakkalna
+- `references/core/government-directory.md`: ministry and authority names, domains, platforms, renames
+- `references/core/islam-in-practice.md`: ruling vs custom vs law, fatwa authority, Islamic finance terms, holy sites
+- `references/core/calendar-time.md`: Hijri, holidays, Ramadan, prayer times, scheduling
 
 **Language and content**
-- `language/dialects.md`: register, dialect, official letters, honorifics
-- `language/glossary.md`: Saudi terms, slang, abbreviations, false friends
-- `language/communication-defaults.md`: tone per channel (government, B2B, consumer, social, SMS, email)
-- `language/copywriting.md`: headlines, CTAs, ads, app and seasonal copy
-- `language/transcreation.md`: English to Arabic, brand voice, termbase, UI strings, plurals
-- `language/arabic-slop.md`: Arabic that reads as AI-written or translated
-- `language/poetry.md`: quoting, commissioning or drafting verse
-- `language/religious-text.md`: Quran, tafsir, hadith via MCP, citation, grades
-- `business/content-production.md`: social and video scripts, creator briefs, calendar, community replies, AI media
-- `language/speech-technology.md`: Arabic speech-to-text and text-to-speech vendors, testing for Saudi dialect, voice cloning consent, transcripts and subtitles
+- `references/language/dialects.md`: register, dialect, official letters, honorifics
+- `references/language/glossary.md`: Saudi terms, slang, abbreviations, false friends
+- `references/language/communication-defaults.md`: tone per channel (government, B2B, consumer, social, SMS, email)
+- `references/language/copywriting.md`: headlines, CTAs, ads, app and seasonal copy
+- `references/language/transcreation.md`: English to Arabic, brand voice, termbase, UI strings, plurals
+- `references/language/arabic-slop.md`: Arabic that reads as AI-written or translated
+- `references/language/poetry.md`: quoting, commissioning or drafting verse
+- `references/language/religious-text.md`: Quran, tafsir, hadith via MCP, citation, grades
+- `references/business/content-production.md`: social and video scripts, creator briefs, calendar, community replies, AI media
+- `references/language/speech-technology.md`: Arabic speech-to-text and text-to-speech vendors, testing for Saudi dialect, voice cloning consent, transcripts and subtitles
 
 **Business and markets**
-- `business/product-research.md`: planning a Saudi app or product: brief, question map, Saudi-first benchmarking, rules by activity, traceable requirements
-- `business/marketing.md`: audiences, channels, campaign calendar, ad licensing, performance marketing, landing pages
-- `business/consumer-apps.md`: marketplaces, delivery, mobility, wallets, travel, jobs, loyalty
-- `business/sales-ecommerce.md`: store, payments, delivery, regional assortment, B2B and government sales
-- `business/operations.md`: company setup, HR, Saudization, government platforms, SMEs, startups
-- `business/best-practices.md`: market entry, government relations, contracting, collection, compliance calendar, common mistakes
-- `business/vision-2030.md`: programmes, PIF, giga-projects, emerging sectors, mega events
-- `business/business-culture.md`: etiquette, taboos, imagery, flag rules
-- `business/cultural-differences.md`: region, generation, expats, adapting content from other markets
-- `business/company-ownership.md`: cap tables, share classes, transfers, UBO, ESOPs, SAFEs, family companies
-- `business/official-documents.md`: IDs, CR, POAs, deeds, notarisation, attestation, Apostille, verification
-- `business/energy-utilities.md`: business electricity and water tariffs (2027 changes), connection charges, rooftop solar, district cooling
-- `sectors/*.md`: food and beverage, real estate, tourism, fintech, healthcare, education, logistics, media
-- `sectors/food-delivery-safety.md`: HungerStation/هنقرستيشن and other delivered meals, summer heat, delays, reheating, courier requirements and poisoning reports. Read before judging a meal's safety. Use its time-temperature decision guide; outdoor temperature, smell and arrival warmth cannot establish safety. Separate Saudi delivery requirements from consumer guidance and unknown handling history.
-- `sectors/capital-markets.md`: Tadawul, IPOs, foreign ownership caps, investing abroad, investment content
+- `references/business/product-research.md`: planning a Saudi app or product: brief, question map, Saudi-first benchmarking, rules by activity, traceable requirements
+- `references/business/marketing.md`: audiences, channels, campaign calendar, ad licensing, performance marketing, landing pages
+- `references/business/consumer-apps.md`: marketplaces, delivery, mobility, wallets, travel, jobs, loyalty
+- `references/business/sales-ecommerce.md`: store, payments, delivery, regional assortment, B2B and government sales
+- `references/business/operations.md`: company setup (foreign-founder steps), HR, Saudization, government platforms, SMEs, startups
+- `references/business/best-practices.md`: market entry, government relations, contracting, collection, compliance calendar, common mistakes
+- `references/business/vision-2030.md`: programmes, PIF, giga-projects, emerging sectors, mega events
+- `references/business/business-culture.md`: etiquette, taboos, imagery, flag rules
+- `references/business/cultural-differences.md`: region, generation, expats, adapting content from other markets
+- `references/business/company-ownership.md`: cap tables, share classes, transfers, UBO, ESOPs, SAFEs, family companies
+- `references/business/official-documents.md`: IDs, CR, POAs, deeds, notarisation, attestation, Apostille, verification
+- `references/business/energy-utilities.md`: business electricity and water tariffs (2027 changes), connection charges, rooftop solar, district cooling
+
+**Sectors**
+- `references/sectors/food-and-beverage.md`: licences, food-handler records and menu disclosures for restaurants, cafés, cloud kitchens
+- `references/sectors/food-delivery-safety.md`: HungerStation/هنقرستيشن and other delivered meals, heat, delays, reheating, courier rules, poisoning reports. Read before judging a meal's safety; use its Quick answer and decision guide. Outdoor temperature, smell and arrival warmth cannot establish safety. Keep Saudi delivery requirements separate from consumer guidance and unknown handling history.
+- `references/sectors/real-estate.md`: REGA rules for listings, brokerage, leasing (Ejar), off-plan sales, non-Saudi ownership
+- `references/sectors/tourism-hospitality.md`: licensing, visas and operations for stays, tours, Umrah and Hajj, seasons
+- `references/sectors/fintech.md`: SAMA licensing, payments, BNPL, open banking, finance marketing
+- `references/sectors/capital-markets.md`: Tadawul, IPOs, foreign ownership caps, investing abroad, investment content
+- `references/sectors/healthcare.md`: regulators and licences for clinics, hospitals, telehealth, health apps
+- `references/sectors/education.md`: licensing for private schools, e-learning, edtech, testing
+- `references/sectors/logistics.md`: TGA delivery licences, drivers, couriers, fleets
+- `references/sectors/media.md`: media licences, podcasts, filming permits, films and games
 
 **Law and compliance**
-- `compliance/legal-system.md`: sources, in-force status, courts, Najiz, contracts, arbitration, AML, cyber, competition, copyright
-- `compliance/tax-einvoicing.md`: VAT, invoices, ZATCA e-invoicing
-- `compliance/data-protection.md`: PDPL, field privacy classes, data residency
-- `core/sources.md`: source precedence, claim labels, which authority to check
+- `references/compliance/legal-system.md`: sources, in-force status, courts, Najiz, contracts, arbitration, AML, cyber, competition, copyright
+- `references/compliance/tax-einvoicing.md`: VAT, invoices, ZATCA e-invoicing
+- `references/compliance/data-protection.md`: PDPL, field privacy classes, data residency
+- `references/core/sources.md`: source precedence, claim labels, which authority to check
 
 **Software**
-- `localization/digital-product-launch.md`: login, messaging, tracking consent, hosting, accessibility, app stores (read first for a new app)
-- `localization/developer-resources.md`: provider docs, Arabic NLP and models, fonts, test data, QA
-- `localization/arabic-ui.md`: RTL, bidi, digits, riyal sign, typography
-- `localization/search-and-discovery.md`: Arabic SEO, site search, app-store discovery, domains
-- `localization/forms-and-fields.md`: cross-field entry, validation, storage, masking
-- `localization/fields/*.md`: one field's shape (ID, contact, address, CR/VAT/IBAN, sector records, lists)
-- `localization/license-plates.md`: reading, entry, storage, ALPR
-- `scripts/README.md` (repo root): tested validators and normalisers
-- `core/tools.md`: live tools and MCP servers (Quran, hadith, poetry, Hijri, statistics, company and address data)
+- `references/localization/digital-product-launch.md`: login, messaging, tracking consent, hosting, accessibility, app stores (read first for a new app)
+- `references/localization/cloud-and-ai-providers.md`: choosing hosting and AI providers, in-Kingdom regions, cloud regulation, SDAIA AI guidance
+- `references/localization/developer-resources.md`: provider docs and APIs (payments, shipping, e-commerce platforms, accounting), Arabic NLP and models, fonts, test data, QA
+- `references/localization/arabic-ui.md`: RTL, bidi, digits, riyal sign, typography
+- `references/localization/search-and-discovery.md`: Arabic SEO, site search, app-store discovery, domains
+- `references/localization/forms-and-fields.md`: cross-field entry, validation, storage, masking
+- `references/localization/fields/identity.md`, `contact-and-address.md`, `business-and-money.md`, `sector-records.md`, `lists.md` (all in `references/localization/fields/`): one field's shape (ID, contact, address, CR/VAT/IBAN, sector records, option lists)
+- `references/localization/license-plates.md`: reading, entry, storage, ALPR
+- `scripts/README.md`: tested validators and normalisers. Check one value from the shell, e.g. `python3 -I -B scripts/saudi_fields.py iban SA0380000000608010167519` (JSON out; `--help` lists fields)
+- `references/core/tools.md`: live tools and MCP servers (Quran, hadith, poetry, Hijri, statistics, company and address data)
 
-**Examples** (`examples/*.md`): Ramadan campaign, landing page, sign-up flow, B2G letter, store policies, product brief.
-
-Tasks span files: a Ramadan campaign needs marketing, content-production, copywriting and calendar-time; a sign-up form needs forms-and-fields, arabic-ui and data-protection.
+**Examples**: `references/examples/ramadan-campaign.md`, `signup-flow.md`, `b2g-letter.md`, `landing-page.md`, `store-policies.md` (returns, privacy, terms), `product-brief.md` (all in `references/examples/`).
 
 ## Before delivering
 
-- Audience named, register matched, Arabic passed `language/arabic-slop.md`; titles and entity names checked or flagged.
+- Audience named, register matched, Arabic passed `references/language/arabic-slop.md`; titles and entity names checked or flagged.
 - Dates: Asia/Riyadh, Saudi week, prayer, Ramadan and Eid respected; announcement-dependent dates marked provisional.
-- Imagery, religious phrases and the flag pass `business/business-culture.md`. Quran, tafsir and hadith came from the MCP server and are cited. Content adapted from another market passes `business/cultural-differences.md`, with audience nationality and region named.
+- Imagery, religious phrases and the flag pass `references/business/business-culture.md`. Quran, tafsir and hadith came from the MCP server and are cited. Content adapted from another market passes `references/business/cultural-differences.md`, with audience nationality and region named.
 - Regulated figures carry **verify**; de facto, secondary and unverified rules keep their label. Law: legal information with citations (Arabic title, instrument with Hijri date, article), no lawyer persona (Law Practice Code Arts. 1, 18, 37, **verify**).
-- Software: consumer prices VAT-inclusive with the riyal sign (B2B ex-VAT only when clearly labelled, total shown before payment); digit variants accepted; each field matches `fields/*.md`; "not publicly documented" formats stay free text.
-- Official documents: status checked against the issuer's live record (Wathq, Najiz, MOFA, the CR QR code), each QR checked by its issuer's scheme, names and domains from `core/government-directory.md`.
+- Software: consumer prices VAT-inclusive with the riyal sign (B2B ex-VAT only when clearly labelled, total shown before payment); digit variants accepted; each field matches its `references/localization/fields/` file; "not publicly documented" formats stay free text.
+- Official documents: status checked against the issuer's live record (Wathq, Najiz, MOFA, the CR QR code), each QR checked by its issuer's scheme, names and domains from `references/core/government-directory.md`.
 - Investing or ownership: CMA licence of any named firm checked; foreign caps and pending CMA drafts dated and **verify**; no buy or sell calls without a licence.

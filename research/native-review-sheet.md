@@ -373,3 +373,17 @@ Source: [Saudi Arabic example](../references/sectors/food-delivery-safety.md#sau
 - Natural: ☐ yes ☐ no ☐ depends on region
 - Register right: ☐ yes ☐ no
 - Change to: ______________________
+
+
+## Added 13 Nov 2026 (review fixes)
+
+Same three questions for each.
+
+1. `references/language/dialects.md` Examples: «شكرًا لصبرك، المشكلة انحلّت، ولو احتجت أي شي ثاني، تواصل معنا.» (pronoun dropped). Natural?
+2. `references/language/communication-defaults.md` customer-service line: «…لو احتجت أي شي، أبشر، موجودين لك.» Natural?
+3. `references/language/dialects.md` pronoun rule: «حنّا» sounds Najdi, «إحنا» Hijazi or urban. Right?
+4. `references/language/dialects.md` Eastern Province line: diverse by community and family origin; «وايد» used by some speakers only. Right?
+5. `references/language/dialects.md` checklist: «جذي» and «شحالك» as Kuwaiti/Emirati markers; «شلون» also everyday Saudi. Right?
+6. `references/examples/ramadan-campaign.md` VO: «الطريق زحمة، والعزيمة عندك الليلة.» Natural?
+7. `references/examples/store-policies.md`: «حق فسخ العقد (الإرجاع خلال 7 أيام)» and «ما لا يشمله حق الفسخ» as consumer-facing headings. Clear to shoppers?
+8. `references/examples/signup-flow.md`: «جهة التحكم (المسؤول عن بياناتك)» in a privacy notice. Clear?

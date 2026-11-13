@@ -1,0 +1,19 @@
+# Sources: Data protection and residency
+
+Citations for `references/compliance/data-protection.md`. Open only to verify or cite a claim.
+
+Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud region status. Confirm compliance decisions with the official texts (SDAIA, NCA, SAMA Rulebook) and counsel.
+
+- PDPL text (SDAIA): https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL
+- Implementing Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2
+- SAMA Rulebook, Cloud Computing: https://rulebook.sama.gov.sa/en/343-cloud-computing-0
+- Transfer Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/RegulationonPersonalDataTransferOutsidetheKingdom ; English PDF: https://sdaia.gov.sa/Documents/RegulationonPersonalDataEN.pdf ; update announcement (SPA): https://spa.gov.sa/en/w2163905
+- SDAIA Standard Contractual Clauses: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/StandardContractualClauses
+- Controller registration rules: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/Rulesandguidelinesp2
+- NCA ECC-2:2024: https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf ; CCC: https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/
+- CST Cloud Computing Services Provisioning Regulations: https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1550 ; Cloud First Policy (October 2020): https://www.mcit.gov.sa/sites/default/files/cloud_policy_en.pdf ; February 2019 draft: https://www.mcit.gov.sa/sites/default/files/ksa_cloud_first_policy_en.pdf
+- Second sources: DLA Piper https://www.dlapiperdataprotection.com/index.html?c=SA&t=law ; Mayer Brown (2023, 2024); Latham & Watkins (2023).
+- Cloud regions: Google https://docs.cloud.google.com/docs/dammam-region-access ; Oracle https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm ; Microsoft (rechecked 26 Oct 2026: still November 2026) https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/ ; AWS https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia
+- **Unverified** or **secondary-only**: SAMA Cyber Security Framework details beyond cloud (**secondary-only**); NDMO classification and localization text (**unverified**); whether SDAIA has published an adequacy list; a move of competence to NDMO (**unverified**); the AWS region code and the Alibaba partner operator (**unverified**).
+
+- PDPL Art. 1(18)-(19) Arabic terms (secondary-only), checked 13 Nov 2026: https://www.argaam.com/ar/article/articledetail/id/1498349
