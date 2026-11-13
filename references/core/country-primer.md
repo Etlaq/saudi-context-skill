@@ -95,7 +95,7 @@ For figures, warnings and forecasts use the National Center for Meteorology (ncm
 
 Business implications (**inferred**):
 - Deliveries: cold chain for food and medicines in summer; rider heat breaks; delivery peaks move to the evening and late night.
-- Events and outdoor shoots: schedule October to April; summer events go indoors or late at night; keep rain and dust contingency days.
+- Events and outdoor shoots: schedule October to April; summer events go indoors or late at night; keep rain and dust contingency days. Permits, heat stress and weather triggers: `references/business/events.md`.
 - Outdoor ads: high sun and dust wash out fine detail and low contrast; summer footfall is in malls, not streets.
 - Seasons: many residents travel in the summer school holiday; domestic summer tourism goes to Taif, Abha and Al-Bahah (`references/business/marketing.md`).
 

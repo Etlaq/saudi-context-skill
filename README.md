@@ -30,7 +30,7 @@ The repo is private, so you need access and Git credentials.
 | | |
 |---|---|
 | ✍️ **Arabic** | Saudi register and dialects, copywriting, transcreation, poetry, voice-over, Quran and hadith citation |
-| 💼 **Business** | Marketing, sales, company setup, HR and Saudization, ownership, official documents |
+| 💼 **Business** | Marketing, sales, events and outdoor activations, company setup, HR and Saudization, ownership, official documents |
 | ⚖️ **Law and tax** | Courts and Najiz, contracts, VAT and ZATCA e-invoicing, PDPL |
 | 🏛️ **Government and daily life** | Ministries, Absher and Iqama services, Hijri calendar, holidays, Ramadan |
 | 💻 **Software** | RTL, riyal sign, form fields (ID, phone, IBAN, VAT), licence plates, Arabic SEO, cloud and AI providers |
