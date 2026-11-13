@@ -2,7 +2,7 @@
   <img src=".github/banner.png" alt="Najdi mud-brick towers joined by circuit lines" width="100%">
 </p>
 
-<h1 align="center">Saudi context</h1>
+<h1 align="center">Saudi context for AI Agents</h1>
 
 <p align="center">
   An <a href="https://agentskills.io">Agent Skill</a> that gives AI agents Saudi Arabia know-how,<br>
