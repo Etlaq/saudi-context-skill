@@ -25,6 +25,6 @@ E-commerce, consumer and franchise rules: MoC. Procurement: Ministry of Finance 
 
 - Government Tenders and Procurement Law (M/76, Decision 199) and Etimad, checked 13 Nov 2026: https://www.uqn.gov.sa/decisions-and-regulations/4001759 ; https://www.uqn.gov.sa/decisions-and-regulations/4001760
 
-- Etimad supplier registration (secondary-only) and bank-guarantee check, checked 13 Nov 2026: https://mof.gov.sa/w/-المالية-تطلق-خدمة-التحقق-من-الضمان-البنكي-عبر-منص… ; https://labeeb.ae/ar/saudi-arabia-ar/supplier-registration/
+- Etimad supplier registration (secondary-only) and bank-guarantee check, checked 13 Nov 2026: MoF announcement of Etimad bank-guarantee verification (search result, full URL not captured; search mof.gov.sa) ; https://labeeb.ae/ar/saudi-arabia-ar/supplier-registration/
 
 - E-Commerce Law Art. 13(1) «فسخ العقد» (secondary-only), checked 13 Nov 2026: https://www.alwatan.com.sa/article/1017355

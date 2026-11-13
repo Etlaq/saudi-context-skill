@@ -45,7 +45,7 @@ Ask the user when: the entity type is unknown; a foreign holder is involved (MIS
 ### The law and its dates
 Unless labelled: **verify**.
 - Companies Law: Royal Decree M/132 of 1/12/1443H (30 Jun 2022), in force 19 Jan 2023. Existing companies had two years to conform, to about 19 Jan 2025 (**inferred**); one law firm counts from 30 Dec 2022 (**secondary-only**).
-- The law leaves SAMA's and the CMA's powers intact, so banks, insurers and listed companies follow sector rules on ownership changes.
+- The law leaves sector regulators' powers intact (SAMA for banks, the Insurance Authority for insurers, the CMA for listed companies), so they follow sector rules on ownership changes.
 - SJSC governance (Art. 138): shareholders replace the general assemblies, and gaps are filled from JSC rules except listed articles. The English exclusion list looks garbled; check the Arabic.
 - SJSC articles state the number, classes and nominal value of shares, each class's rights, transfer rules and quorums (Art. 140). They list the matters that need unanimity (Art. 145(4)). Holders of ≥10% of voting shares can call a meeting on 5 days' notice (Art. 146). Disputes may go to arbitration (Art. 153).
 

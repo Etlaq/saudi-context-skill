@@ -64,3 +64,7 @@ Reference files (citations excluded, new cloud file included): 893,469 → 808,5
 ## Planned but not done
 
 Operator-duties move (S-IDs), de-duplication and checklist trim (low value, see above), model-list slimming, plate validator script, SKILL.md review-date bump (not a full review), FD1, FD4–FD8 and FD11–FD14 not re-run.
+
+## Codex review (gpt-6.1-sol, high effort)
+
+No P0/P1 blocking issues. Python 152 passed (3 skipped), Node 156 passed; a 4,840-case Python/JS differential check found no mismatches. Fixed: insurers split from SAMA in the cloud decision guide (Insurance Authority; requirements **unverified**) and in `company-ownership.md`; three truncated citation URLs restored or replaced; Art. 3(5) penalty labelled **secondary-only**; `marketing.md` no longer gives a province-wide Eastern Province voice.

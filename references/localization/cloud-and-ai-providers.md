@@ -20,7 +20,8 @@ Hosting and AI-provider choice for Saudi clients: CST cloud registration, in-Kin
 | Client / data | Hosting default | Check |
 |---|---|---|
 | Ministry, authority, government-owned company, CNI | In-Kingdom; Cloud First Policy level first; on commercial cloud, CST Class C for secret or top-secret data (class scope **secondary-only**) | Client's data classification; NCA ECC-2:2024 and CCC-2:2024; Cloud First Policy level (`references/compliance/data-protection.md`) |
-| Bank, insurer, finance company, payments (SAMA) | In-Kingdom public or hybrid cloud | SAMA approval before contract; outsourcing rules; ask SAMA or the client where backups and DR may sit (**unverified**) |
+| Bank, finance company, payments (SAMA) | In-Kingdom public or hybrid cloud | SAMA approval before contract; outsourcing rules; ask SAMA or the client where backups and DR may sit (**unverified**) |
+| Insurer (Insurance Authority, ia.gov.sa) | In-Kingdom (**inferred**) | The Insurance Authority now handles insurance approvals, and earlier SAMA-issued insurance rules stay in force until replaced (IA FAQ). Cloud and outsourcing requirements **unverified**: check IA before contracting |
 | Hospital, clinic, health app | In-Kingdom (**inferred**) | Client's MOH/NHIC obligations (**unverified**); PDPL sensitive-data rules |
 | Private B2C/B2B, no sector regulator | Any region with a PDPL transfer route; in-Kingdom if the buyer asks | Transfer record; sub-processors; AI API locations |
 | Vendor selling to any of the above | The buyer's rule, flowed down by contract | Tender cyber annex; questionnaire asks for CST class and NCA compliance |
