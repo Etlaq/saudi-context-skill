@@ -10,7 +10,7 @@ Planning, permitting and running events in Saudi Arabia: concerts, festivals, br
 - **Humid heat is worse than dry heat at the same reading.** Judge heat stress from temperature **and** humidity (heat index or WBGT), not air temperature. Jeddah and the Gulf coast on a summer night can be more dangerous than Riyadh at a higher temperature.
 - **Start times follow sunset and prayer, not the clock.** Doors open after Maghrib in hot months; plan Maghrib and Isha breaks or prayer areas into the run of show (`references/core/calendar-time.md`).
 - **Permits come before promotion.** A public entertainment event needs a GEA permit and a conference needs a SCEGA licence. SCEGA's rules ban advertising before the licence is issued and require the licence number on adverts (**secondary-only**). Add municipal (Balady), Civil Defence, Traffic and MOH approvals; lead times run to weeks.
-- **Crew are covered by the midday work ban.** Setup and breakdown crews may not work in direct sun 12:00–15:00 from 15 June to 15 September (2026 dates; recheck each year in `references/business/operations.md`).
+- **Crew are covered by the midday work ban.** Setup and breakdown crews may not work in direct sun 12:00–15:00 from 15 June to 15 September (private sector; 2026 dates per HRSD; recheck each year in `references/business/operations.md`).
 - **Every outdoor plan has a written weather trigger:** who decides, at what NCM alert or reading, and what happens (delay, shelter, move indoors, cancel).
 - ⚠️ **Alcohol is not allowed at events in Saudi Arabia.** Never plan, serve, sponsor or advertise it.
 
@@ -19,14 +19,14 @@ Planning, permitting and running events in Saudi Arabia: concerts, festivals, br
 | Situation | Do this |
 |---|---|
 | Choosing a month | Outdoors: October to April for most cities. Summer: indoors, late night, or Abha, Al-Bahah or Taif. Then check Ramadan, Eid, Hajj and the big-event calendar for clashes. |
-| Choosing an hour | Hot months: after Maghrib; avoid 10:00–16:00 for crowds standing in sun. Winter desert, north and highlands: early evening, with heating for late hours. |
+| Choosing an hour | Hot months: after Maghrib; no open-air start before Maghrib; avoid 10:00–16:00 even for setup in sun. Winter desert, north and highlands: early evening, with heating for late hours. |
 | Coastal city in summer (Jeddah, Dammam, Khobar, Jubail) | Indoors, or a night event with shade, misting, cooling zones and medical cover sized for heat illness. Use the heat index, not the temperature. |
 | Desert or north in winter (AlUla, Tabuk, Hail, NEOM area) | Plan for cold nights near freezing (Tabuk mean January low about 3°C, **secondary-only**); heaters, blankets, warm drinks, and staff kit. |
-| November to April anywhere, especially Jeddah, Makkah, Asir and wadis | Flash-flood plan: no venue in a wadi bed or low-lying lot; drainage and access checked; watch NCM orange and red alerts. |
+| November to April anywhere (Asir and Abha also July–August), especially Jeddah, Makkah and wadis | Flash-flood plan: no venue in a wadi bed or low-lying lot; drainage and access checked; watch NCM orange and red alerts. |
 | Spring to early summer | Dust plan: wind limits for stages, tents, screens and drones; a stop rule for visibility; masks and eye wash at first aid. |
 | Public entertainment event (concert, festival, show) | GEA permit (Entertainment Portal, «بوابة الترفيه», **secondary-only**) plus the municipal, Civil Defence and MOH tracks below. |
 | Conference or exhibition | SCEGA licence through a licensed organiser; a trade exhibition attached to a conference needs its own licence; exhibitions only in licensed halls (**secondary-only**). Imported exhibits: ZATCA's event notice e-service. |
-| Private, invitation-only event (wedding, company party) | The new entertainment law excludes private events not open to the public (Art. 4(2), not yet in force). Venue licences, Civil Defence and municipal rules still apply. |
+| Private, invitation-only event (wedding, company party) | The new entertainment law excludes private events not open to the public (Art. 4(2); applies once the law is in force, about 13 or 30 December 2026, **verify**). Venue licences, Civil Defence and municipal rules still apply. |
 | Event inside a mall, hotel or hall | The venue's licence and Civil Defence approval cover the building, not your event; still file the event on Balady. |
 | Expected attendance above 5,000 | Crowd-management company contract and an injury-treatment medical team are required (MOMAH). Size medical cover with MOH's table below. |
 
@@ -43,7 +43,7 @@ Check each authority's current page; steps and platforms change.
 - **SCEGA (Saudi Conventions and Exhibitions General Authority)** licenses conferences and exhibitions. Platform name and lead time: **unverified**; check scega.gov.sa.
 - **Municipality (Balady service «تصريح موقع إقامة فعالية»)** under MOMAH's 2024 requirements for event sites and temporary seasonal markets:
   - Applicant: a Saudi national or licensed foreign investor with a CR that allows event organising.
-  - Needs: site plan from an accredited engineering office, **Civil Defence approval**, **Traffic approval**, the supervising body's approval, title or lease, and a crowd-management contract above 5,000 attendees.
+  - Needs: site plan from an accredited engineering office, **Civil Defence approval**, **Traffic approval**, the supervising body's approval, title or lease, and a crowd-management contract and an injury-treatment medical team above 5,000 attendees (the medical team also whenever there are amusement rides).
   - Limits: a temporary event licence runs at most 180 days and temporary stages at most 30 days, neither renewable.
   - Site rules: fire safety per Saudi Building Code SBC 801, checked by a Civil Defence-accredited engineering office; at least 25% of the area left for circulation and seating; separate men's and women's toilets, 1 per 200 men and 1 per 150 women (portable allowed); first-aid box; CCTV to MOI specification; e-payment at outlets; licence QR code on display; waste removed afterwards.
 - **Civil Defence (998.gov.sa).** The Salamah portal issues the establishment safety licence, not an event permit. No specific Civil Defence regulation for tents or outdoor temporary events was found (**unverified** whether one exists); the event route is the MOMAH approval above. Mandatory third-party insurance for crowded and high-risk activities, including entertainment, is being phased in as a Civil Defence licence condition (**secondary-only**; check scope and dates with the Insurance Authority).
@@ -72,7 +72,7 @@ Typical summer conditions (monthly means, **secondary-only**: NOAA/WMO 1991–20
 - **Early-warning levels** (ncm.gov.sa/en/early-warning), by governorate:
   - **Yellow:** an area may be affected.
   - **Orange:** an area is affected; take care.
-  - **Red:** severe weather or floods; follow Civil Defence instructions.
+  - **Red:** severe weather or floods; follow Civil Defence instructions, and tell attendees in Arabic and English through every channel.
 - Phenomena include heavy rain, high winds and raised dust. Heat alerts are reported in the press; whether high temperature is a standard EWS type is **unverified**.
 - The public gets forecasts and alerts through NCM's Anwaa app («أنواء»).
 - **There is no open API.** NCM's Direct API Integration, the MeteoKSA platform (10-day forecasts, warning dashboard, 1.6 km model), historical weather data and climatic studies are paid services for entities with a CR (contact via ncm.gov.sa). Public climate data is limited to seasonal ranges and annual station means for 1985–2019.
@@ -108,7 +108,7 @@ Typical summer conditions (monthly means, **secondary-only**: NOAA/WMO 1991–20
 
 - Religious and public calendar: Ramadan, Eid al-Fitr, Eid al-Adha, Hajj season, National Day (23 September), Founding Day (22 February), school holidays: `references/core/calendar-time.md`. In Ramadan, events move after iftar and run late. Hajj season restricts Makkah, and tightens Jeddah and Madinah logistics: `references/sectors/tourism-hospitality.md`.
 - Big recurring events take venues, hotels, suppliers and road capacity. Typical months (**general knowledge**; recheck each year, schedules move):
-  - Riyadh Season: October to March (2026 opened 21 October).
+  - Riyadh Season: roughly October to March (2026 announced to start 21 October for about 10 weeks, **verify**; `references/sectors/tourism-hospitality.md`).
   - Diriyah Season: winter.
   - Jeddah Season: summer.
   - Saudi Cup: February (2027: 5–6 February).
@@ -126,7 +126,7 @@ Typical summer conditions (monthly means, **secondary-only**: NOAA/WMO 1991–20
   - Classrooms, training, workshops and closed sessions: plan for separation, either separate sessions for men and women or a divider down the middle of the seating.
   - Public outdoor events, forums and markets: open to everyone; don't plan segregation. Public-place conduct rules still apply.
   - Toilets: separate men's and women's facilities in every setting (MOMAH, official).
-- ⚠️ Alcohol is not allowed at events: never plan, serve, sponsor or advertise it, including in sponsor branding and attendee notices.
+- ⚠️ Alcohol is not allowed at events: never plan, serve, sponsor or advertise it, including in sponsor branding and attendee notices. Offer an alcohol-free toast instead: gahwa, dates or juice (`references/business/cultural-differences.md`).
 - Prayer areas for men and women, and timing around prayers: `references/core/islam-in-practice.md`.
 
 ### Building an event-planning tool

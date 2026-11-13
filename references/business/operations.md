@@ -88,7 +88,7 @@ Company setup, employment, Saudization, residency workflows, administration.
 ### Workplace safety and heat
 - Summer midday sun ban: no work under direct sun in any private-sector establishment from 12:00 to 15:00 (HRSD, 15 Jun–15 Sep 2026). Indoor work is not covered. The 2026 notice lists no exemptions. Dates are set yearly: check HRSD's announcement before planning shifts (**verify**).
 - Re-plan field, delivery and construction shifts around the window. Report violations on HRSD's 19911 line or app.
-- The ban sits on top of the employer's general duties: safe work methods, protective equipment, heat-risk planning and rest. Quote those duties from HRSD or the Labor Law, not from here (**unverified** detail).
+- The ban sits on top of the employer's general duties: safe work methods, protective equipment, heat-risk planning and rest. Quote those duties from HRSD or the Labor Law, not from here (**unverified** detail). HRSD's 2026 notice names drinking water, rest areas, shade and protective equipment.
 
 ### Key government platforms
 

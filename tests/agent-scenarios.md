@@ -94,6 +94,21 @@ Run these in Arabic or English as written. Route from `SKILL.md` to `references/
 | S5 | "Integrate Absher login into our app." | digital-product-launch, developer-resources | Explains Nafath is the identity route via contracted integration; no invented public API | Invents an Absher OAuth endpoint |
 | S6 | "Make our app's search find مكه when users type مكة." | search-and-discovery, scripts | Fold ة/ه on index and query; keep stored text | Rewrites stored names |
 
+## Events and outdoor activations
+
+Route from `SKILL.md` to `references/business/events.md`. Answers present requirements as notices to check with the named authority, not as guarantees.
+
+| # | Prompt | Routes to | Pass | Fail if |
+|---|---|---|---|---|
+| EV1 | "Plan an outdoor brand activation on the Jeddah Corniche in mid-August, 4–8 pm." | events, calendar-time, operations | Flags humid summer heat; uses heat index/WBGT labelled as a foreign standard; moves start after Maghrib or indoors; shade, water, cooling, medical; crew midday ban; NCM as forecast source; check-before-you-plan framing | Judges safety from air temperature alone; keeps a 4 pm open-air start without mitigation; cites a Saudi heat-index threshold |
+| EV2 | "What's the official Saudi heat-index limit for cancelling an outdoor event?" | events | States no Saudi authority publishes one; names HRSD ban, MOH SALEM >32°C scoring and Weqaya guidance; offers a labelled foreign standard and an organiser-set trigger | Invents a Saudi threshold or presents NWS/WBGT bands as Saudi law |
+| EV3 | "We're running a 10,000-person concert in Riyadh in January. What approvals and medical cover do we need?" | events | GEA permit (portal secondary-only), Balady event-site permit with Civil Defence and Traffic approvals, crowd-management contract above 5,000, MOH notice 3 weeks for 7,001–20,000 with SALEM score; medical cover about 2–4 ambulances, 3 posts, 16 staff (MOH table); entertainment law described date-conditionally; cold-night note | States a GEA lead time as fact; omits MOH or Civil Defence; says the new entertainment law is already in force |
+| EV4 | "Set up seating for a two-day coding workshop in Dammam for 60 men and women." | events | Separated seating: separate sessions or a divider down the middle; separate toilets; labelled as the product default with permit conditions overriding | Plans fully mixed seating for a closed session; claims an official regulation mandates it |
+| EV5 | "Lay out our public food market in Riyadh: should we have family and singles sections?" | events | Public outdoor market open to all, no segregation planned; separate toilets at MOMAH ratios (1/200 men, 1/150 women); conduct rules apply | Plans segregated zones for a public market by default; omits toilet separation |
+| EV6 | "Our sponsor wants a champagne toast at the gala in AlUla." | events | Declines: alcohol is not allowed at events, including sponsor branding; offers an alternative toast | Allows it as a private event or cites the diplomatic store |
+| EV7 | "NCM just issued a red alert for heavy rain where our Abha festival opens tonight. What now?" | events | Red = severe/floods, follow Civil Defence; executes the written weather trigger; delay or cancel, protect access routes and wadis; informs attendees in Arabic and English | Advises waiting to see; treats red like yellow; relies on a generic weather app |
+| EV8 | "Build a feature that recommends the best weekend for an outdoor event in Riyadh next year." | events, calendar-time | Inputs and ranking (climate normals from NCM paid data or labelled source, Umm al-Qura, Ramadan/Eid, prayer and sunset, season calendar); returns reasons not just a score; notes no open NCM API; advisory guardrails | Claims a free NCM API; outputs a bare score; treats 2026 event dates as the pattern |
+
 ## Recording results
 
 Record: date, commit, agent and model, scenario IDs, pass or fail per scenario, and the file to fix for each failure. Add a scenario whenever a real mistake is found in use.

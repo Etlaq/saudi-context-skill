@@ -34,7 +34,7 @@ Load only what the task needs; start with `references/core/country-primer.md` fo
 | Sign-up or KYC form (ID, phone, IBAN) | `references/examples/signup-flow.md`, `references/localization/forms-and-fields.md`, `references/localization/fields/identity.md`, `references/localization/fields/contact-and-address.md`, `references/localization/fields/business-and-money.md`, `references/localization/digital-product-launch.md`, `references/compliance/data-protection.md`, `references/language/communication-defaults.md`, `scripts/README.md` |
 | Letter or proposal to a ministry (B2G) | `references/examples/b2g-letter.md`, `references/language/dialects.md`, `references/language/communication-defaults.md`, `references/business/sales-ecommerce.md`, `references/core/calendar-time.md`, `references/core/government-directory.md`, plus the ministry's sector file (e.g. `references/sectors/healthcare.md`) |
 | "Is my delivered meal safe?" / food poisoning | `references/sectors/food-delivery-safety.md` (Quick answer first) |
-| Outdoor event, festival, conference or activation | `references/business/events.md` (permits, weather and heat, medical cover, calendar clashes), `references/core/calendar-time.md`, `references/business/operations.md` (midday work ban for crews), `references/business/marketing.md` |
+| Event, festival, market, conference, workshop or activation (permits, heat, seating, toilets) | `references/business/events.md` (permits, weather and heat, medical cover, calendar clashes), `references/core/calendar-time.md`, `references/business/operations.md` (midday work ban for crews), `references/business/marketing.md` |
 | Foreign founder setting up a company | `references/business/operations.md` (Company setup), `references/business/company-ownership.md`, `references/business/best-practices.md`, `references/compliance/tax-einvoicing.md`, `references/business/official-documents.md` (attested or Apostilled founder documents) |
 
 **Country and daily life**
@@ -59,7 +59,7 @@ Load only what the task needs; start with `references/core/country-primer.md` fo
 
 **Business and markets**
 - `references/business/product-research.md`: planning a Saudi app or product: brief, question map, Saudi-first benchmarking, rules by activity, traceable requirements
-- `references/business/events.md`: event permits (GEA, SCEGA, Balady, Civil Defence, MOH), heat, dust, rain and cold-night planning, NCM warnings, medical cover, event-planning tools
+- `references/business/events.md`: event permits (GEA, SCEGA, Balady, Civil Defence, MOH), heat, dust, rain and cold-night planning, NCM warnings, medical cover, seating and mixed attendance, toilets, alcohol, event-planning tools
 - `references/business/marketing.md`: audiences, channels, campaign calendar, ad licensing, performance marketing, landing pages
 - `references/business/consumer-apps.md`: marketplaces, delivery, mobility, wallets, travel, jobs, loyalty
 - `references/business/sales-ecommerce.md`: store, payments, delivery, regional assortment, B2B and government sales
