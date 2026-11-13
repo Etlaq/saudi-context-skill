@@ -30,6 +30,7 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 - Time and calendar: Asia/Riyadh, Saudi week, Hijri (Umm al-Qura), holidays, Ramadan, Eid, prayer times, date storage.
 - Localization: RTL, bidi, digits, the riyal sign, typography, UI copy mechanics; forms and fields (entry, storage, validation, masking, per-field shapes and option lists); vehicle plates (the 17-letter mapping, reading order, plate form and storage).
 - Developer resources: provider documentation, Arabic tooling, fonts, synthetic fixtures and localisation QA; Arabic speech technology (ASR and TTS vendors, evaluation recipe, voice-cloning consent); dated Arabic-model landscape with evidence and hosting limits.
+- Cloud and AI providers: CST cloud classes, in-Kingdom regions and their status, AI services with local processing, SDAIA AI rules; developer APIs for shipping, Salla and Zid, and accounting SaaS.
 - Digital products: website and app launch (login, messaging, tracking consent, hosting, accessibility, app stores), Arabic SEO and site search, domains.
 - Compliance: VAT, ZATCA e-invoicing; PDPL, field privacy classes, data residency.
 - Legal system and documents: sources of law, in-force checks, courts and Najiz, contract drafting, arbitration, the compliance map; government directory; official documents, attestation and Apostille.
@@ -61,7 +62,7 @@ The skill is guidance plus small reference scripts (`scripts/`, Python and JavaS
 
 ## Conventions
 
-- Core reference files use the same sections: Defaults, Decision guide, Core knowledge, Check before delivering, Sources (which opens with where to verify); examples and a few short references use a lighter structure. Facts are as of 2026.
+- Core reference files use the same sections: Defaults, Decision guide, Core knowledge, Check before delivering, Sources (a pointer to the file's citations in `references/citations/<same path>`); examples and a few short references use a lighter structure. Facts are as of 2026.
 - Each rule has one owner file; other files point to it.
 - Claims keep their label wherever they are repeated. `references/core/sources.md` defines the full set: verify, unverified, secondary-only, inferred, de facto, product default, not publicly documented, general knowledge, and the copy tags [verify] and [verify meter].
 - Sample copy is illustrative; hard legal and format rules are stated as such.

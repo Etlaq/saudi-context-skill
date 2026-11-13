@@ -8,7 +8,7 @@ Electricity, water and district cooling for business premises: regulators, suppl
   - Saudi Energy Company (se.com.sa, renamed from Saudi Electricity Company in 2026) distributes and retails electricity in most of the Kingdom.
   - Marafiq serves the Jubail, Yanbu, Jazan and Ras Al Khair industrial cities.
   - MODON industrial cities bill their own water/utilities.
-- Electricity is regulated by the Saudi Electricity Regulatory Authority (SERA). Water is regulated by the Ministry of Environment, Water and Agriculture (MEWA); the National Water Company (NWC) is the main retailer and the Saudi Water Authority (SWA, ex-SWCC) the producer.
+- Electricity is regulated by the Saudi Electricity Regulatory Authority (SERA). Water services are regulated by the Saudi Water Authority (SWA, ex-SWCC; Council of Ministers Decision 918, 1445H), linked to the Minister of Environment, Water and Agriculture; the National Water Company (NWC) is the main retailer. How water policy is split between MEWA and SWA is **unverified**.
 - Prices below are in halala per kWh or SAR and exclude VAT (15%), which providers add to the bill.
 - The tariff category follows the premise's licensed activity, not the tenant's description. When taking over a premise, check the classification on an existing bill.
 - Treat portal calculators and service listings as pointers, not as proof of eligibility or final amounts.
@@ -30,7 +30,7 @@ Electricity, water and district cooling for business premises: regulators, suppl
 - SERA regulates electricity services: generation, cogeneration, transmission, distribution, trading, retail, the principal-buyer activity and district cooling. Older documents say ECRA or WERA; it is the same body.
   - 2001: created as the Electricity and Cogeneration Regulatory Authority (ECRA).
   - Council of Ministers Decision 263 (14 Jumada I 1442 / Dec 2020): renamed the Water and Electricity Regulatory Authority (WERA).
-  - Council of Ministers Decision 918 (announced 7 May 2024): renamed SERA, with water split out. SWCC became the Saudi Water Authority, and water-service regulation stayed with MEWA under the 1441H Water Law.
+  - Council of Ministers Decision 918 (announced 7 May 2024): renamed SERA, with water split out. SWCC became the Saudi Water Authority «لتكون الجهة المنظِّمة لأنشطة خدمات المياه» (swa.gov.sa).
 - Tariff changes go through the Governance Guide for Amending Energy and Water Product Prices (Royal Order 48790 of 24/9/1439H). Providers announce them and SERA publishes them; SERA's organization instrument routes tariff approval through that guide.
 - Saudi Energy Company (se.com.sa) is the main distributor/retailer. It announced the 2027 tariff adjustment on 24 October 2026. The Saudi Power Procurement Company (SPPC) is the licensed principal buyer for generation and does not bill business end-users.
 - Marafiq is the power and water utility for the Jubail and Yanbu industrial cities, Jazan City for Primary and Downstream Industries and Ras Al Khair (water). It publishes its own tariffs (last change effective 7 December 2025 on its site, **verify** per service).
@@ -112,16 +112,4 @@ Breaker bands for the fixed tariff: 20 to under 100 A, 100 to under 200 A, 200 t
 
 ## Sources
 
-All links read 26 Oct 2026.
-
-- SERA consumption tariff (current, valid to 31 Dec 2026): https://www.sera.gov.sa/en/consumer/electric-tariff/electric-tariff-categories/consumption-tariff (page last update 25 Oct 2026).
-- SERA amended consumption and fixed tariff (from 1 Jan 2027): https://www.sera.gov.sa/en/consumer/electric-tariff/electric-tariff-categories/consumption-tariff-and-fixed-tariff
-- Saudi Energy tariff-adjustment announcement, 24 Oct 2026: https://www.se.com.sa/en/News/CorporateNews/CorporateNews55/ and SPA https://www.spa.gov.sa/w2709800
-- SERA news on the WERA → SERA rename (Cabinet approval, 7 May 2024): https://sera.gov.sa/en/media-center/news/news-48 ; Council of Ministers Decision 918 text via https://decreesa.com/p/503201/ and the BoE organization instrument https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/36ccdf4a-396d-48aa-8231-acb0009c3cbd/1
-- SERA connection-fee schedule: https://www.sera.gov.sa/ar/consumer/electric-tariff/electric-tariff-categories/connection-fee-for-electrical-service
-- SERA connection-charge calculator (National Platform listing): https://my.gov.sa/en/services/2697135
-- Renewable-energy self-consumption framework (consultation page hosting the adopted framework): https://istitlaa.ncc.gov.sa/ar/Energy/ecra/RenewableEnergyGenerationSelfConsumption/Pages/default.aspx ; SERA awareness announcement on the framework amendments: https://sera.gov.sa/ar/media%20center/awareness%20campaigns/announcement%20of%20amendments%20to%20the%20renewable%20energy%20regulatory%20framework%20for%20self-consumption
-- Shamsi solar qualification platform: https://shamsi.gov.sa/en (linked from SERA).
-- NWC adjusted water and wastewater tariff page: https://www.nwc.com.sa/EN/pages/adujstedwaterandwastewaterservicesrate.aspx ; SPA announcement https://www.spa.gov.sa/en/N2709804 (English) and https://www.spa.gov.sa/N2709803 (Arabic), 25 Oct 2026.
-- SERA mandate and district-cooling scope: https://www.sera.gov.sa/en and National Platform agency page https://my.gov.sa/en/agencies/17591 ; District Cooling Supply Code PDF https://sera.gov.sa/-/media/e0654c6bdfeb4df5b95484abb5c5a971.ashx ; National Platform district-cooling service https://my.gov.sa/en/services/349077
-- Marafiq company and tariff pages: https://marafiq.com.sa/
+Citations: `references/citations/business/energy-utilities.md`. Open only to verify or cite a claim.

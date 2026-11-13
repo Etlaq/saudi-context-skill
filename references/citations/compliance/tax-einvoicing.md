@@ -1,0 +1,20 @@
+# Sources: Tax and e-invoicing (ZATCA)
+
+Citations for `references/compliance/tax-einvoicing.md`. Open only to verify or cite a claim.
+
+Check rates, wave thresholds and technical specs each time against ZATCA's e-invoicing regulations, XML and security standards, roll-out page, developer portal, SDK and sandbox.
+
+- ZATCA e-invoicing (Fatoora): https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx ; roll-out phases: https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx ; Wave 25, Arabic (controlling wording): https://zatca.gov.sa/ar/MediaCenter/News/Pages/Wave25-E-invoicing.aspx ; English (deadline wording differs): https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx
+- E-Invoicing Detailed Guidelines: https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf
+- XML Implementation Standard v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf ; Security Features Standards v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_Security_Features_Implementation_Standards_vF.pdf
+- VAT Implementing Regulations (English, unofficial translation): https://zatca.gov.sa/en/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law_EN.pdf ; ZATCA VAT: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+- Developer portal and SDK: https://sandbox.zatca.gov.sa
+- Capital gains: CMA FAQs https://cma.gov.sa/en/RulesRegulations/FAQ/Pages/FAQs.aspx ; ZATCA guide https://www.zatca.gov.sa/en/MediaCenter/Publications/Documents/Income%20tax%20on%20capital%20gains%20from%20restructuring%20events.pdf ; archived FAQ 54 https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=Tax-FAQs-54
+- Zakat: ZATCA FAQ archive (day-count rule): https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx ; ZATCA rules and regulations: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+- ZATCA provider directory and its limitations: https://www.zatca.gov.sa/ar/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx
+- ZATCA excise FAQ, including the 2026 sweetened-drink tiers: https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?cat=4
+- Second sources: PwC tax summaries (rate history); EY and KPMG (Wave 25).
+- VAT registration thresholds: https://zatca.gov.sa/en/eServices/Pages/eServices-002.aspx
+- **Unverified** or **secondary-only**: VAT rate history (**secondary-only**); waves 1–23 thresholds and dates (**secondary-only** or **unverified**); penalty amounts, reportedly SAR 5,000–50,000 per violation (**secondary-only**); the article number for record retention (**unverified**); QR tag 9's official wording is garbled in ZATCA's text.
+
+- ZATCA Waves 24 and 25, checked 13 Nov 2026: https://zatca.gov.sa/en/Pages/news-1426.aspx ; https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx

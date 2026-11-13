@@ -9,13 +9,62 @@ python3 -I -B scripts/saudi_fields.py --test
 node scripts/saudi-fields.mjs --test
 ```
 
+## Command line
+
+Both twins validate or normalise one value from the shell and print the function's result as **one JSON object** on stdout, with no spaces between tokens. The two twins print the same bytes. Usage errors go to stderr.
+
+```sh
+python3 -I -B scripts/saudi_fields.py <field> <value> [--flags]
+node scripts/saudi-fields.mjs <field> <value> [--flags]
+python3 -I -B scripts/saudi_fields.py --help    # fields, flags, examples, exit codes
+```
+
+| Field | Calls | Flags | Example value |
+|---|---|---|---|
+| `national-id` | `national_id` / `nationalId` | `--citizen-only` | `1000000008` |
+| `mobile` | `mobile` | none | `'050 123 4567'` |
+| `vat` | `vat_number` / `vatNumber` | none | `300000000000003` |
+| `unified-number` | `unified_number` / `unifiedNumber` | `--legacy-cr`, `--relax-length` | `7001234567` |
+| `iban` | `iban` | none | `'SA03 8000 0000 6080 1016 7519'` |
+| `amount` | `parse_amount` / `parseAmount` | none | `'1,234.50'` |
+| `search` | `arabic_search_normalize` / `arabicSearchNormalize` | `--stem` (light stemming), `--keep-hamza` (keeps ؤ/ئ) | `'والمدينة بالرياض' --stem` |
+| `digits` | `normalize_digits` / `normalizeDigits` | `--strip-spaces-dashes` | `'٠٥٠ ١٢٣ ٤٥٦٧'` |
+| `hijri` | `gregorian_to_hijri` / `gregorianToHijri` | none | `2026-10-19` |
+
+Output details:
+
+- `amount` prints `halalas` as a **string** (`"halalas":"123450"`) in both twins, because JSON numbers lose precision above 2^53 and JS `JSON.stringify` cannot serialise a `BigInt`.
+- `search` and `digits` return plain strings, so the CLI wraps them as `{"ok":true,"value":"..."}`.
+- `hijri` accepts only `YYYY-MM-DD` (any digit set, outer whitespace trimmed); any other shape is `date.invalid`. JS uses the default ICU bounds (1300–1600 AH). Python returns `date.converter_missing` when `hijridate` is not installed, so the twins only agree on `hijri` when it is installed, and even then the tables can differ (see the caveats).
+- The value is always the second argument, even when it starts with `-` (`amount -5` gives `amount.format`). An empty string is a value (`*.required`, exit 1). Every other argument must be a flag listed for that field.
+
+Exit codes:
+
+| Code | Meaning |
+|---|---|
+| 0 | `ok` is true. `national-id` with the soft `id.checksum` warning (Luhn failed) also exits 0; read `luhn_ok`. |
+| 1 | Invalid value: `ok` is false; read `error_key`. A `mobile` in state `partial` counts as invalid. Python `date.converter_missing` also exits 1. |
+| 2 | Usage error: unknown field, unknown flag, or missing value. No arguments prints the usage to stderr and exits 2; `--help`/`-h` prints it to stdout and exits 0. |
+
+```sh
+$ python3 -I -B scripts/saudi_fields.py mobile 920033360; echo $?
+{"ok":false,"state":"invalid","e164":null,"error_key":"phone.not_mobile"}
+1
+$ node scripts/saudi-fields.mjs amount '90,071,992,547,409.93'
+{"ok":true,"error_key":null,"halalas":"9007199254740993"}
+$ node scripts/saudi-fields.mjs search 'والمدينة بالرياض' --stem
+{"ok":true,"value":"مدينه رياض"}
+```
+
+The JS module runs its CLI only when executed directly; importing it has no side effects.
+
 ## Functions
 
 | Python / JS | What it does | Implements |
 |---|---|---|
 | `normalize_digits` / `normalizeDigits` | Converts Arabic-Indic (U+0660–0669) and Persian (U+06F0–06F9) digits to ASCII. Strips the bidi marks U+200E, U+200F, U+061C and U+2066–2069. Optionally removes whitespace (the shared set below) and dashes (`-`, U+2010–2015, U+2212). `null`/`None`/`undefined` count as an empty string. | `../references/localization/arabic-ui.md`, `../references/localization/fields/identity.md` |
 | `national_id` / `nationalId` | Checks the shape `^[12][0-9]{9}$`; a value with U+202A–202E gets `id.format`. Returns `kind` (`citizen` or `resident`) from the first digit, plus `luhn_ok`. Visitor, pilgrim and entity numbers get `id.kind`; the optional citizen-only mode returns `id.citizen_only`. | `../references/localization/fields/identity.md` |
-| `mobile` | Normalises a mobile number to E.164 `+9665XXXXXXXX`. Accepts `05…`, `5…`, `966…`, `+966…`, `00966…` and `+966 05…`, with any digit set and separators, and strips a leading pasted label. A value with U+202A–202E anywhere is `invalid` / `phone.format`, checked before the label is stripped. Returns a `state`: `partial`, `complete` or `invalid`. | `../references/localization/fields/contact-and-address.md`, `../references/localization/forms-and-fields.md` (Dynamic inputs) |
+| `mobile` | Normalises a mobile number to E.164 `+9665XXXXXXXX`. Accepts `05…`, `5…`, `966…`, `+966…`, `00966…` and `+966 05…`, with any digit set and separators, and strips a leading pasted label. A value with U+202A–202E anywhere is `invalid` / `phone.format`, checked before the label is stripped. Returns a `state`: `partial`, `complete` or `invalid`. Saudi numbers that are not mobiles are `invalid` / `phone.not_mobile`: landlines (`011…`, `+966 11…`), 800 toll-free and 920 unified numbers (`920033360`, also `+966 920…`). A bare `920…` is read as a Saudi unified number, not as Pakistan (+92); `+92…` and `0092…` stay `phone.country`. | `../references/localization/fields/contact-and-address.md`, `../references/localization/forms-and-fields.md` (Dynamic inputs) |
 | `vat_number` / `vatNumber` | Checks the shape `^3[0-9]{13}3$`. Sets the informational flag `vat_group` when the 11th digit is `1`. | `../references/localization/fields/business-and-money.md` |
 | `unified_number` / `unifiedNumber` | Checks the shape `^7[0-9]{9}$`. Options: accept a legacy 10-digit CR number, or relax the length to 9 digits. | `../references/localization/fields/business-and-money.md` |
 | `iban` | Checks for 24 characters matching `^SA[0-9]{4}[A-Z0-9]{18}$` with recalculated ISO 13616 mod-97 check digits. Remainder-1 aliases with check digits `00`, `01` or `99` are rejected. Extracts the bank code and looks up the bank name from the optional map. | `../references/localization/fields/business-and-money.md` |
@@ -31,7 +80,7 @@ node scripts/saudi-fields.mjs --test
 - **Lengths count code points** in both twins, so an astral character is one character.
 - **Arguments to the Gregorian-to-Hijri helpers** must be finite integers (year 1–9999, month 1–12, day 1–31), and must form a real Gregorian date, checked even when the optional Python converter is absent; anything else, including `2026.5` and booleans, returns `date.invalid`. Python also accepts an integral float such as `2026.0`, which JS cannot tell apart from `2026`.
 
-Validators return **message keys**, not text, for example `id.checksum`, `phone.incomplete`, `iban.checksum`, `amount.grouping` or `amount.too_long`. The UI looks up the wording for the current language (`../references/localization/forms-and-fields.md`, Wiring).
+Validators return **message keys**, not text, for example `id.checksum`, `phone.incomplete`, `phone.not_mobile`, `iban.checksum`, `amount.grouping` or `amount.too_long`. The UI looks up the wording for the current language (`../references/localization/forms-and-fields.md`, Wiring).
 
 ## Caveats carried from the references
 
@@ -42,7 +91,7 @@ Validators return **message keys**, not text, for example `id.checksum`, `phone.
 - **Hijri converter bounds differ:** ICU covers 1300–1600 AH (older builds 1318–1480, and ICU silently falls back to the arithmetic calendar outside its table), while `hijridate` covers 1343–1500 AH. Pin one converter and table version for canonical dates, or convert through one backend service. A pipeline using both must at least reject anything outside 1343–1500; pass `{minYear: 1343, maxYear: 1500}` to JS. This bounds check does not establish date parity. A local audit on 24 October 2026 found 758 differences in 1,931 sampled dates between ICU 78.3 and `hijridate` 2.6.0. For 2029-08-17, ICU returned 1451-04-06 and `hijridate` returned 1451-04-07. The self-tests check each implementation's vectors, not full cross-converter equivalence.
 - **Choices the references leave open**, decided here and marked in the code:
   - `parse_amount` rejects a sign, a leading `.5`, a trailing `.` and space grouping.
-  - Light stemming needs at least 3 letters to remain (`STEM_MIN_REMAINDER`).
+  - Light stemming strips at most one leading prefix, trying the longest first: «وبال», «فبال», «وكال», «فكال», «بال», «كال»; then «ولل», «فلل», «لل»; then «وال», «فال»; then «ال». It strips the prefix only when at least 3 letters remain after it (`STEM_MIN_REMAINDER`); otherwise it strips nothing and does not fall back to a shorter prefix. A lone و ف ب ك ل is never stripped, so فندق, بطاقة, وزارة, فيصل, باب and لبنان keep their first letter. ل + ال is written «لل», so «ل» is stripped only as «لل» (للمدينة → مدينه). Known limits: a root that really starts with these letters can still be cut (والدين → دين, كالسيوم → سيوم), so don't stem names.
   - `mobile` drops a leading non-digit label but marks a letter inside the number invalid.
 
 IBAN checksum recalculation follows [SWIFT's validation test scenarios, section 4.3](https://www.swift.com/es/swift-resource/12361/download). A checksum confirms consistency only; it does not confirm an account.

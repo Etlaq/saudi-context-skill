@@ -1,6 +1,6 @@
 # Government directory
 
-Saudi ministries, authorities and platforms, dated 24 Oct 2026. Regulatory mandates: `sources.md`. Honorifics and letter formulae: `../language/dialects.md`. Laws and courts: `../compliance/legal-system.md`.
+Saudi ministries, authorities and platforms, dated 24 Oct 2026. Regulatory mandates: `references/core/sources.md`. Honorifics and letter formulae: `references/language/dialects.md`. Laws and courts: `references/compliance/legal-system.md`.
 
 ## Defaults
 
@@ -8,7 +8,7 @@ Saudi ministries, authorities and platforms, dated 24 Oct 2026. Regulatory manda
 - "MoC" means the Ministry of Commerce (mc.gov.sa). Write the Ministry of Culture in full (moc.gov.sa); check the domain.
 - Don't put officeholders' names in fixed text. Write the post and "**verify** on SPA".
 - Check legacy domains against current mandates: chi.gov.sa still loads although the Insurance Authority took over CHI's health-insurance mandate.
-- For failed fetches, follow `sources.md`: record the attempt and try another official page. Geo-blocks and WAFs can block access from abroad.
+- For failed fetches, follow `references/core/sources.md`: record the attempt and try another official page. Geo-blocks and WAFs can block access from abroad.
 - No fetched source confirms a "199" unified government call centre; DGA's homepage does not mention it. Use each body's published contact.
 
 ## Decision guide
@@ -66,12 +66,12 @@ The 24 portfolios follow Wikipedia (edited 14 Oct 2026; **secondary-only**). Eng
 | SASO | الهيئة السعودية للمواصفات والمقاييس والجودة | saso.gov.sa | Product safety, standards; SABER |
 | SAIP | الهيئة السعودية للملكية الفكرية | saip.gov.sa | Copyright, trademarks, patents |
 | Nazaha | هيئة الرقابة ومكافحة الفساد | nazaha.gov.sa | Anti-corruption |
-| CMA | هيئة السوق المالية | cma.org.sa | Capital markets |
+| CMA | هيئة السوق المالية | cma.gov.sa (cma.org.sa redirects; staff email still @cma.org.sa) | Capital markets |
 | SAMA | البنك المركزي السعودي (gk) | sama.gov.sa | Banking, payments |
 | SFDA | الهيئة العامة للغذاء والدواء | sfda.gov.sa | Food, drugs, cosmetics, devices |
 | Insurance Authority | هيئة التأمين | ia.gov.sa | Insurance, including health |
 | GOSI | المؤسسة العامة للتأمينات الاجتماعية | gosi.gov.sa | Social insurance |
-| REGA | الهيئة العامة للعقار | rega.gov.sa | Real estate; Ejar, FAL (`../sectors/real-estate.md`) |
+| REGA | الهيئة العامة للعقار | rega.gov.sa | Real estate; Ejar, FAL (`references/sectors/real-estate.md`) |
 | Monsha'at | الهيئة العامة للمنشآت الصغيرة والمتوسطة | monshaat.gov.sa | SMEs |
 | GASTAT | الهيئة العامة للإحصاء (gk) | stats.gov.sa | Statistics |
 | Transport General Authority | الهيئة العامة للنقل | tga.gov.sa | Land and sea transport |
@@ -88,8 +88,8 @@ The 24 portfolios follow Wikipedia (edited 14 Oct 2026; **secondary-only**). Eng
 | NCAR | المركز الوطني للوثائق والمحفوظات | ncar.gov.sa | National archives |
 | Royal Commissions | الهيئة الملكية للجبيل وينبع؛ لمدينة الرياض؛ لمحافظة العلا | rcjy.gov.sa, rcrc.gov.sa, rcu.gov.sa | Standalone bodies |
 | Istitlaa | منصة استطلاع | istitlaa.ncc.gov.sa | Public consultation on drafts |
-| APD | هيئة رعاية الأشخاص ذوي الإعاقة | apd.gov.sa | Authority for the Care of People with Disabilities; disability rights law (`../localization/digital-product-launch.md`) |
-| Premium Residency Center | بوابة الإقامة المميزة | pr.gov.sa | Premium Residency; not sapr.gov.sa (`government-services.md`) |
+| APD | هيئة رعاية الأشخاص ذوي الإعاقة | apd.gov.sa | Authority for the Care of People with Disabilities; disability rights law (`references/localization/digital-product-launch.md`) |
+| Premium Residency Center | بوابة الإقامة المميزة | pr.gov.sa | Premium Residency; not sapr.gov.sa (`references/core/government-services.md`) |
 
 ### Platforms
 
@@ -101,7 +101,7 @@ The 24 portfolios follow Wikipedia (edited 14 Oct 2026; **secondary-only**). Eng
 | Qiwa | HRSD | qiwa.sa | |
 | Mudad | HRSD | mudad.com.sa | |
 | Muqeem | MOI | muqeem.sa | |
-| Balady | MOMAH | balady.gov.sa | 940 municipal reports, 199040 Balady support (`government-services.md`) |
+| Balady | MOMAH | balady.gov.sa | 940 municipal reports, 199040 Balady support (`references/core/government-services.md`) |
 | Etimad | MoF | etimad.sa → login.etimad.sa | |
 | Fatoora | ZATCA | fatoora.zatca.gov.sa | |
 | Wathq | Data from MoC, MoJ, SPL, GOSI, MISA (Thiqah logo) | developer.wathq.sa | |
@@ -112,7 +112,7 @@ The 24 portfolios follow Wikipedia (edited 14 Oct 2026; **secondary-only**). Eng
 | Real Estate Registry | Licensed by REGA | rer.sa | |
 | Sehhaty | MOH | sehhaty.sa | |
 
-HR and company workflows: `../business/operations.md`; for individuals (Absher, traffic, Sehhaty, social support): `government-services.md`. Integration claims follow `../../SKILL.md` default 7.
+HR and company workflows: `references/business/operations.md`; for individuals (Absher, traffic, Sehhaty, social support): `references/core/government-services.md`. Integration claims follow `SKILL.md` default 7.
 
 ### Renames and mergers
 
@@ -126,7 +126,7 @@ Dates are **secondary-only** (Wikipedia, Argaam) unless an official source is ci
 - 29 Jun 2021: Transport renamed Transport and Logistic Services.
 - GAZT and Customs became ZATCA; gazt.gov.sa and customs.gov.sa have no DNS.
 - CITC became CST; citc.gov.sa redirects to cst.gov.sa.
-- Mar 2024: the Insurance Authority took over CHI's health-insurance mandate (`sources.md`).
+- Mar 2024: the Insurance Authority took over CHI's health-insurance mandate (`references/core/sources.md`).
 - yesser.gov.sa has no DNS.
 - 2026: official publications confirm an Investment appointment on 12 Feb (SPA) and an Industry appointment on 11 Jul, the latter held with Energy under Royal Order A/19 of 26/1/1448H (Umm al-Qura). These appointments do not establish a ministry merger. Current holders: **verify** on SPA.
 
@@ -137,7 +137,7 @@ Dates are **secondary-only** (Wikipedia, Argaam) unless an official source is ci
 | mc.gov.sa vs moc.gov.sa | Commerce vs Culture |
 | moenergy.gov.sa vs energy.gov.sa | Ministry of Energy vs KA-CARE (King Abdullah City for Atomic and Renewable Energy) |
 | business.sa vs sbc.gov.sa | Saudi Business Center vs Saudi Building Code Center |
-| nafath.sa vs iam.gov.sa | Not an official domain vs Nafath's official site |
+| nafath.sa vs iam.gov.sa | Not documented as official (**unverified**) vs Nafath's official site |
 | chi.gov.sa | Still live; the mandate moved to the Insurance Authority |
 | Supreme Court vs High Administrative Court | Two apex courts, general and administrative |
 
@@ -154,11 +154,4 @@ Official Arabic name patterns: «وزارة …» for ministries; «هيئة …
 
 ## Sources
 
-Re-check against each body's own site, SPA and Umm al-Qura.
-
-- Official sites (titles fetched 24 Oct 2026): https://mofa.gov.sa/ ; https://moj.gov.sa/ ; https://momah.gov.sa/ ; https://moenergy.gov.sa/ ; https://energy.gov.sa/ ; https://mot.gov.sa/ ; https://zatca.gov.sa/ ; https://cma.org.sa/ ; https://nca.gov.sa/ ; https://dga.gov.sa/en ; https://cst.gov.sa/ ; https://gmedia.gov.sa/ ; https://saso.gov.sa/ ; https://saip.gov.sa/ ; https://gosi.gov.sa/ ; https://ia.gov.sa/ ; https://stats.gov.sa/ ; https://nazaha.gov.sa/ ; https://monshaat.gov.sa/ ; https://tga.gov.sa/ ; https://gaca.gov.sa/ ; https://bog.gov.sa/ ; https://ncar.gov.sa/ ; https://www.rcjy.gov.sa/ ; https://www.rcrc.gov.sa/ ; https://rcu.gov.sa/ ; https://splonline.com.sa/ ; https://www.uqn.gov.sa/ ; https://www.sbc.gov.sa/ ; https://www.chi.gov.sa/
-- Platforms: https://absher.sa ; https://www.iam.gov.sa (contact: https://www.iam.gov.sa/contact.html) ; https://najiz.sa/applications/landing ; https://qiwa.sa ; https://mudad.com.sa ; https://muqeem.sa ; https://balady.gov.sa ; https://etimad.sa ; https://fatoora.zatca.gov.sa ; https://developer.wathq.sa ; https://www.nusuk.sa ; https://my.gov.sa ; https://ta.sdaia.gov.sa ; https://www.rer.sa ; https://ratification.mofa.gov.sa ; https://istitlaa.ncc.gov.sa/en/Pages/default.aspx
-- Renames (**secondary-only**): Argaam, Housing merger https://www.argaam.com/en/article/articledetail/id/1437954 ; Argaam, MOMAH rename https://www.argaam.com/en/article/articledetail/id/1742111 ; Wikipedia, Council of Ministers https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia ; MISA https://en.wikipedia.org/wiki/Ministry_of_Investment_(Saudi_Arabia) ; MIM https://en.wikipedia.org/wiki/Ministry_of_Industry_and_Mineral_Resources_(Saudi_Arabia) ; MOTLS https://en.wikipedia.org/wiki/Ministry_of_Transport_and_Logistic_Services ; HRSD https://en.wikipedia.org/wiki/Ministry_of_Human_Resources_and_Social_Development ; Media https://en.wikipedia.org/wiki/Ministry_of_Media_(Saudi_Arabia) ; Tourism https://en.wikipedia.org/wiki/Ministry_of_Tourism_(Saudi_Arabia)
-- Official rename and appointment sources: MOMAH, https://www.uqn.gov.sa/details?p=25278 ; 12 Feb 2026 appointments, https://spa.gov.sa/en/N2511150 ; 11 Jul 2026 Industry appointment, https://www.uqn.gov.sa/news/4001364
-- HRSD merger sources conflict: 2020 report, https://www.hrsd.gov.sa/sites/default/files/2020-05/12052020.pdf ; current history, https://www.hrsd.gov.sa/ministry/about-ministry/about-us
-- **Unverified**: the 199 call centre; order number for the 2024 MOMAH rename; the gazetted date of the HRSD merger; whether any ministry was created in 2025–26; founding dates of the authorities. Full record: `research/reports/Saudi legal system and business law.md`.
+Citations: `references/citations/core/government-directory.md`. Open only to verify or cite a claim.

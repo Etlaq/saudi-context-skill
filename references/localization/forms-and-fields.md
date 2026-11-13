@@ -4,9 +4,9 @@ Collecting, validating, storing and displaying Saudi form data. Field formats: `
 
 ## Defaults
 
-1. **Ask for each value once, in one script**, whichever the user prefers, unless it has two independent official values: mainly a person's legal Arabic and English names where the document or issuer holds both (`fields/identity.md`).
+1. **Ask for each value once, in one script**, whichever the user prefers, unless it has two independent official values: mainly a person's legal Arabic and English names where the document or issuer holds both (`references/localization/fields/identity.md`).
 2. **Derive the other language** wherever an official list or mapping exists: a city id gives both `الرياض` and `Riyadh`; an IBAN's bank code gives the bank name; a Hijri date gives its Gregorian equivalent; a plate's Arabic letters give its Latin row.
-3. **One canonical stored form per field:** Western digits, no separators, upper case, E.164 phones, ISO codes, amounts in integer halalas (unit prices at their own scale: `fields/business-and-money.md`), Gregorian `YYYY-MM-DD` date keys. Store ids and derive labels at render time.
+3. **One canonical stored form per field:** Western digits, no separators, upper case, E.164 phones, ISO codes, amounts in integer halalas (unit prices at their own scale: `references/localization/fields/business-and-money.md`), Gregorian `YYYY-MM-DD` date keys. Store ids and derive labels at render time.
 4. **Free text stays as typed.** Street names, job titles and display names are stored with their script and shown as typed in both UIs, untranslated and untransliterated.
 5. **Validation proves shape only.** Identity, account ownership and registration are confirmed by the issuer (Absher, Yakeen/Nafath, SPL, the bank, ZATCA) through a backend; a check-digit-valid ID or mod-97-valid IBAN is still unconfirmed.
 6. **Where no public format exists, accept a trimmed string and say so.** The "**not publicly documented**" list below is part of the contract; add no invented format to it.
@@ -21,9 +21,9 @@ Ask the user when:
 - the audience includes visitors, pilgrims or GCC citizens: they need a passport or border-number path, not a citizen/resident ID check;
 - a field has no public format (GOSI, Qiwa, Ejar, MRN, policy numbers): confirm what the users' documents actually show;
 - the app could call an issuer (SPL, Yakeen, a bank) from a backend: then a short address or an ID can fill the rest server-side;
-- the digit system, calendar (Gregorian, Hijri or both) or riyal renderer isn't set (`arabic-ui.md`, `../core/calendar-time.md`);
-- the product accepts B2B invoices: it needs the full structured National Address and the buyer's VAT number (`../compliance/tax-einvoicing.md`);
-- the product handles vehicles (`license-plates.md`).
+- the digit system, calendar (Gregorian, Hijri or both) or riyal renderer isn't set (`references/localization/arabic-ui.md`, `references/core/calendar-time.md`);
+- the product accepts B2B invoices: it needs the full structured National Address and the buyer's VAT number (`references/compliance/tax-einvoicing.md`);
+- the product handles vehicles (`references/localization/license-plates.md`).
 
 Choose how each field stores its language values:
 - **Single-language:** one value, the same in both UIs (digits, Latin codes, or free text in its typed script).
@@ -38,24 +38,24 @@ Apply each pattern here and in `fields/` after its field-specific normalization.
 
 | Field | Kind | Stored as | Validate offline | Detail |
 |---|---|---|---|---|
-| National ID / Iqama | Single | 10 digits, `1…` / `2…` | `^[12]\d{9}$` + Luhn (**de facto**) | `fields/identity.md` |
-| Visitor / border number | Single | 10 digits | `^\d{10}$`; first digit is a hint only | `fields/identity.md` |
-| Passport | Single | `A-Z0-9`, up to 9 | ICAO MRZ check digits if parsing an MRZ | `fields/identity.md` |
-| Legal name | **Truly bilingual** where the document has both scripts; otherwise single | Saudi ID data: `{ar:{4 parts}, en:{4 parts}}`; other documents: their own parts (a mononym is valid) | letters per script, up to 50 per part | `fields/identity.md` |
-| Display name | Single | `{text, script}` | up to 100 | `fields/identity.md` |
-| Gender, nationality | Derived | `male`/`female`; ISO alpha-2 | enum | `fields/identity.md` |
-| Mobile | Single | E.164 `+9665XXXXXXXX` | `5` + 8 digits | `fields/contact-and-address.md` |
-| Landline, toll-free, unified | Single | E.164 or national | per range | `fields/contact-and-address.md` |
-| National Address | Mixed | components; city and district ids | per component | `fields/contact-and-address.md` |
-| CR / Unified National Number | Single | 10 digits (`7…` for UNN; UNN length **inferred**) | shape only, no checksum | `fields/business-and-money.md` |
-| VAT number | Single | 15 digits | `^3\d{13}3$` | `fields/business-and-money.md` |
-| IBAN | Single, bank name derived | `SA` + 2 check digits + 20 (2 bank + 18 account) | ISO 13616 mod-97 | `fields/business-and-money.md` |
-| Amount, salary | Single | integer halalas | at most 2 decimals | `fields/business-and-money.md` |
-| Unit price, quantity | Single | decimal at its own scale | more than 2 decimals allowed (ZATCA) | `fields/business-and-money.md` |
-| Calendar date | Derived | Gregorian key (+ Hijri parts if the document is Hijri) | real date, with one pinned converter/table or conversion service shared by frontend and backend | `../core/calendar-time.md` |
-| Vehicle plate | Derived | type + Latin letters + number | 17-letter set, reversed order | `license-plates.md` |
-| VIN, Istimara, licence, insurance | Single | VIN upper case; other identifiers as the issuer prints them | VIN shape; check digit warns only | `fields/sector-records.md` |
-| Health, education, real estate, employment ids | Single | trimmed string | mostly length only | `fields/sector-records.md` |
+| National ID / Iqama | Single | 10 digits, `1…` / `2…` | `^[12]\d{9}$` + Luhn (**de facto**) | `references/localization/fields/identity.md` |
+| Visitor / border number | Single | 10 digits | `^\d{10}$`; first digit is a hint only | `references/localization/fields/identity.md` |
+| Passport | Single | `A-Z0-9`, up to 9 | ICAO MRZ check digits if parsing an MRZ | `references/localization/fields/identity.md` |
+| Legal name | **Truly bilingual** where the document has both scripts; otherwise single | Saudi ID data: `{ar:{4 parts}, en:{4 parts}}`; other documents: their own parts (a mononym is valid) | letters per script, up to 50 per part | `references/localization/fields/identity.md` |
+| Display name | Single | `{text, script}` | up to 100 | `references/localization/fields/identity.md` |
+| Gender, nationality | Derived | `male`/`female`; ISO alpha-2 | enum | `references/localization/fields/identity.md` |
+| Mobile | Single | E.164 `+9665XXXXXXXX` | `5` + 8 digits | `references/localization/fields/contact-and-address.md` |
+| Landline, toll-free, unified | Single | E.164 or national | per range | `references/localization/fields/contact-and-address.md` |
+| National Address | Mixed | components; city and district ids | per component | `references/localization/fields/contact-and-address.md` |
+| CR / Unified National Number | Single | 10 digits (`7…` for UNN; UNN length **inferred**) | shape only, no checksum | `references/localization/fields/business-and-money.md` |
+| VAT number | Single | 15 digits | `^3\d{13}3$` | `references/localization/fields/business-and-money.md` |
+| IBAN | Single, bank name derived | `SA` + 2 check digits + 20 (2 bank + 18 account) | ISO 13616 mod-97 | `references/localization/fields/business-and-money.md` |
+| Amount, salary | Single | integer halalas | at most 2 decimals | `references/localization/fields/business-and-money.md` |
+| Unit price, quantity | Single | decimal at its own scale | more than 2 decimals allowed (ZATCA) | `references/localization/fields/business-and-money.md` |
+| Calendar date | Derived | Gregorian key (+ Hijri parts if the document is Hijri) | real date, with one pinned converter/table or conversion service shared by frontend and backend | `references/core/calendar-time.md` |
+| Vehicle plate | Derived | type + Latin letters + number | 17-letter set, reversed order | `references/localization/license-plates.md` |
+| VIN, Istimara, licence, insurance | Single | VIN upper case; other identifiers as the issuer prints them | VIN shape; check digit warns only | `references/localization/fields/sector-records.md` |
+| Health, education, real estate, employment ids | Single | trimmed string | mostly length only | `references/localization/fields/sector-records.md` |
 
 ### Check digits: what is verified
 
@@ -85,11 +85,11 @@ The Saudi ID check-digit formula (officially); whether Luhn holds for visitor an
 | English name parts | `ltr` | `text` | `lang="en"`, `autoCapitalize="words"` |
 | Street or district free text | `auto` | `text` | the user's script decides direction |
 
-Labels stay in the UI language; only the input's direction changes. Aligning an `ltr` input in an RTL page: `arabic-ui.md`.
+Labels stay in the UI language; only the input's direction changes. Aligning an `ltr` input in an RTL page: `references/localization/arabic-ui.md`.
 
 ### Dynamic inputs
 
-Adapt fields as the user types (plates: `license-plates.md`).
+Adapt fields as the user types (plates: `references/localization/license-plates.md`).
 
 - **Three states:** *partial* (a valid start such as `+`, `0`, `00`, `9`, `96` or `05`), *complete*, and *invalid* (can no longer become valid, e.g. `95…` for a mobile, a foreign country code, too many digits). Hold any error for a partial value until blur.
 - **Keep the user's style while typing** (`+966 5X XXX XXXX` stays international, `05X XXX XXXX` stays local), group digits as they type, and switch to the product's display form on blur.
@@ -99,7 +99,7 @@ Adapt fields as the user types (plates: `license-plates.md`).
 - **Format on blur only** where live grouping fights the caret or the user: amounts, email, names.
 - The live value of a complete input equals the plain normalizer's output, so the server-side schema stays the source of truth.
 - **Prefixes stay editable:** a prefilled `SA` (IBAN) or `+966` must be deletable and retypable; a locked prefix blocks pasting the full value.
-- **Ask late:** request an ID or Iqama only at the step that needs it (for example the first payout) and verify through the issuer's channel; verify a phone when it starts to matter. Where the phone is the login (the consumer default, `digital-product-launch.md`), the login OTP is that verification; don't add a second one.
+- **Ask late:** request an ID or Iqama only at the step that needs it (for example the first payout) and verify through the issuer's channel; verify a phone when it starts to matter. Where the phone is the login (the consumer default, `references/localization/digital-product-launch.md`), the login OTP is that verification; don't add a second one.
 - **Dedupe on the canonical form:** store phones as E.164 from day one. Data that already mixes `+966`, `966` and `05` forms can be matched on the last nine digits during clean-up.
 - **Place names:** store the official Arabic and English names from the source list as separate fields; a single mixed string («… · Irqah») breaks direction.
 - **User-created content** (a group, a programme, a listing): require a name in either language and make the other optional.
@@ -108,17 +108,17 @@ Adapt fields as the user types (plates: `license-plates.md`).
 
 Specify every screen's states and copy, not only its happy path. Per screen, list:
 
-- **States:** empty, loading, success, validation error, service error, permission denied, offline or interrupted, and retry. Success needs backend or provider confirmation (`arabic-ui.md`, Honest states; `../business/sales-ecommerce.md`, Payment states).
+- **States:** empty, loading, success, validation error, service error, permission denied, offline or interrupted, and retry. Success needs backend or provider confirmation (`references/localization/arabic-ui.md`, Honest states; `references/business/sales-ecommerce.md`, Payment states).
 - **Copy:** page title, one-line explanation, the CTA, field labels and hints, validation messages, the empty-state line, the confirmation, the support route and any policy copy that needs review. Write both UI languages where the product is bilingual.
-- Register: `../language/dialects.md`; ready error and state lines: `../language/copywriting.md`.
+- Register: `references/language/dialects.md`; ready error and state lines: `references/language/copywriting.md`.
 
 ### Wiring
 
 - **Validators return message keys** (`"id.checksum"`); the UI looks up the text for the current language, so one validator serves both languages and switching doesn't re-validate. Write the messages in the brand voice; a validation library's generic Arabic locale names programming types.
 - **Validate on blur and on submit.** `z.input` is what inputs hold; `z.output` is what you store.
-- **Lists** (`fields/lists.md`): store the `id`; derive the label for the current UI language. In a combobox, set `value = id` and index both labels plus known spelling variants (Jazan/Jizan, Asir/Aseer, Makkah/Mecca, Madinah/Medina, Al-Jawf/Al-Jouf, Qassim/Qaseem). Sort by `Intl.Collator(lang)`. Starter lists to maintain in your own code: regions (ISO 3166-2:SA), cities (curated, not exhaustive), banks (unofficial codes), nationalities (GASTAT names, curated adjectives), genders, ZATCA buyer ID schemes (`../compliance/tax-einvoicing.md`), NPHIES patient ID types, university grades.
+- **Lists** (`references/localization/fields/lists.md`): store the `id`; derive the label for the current UI language. In a combobox, set `value = id` and index both labels plus known spelling variants (Jazan/Jizan, Asir/Aseer, Makkah/Mecca, Madinah/Medina, Al-Jawf/Al-Jouf, Qassim/Qaseem). Sort by `Intl.Collator(lang)`. Starter lists to maintain in your own code: regions (ISO 3166-2:SA), cities (curated, not exhaustive), banks (unofficial codes), nationalities (GASTAT names, curated adjectives), genders, ZATCA buyer ID schemes (`references/compliance/tax-einvoicing.md`), NPHIES patient ID types, university grades.
 - **Identifiers are strings**: no grouping, no arithmetic. Only IBANs (groups of four) and phones have a display grouping.
-- **Masking:** show the last four characters, preserving spacing; per-class rules and worked examples in `../compliance/data-protection.md`.
+- **Masking:** show the last four characters, preserving spacing; per-class rules and worked examples in `references/compliance/data-protection.md`.
 
 ## Check before delivering
 
@@ -136,10 +136,4 @@ Specify every screen's states and copy, not only its happy path. Per screen, lis
 
 ## Sources
 
-Confirm any newly published format with the issuer; until then the "**not publicly documented**" list stands.
-
-- SAMA Account Opening Rules (ID structure; check-digit formula not public): https://rulebook.sama.gov.sa/en/node/2420
-- ICAO Doc 9303 (MRZ; Part 4 4.2.3.1 names, including a primary identifier only); ISO 13616 (IBAN); 49 CFR 565 and EU Regulation 2021/535 (VIN).
-- ZATCA XML Implementation Standard (BR-KSA-40 VAT number shape).
-- **De facto** Luhn: alhazmy13/Saudi-ID-Validator, commit 069fb64 (MIT).
-- Full record: `research/sources-and-research.md`.
+Citations: `references/citations/localization/forms-and-fields.md`. Open only to verify or cite a claim.

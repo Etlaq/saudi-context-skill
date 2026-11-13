@@ -2,6 +2,17 @@
 
 One entry per change set, newest first. Several agents (Claude, Codex, GPT) work on this repo: run one editing session at a time, read this file and `git log` before starting, and add an entry when you finish.
 
+## 2026-11-13
+
+- **Expired dates and corrections:** Enforcement Law now in force (foreign judgments under Art. 9); CMA foreign-markets rules adopted; commodities window closed; procurement and REGA zones made date-conditional; water regulator is the Saudi Water Authority; Najiz offers POA revocation («فسخ وكالة»); halal mark optional but must come from a recognised body if used; e-invoicing Wave 24 added; CMA domain cma.gov.sa; nafath.sa claim softened; penalty tier, tagline and Etimad labels. Fact-check: `research/notes/fact-check-2026-11-13.md`.
+- **Arabic:** «شلون» no longer a non-Saudi marker; regionally marked «إحنا» dropped from neutral samples with a pronoun rule; Eastern Province described by community and family origin (owner feedback); «فسخ العقد» for the E-Commerce withdrawal right; PDPL «جهة التحكم» / «جهة المعالجة». Queued for native review.
+- **Routing:** SKILL.md has a task-to-files table, one line per sector and example, skill-root paths, a wider description (cloud, AI, developer APIs). Foreign-founder LLC steps consolidated in `operations.md`. Food-delivery file opens with a consumer quick answer.
+- **Context:** each reference file's Sources section moved to `references/citations/<same path>` (about 132k characters); backtick paths now relative to the skill root.
+- **New coverage:** `references/localization/cloud-and-ai-providers.md` (CST classes, in-Kingdom regions, AI residency, SDAIA rules); shipping carriers, Salla/Zid and accounting SaaS in `developer-resources.md`.
+- **Scripts:** single-value CLI with JSON output and exit codes in both twins; light stemming strips only article prefixes; `phone.not_mobile` for 920… numbers. Python 152 passed (3 skipped), Node 156 passed.
+- **Cleanup:** one duplicated market statistic replaced with a pointer to `marketing.md`; two body references to the moved Sources sections repointed to `references/citations/`; stale own-fleet checklist line in `logistics.md` updated. A duplicate scan found no sentence repeated across files.
+- Record: `research/reports/fable-review-fixes-2026-11-13.md`.
+
 ## 2026-11-11
 
 - Extended the existing skill with `references/sectors/food-delivery-safety.md`, routed from `SKILL.md` and the food-and-beverage playbook. Covers Saudi summer deliveries, restaurant waiting, multi-stop routes, cold food, home delay, food-category hazards, reheating limits, courier/container duties and official poisoning reports. Keeps platform-specific allegations and unmeasured scenario outcomes out of safety advice.

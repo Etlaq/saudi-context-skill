@@ -1,6 +1,6 @@
 # Tax and e-invoicing (ZATCA)
 
-Invoice types, invoice fields, Phase 2 planning. VAT-number format: `../localization/fields/business-and-money.md`.
+Invoice types, invoice fields, Phase 2 planning. VAT-number format: `references/localization/fields/business-and-money.md`.
 
 ## Defaults
 
@@ -11,9 +11,9 @@ Invoice types, invoice fields, Phase 2 planning. VAT-number format: `../localiza
 - Generate invoices in a compliant electronic system (Phase 1). Word, Excel, editable PDF and handwritten invoices fail.
 - **Arabic is mandatory** on tax invoices; bilingual Arabic/English is fine. The invoice may use Western or Arabic-Indic digits; the XML takes Western digits.
 - For Phase 2, choose a provider that demonstrates compliance for the intended configuration. ZATCA directory listing does not approve every product or implementation. Check in-house signing and XML with the official SDK and sandbox.
-- Validate VAT numbers by their published shape only (`../localization/fields/business-and-money.md`); use real numbers and no invented check digit.
+- Validate VAT numbers by their published shape only (`references/localization/fields/business-and-money.md`); use real numbers and no invented check digit.
 - Keep invoices for at least 6 years (longer for capital assets; **verify**).
-- Money precision (XML Standard v1.2, 7.3 and 10): amounts take at most 2 decimals; unit prices and quantities may take more. Round final results half-up: document totals to 2 places; document-level category VAT (BT-117), then sum into BT-110. Never sum rounded line VAT. Section 10 mislabels category VAT as BT-110; sections 8.5, BR-CO-14 and BR-CO-17 distinguish them. Storage: `../localization/fields/business-and-money.md`.
+- Money precision (XML Standard v1.2, 7.3 and 10): amounts take at most 2 decimals; unit prices and quantities may take more. Round final results half-up: document totals to 2 places; document-level category VAT (BT-117), then sum into BT-110. Never sum rounded line VAT. Section 10 mislabels category VAT as BT-110; sections 8.5, BR-CO-14 and BR-CO-17 distinguish them. Storage: `references/localization/fields/business-and-money.md`.
 - The backend or provider handles signing, submission and the compliant Phase 2 QR. The frontend collects data and displays the returned invoice. Frontend totals are estimates.
 
 ## Decision guide
@@ -32,7 +32,7 @@ Invoice types, invoice fields, Phase 2 planning. VAT-number format: `../localiza
 ### E-invoicing phases
 
 - Phase 1 (Generation), from 4 Dec 2021 (**verify**): invoices are generated and stored electronically, and simplified invoices carry a QR code.
-- Phase 2 (Integration), from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn; Wave 25 (announced 24 Jul 2026) covers VAT-taxable revenue above SAR 187,500 in any of 2022–2025, with integration from 1 Feb 2027 in the official Arabic announcement; its English version says "no later than" that date. Confirm the business's notified deadline with ZATCA (**verify**). No Wave 26 announcement was found as of 25 Oct 2026. Do not infer its threshold from VAT registration or earlier waves. Check the roll-out page.
+- Phase 2 (Integration), from 1 Jan 2023, in waves: the solution integrates with the FATOORA platform via API. Wave 1 covered revenue above SAR 3bn, and each later wave lowered the threshold. Wave 24 (announced 26 Sep 2025) covered revenue above SAR 375,000 in any of 2022–2024, integrating by 30 Jun 2026. Wave 25 (announced 24 Jul 2026) covers VAT-taxable revenue above SAR 187,500 in any of 2022–2025, with integration from 1 Feb 2027 in the official Arabic announcement; its English version says "no later than" that date. Confirm the business's notified deadline with ZATCA (**verify**). No Wave 26 announcement was found as of 13 Nov 2026. Waves 2–23 are on ZATCA's roll-out page; revenue above SAR 375,000 in any of 2022–2024 means Wave 24 or earlier, whose deadlines have passed; ZATCA's notification to the business decides. Do not infer a Wave 26 threshold from VAT registration or earlier waves. Check the roll-out page.
 
 ### Phase 2 technical essentials
 
@@ -72,10 +72,10 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
 ### Other taxes
 
 - Saudi/GCC-owned businesses pay zakat at 2.5% of the zakat base per Hijri year. Pro-rate other year lengths by days (2.5% ÷ Hijri-year days × actual days; about 2.5777% for a 365-day Gregorian year). Use the current Zakat Implementing Regulation's period rule (**verify** article and wording).
-  - Individuals' zakat is voluntary; ZATCA's Zakaty app covers stocks and funds (ZATCA, Mar 2024, **verify**). Companies' foreign investments follow Zakat Bylaws Arts. 44–47 (2024, **secondary-only**). Trading vs investment methods for shares: `../sectors/capital-markets.md`.
+  - Individuals' zakat is voluntary; ZATCA's Zakaty app covers stocks and funds (ZATCA, Mar 2024, **verify**). Companies' foreign investments follow Zakat Bylaws Arts. 44–47 (2024, **secondary-only**). Trading vs investment methods for shares: `references/sectors/capital-markets.md`.
 - Corporate income tax (20%, **verify**) on the non-Saudi ownership share.
 - Withholding tax on payments to non-residents: 5% on dividends, reducible by treaty with a DTT form and residence certificate (PwC, reviewed Jul 2026; **secondary-only**).
-- Capital gains (non-residents): 20% on gains from Saudi shares, notified and paid within 60 days (**secondary-only**). For exchange-traded shares, CMA's FAQ says non-resident foreign investors' gains "are not subject to tax" (**verify**). ZATCA administers tax; its sources are narrower. Its capital-gains guide reportedly limits the exemption to securities traded on the Saudi Exchange that were not held from before 30 Jul 2004, and an archived ZATCA FAQ reportedly taxes a non-resident legal entity's gains (Implementing Regulations Art. 1(2)(b)) (**unverified**). Keep the conflict open and confirm with ZATCA. Never extend the exemption to private-company stakes. Investor-facing detail: `../sectors/capital-markets.md`.
+- Capital gains (non-residents): 20% on gains from Saudi shares, notified and paid within 60 days (**secondary-only**). For exchange-traded shares, CMA's FAQ says non-resident foreign investors' gains "are not subject to tax" (**verify**). ZATCA administers tax; its sources are narrower. Its capital-gains guide reportedly limits the exemption to securities traded on the Saudi Exchange that were not held from before 30 Jul 2004, and an archived ZATCA FAQ reportedly taxes a non-resident legal entity's gains (Implementing Regulations Art. 1(2)(b)) (**unverified**). Keep the conflict open and confirm with ZATCA. Never extend the exemption to private-company stakes. Investor-facing detail: `references/sectors/capital-markets.md`.
 - Excise tax applies to tobacco, sweetened drinks and energy drinks. From the beginning of 2026, ZATCA's sweetened-drink tiers are SAR 0/L for artificial-sweetener-only drinks or sugar below 5 g/100 ml, SAR 0.79/L for 5–7.99 g/100 ml and SAR 1.09/L for 8 g/100 ml or more (**verify**). Its FAQ also retains an older 50%-of-retail-price entry. Use the dated tiers; confirm classification with ZATCA before calculating.
 - RETT (Real Estate Transaction Tax), 5% (**verify**), on property disposals (not VAT).
 
@@ -92,17 +92,4 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
 
 ## Sources
 
-Check rates, wave thresholds and technical specs each time against ZATCA's e-invoicing regulations, XML and security standards, roll-out page, developer portal, SDK and sandbox.
-
-- ZATCA e-invoicing (Fatoora): https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx ; roll-out phases: https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx ; Wave 25, Arabic (controlling wording): https://zatca.gov.sa/ar/MediaCenter/News/Pages/Wave25-E-invoicing.aspx ; English (deadline wording differs): https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx
-- E-Invoicing Detailed Guidelines: https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf
-- XML Implementation Standard v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf ; Security Features Standards v1.2: https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_Security_Features_Implementation_Standards_vF.pdf
-- VAT Implementing Regulations (English, unofficial translation): https://zatca.gov.sa/en/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law_EN.pdf ; ZATCA VAT: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
-- Developer portal and SDK: https://sandbox.zatca.gov.sa
-- Capital gains: CMA FAQs https://cma.gov.sa/en/RulesRegulations/FAQ/Pages/FAQs.aspx ; ZATCA guide https://www.zatca.gov.sa/en/MediaCenter/Publications/Documents/Income%20tax%20on%20capital%20gains%20from%20restructuring%20events.pdf ; archived FAQ 54 https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=Tax-FAQs-54
-- Zakat: ZATCA FAQ archive (day-count rule): https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx ; ZATCA rules and regulations: https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
-- ZATCA provider directory and its limitations: https://www.zatca.gov.sa/ar/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx
-- ZATCA excise FAQ, including the 2026 sweetened-drink tiers: https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?cat=4
-- Second sources: PwC tax summaries (rate history); EY and KPMG (Wave 25).
-- VAT registration thresholds: https://zatca.gov.sa/en/eServices/Pages/eServices-002.aspx
-- **Unverified** or **secondary-only**: VAT rate history (**secondary-only**); waves 1–23 thresholds and dates (**secondary-only** or **unverified**); penalty amounts, reportedly SAR 5,000–50,000 per violation (**secondary-only**); the article number for record retention (**unverified**); QR tag 9's official wording is garbled in ZATCA's text.
+Citations: `references/citations/compliance/tax-einvoicing.md`. Open only to verify or cite a claim.

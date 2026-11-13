@@ -1,20 +1,20 @@
 # Fields: contact and address
 
-Phone, email, National Address. Rendering LTR values in Arabic: `../arabic-ui.md`.
+Phone, email, National Address. Rendering LTR values in Arabic: `references/localization/arabic-ui.md`.
 
 ## Defaults
 
-- **Store phones as E.164**: mobile `+9665XXXXXXXX`. Accept `05…`, `5…`, `9665…`, `+966…`, `00966…`, spaces, dashes, brackets, Arabic-Indic digits and bidi marks. Use `libphonenumber` (region `SA`) when more than Saudi mobiles are accepted. As-you-type behaviour: `../forms-and-fields.md` (Dynamic inputs).
+- **Store phones as E.164**: mobile `+9665XXXXXXXX`. Accept `05…`, `5…`, `9665…`, `+966…`, `00966…`, spaces, dashes, brackets, Arabic-Indic digits and bidi marks. Use `libphonenumber` (region `SA`) when more than Saudi mobiles are accepted. As-you-type behaviour: `references/localization/forms-and-fields.md` (Dynamic inputs).
 - **Validate a mobile as `5` + 8 digits** after stripping the country code and trunk `0`. Leave operator prefixes out of validation: numbers are portable and allocations change.
 - **Display LTR**: `050 123 4567` locally, `+966 50 123 4567` internationally.
 - **Accept only mobiles for anything that receives SMS or OTP**; accept landlines only where they fit (a business contact).
 - **Collect the National Address as SPL components**, with the additional number as its own labelled field. Store city (and district, when picked from SPL's list) as ids.
-- **Collect the full structured address only when delivery or invoicing needs it**, as ZATCA B2B invoices do (`../../compliance/tax-einvoicing.md`).
+- **Collect the full structured address only when delivery or invoicing needs it**, as ZATCA B2B invoices do (`references/compliance/tax-einvoicing.md`).
 
 ## Decision guide
 
 - The app can call SPL from a backend (API key on the server): let the user enter the short address and fill the rest in both languages. Otherwise collect the components.
-- Full city and district coverage needed: the city list in `lists.md` is a curated starter; fetch SPL's city and district lookups in both languages at build time with your own key and freeze them.
+- Full city and district coverage needed: the city list in `references/localization/fields/lists.md` is a curated starter; fetch SPL's city and district lookups in both languages at build time with your own key and freeze them.
 - A map pin is collected in addition to the address.
 
 ## Core knowledge
@@ -68,10 +68,4 @@ Trim; lower-case the domain; keep the local part as typed; validate with `z.emai
 
 ## Sources
 
-CST may merge the geographic ranges into a single `01`: re-check the numbering plan before tightening landline rules, and SPL's current component labels before relabelling fields.
-
-- CST National Numbering Plan RR08, 5th version (February 2024), via https://www.cst.gov.sa/en ; ITU E.129 Saudi plan: https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000B70006PDFE.pdf
-- Emergency numbers: SPA, 911 centres (Jun 2026): https://www.spa.gov.sa/fa/N2615201 ; national directory: https://my.gov.sa/en/emergency-contact
-- SPL National Address: https://splonline.com.sa/en/national-address-1/ ; API overview: https://splonline.com.sa/en/national-address-api/
-- National Address API developer documentation (search, verification, geocoding and region/city/district lookups): https://api.address.gov.sa/apidocumentation . Documentation is not evidence of an onboarded integration.
-- **Secondary-only**: short-address letter meanings; the postal-code region digits. Full record: `research/sources-and-research.md`.
+Citations: `references/citations/localization/fields/contact-and-address.md`. Open only to verify or cite a claim.

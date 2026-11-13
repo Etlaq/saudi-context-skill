@@ -1,6 +1,6 @@
 # Religious text (القرآن، التفسير، الحديث)
 
-Quoting the Quran, tafsir or hadith: verify text and attribution before use. Restrictions on religious text in advertising, imagery and humour: `../business/business-culture.md`.
+Quoting the Quran, tafsir or hadith: verify text and attribution before use. Restrictions on religious text in advertising, imagery and humour: `references/business/business-culture.md`.
 
 ## Defaults
 
@@ -10,19 +10,19 @@ Quoting the Quran, tafsir or hadith: verify text and attribution before use. Res
 - Full Uthmani text with tashkeel for verses, unaltered and untrimmed mid-verse. Quote a partial verse only at a meaningful stop and mark it («…»).
 - Translations are "translation of the meanings" («ترجمة معاني»), never "the Quran in English". Name the translation.
 - **Hadith grade first.** Use only صحيح or حسن as authority, say which, and name who graded it. Never present ضعيف or موضوع hadith, or popular sayings misattributed to the Prophet, as hadith.
-- Keep it out of commerce. No verses or hadith in ads, promotions, humour, puns, product names or packaging (`../business/business-culture.md`). Seasonal greetings replace them (`copywriting.md`).
+- Keep it out of commerce. No verses or hadith in ads, promotions, humour, puns, product names or packaging (`references/business/business-culture.md`). Seasonal greetings replace them (`references/language/copywriting.md`).
 
 ## Decision guide
 
 | Task | Do |
 |---|---|
-| Ramadan, Eid or National Day ad asks for "a verse" | Decline the verse; offer a seasonal greeting (`copywriting.md`) |
+| Ramadan, Eid or National Day ad asks for "a verse" | Decline the verse; offer a seasonal greeting (`references/language/copywriting.md`) |
 | Formal speech, condolence, institutional report wants a verse | Fetch it via the quran.ai MCP; cite surah, ayah and edition; full tashkeel |
 | Explaining a verse's meaning | `fetch_tafsir` with a named tafsir: التفسير الميسر (`ar-muyassar`, King Fahd Complex) by default for short explanations, ابن كثير or السعدي for longer ones; attribute it and do not present a paraphrase as your own ruling |
 | A hadith for a speech, article or app | Fetch the text via the hadith MCP; check the grade on Dorar; cite collection, number and grade |
 | A quote "everyone knows" is a hadith | Check it; if it is not found or is ضعيف/موضوع, say so and drop it |
-| An Islamic app (Quran reader, adhkar, prayer) | Use a verified publisher corpus with a named edition and checked reuse terms; quran.ai and the Quran Foundation API are retrieval options. Prayer times: `../core/calendar-time.md` |
-| A fatwa or ruling question | Don't issue one; point to the General Presidency of Scholarly Research and Ifta (alifta.gov.sa). Ruling vs custom vs law: `../core/islam-in-practice.md` |
+| An Islamic app (Quran reader, adhkar, prayer) | Use a verified publisher corpus with a named edition and checked reuse terms; quran.ai and the Quran Foundation API are retrieval options. Prayer times: `references/core/calendar-time.md` |
+| A fatwa or ruling question | Don't issue one; point to the General Presidency of Scholarly Research and Ifta (alifta.gov.sa). Ruling vs custom vs law: `references/core/islam-in-practice.md` |
 
 ## Core knowledge
 
@@ -42,8 +42,8 @@ Quoting the Quran, tafsir or hadith: verify text and attribution before use. Res
 
 - Write ﷺ (or «صلى الله عليه وسلم») after the Prophet's name, and «رضي الله عنه/عنها» after a Companion, in Arabic religious content.
 - «قال تعالى:» before a verse; «قال رسول الله ﷺ:» or «عن النبي ﷺ أنه قال:» before a hadith.
-- Use «إن شاء الله»، «بإذن الله» and «الحمد لله» sincerely, not as copy hooks or puns (`copywriting.md`, Religious and cultural phrases).
-- Render verses in an Uthmani-script font that carries all marks; never let a font fallback drop tashkeel or waqf marks (`../localization/arabic-ui.md`).
+- Use «إن شاء الله»، «بإذن الله» and «الحمد لله» sincerely, not as copy hooks or puns (`references/language/copywriting.md`, Religious and cultural phrases).
+- Render verses in an Uthmani-script font that carries all marks; never let a font fallback drop tashkeel or waqf marks (`references/localization/arabic-ui.md`).
 
 ## Check before delivering
 
@@ -55,10 +55,4 @@ Quoting the Quran, tafsir or hadith: verify text and attribution before use. Res
 
 ## Sources
 
-Verify Quran text against the Mushaf (King Fahd Complex, qurancomplex.gov.sa) and hadith grades on Dorar. Rulings belong to the Ifta presidency, not to this skill.
-
-- quran.ai MCP: https://mcp.quran.ai ; https://github.com/quran/quran-mcp
-- hadith-mcp: https://github.com/ovehbe/hadith-mcp ; https://search.hadith-mcp.org
-- Dorar (hadith encyclopedia and grades): https://dorar.net/hadith
-- King Fahd Complex for the Printing of the Holy Quran: https://qurancomplex.gov.sa
-- General Presidency of Scholarly Research and Ifta: https://www.alifta.gov.sa
+Citations: `references/citations/language/religious-text.md`. Open only to verify or cite a claim.

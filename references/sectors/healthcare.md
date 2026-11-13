@@ -1,6 +1,6 @@
 # Sector: Healthcare (KSA)
 
-Regulators, providers and licences for clinics, hospitals, telehealth and health apps. Patient services (Sehhaty, Seha sick leave, 937, Seha Virtual Hospital): `../core/government-services.md` and `../core/everyday-life.md`. Employee health insurance: `../business/operations.md`; the insurance regulator: `../core/sources.md`. Health ads and wellness-app claims: `../business/marketing.md`. Health record fields and the sick-leave code: `../localization/fields/sector-records.md`. Hosting and personal data: `../compliance/data-protection.md`.
+Regulators, providers and licences for clinics, hospitals, telehealth and health apps. Patient services (Sehhaty, Seha sick leave, 937, Seha Virtual Hospital): `references/core/government-services.md` and `references/core/everyday-life.md`. Employee health insurance: `references/business/operations.md`; the insurance regulator: `references/core/sources.md`. Health ads and wellness-app claims: `references/business/marketing.md`. Health record fields and the sick-leave code: `references/localization/fields/sector-records.md`. Hosting and personal data: `references/compliance/data-protection.md`.
 
 Re-check licensing annexes, telecare rules, SFDA guidance versions and hospital transfers for each deliverable.
 
@@ -22,8 +22,8 @@ Re-check licensing annexes, telecare rules, SFDA guidance versions and hospital 
 | Booking, scheduling or delivery-only app | Outside the telecare clinical-centre annex; whether another MOH registration applies is **unverified** | Does any clinician give care through the app? |
 | Software that diagnoses, treats or monitors patients | SFDA: may be SaMD, needing the applicable medical-device marketing authorisation (MDMA) pathway | What medical purpose does the manufacturer state? Is off-label medical use known? |
 | General wellness or health-education app | Not automatically a medical device; Arabic and English labelling stating the non-medical purpose | Do the claims or known uses go beyond wellness? |
-| Health insurance product | Insurance Authority (`../core/sources.md`) | Is the product insurance, or a discount or membership scheme? |
-| Selling to public hospitals | The buyer may be a Health Holding cluster rather than MOH (**inferred**); tender route in `../business/sales-ecommerce.md` | Has the target hospital moved into a cluster? |
+| Health insurance product | Insurance Authority (`references/core/sources.md`) | Is the product insurance, or a discount or membership scheme? |
+| Selling to public hospitals | The buyer may be a Health Holding cluster rather than MOH (**inferred**); tender route in `references/business/sales-ecommerce.md` | Has the target hospital moved into a cluster? |
 
 Ask which licensed institution and practitioners provide care, and the app's intended use. These determine licensing, copy and launch.
 
@@ -43,7 +43,7 @@ Ask which licensed institution and practitioners provide care, and the app's int
 - The annex requires prior patient consent, advance display of price and payment method, and the right to refuse. Use only the centre's approved apps. Keep the record in the patient's file and store the text, voice or video conversation. E-prescribe only when no physical exam is needed. Follow the Saudi Health Information Exchange Policies.
 - Appointment-booking and delivery apps for health facilities are outside this annex («خارج نطاق مراكز الرعاية عن بعد»). Clinical duties stay with the institution and its practitioners whatever the app does.
 - Commencement is unknown; the PDF was created in July 2022. Quote the current version.
-- Seha Virtual Hospital is MOH's own clinical network, not a template for a consumer video-call app (`../core/everyday-life.md`).
+- Seha Virtual Hospital is MOH's own clinical network, not a template for a consumer video-call app (`references/core/everyday-life.md`).
 
 ### Digital health products (SFDA)
 - SFDA Guidance on Digital Health Products, MDS-G027, version 1.0 of 11 Aug 2025, rests on the Medical Devices Law (M/54, 6/7/1442H). Classification "depends on its intended use", as the manufacturer states it.
@@ -53,10 +53,10 @@ Ask which licensed institution and practitioners provide care, and the app's int
 
 ### Common mistakes
 - Treating a CR, app-store listing or cloud contract as a health licence; calling symptom checkers or remote monitoring "wellness" to avoid SFDA. Use the licensing and classification rules above.
-- Showing 937 as an emergency number. It is MOH's advice and complaints line (`../localization/fields/contact-and-address.md`).
+- Showing 937 as an emergency number. It is MOH's advice and complaints line (`references/localization/fields/contact-and-address.md`).
 
 ### Not covered here
-Pharmacy and laboratory annexes, health-data hosting, NPHIES integration, health-ad pre-approval and SCFHS classification steps remain **unverified**. Check MOH, SFDA or the Insurance Authority before relying on them. Health and fitness ad claims: `../business/marketing.md`.
+Pharmacy and laboratory annexes, health-data hosting, NPHIES integration, health-ad pre-approval and SCFHS classification steps remain **unverified**. Check MOH, SFDA or the Insurance Authority before relying on them. Health and fitness ad claims: `references/business/marketing.md`.
 
 ## Check before delivering
 
@@ -69,10 +69,4 @@ Pharmacy and laboratory annexes, health-data hosting, NPHIES integration, health
 
 ## Sources
 
-Verify on moh.gov.sa (licensing annexes, telecare), sfda.gov.sa (digital health guidance) and health.sa (clusters).
-
-- MOH corporatisation: https://www.moh.gov.sa/ministry/vro/corporatization/pages/default.aspx ; Health Holding clusters (company site): https://www.health.sa/ar/clusters
-- MOH private health institutions law and regulations (PDF, 2019): https://www.moh.gov.sa/Documents/2019-09-30-002.pdf ; licensing annexes: https://www.moh.gov.sa/eservices/licences/pages/regulations-annexes.aspx
-- MOH annex 30, telecare: https://www.moh.gov.sa/eServices/Licences/Documents/30.pdf
-- SFDA Guidance on Digital Health Products, MDS-G027 (Aug 2025): https://www.sfda.gov.sa/sites/default/files/2025-08/MDS-G027.pdf
-- **Unverified**: per-hospital cluster transfer dates, the telecare annex's commencement date, SCFHS classification steps, health-data hosting rules.
+Citations: `references/citations/sectors/healthcare.md`. Open only to verify or cite a claim.

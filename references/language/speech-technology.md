@@ -2,24 +2,24 @@
 
 Speech-to-text (ASR) and text-to-speech (TTS) for Saudi work, for products (voice agents, transcription, IVR) and content (dubbing, narration, subtitles). Pick by language register and channel, not vendor ranking: no independent public benchmark ranks Saudi-dialect accuracy, so every vendor claim here is **secondary-only** unless an independent source is named.
 
-Voice-over workflow, creator licensing, AI-media review and subtitle RTL handling: `../business/content-production.md`. Voice and recording consent: PDPL (`../compliance/data-protection.md`).
+Voice-over workflow, creator licensing, AI-media review and subtitle RTL handling: `references/business/content-production.md`. Voice and recording consent: PDPL (`references/compliance/data-protection.md`).
 
 ## Defaults
 
-- Choose the register before the vendor: MSA for official or formal audio, Saudi spoken Arabic for conversational or marketing audio (`dialects.md`). Most services expose "Arabic" or specific locales, not a "Saudi dialect" switch.
+- Choose the register before the vendor: MSA for official or formal audio, Saudi spoken Arabic for conversational or marketing audio (`references/language/dialects.md`). Most services expose "Arabic" or specific locales, not a "Saudi dialect" switch.
 - Locale codes differ per provider and mean different things: `ar-SA`, `ar-AE` (Gulf), `ar-EG`, `ar-XA`/`ar-001` (MSA, generic). An `ar-SA` voice is not proof of Saudi dialect quality; test it.
 - Batch transcription, realtime/streaming and subtitles are different jobs with different models and pricing. Check which mode a documented feature applies to.
 - Telephony (8 kHz) and studio audio need different models. Some providers ship a dedicated telephony model.
 - For products serving Saudis, run a small in-house eval set of your own audio before choosing a vendor (below). Vendor accuracy percentages are **secondary-only**.
-- Voice-over for campaigns: human casting, direction and native review (`../business/content-production.md`). Synthetic voice is an option where disclosure and consent rules are met.
+- Voice-over for campaigns: human casting, direction and native review (`references/business/content-production.md`). Synthetic voice is an option where disclosure and consent rules are met.
 - Never clone a real person's voice without documented consent; providers gate cloning features and PDPL treats voiceprints as sensitive data (below).
 
 ## Decision guide
 
 - Call-centre transcription or IVR over phone audio → check for an 8 kHz/telephony model and speaker diarization before testing anything else.
 - Voice agent or live assistant → need streaming ASR and streaming TTS with low latency plus code-switching (Arabic-English mid-sentence). Test code-switching explicitly.
-- Media subtitling or dubbing → batch ASR plus human review; export/segment per `../business/content-production.md`.
-- Content needing a Saudi voice → prefer a voice documented as Saudi/Gulf (`ar-SA`, vendor-labelled Najdi/Hijazi, or a Saudi voice actor via `../business/content-production.md`). Where only `ar-XA`/`ar-001` (MSA) exists, do not claim Saudi dialect output.
+- Media subtitling or dubbing → batch ASR plus human review; export/segment per `references/business/content-production.md`.
+- Content needing a Saudi voice → prefer a voice documented as Saudi/Gulf (`ar-SA`, vendor-labelled Najdi/Hijazi, or a Saudi voice actor via `references/business/content-production.md`). Where only `ar-XA`/`ar-001` (MSA) exists, do not claim Saudi dialect output.
 - Quranic or religious recitation evaluation → a general ASR model is a poor fit; dedicated Quranic ASR exists (below) because tajweed and diacritics change the error surface.
 - Voice cloning of a real person → consent contract first, then provider verification flow; keep provenance records and a takedown path.
 - Saudi data residency required → verify residency per provider contract; vendor marketing claims alone are **secondary-only**.
@@ -61,9 +61,9 @@ Text-to-speech:
 
 Build a fixed eval set from your own recordings and rerun it per vendor release:
 
-- Register: neutral Saudi spoken Arabic plus any regional variants your audience uses (Najdi, Hijazi, Eastern, Southern) where relevant (`dialects.md`). Include MSA passages for comparison.
+- Register: neutral Saudi spoken Arabic plus any regional variants your audience uses (Najdi, Hijazi, Eastern, Southern) where relevant (`references/language/dialects.md`). Include MSA passages for comparison.
 - Code-switching: Arabic-English mid-sentence (product names, URLs, email, Latin brand names).
-- Numbers and dates spoken: prices in SAR, phone numbers (+966 forms), IBAN-like strings, dates in both calendars (`../core/calendar-time.md`).
+- Numbers and dates spoken: prices in SAR, phone numbers (+966 forms), IBAN-like strings, dates in both calendars (`references/core/calendar-time.md`).
 - Diacritics: fully vocalised vs unvocalised text in TTS input; measure wrong-diacritic rate on ambiguous words.
 - Acoustics: telephony 8 kHz, laptop mic, noisy environment, overlapping speakers; check diarization speaker counts.
 - Named entities: Saudi city/region names, ministries, brand names.
@@ -80,15 +80,15 @@ Independent and semi-independent resources for orientation (not rankings):
 
 ### Consent, cloning and law
 
-- Voice is personal data under PDPL; a voiceprint used to identify someone is biometric and therefore sensitive data, needing explicit consent (`../compliance/data-protection.md`). Store consent text, time and version.
+- Voice is personal data under PDPL; a voiceprint used to identify someone is biometric and therefore sensitive data, needing explicit consent (`references/compliance/data-protection.md`). Store consent text, time and version.
 - Recording calls or people without consent is a privacy offence under the Anti-Cyber Crime Law (Art. 3); disclose recording in IVR flows (**verify** local implementation with counsel).
 - Provider gating: Azure Custom Neural Voice requires a recorded voice-talent statement of consent; ElevenLabs Professional Voice Cloning requires voice verification; HUMAIN cloning is by audio reference (consent responsibility sits with you, **verify** per contract).
-- Synthetic-voice content needs disclosure and must not fake real people without consent; SDAIA Deepfakes Guidelines and platform rules apply (`../business/content-production.md`).
+- Synthetic-voice content needs disclosure and must not fake real people without consent; SDAIA Deepfakes Guidelines and platform rules apply (`references/business/content-production.md`).
 - Keep provenance records (source recording, consent doc, model, date) and a takedown/retention procedure for every cloned voice.
 
 ### Subtitles and SRT/VTT
 
-RTL rendering mechanics, cue formatting and native review (U+200F, Latin-run isolation, per-player testing): `../business/content-production.md`. Speech-specific points:
+RTL rendering mechanics, cue formatting and native review (U+200F, Latin-run isolation, per-player testing): `references/business/content-production.md`. Speech-specific points:
 
 - RTL is a rendering/layout problem in the player; keep SRT/VTT files UTF-8 with logical-order Arabic rather than reversing text.
 - Many ASR APIs return per-word timestamps (and OpenAI can emit SRT/VTT directly); use them for cue timing rather than re-segmenting.
@@ -100,29 +100,11 @@ RTL rendering mechanics, cue formatting and native review (U+200F, Latin-run iso
 - [ ] Vendor claims in deliverables labelled **secondary-only**; no unsourced rankings.
 - [ ] Eval run on target channel (telephony vs studio) with dialect and code-switching samples.
 - [ ] Consent document stored for any cloned or recorded voice; disclosure plan for synthetic speech.
-- [ ] PDPL review done where voice data or recordings are retained (`../compliance/data-protection.md`).
+- [ ] PDPL review done where voice data or recordings are retained (`references/compliance/data-protection.md`).
 - [ ] Diarization and latency verified on real calls, if applicable.
-- [ ] Subtitles reviewed by a native reader in the target player (`../business/content-production.md`).
+- [ ] Subtitles reviewed by a native reader in the target player (`references/business/content-production.md`).
 - [ ] Data-residency requirement confirmed by contract where claimed, not by marketing page.
 
 ## Sources
 
-All links read 26 Oct 2026.
-
-- HUMAIN Voice product and docs: https://voice.humain.com/ , https://docs.voice.humain.com/en/models
-- SawtArabi TTS benchmark paper (HUMAIN, SDAIA, KTH, QCRI): https://www.isca-archive.org/interspeech_2025/lodagala25_interspeech.pdf
-- Lahajati vendor site: https://lahajati.ai/
-- Voho vendor docs and open model card: https://docs.voho.ai/ , https://voho.ai/models/voho-saudi-stt-small
-- Microsoft Azure Speech language support (ar-SA voices, STT locales, CNV consent): https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support
-- Google Cloud Speech-to-Text Chirp 3 model and TTS voice list: https://cloud.google.com/speech-to-text/v2/docs/chirp_3-model , https://cloud.google.com/text-to-speech/docs/voices
-- ElevenLabs Arabic TTS and language support: https://elevenlabs.io/text-to-speech/arabic , https://help.elevenlabs.io/hc/en-us/articles/13313366263441-What-languages-do-you-support
-- AWS Transcribe language codes and Polly voices (provider docs): https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html , https://docs.aws.amazon.com/polly/latest/dg/voices-in-language.html
-- Deepgram Nova-3 Arabic changelog and announcement (vendor): https://developers.deepgram.com/changelog/2026/1/27.md , https://deepgram.com/learn/nova-3-arabic-speech-to-text-production-grade-stt
-- Speechmatics supported languages (provider docs): https://docs.speechmatics.com/speech-to-text/languages
-- OpenAI speech-to-text guide and API reference (provider docs): https://developers.openai.com/api/docs/guides/speech-to-text
-- Open Universal Arabic ASR Leaderboard (Elm, Interspeech 2025): https://www.isca-archive.org/interspeech_2025/wang25_interspeech.pdf
-- SADA dataset (SDAIA/NCAI, 668 h Saudi TV audio, CC BY-NC-SA 4.0): https://doi.org/10.34740/kaggle/ds/2750028 , IEEE ICASSP 2024 description https://doi.org/10.1109/icassp48485.2024.10446243
-- CARDAMOM benchmark (arXiv, Sept 2026): https://arxiv.org/abs/2609.34481
-- Intella vendor site and product pages: https://intella.me/en , https://intellahq.com/
-- Tarteel app and NVIDIA case study: https://tarteel.ai/ , https://www.nvidia.com/en-us/case-studies/automating-real-time-arabic-speech-recognition/
-- Existing owner files: `../business/content-production.md` (production workflow, voice casting, captions, AI media), `../compliance/data-protection.md` (PDPL consent and sensitive data), `dialects.md` (register selection).
+Citations: `references/citations/language/speech-technology.md`. Open only to verify or cite a claim.

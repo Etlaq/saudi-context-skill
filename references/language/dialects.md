@@ -9,10 +9,10 @@ These notes generalise. Speech varies by city, background and generation, and yo
 - Help-centre, government/bank/telecom body text, SMS/OTP → plain, short MSA with Saudi word choices («جوال»، «رمز التحقق»، «الهوية الوطنية»).
 - App UI buttons and labels → MSA verbal nouns («تسجيل الدخول»، «متابعة»، «إرسال»). Warm microcopy (onboarding, empty states, success) may use neutral Saudi spoken Arabic if the brand voice is casual.
 - National marketing, social posts, customer service, voice-over, anything personal or friendly → neutral Saudi spoken Arabic: warm, polite, understood everywhere.
-- Regional targeting (Jeddah/Makkah, Eastern Province, the south) → the local dialect if a local writes or reviews it; otherwise neutral Saudi spoken Arabic. The Riyadh and Makkah regions are about half non-Saudi (census 2022, **verify**), so ask whether a "Jeddah audience" means Saudis. Arab expats (Yemeni, Egyptian, Sudanese, Syrian) read Saudi spoken Arabic easily. Writing in their own dialect signals you are targeting them, not Saudis (**inferred**; `../business/cultural-differences.md`).
+- Regional targeting (Jeddah/Makkah, Eastern Province, the south) → the local dialect if a local writes or reviews it; otherwise neutral Saudi spoken Arabic. The Riyadh and Makkah regions are about half non-Saudi (census 2022, **verify**), so ask whether a "Jeddah audience" means Saudis. Arab expats (Yemeni, Egyptian, Sudanese, Syrian) read Saudi spoken Arabic easily. Writing in their own dialect signals you are targeting them, not Saudis (**inferred**; `references/business/cultural-differences.md`).
 - **One register per sentence.** Mixing registers across UI elements (an MSA button under a dialect headline) is fine.
-- Gender: verbal nouns and impersonal wording for UI labels and system text; the generic masculine imperative for marketing CTAs, as Saudi brands do (`copywriting.md`). One gender per message.
-- Saudi terminology: «نظام» (not «قانون») for Saudi statutes, «جوال» (not «موبايل»), «الهوية الوطنية» (not «بطاقة») / «هوية مقيم». More admin terms and false friends: `glossary.md`.
+- Gender: verbal nouns and impersonal wording for UI labels and system text; the generic masculine imperative for marketing CTAs, as Saudi brands do (`references/language/copywriting.md`). One gender per message.
+- Saudi terminology: «نظام» (not «قانون») for Saudi statutes, «جوال» (not «موبايل»), «الهوية الوطنية» (not «بطاقة») / «هوية مقيم». More admin terms and false friends: `references/language/glossary.md`.
 - **Native Saudi review before launch** for customer-facing Arabic, by someone who knows the target region. No reviewer? Say so in the delivery and list the lines that most need one.
 
 ## Decision guide
@@ -55,7 +55,7 @@ Follow the issuing body's own template where one exists.
 - Use the title-based pronoun throughout («سعادتكم»، «معاليكم»، «سموكم»), not a bare «أنتم».
 - The institution usually speaks in the first-person plural («نفيدكم»).
 - «وبعد:» and «،،،» are conventions; modern e-correspondence often drops «،،،».
-- Dates: follow the issuing body's template. Traditionally Hijri first, then «الموافق» and Gregorian; many bodies now lead with Gregorian. Generate Hijri dates in code (`../core/calendar-time.md`). Keep digits consistent within a document.
+- Dates: follow the issuing body's template. Traditionally Hijri first, then «الموافق» and Gregorian; many bodies now lead with Gregorian. Generate Hijri dates in code (`references/core/calendar-time.md`). Keep digits consistent within a document.
 
 #### Standard formulae
 | Function | Common phrases |
@@ -85,12 +85,12 @@ Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُ�
 Royal titles follow genealogy, not office; «معالي» vs «سعادة» follows rank. When unsure, copy the title exactly as the recipient's office or official media writes it, or ask. Use one suffix only: «حفظه الله» for the King, the Crown Prince and other royals; «المحترم» for ministers and officials («معالي وزير … المحترم»), unless the office's own correspondence uses «حفظه الله».
 
 #### Personal names in address
-Four-part name structure: `../localization/fields/identity.md`; title plus name, no «حضرتك»: `communication-defaults.md`. All **inferred**: women professionals take the same titles (الأستاذة، الدكتورة، المهندسة); mirror a kunya («أبو فلان») only when the customer uses it, never assign or guess one; never infer tribe from «آل» or a family name.
+Four-part name structure: `references/localization/fields/identity.md`; title plus name, no «حضرتك»: `references/language/communication-defaults.md`. All **inferred**: women professionals take the same titles (الأستاذة، الدكتورة، المهندسة); mirror a kunya («أبو فلان») only when the customer uses it, never assign or guess one; never infer tribe from «آل» or a family name.
 
 ### Neutral Saudi spoken Arabic (educated Najdi base)
 
 For a national conversational brief, use widely understood urban Saudi wording and don't imitate a regional accent. Campaigns and service channels often sound Najdi, but institutions also use MSA and other registers. "Neutral Saudi spoken Arabic" is **product default**, not a codified linguistic category; the client's voice guide and local reviewer win. Saudi bodies sometimes publish in dialect themselves (NCVC's «دليل الكشتة»): attested usage, not a standard.
-- Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» or «أبي/تبي» (both Saudi; a vendor pairs «تبي» with Riyadh and «تبغى» with Jeddah, **secondary-only**; pick one per brand and keep it), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك».
+- Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» or «أبي/تبي» (both Saudi; a vendor pairs «تبي» with Riyadh and «تبغى» with Jeddah, **secondary-only**; pick one per brand and keep it), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك». "We": «حنّا» sounds Najdi, «إحنا» Hijazi or urban; pick one per brand or drop the pronoun («بالخدمة»، «موجودين لك»).
 - Replace with the forms above: kaskasa spellings («عليتس»), heavy Bedouin or local slang, «گ/ڨ» for ق (write ق), «أنتو» in formal channels.
 - Keep MSA spelling for shared words (ق, ذ, ث, ظ, ـة) and the shadda where it disambiguates («مرّة» very vs «مرة» once).
 
@@ -98,14 +98,14 @@ Examples:
 > حيّاك الله! سجّل برقم جوالك، وبنرسل لك رمز التحقق خلال ثواني.
 > ما وصلك الرمز؟ اضغط «إعادة الإرسال».
 > أبشر، تمّت الموافقة على طلبك، وبنبلغك أول ما يطلع للتوصيل.
-> شكرًا لصبرك، المشكلة انحلّت، ولو احتجت شي ثاني إحنا بالخدمة.
+> شكرًا لصبرك، المشكلة انحلّت، ولو احتجت أي شي ثاني، تواصل معنا.
 - Benchmark for product copy: formal Saudi Arabic with a Najdi feel, as a Riyadh bank, Absher or STC writes it. On that scale «تبغى» reads too dialectal for most app screens (**product default** from a Saudi app's UX review).
 
 ### Regional dialects (orientation only)
 
 - Najdi (Riyadh, Qassim, Ha'il and several Bedouin varieties): one influence on the national conversational default used here. Don't read social status into a speaker's dialect.
 - Hijazi (Jeddah, Makkah, Madinah, Taif): «إيش»، «فين»، «دحين»، future «حـ» («حنرسلك»), «كدا»، «برضو». These are Hijazi, not Egyptian; keep them in Hijazi copy. In Hijazi copy, ق is /g/ or [q], not a glottal stop, and negation is «مو», not Egyptian «مش».
-- Eastern Province / Gulf: urban speech is close to Najdi with Gulf items («وايد»). Community-specific features (e.g. Qatifi) are not general Eastern Province markers.
+- Eastern Province: very diverse. Speech follows the speaker's community and family origin (Najdi-origin and tribal families, al-Ahsa, Qatif and others), so there is no single Eastern accent. Some speakers use Gulf-shared items such as «وايد»; others never do. Treat these as community or family features, not province-wide markers, and don't write "Eastern" copy by adding them.
 - South and North: highly diverse. Use neutral Saudi spoken Arabic or MSA unless a local writes it; imitated regional dialect reads as mockery.
 
 #### High-value vocabulary
@@ -135,7 +135,7 @@ The same message in three registers ("Your request has been approved"):
 
 - [ ] Saudi, not Egyptian: conversational copy uses the Neutral Saudi spoken or Hijazi columns of the vocabulary table; none of «عايز»، «دلوقتي»، «مش»، «أوي»، «إيه» (what), «حضرتك», or «اتـ» passives («اتقبل», «اتلغى»; Saudi «انقبل»).
 - [ ] Saudi, not Levantine: none of «بدّي»، «هلّق»، «شو»، «هيك»، «منيح»، «عم + verb»، «رح».
-- [ ] Saudi, not other Gulf: national copy has none of the Kuwaiti/Emirati «شلون»، «جذي»، «شحالك»; voice-over is checked by listening, not only by script (`../business/content-production.md`).
+- [ ] Saudi, not other Gulf: national copy has none of the Kuwaiti/Emirati «جذي» (ك as چ) and «شحالك»; «شلون» is also everyday Saudi (Najd, north, east), so it alone does not mark copy as non-Saudi; voice-over is checked by listening, not only by script (`references/business/content-production.md`).
 - [ ] Register: Saudi terms from Defaults in documents; legal, financial and official text MSA throughout; each sentence holds one register.
 - [ ] Greetings and idioms are Arabic originals («أهلًا أحمد» / «حيّاك الله يا أحمد» for «هاي أحمد!»), with no "Dear user" calques.
 - [ ] Honorifics: one title and one suffix per recipient; royal and ministerial titles confirmed. Gender: one per message, neutral nouns where they work.
@@ -143,13 +143,4 @@ The same message in three registers ("Your request has been approved"):
 
 ## Sources
 
-Dialect usage is practice-based, not codified. Confirm official titles against the recipient's own office or the Saudi Press Agency, statute names against official legal databases, and letter format against the issuing body's template.
-
-- Wikipedia, Najdi Arabic: https://en.wikipedia.org/wiki/Najdi_Arabic
-- Wikipedia, Hejazi Arabic: https://en.wikipedia.org/wiki/Hejazi_Arabic
-- Wikipedia, Gulf Arabic: https://en.wikipedia.org/wiki/Gulf_Arabic
-- Wikipedia, House of Saud (royal styles): https://en.wikipedia.org/wiki/House_of_Saud
-- Saudi administrative letter phrasing: https://tryadel.sa/blog/دليل-صياغة-الخطابات-والمكاتبات-الادارية-الاحترافية
-- Ministry of Finance leadership page (title usage example): https://mof.gov.sa/en/about/Ministryleaders/Pages/default.aspx
-- «تبي» / «تبغى» by city (vendor blog, HalaAI): https://halaai.sa/blog/ai-arabic-nlp-saudi ; NCVC camping guide in dialect: https://ncvc.gov.sa/ar/Documents/camping2025/CampingCaravanGuide2025.pdf
-- Census 2022 by region and nationality (GLMM reproducing GASTAT): https://gulfmigration.grc.net/?p=9681 ; https://gulfmigration.grc.net/?p=9655
+Citations: `references/citations/language/dialects.md`. Open only to verify or cite a claim.

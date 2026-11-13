@@ -1,6 +1,6 @@
 # Calendar and time
 
-Time zones, calendars, holidays and scheduling. **Product default** values are configurable examples from one Saudi app specification. Labels: `sources.md`.
+Time zones, calendars, holidays and scheduling. **Product default** values are configurable examples from one Saudi app specification. Labels: `references/core/sources.md`.
 
 ## Defaults
 
@@ -11,7 +11,7 @@ Time zones, calendars, holidays and scheduling. **Product default** values are c
 - Store business dates as Gregorian keys: salaries, budgets, fiscal years, contracts, ZATCA invoices, permit deadlines and calendar exports. Compute periods and deadlines in the contract's or statute's calendar (Civil Transactions Law Art. 2 counts its own periods and deadlines in Hijri; the Hijri majority age is one example). Hijri is otherwise for display, religious use and some official documents.
 - Where users expect both calendars, show both, with `هـ` after the Hijri year and `م` after the Gregorian. Example: `8 جمادى الأولى 1448 هـ · 19 أكتوبر 2026 م`.
 - Prayer times: compute them per city with the Umm al-Qura method from a pinned library version. Keep Friday midday (Jumu'ah) free of meetings, sessions and notifications.
-- Treat whether a person fasts or prays as sensitive religious data (**inferred** from PDPL's sensitive class for religious belief; see `../compliance/data-protection.md`). Keep fasting mode and personal iftar/suhoor times on-device, excluded from analytics, notification payloads, exports and staff views. Personal Ramadan features require opt-in; never infer fasting from date, locale or language. Date-driven banners and store-hour overrides are fine.
+- Treat whether a person fasts or prays as sensitive religious data (**inferred** from PDPL's sensitive class for religious belief; see `references/compliance/data-protection.md`). Keep fasting mode and personal iftar/suhoor times on-device, excluded from analytics, notification payloads, exports and staff views. Personal Ramadan features require opt-in; never infer fasting from date, locale or language. Date-driven banners and store-hour overrides are fine.
 
 ## Decision guide
 
@@ -61,7 +61,7 @@ Preserve typed Hijri parts to match the document after conversion-table revision
 
 ### Working hours
 
-- Government offices run from about 7:30–8:00 to 14:30–15:00. Private-sector hours vary. Shop hours, meal times and summer behaviour: `everyday-life.md`.
+- Government offices run from about 7:30–8:00 to 14:30–15:00. Private-sector hours vary. Shop hours, meal times and summer behaviour: `references/core/everyday-life.md`.
 - In Ramadan, the Labor Law (Art. 98, **verify**) limits actual working hours for Muslim employees in the private sector to 6 a day and 36 a week. Civil-service Ramadan hours are 5 a day, normally 10:00–15:00 (civil-service regulations Arts. 11–12, as cited in secondary material; **verify**).
 - Freelancers and contractors set their own hours; employee limits don't cap them.
 
@@ -77,8 +77,8 @@ Preserve typed Hijri parts to match the document after conversion-table revision
 - Private-sector leave (Labor Law Implementing Regulation Art. 24, **verify**): Eid al-Fitr 4 days starting the day after 29 Ramadan by Umm al-Qura, Eid al-Adha 4 days from Arafah day (9 Dhu al-Hijjah), National Day and Founding Day 1 day each.
 - Government entities staffed under the Labor Law (authorities, programs and similar): each Eid holiday is 4 to 5 working days, minimum and maximum, per the royal order gazetted at https://uqn.gov.sa/details?p=24401.
 - Civil-service spans are announced each year and run longer than the private-sector four days. The spans in the table are a **secondary-only** reference, not the year's announcement; check each year's announcement (**verify** per occasion).
-- What happens when a holiday overlaps the weekly rest day or annual leave: `../business/operations.md`.
-- Banks and financial-market holidays may follow the SAMA-published schedule; there is no official public holiday API or machine-readable dataset (`tools.md`).
+- What happens when a holiday overlaps the weekly rest day or annual leave: `references/business/operations.md`.
+- Banks and financial-market holidays may follow the SAMA-published schedule; there is no official public holiday API or machine-readable dataset (`references/core/tools.md`).
 
 Observance dates for 2026 to 2028, as of 26 October 2026. Fixed holidays are statutory Gregorian dates; their Hijri equivalents are Umm al-Qura conversions, not official designations. Eid dates are moon-sighting: 2026 was announced by the Supreme Court (carried by SPA), 2027 and 2028 are computed and stay **provisional** until announced, and can move by a day either way.
 
@@ -108,7 +108,7 @@ Flag Day (11 March) is a commemoration, not a day off. Keep provider schedules o
 - Service levels (**product default**): define whether response clocks pause during nights, weekends or Eid holidays. Publish the agreed Ramadan support hours in Riyadh time.
 - Distinguish ordering from eating. Pre-iftar ordering campaigns can fit; review eating and drinking imagery for audience and placement. Fit lunch meetings, service hours and deadlines to participants' schedules. State separate purchase and service windows in Riyadh time; moon-date corrections leave accepted orders unchanged.
 - Subscriptions and billing run through Ramadan and Eid unchanged; a pause is the user's choice, requested without giving a reason.
-- Greetings: "Ramadan Kareem" / "رمضان كريم" or «رمضان مبارك», "Eid Mubarak" / "عيد مبارك". Ramadan product copy (describe the plan, not the person's observance; meal words): `../language/copywriting.md`.
+- Greetings: "Ramadan Kareem" / "رمضان كريم" or «رمضان مبارك», "Eid Mubarak" / "عيد مبارك". Ramadan product copy (describe the plan, not the person's observance; meal words): `references/language/copywriting.md`.
 
 ### Eid
 
@@ -160,7 +160,7 @@ Treat each prayer as a soft block: meetings, calls and sessions leave room for i
 - Warn when a chosen slot overlaps prayer; leave the slot in place and let the user choose. Offer «تضمين استراحة صلاة في الجلسات» as an opt-in setting.
 - Let providers block prayer gaps as their own hours, distinct from computed prayer times. Disclose when sunset is not computed: «هذه أوقاتك أنت، وليست جدول صلاة. المغرب يتغير خلال السنة، فعدّلها حين تختلف.» (a shipped default gap was 17:45–18:45).
 - Calls: offer muting call audio at the adhan («كتم المكالمة وقت الأذان»).
-- Notifications: marketing and awareness pushes stop at 22:00 and resume at 09:00 (01:00–12:00 in Ramadan), following CST's SMS rule (`../language/communication-defaults.md`); transactional notices can go at any time. Product defaults: delay reminders that fall within 20 minutes after an adhan to the end of that window; merge session, weather and prayer notices due within 10 minutes of each other into one.
+- Notifications: marketing and awareness pushes stop at 22:00 and resume at 09:00 (01:00–12:00 in Ramadan), following CST's SMS rule (`references/language/communication-defaults.md`); transactional notices can go at any time. Product defaults: delay reminders that fall within 20 minutes after an adhan to the end of that window; merge session, weather and prayer notices due within 10 minutes of each other into one.
 - Ramadan sessions: offer timing options rather than prescribing one: before iftar (ending 30–90 minutes before Maghrib), after iftar (1–2 hours after), or late (about 21:30–00:30, after taraweeh). Late-night waitlist offers expire quickly (15 minutes, **product default**) because people are asleep or at prayer.
 - A prayer-break preference is sensitive like fasting data (**inferred**, Defaults). Get separate opt-in. Store only the preference, not attendance, and say so in the consent text, e.g. «نحفظ هذا الإعداد لتنظيم المواعيد، ولا نسجل حضورك للصلاة. يمكنك إيقافه في أي وقت.»
 
@@ -177,20 +177,4 @@ Treat each prayer as a soft block: meetings, calls and sessions leave room for i
 
 ## Sources
 
-Holiday dates and lengths, Ramadan hours and work-hour rules are set yearly: confirm against Ministry of Human Resources and Social Development (HRSD) and Saudi Press Agency announcements and the Umm al-Qura calendar before hard-coding.
-
-- HRSD, Labor Law Art. 98 and Ramadan hours: https://hrsd.gov.sa/en/knowledge-centre/articles/312
-- Royal Order on the government working week, 23 June 2013, effective 29 June 2013 (SPA): https://www.spa.gov.sa/7e453de27d ; private-sector scope clarification: https://www.spa.gov.sa/1123097
-- HRSD private-sector Eid leave, four days each: https://www.hrsd.gov.sa/sites/default/files/2021-01/4012021.pdf
-- HRSD, public-holiday leave and the rule for a holiday that overlaps the weekly rest day: https://www.hrsd.gov.sa/en/knowledge-centre/articles/322
-- Royal order, government-entity Eid leave, 4 to 5 working days per Eid: https://uqn.gov.sa/details?p=24401
-- Saudi Press Agency (holiday announcements): https://www.spa.gov.sa/
-- Royal Order A/371 (24/6/1443H), Founding Day: https://www.spa.gov.sa/2324647 ; National Day, Labor Law Implementing Regulation Art. 24: https://www.hrsd.gov.sa/en/knowledge-centre/articles/322
-- SPA, Supreme Court calls for the 2026 Eids: Eid al-Fitr https://www.spa.gov.sa/en/N2541040 ; Eid al-Adha https://www.spa.gov.sa/en/N2587986
-- ICU `islamic-umalqura` for the 2027 and 2028 Eid dates and the Umm al-Qura conversion of the fixed holidays: https://github.com/unicode-org/icu
-- Umm al-Qura calendar: https://www.ummulqura.org.sa/
-- Civil Transactions Law, Arts. 2 and 12(2): https://www.uqn.gov.sa/details?p=23125
-- ICU `islamcal.cpp` (Umm al-Qura range): https://github.com/unicode-org/icu ; `hijridate` API (range): https://hijridate.readthedocs.io/en/stable/api.html ; IANA tz database: https://www.iana.org/time-zones
-- Product defaults (quiet hours, Friday closure window, iqama waits, session breaks, Ramadan session timing, religious-date records): a Saudi fitness app's nutrition and scheduling specification (2026), not an official source.
-- Shop opening at prayer times (July 2021, **secondary-only**): Sabq https://sabq.org/saudia/bpzc4v ; CNN Arabic https://arabic.cnn.com/middle-east/article/2021/07/16/a-decision-to-allow-shops-to-open-during-prayer-times-in-saudi-arabia
-- **Secondary-only**: Gregorian adoption for civil-service pay (2016) and official dealings (2023); the Umm al-Qura prayer angles (praytimes.org, adhan-js); civil-service Ramadan hours and Eid leave (Arts. 11–12, 127) as cited in that specification. Disagreements are recorded in `research/sources-and-research.md`.
+Citations: `references/citations/core/calendar-time.md`. Open only to verify or cite a claim.

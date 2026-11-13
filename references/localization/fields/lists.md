@@ -11,7 +11,7 @@ Bilingual option lists for Saudi forms.
 
 ### Regions
 
-The 13 administrative regions by ISO 3166-2:SA (there is no SA-13). What each region and city is known for: `../../core/country-primer.md`. The postal first digit is an **unofficial** mapping: a soft hint only.
+The 13 administrative regions by ISO 3166-2:SA (there is no SA-13). What each region and city is known for: `references/core/country-primer.md`. The postal first digit is an **unofficial** mapping: a soft hint only.
 
 | ID | Arabic | English | Capital | Postal first digit |
 |---|---|---|---|---|
@@ -129,7 +129,7 @@ ISO 3166-1 alpha-2 as the ID, with GASTAT's country code. Country names follow G
 
 ### NPHIES patient identifier types
 
-The NPHIES ValueSet `http://nphies.sa/terminology/ValueSet/patient-identifier-type` version 1.0.0 (Healthcare Financial Services IG, Edition 1, v1.0.0 STU) has exactly these seven codes. Send the `system` with the `code`. Check the IG version the payer's NPHIES environment runs before upgrading. Member ID and policy number limits: `sector-records.md`.
+The NPHIES ValueSet `http://nphies.sa/terminology/ValueSet/patient-identifier-type` version 1.0.0 (Healthcare Financial Services IG, Edition 1, v1.0.0 STU) has exactly these seven codes. Send the `system` with the `code`. Check the IG version the payer's NPHIES environment runs before upgrading. Member ID and policy number limits: `references/localization/fields/sector-records.md`.
 
 | Code | System | Arabic | English (ValueSet display) |
 |---|---|---|---|
@@ -141,7 +141,7 @@ The NPHIES ValueSet `http://nphies.sa/terminology/ValueSet/patient-identifier-ty
 | `BN` | `http://nphies.sa/terminology/CodeSystem/patient-identifier-type` | رقم الحدود | Border Number |
 | `DP` | `http://nphies.sa/terminology/CodeSystem/patient-identifier-type` | نازح | Displaced person |
 
-The Arabic labels are translations made here, not ValueSet displays. ZATCA buyer and seller ID schemes (`TIN`, `CRN`, `NAT`, `IQA`, `PAS`, `OTH`…) are a different list for invoices, not patient identifiers: `../../compliance/tax-einvoicing.md`.
+The Arabic labels are translations made here, not ValueSet displays. ZATCA buyer and seller ID schemes (`TIN`, `CRN`, `NAT`, `IQA`, `PAS`, `OTH`…) are a different list for invoices, not patient identifiers: `references/compliance/tax-einvoicing.md`.
 
 ### University grades
 
@@ -159,7 +159,7 @@ Unified Undergraduate Study and Examinations Regulation (Council of Universities
 | D | د | مقبول | Pass | 60 | 2.0 | 1.0 |
 | F | هـ | راسب | Fail | 0 | 1.0 | 0 |
 
-The F row's Arabic code is heh with a tatweel, the shape Saudi transcripts print for a fail grade. Keep the code as the document shows it, and do not read it as the Hijri-year abbreviation, which uses the same glyph (`../../language/glossary.md`). Tatweel is otherwise logos and display art only (`../../language/copywriting.md`); a verbatim document code is the exception.
+The F row's Arabic code is heh with a tatweel, the shape Saudi transcripts print for a fail grade. Keep the code as the document shows it, and do not read it as the Hijri-year abbreviation, which uses the same glyph (`references/language/glossary.md`). Tatweel is otherwise logos and display art only (`references/language/copywriting.md`); a verbatim document code is the exception.
 
 Graduation classification (Art. 37), lower bounds inclusive:
 
@@ -177,9 +177,4 @@ Graduation classification (Art. 37), lower bounds inclusive:
 
 ## Sources
 
-Extend these lists from the issuing source: SPL (cities, districts), GASTAT (countries), the NPHIES ValueSet.
-
-- ISO 3166-2:SA; GASTAT National Code of Countries and Nationalities (2017).
-- NPHIES ValueSet `patient-identifier-type` 1.0.0: https://portal.nphies.sa/ig/ValueSet-patient-identifier-type.html
-- Unified Undergraduate Study and Examinations Regulation (1444), Art. 37–38 and Annex 1.
-- Full record: `research/sources-and-research.md`.
+Citations: `references/citations/localization/fields/lists.md`. Open only to verify or cite a claim.

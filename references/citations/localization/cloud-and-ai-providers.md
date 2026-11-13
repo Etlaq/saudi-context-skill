@@ -1,0 +1,21 @@
+# Sources: Cloud and AI providers
+
+Citations for `references/localization/cloud-and-ai-providers.md`. Open only to verify or cite a claim.
+
+- CST regulation page (Decision 506/1445): https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1550 ; Qualifying registration guide: https://www.cst.gov.sa/en/regulations-and-licenses/other-documents/Document-1551 ; registration service: https://www.cst.gov.sa/en/business/services/Cloud-Computing-Registration ; registered providers (did not render 13 Nov 2026): https://www.cst.gov.sa/en/knowledge-center/digital-knowledge/cloud-computing/registered-cloud-computing-services-providers
+- CST release, 15 Nov 2023: https://www.cst.gov.sa/en/media-center/news/CST-announces-an-increase-in-the-number-of-global-cloud-computing-service-providers-in-the-Kingdom-t
+- Huawei Class C FAQ (**secondary-only** for class scope): https://www.huaweicloud.com/intl/en-us/securecenter/compliance/compliance-center/ksa-classc.html
+- SAMA Rulebook, Cloud Computing: https://rulebook.sama.gov.sa/en/343-cloud-computing-0
+- Morgan Lewis, 27 Mar 2026 (**secondary-only**): https://www.morganlewis.com/blogs/sourcingatmorganlewis/2026/03/saudi-arabia-cloud-compliance-part-1-data-residency-and-contractual-expectations
+- Google: Dammam access https://docs.cloud.google.com/docs/dammam-region-access ; opening press release https://www.googlecloudpresscorner.com/2023-11-15-Google-Cloud-Expands-Regional-Presence-with-Opening-of-Dammam-Cloud-Region-Forecast-to-Boost-Economy-by-USD-109-Billion-by-2030 ; blog, 20 Aug 2024 https://cloud.google.com/blog/products/identity-security/google-cloud-expands-services-in-saudi-arabia-delivering-enhanced-data-sovereignty-and-ai-capabilities ; generative-AI locations https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/locations
+- Oracle Riyadh release note: https://docs.oracle.com/iaas/releasenotes/changes/45cb2bf5-290f-40fb-af89-b7b9455f35fe/index.htm ; regions: https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm ; Class C blog (403): https://blogs.oracle.com/cloud-infrastructure/post/oci-achieves-cst-class-c-in-saudi-arabia
+- Microsoft, 31 Aug 2026: https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/ ; Azure region list: https://learn.microsoft.com/en-us/azure/reliability/regions-list
+- AWS, 31 Aug 2026: https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia
+- Huawei Riyadh (**secondary-only**): https://datacenterdynamics.com/en/news/huawei-launches-saudi-cloud-region-in-riyadh ; https://datacenterdynamics.com/en/news/huawei-to-host-saudi-cloud-region-in-center3-data-center/
+- Alibaba/SCCC (**secondary-only**): https://www.theregister.com/2022/06/08/alibaba_business_continues_international_expansion/ ; https://www.arabnews.pk/node/2097666
+- Oracle and center3 (**secondary-only**): https://www.datacenterdynamics.com/en/news/oracle-to-launch-cloud-region-with-center3-in-riyadh-saudi-arabia ; stc Alloy (403): https://www.oracle.com/sa/news/announcement/blog/stc-offer-sovereign-cloud-services-in-saudi-arabia-with-oracle-alloy-2024-04-23/
+- HUMAIN: Node https://node.humain.com/ ; data centres (**secondary-only**) https://www.bloomberg.com/news/articles/2025-08-25/saudi-s-humain-to-open-data-centers-with-us-chips-in-early-2026
+- SDAIA: Deepfakes Guidelines index https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/Pages/SDAIAPublications.aspx (blocked 13 Nov 2026) ; coverage https://www.arabnews.com/node/2642878 ; GenAI guidelines (**secondary-only**) https://www.dataguidance.com/news/saudi-arabia-sdaia-publishes-guidelines-generative-ai ; AI Ethics 2.0 (**secondary-only**) https://insightplus.bakermckenzie.com/bm/data-technology/saudi-arabia-saudi-data-and-artificial-intelligence-authority-reveals-ai-ethics-principles-20
+- Draft Responsible AI Policy (**secondary-only**): https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/11/responsible-ai-policy-shift-guiding-regime-supervisory-one.pdf ; https://digitalpolicyalert.org/event/39048-saudi-data-and-artificial-intelligence-authority-closes-consultation-on-draft-responsible-ai-policy
+
+- Insurance Authority FAQ (approvals; earlier regulations remain until replaced), checked 13 Nov 2026: https://www.ia.gov.sa/en/help-and-supports/faqs

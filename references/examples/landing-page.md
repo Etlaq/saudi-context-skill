@@ -1,6 +1,6 @@
 # Example: Arabic-first landing page for a grocery app
 
-Arabic and English page copy and metadata for a grocery-delivery app; section order follows `../business/marketing.md`.
+Arabic and English page copy and metadata for a grocery-delivery app; section order follows `references/business/marketing.md`.
 
 > Pattern: adapt, don't copy. «رفّ» (Raff) and every identifier below are invented placeholders. Each `[fill]` is a real figure from the business or the line is cut; reviews are real, attributed customers or nothing. Legal text needs a lawyer's review.
 
@@ -63,10 +63,10 @@ Logos stay unmirrored. Real reviews only, with the customer's permission; no sto
 | الرياض، باقي الأحياء | في اليوم التالي | 15 ر.س |
 | خارج الرياض | لا نوصّل حاليًا | |
 
-> **الاسترجاع:** يحق لك إرجاع المنتجات غير القابلة للتلف خلال 7 أيام من الاستلام، بحالتها الأصلية ودون استخدام. تُستثنى الأطعمة الطازجة والمبرّدة من العدول، ويبقى حقك في استبدال التالف أو المعيب منها أو استرداد قيمته. [سياسة الاسترجاع كاملة]
+> **الاسترجاع:** يحق لك إرجاع المنتجات غير القابلة للتلف خلال 7 أيام من الاستلام، بحالتها الأصلية ودون استخدام. تُستثنى الأطعمة الطازجة والمبرّدة من حق فسخ العقد، ويبقى حقك في استبدال التالف أو المعيب منها أو استرداد قيمته. [سياسة الاسترجاع كاملة]
 > **الدعم:** واتساب +966 5X XXX XXXX يوميًا من 8:00 صباحًا إلى 12:00 منتصف الليل بتوقيت الرياض.
 
-Map the statutory window and exclusions to the current E-Commerce Law text (**verify**); store policy in `store-policies.md`.
+Map the statutory window and exclusions to the current E-Commerce Law text (**verify**); store policy in `references/examples/store-policies.md`.
 
 **5. FAQ (MSA)**
 

@@ -16,22 +16,22 @@ Ramadan 1448 (2027) food-delivery campaign: brief, 20-second video script, capti
 
 ## Brief
 
-Zadna delivers restaurant food in Riyadh, Jeddah and Dammam. For Ramadan 1448 (≈ Mon 8 Feb – Mon 8 Mar 2027, Eid al-Fitr ≈ Tue 9 Mar; Umm al-Qura estimate, **provisional**) it wants more iftar and suhoor orders from families aged 25–45, nationally, in neutral Saudi spoken Arabic. The idea: *the host's table is ready before the adhan, without the drive.* The offer is free delivery on iftar and suhoor orders over 60 ر.س (VAT-inclusive) from 1 to 7 Ramadan; it needs an MoC promotion licence before any announcement, with the licence code on the offer page (**verify**). Creators hold a Mawthooq licence and label posts «إعلان». Creative never shows anyone eating or drinking during fasting hours; the table is set, nobody eats. CSR element: a meal-donation button routed to a licensed platform such as Ehsan (`../business/marketing.md`).
+Zadna delivers restaurant food in Riyadh, Jeddah and Dammam. For Ramadan 1448 (≈ Mon 8 Feb – Mon 8 Mar 2027, Eid al-Fitr ≈ Tue 9 Mar; Umm al-Qura estimate, **provisional**) it wants more iftar and suhoor orders from families aged 25–45, nationally, in neutral Saudi spoken Arabic. The idea: *the host's table is ready before the adhan, without the drive.* The offer is free delivery on iftar and suhoor orders over 60 ر.س (VAT-inclusive) from 1 to 7 Ramadan; it needs an MoC promotion licence before any announcement, with the licence code on the offer page (**verify**). Creators hold a Mawthooq licence and label posts «إعلان». Creative never shows anyone eating or drinking during fasting hours; the table is set, nobody eats. CSR element: a meal-donation button routed to a licensed platform such as Ehsan (`references/business/marketing.md`).
 
 ## 20 s script (Snap / TikTok, 9:16, sound-on)
 
-Beats follow `../business/content-production.md`, compressed from a 15–30 s cut to 20 s.
+Beats follow `references/business/content-production.md`, compressed from a 15–30 s cut to 20 s.
 
 | Beat · time | Picture | Arabic VO / on-screen | English gloss |
 |---|---|---|---|
 | Hook · 0–2 s | Close-up: a phone clock at 17:20, an empty dining mat (سفرة) | VO: «باقي على الأذان نص ساعة… والسفرة فاضية؟» · Text: «نص ساعة على الأذان؟» | "Half an hour to the adhan… and the table's empty?" |
-| Problem → turn · 2–6 s | Host (man, thobe) in a parked car in evening traffic, sighs, picks up phone | VO: «الزحمة طويلة، والعزيمة عندك الليلة.» [verify] | "Traffic's long, and you're hosting tonight." |
+| Problem → turn · 2–6 s | Host (man, thobe) in a parked car in evening traffic, sighs, picks up phone | VO: «الطريق زحمة، والعزيمة عندك الليلة.» [verify] | "The roads are jammed, and you're hosting tonight." |
 | Product in use · 6–15 s | Thumb opens Zadna (Arabic UI, RTL), taps «سفرة العائلة», then «اطلب»; tracking map; rider at the door hands the bag over with the right hand; host's sister lays dishes and dates on the mat | VO: «افتح زادنا، اختر سفرة العائلة، وتابع طلبك لين يوصل بابك.» [verify] · Text: «تتبّع طلبك لحظة بلحظة» | "Open Zadna, pick the family table, and track it to your door." |
 | Proof · 15–17 s | Screen-record of the app rating | Text: «تقييم [fill] في App Store» | "Rated [fill] on the App Store" (real figure only, or cut the beat) |
 | CTA · 17–20 s | Wide: family seated at the full mat, hands in laps, waiting; logo; label | VO: «سفرتك جاهزة قبل الأذان. اطلب الحين.» · Text: «اطلب الحين» + «إعلان» | "Your table's ready before the adhan. Order now." |
 
-- No adhan audio, mosque, Quran or prayer scene; the clock carries the time (`../language/copywriting.md`, religious phrases).
-- The 17:20 clock and half-hour countdown are illustrative. Check the city and date's actual iftar time before filming or scheduling. «قبل الأذان» is a timing promise: show the order cut-off per city in Riyadh time on the offer page, separately from the delivery window (`../core/calendar-time.md`).
+- No adhan audio, mosque, Quran or prayer scene; the clock carries the time (`references/language/copywriting.md`, religious phrases).
+- The 17:20 clock and half-hour countdown are illustrative. Check the city and date's actual iftar time before filming or scheduling. «قبل الأذان» is a timing promise: show the order cut-off per city in Riyadh time on the offer page, separately from the delivery window (`references/core/calendar-time.md`).
 - Music: deliver a voice-and-ambient cut (no track) as the Ramadan default, plus a licensed-library version for paid placements.
 
 ### Burned-in captions (native-reviewed before export)
@@ -86,7 +86,7 @@ If the start moves by a day, shift every Hijri-anchored row with it; accepted or
 | 2 | 23:00, days 1–7 | سحورك يوصلك والتوصيل علينا، للطلبات فوق 60 ر.س [verify] | Suhoor at your door, delivery on us, orders over SAR 60 |
 | 3 | 11:00, Eid day 1 | عيدكم مبارك، وعساكم من عوّاده 🎉 | Eid Mubarak, and many happy returns |
 
-Pushes 1–2 avoid the 15 minutes either side of iftar and the morning quiet hours; none catches up after a quiet window (`../core/calendar-time.md`). Push 3 is a greeting with no offer.
+Pushes 1–2 avoid the 15 minutes either side of iftar and the morning quiet hours; none catches up after a quiet window (`references/core/calendar-time.md`). Push 3 is a greeting with no offer.
 
 ## SMS (promotional, opted-in users, registered sender ID)
 

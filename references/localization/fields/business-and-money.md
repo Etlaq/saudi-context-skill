@@ -1,20 +1,20 @@
 # Fields: business and money
 
-Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels and monetary precision. Invoice fields are in `../../compliance/tax-einvoicing.md`.
+Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels and monetary precision. Invoice fields are in `references/compliance/tax-einvoicing.md`.
 
 ## Defaults
 
 - **New forms ask for the Unified National Number** (الرقم الوطني الموحد): 10 digits starting with `7`. Forms that must accept pre-2025 documents also accept a legacy CR number.
 - **VAT number:** 15 digits, first and last `3`, displayed ungrouped.
 - **IBAN:** store 24 characters, upper case, no spaces; display in groups of four, LTR; derive and show the bank name; mask it outside the owner's own payout screen.
-- **Money: precision per type.** Amounts (line and document totals, VAT, payments, salaries) are 2-decimal: store integer halalas (1 SAR = 100 halalas; `bigint` above 2^53) or a 2-scale decimal. Unit prices and quantities may need more decimals (ZATCA XML v1.2, 7.3: unit price `10000.1234`): store them as decimals with their own scale, never floats. Round half-up on final results only, at ZATCA's boundaries (`../../compliance/tax-einvoicing.md`). ISO 4217 `SAR`, minor unit 2.
+- **Money: precision per type.** Amounts (line and document totals, VAT, payments, salaries) are 2-decimal: store integer halalas (1 SAR = 100 halalas; `bigint` above 2^53) or a 2-scale decimal. Unit prices and quantities may need more decimals (ZATCA XML v1.2, 7.3: unit price `10000.1234`): store them as decimals with their own scale, never floats. Round half-up on final results only, at ZATCA's boundaries (`references/compliance/tax-einvoicing.md`). ISO 4217 `SAR`, minor unit 2.
 - **Validate CR, UNN and VAT numbers by shape only:** no check digit is published for them.
 
 ## Decision guide
 
 - Label by what it is: "الرقم الوطني الموحد" / "Unified National Number" for `7…` numbers; "رقم السجل التجاري" / "CR number" otherwise; "السجل التجاري أو الرقم الوطني الموحد" when both are accepted.
 - Unknown bank code in a valid IBAN: accept it and show no bank name. A maintained display-name list alone does not justify rejection; apply an eligibility restriction only where the payment provider documents it.
-- Salary fields: split basic, housing and other allowances, each in halalas. Read Saudization thresholds from configuration. HRSD confirms SAR 4,000 a month for a Saudi worker to count as one under Nitaqat (**verify**; decision announced 18 November 2020). This is a counting threshold, not a general minimum wage; profession-specific rules may differ (`../../business/operations.md`).
+- Salary fields: split basic, housing and other allowances, each in halalas. Read Saudization thresholds from configuration. HRSD confirms SAR 4,000 a month for a Saudi worker to count as one under Nitaqat (**verify**; decision announced 18 November 2020). This is a counting threshold, not a general minimum wage; profession-specific rules may differ (`references/business/operations.md`).
 
 ## Core knowledge
 
@@ -48,7 +48,7 @@ Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels a
 
 - An "official example" IBAN on one bank's FAQ fails mod-97: check every example before using it in tests.
 - Amount input: accept `1234.5`, `1,234.50` and `١٬٢٣٤٫٥` (U+066C thousands, U+066B decimal); grouping only in valid positions (reject `1,5`); at most two decimals for amounts, the configured scale for unit prices and quantities. The Arabic comma `،` is punctuation, not a number separator.
-- Display: format amounts as `1,234.50` (comma thousands, exactly two decimals unless the contract says otherwise) in both languages, with the riyal sign per `../arabic-ui.md`. Label refunds and discounts with words (`خصم`, `مسترد`) as well as any minus sign.
+- Display: format amounts as `1,234.50` (comma thousands, exactly two decimals unless the contract says otherwise) in both languages, with the riyal sign per `references/localization/arabic-ui.md`. Label refunds and discounts with words (`خصم`, `مسترد`) as well as any minus sign.
 - IBAN entry: keep the `SA` prefix editable; error copy can point to the bank app: «رقم الآيبان غير صحيح. قارنه بتطبيق بنكك.» (example wording).
 
 ## Check before delivering
@@ -61,11 +61,4 @@ Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels a
 
 ## Sources
 
-Re-check the Ministry of Commerce (MoC) and SAMA for UNN details and any published bank-code list; confirm payment and KYC rules with SAMA and the payment provider.
-
-- SAMA circular on the Commercial Register Law: https://rulebook.sama.gov.sa/en/node/10428 ; MoC: https://mc.gov.sa/en/mediacenter/News/Pages/06-07-25-03.aspx
-- ZATCA XML Implementation Standard v1.2 (BR-KSA-40, BR-KSA-44; data types 7.3; rounding 10): https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf
-- HRSD Nitaqat wage-counting decision, announced 18 November 2020: https://www.hrsd.gov.sa/media-center/news/777585 ; decision: https://www.hrsd.gov.sa/sites/default/files/2020-11/61706.pdf
-- SAMA Arabic licensed-banks register: https://www.sama.gov.sa/ar-sa/Supervision/LicenseEntities/Pages/LicensedBanks.aspx
-- SAMA IBAN checker; SWIFT IBAN registry mirror: https://raw.githubusercontent.com/globalcitizen/php-iban/master/registry.txt
-- **Inferred**: the 10-digit UNN length. Secondary-only: the IBAN layout, the bank-code mapping. Full record: `research/sources-and-research.md`.
+Citations: `references/citations/localization/fields/business-and-money.md`. Open only to verify or cite a claim.

@@ -25,7 +25,8 @@ Before choosing processing or hosting:
 
 Check organisation-specific duties:
 
-- Commercial B2C apps may use foreign regions with a valid transfer route, subject to sector restrictions or approval. Check provider availability and CST registration or licensing separately.
+- Commercial B2C apps may use foreign regions with a valid transfer route, subject to sector restrictions or approval. Check provider availability and CST registration or licensing separately (`references/localization/cloud-and-ai-providers.md`).
+- PDPL Arabic terms: controller «جهة التحكم» (Art. 1(18)), processor «جهة المعالجة» (Art. 1(19)) (**secondary-only**). Use them in Arabic notices and contracts, not «المسؤول عن البيانات».
 - Register controllers that are public entities, process sensitive data, mainly process personal data, or are individuals processing beyond personal or family use. Appoint a DPO for large-scale public-entity processing, regular systematic monitoring or core sensitive-data processing. Check SDAIA's rules for both.
 - For children and people lacking capacity, get the legal guardian's consent and verify their authority.
 
@@ -35,7 +36,7 @@ Check organisation-specific duties:
 
 | Concept | What to know |
 |---|---|
-| Law | Personal Data Protection Law (Royal Decree M/19 of 1443H (2021); amended by M/148 of 1444H (2023); both Hijri years **verify**, decree numbers repeat across years and this M/148 is not the 1445H Whistleblower Law, see `legal-system.md`). In force 14 Sep 2023; enforced since 14 Sep 2024. |
+| Law | Personal Data Protection Law (Royal Decree M/19 of 1443H (2021); amended by M/148 of 1444H (2023); both Hijri years **verify**, decree numbers repeat across years and this M/148 is not the 1445H Whistleblower Law, see `references/compliance/legal-system.md`). In force 14 Sep 2023; enforced since 14 Sep 2024. |
 | Regulator | SDAIA, via the National Data Governance Platform. A proposed move of competence to NDMO is unconfirmed (**unverified**). |
 | Scope | Processing in KSA, and processing abroad of data about people in KSA |
 | Lawful bases | Per purpose (Defaults). Legitimate interest needs a documented assessment first and is excluded for sensitive data |
@@ -59,11 +60,11 @@ Notify **SDAIA within 72 hours** (**verify**) of awareness if a breach may harm 
 - Record each Art. 4 transfer as case plus safeguard: government-to-government (data-protection clauses in the agreement); occasional or limited transfers (SCCs or an accredited recipient; no sensitive data); central processing in a multinational group (binding common rules, SCCs or an accredited recipient); a service delivered to the data subject (accredited recipient; no sensitive data); scientific research (minimum data, SCCs or an accredited recipient; no sensitive data). Without the safeguard the exemption lapses and the transfer stops (Art. 6).
 - PDPL Art. 29 lifts its conditions only in extreme necessity to protect a person's life or vital interests, or to prevent, test for or treat disease.
 - Assess risk before every Art. 4 transfer and continuous or large-scale sensitive-data transfers (Art. 7).
-- Personal data sent abroad through logs, backups, analytics, error tracking, AI/LLM APIs or support tools is a transfer. A CDN terminating TLS abroad sees cleartext; use DNS-only routing or a Saudi-pinned region where residency matters (**inferred** from PDPL Art. 29). Launch rules for ad pixels and analytics tags: `../localization/digital-product-launch.md`.
+- Personal data sent abroad through logs, backups, analytics, error tracking, AI/LLM APIs or support tools is a transfer. A CDN terminating TLS abroad sees cleartext; use DNS-only routing or a Saudi-pinned region where residency matters (**inferred** from PDPL Art. 29). Launch rules for ad pixels and analytics tags: `references/localization/digital-product-launch.md`.
 
 ### Copies of identity documents
 
-Copying or photographing an official identity document (ID, Iqama, passport, licence) is **prohibited** unless required by law or requested by a competent public entity (PDPL Art. 28; Implementing Regulation Art. 31). Consent, masking and secure storage do not permit a copy. Collect the number and verify through the issuer (`../localization/fields/identity.md`). For permitted copies, record the legal basis, protect them and destroy them when their purpose ends unless legally required to retain them.
+Copying or photographing an official identity document (ID, Iqama, passport, licence) is **prohibited** unless required by law or requested by a competent public entity (PDPL Art. 28; Implementing Regulation Art. 31). Consent, masking and secure storage do not permit a copy. Collect the number and verify through the issuer (`references/localization/fields/identity.md`). For permitted copies, record the legal basis, protect them and destroy them when their purpose ends unless legally required to retain them.
 
 An image used for identification, such as face matching, is biometric and sensitive data.
 
@@ -82,9 +83,9 @@ An image used for identification, such as face matching, is biometric and sensit
 | Salary | Personal; credit data when used for financing | role-restricted | peer-visible lists |
 | CR / UNN, VAT number | Business identifier (personal for sole proprietors) | no |  |
 | MRN, insurance member id, sick-leave code, any health detail | Sensitive (health) | always, outside the clinical flow | browser storage, third-party scripts, analytics |
-| Religion (including fasting mode and prayer-break preferences, **inferred**: see `../core/calendar-time.md`), criminal record, unknown parentage | Sensitive |  | forms, unless the law requires it |
+| Religion (including fasting mode and prayer-break preferences, **inferred**: see `references/core/calendar-time.md`), criminal record, unknown parentage | Sensitive |  | forms, unless the law requires it |
 
-Mask identifiers in lists and logs to the last four characters. Field formats: `../localization/forms-and-fields.md`.
+Mask identifiers in lists and logs to the last four characters. Field formats: `references/localization/forms-and-fields.md`.
 
 ### Frontend rules
 
@@ -104,10 +105,10 @@ Mask identifiers in lists and logs to the last four characters. Field formats: `
 | NCA ECC-2:2024 | Government bodies, their companies and critical-infrastructure operators. The ECC-1 in-Kingdom hosting control was removed; localization now sits with the NDMO/SDAIA data-management rules (their text **unverified**). |
 | NCA CCC-2:2024 | Cloud providers and tenants serving those entities. |
 | Government Cloud First Policy (MCIT, October 2020; earlier text a February 2019 draft; approval status **unverified**) | Government entities (excluding SAMA and defence/security bodies). Level 1–2 (top secure, secure) data goes to the government cloud (NIC) if it meets the requirements, otherwise approved internal hosting; Level 3 (restricted) needs NDMO approval for commercial government cloud; Level 4 (open) may use commercial government cloud providers. **verify** against current DGA/NDMO rules. |
-| CST cloud regulations | Providers are licensed by class; higher classes may host more sensitive government data. |
+| CST cloud regulations | Providers register by class (A, B, C); the class decides which data and sectors they may serve (**secondary-only**): `references/localization/cloud-and-ai-providers.md`. |
 | SAMA | Cyber Security Framework 3.4.3; public and hybrid cloud use needs SAMA approval before contracting (private cloud is out of scope), and in principle only cloud services located in Saudi Arabia; services outside need explicit SAMA approval (SAMA Rulebook, Cloud Computing; **verify** the current version). |
 
-As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) and an Alibaba partner region (Riyadh) were reported GA; Microsoft's 31 August announcement specifies November 2026 availability for Saudi Arabia East, and AWS retains a December 2026 launch target. Announcements do not prove current general availability. Check the provider's live region and service list before choosing (**verify**).
+Region status (live vs announced; Azure Saudi Arabia East was announced for November 2026 but not yet in Microsoft's region list on 10 Nov 2026, AWS targets December 2026), CST classes and in-Kingdom AI options: `references/localization/cloud-and-ai-providers.md`. An announcement does not prove that a service or model is available in-region.
 
 ### Engineering checklist
 
@@ -129,16 +130,4 @@ As of October 2026, Google (Dammam), Oracle (Jeddah, Riyadh), Huawei (Riyadh) an
 
 ## Sources
 
-Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud region status. Confirm compliance decisions with the official texts (SDAIA, NCA, SAMA Rulebook) and counsel.
-
-- PDPL text (SDAIA): https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL
-- Implementing Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2
-- SAMA Rulebook, Cloud Computing: https://rulebook.sama.gov.sa/en/343-cloud-computing-0
-- Transfer Regulation: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/RegulationonPersonalDataTransferOutsidetheKingdom ; English PDF: https://sdaia.gov.sa/Documents/RegulationonPersonalDataEN.pdf ; update announcement (SPA): https://spa.gov.sa/en/w2163905
-- SDAIA Standard Contractual Clauses: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/StandardContractualClauses
-- Controller registration rules: https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/Rulesandguidelinesp2
-- NCA ECC-2:2024: https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf ; CCC: https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/
-- CST Cloud Computing Services Provisioning Regulations: https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1550 ; Cloud First Policy (October 2020): https://www.mcit.gov.sa/sites/default/files/cloud_policy_en.pdf ; February 2019 draft: https://www.mcit.gov.sa/sites/default/files/ksa_cloud_first_policy_en.pdf
-- Second sources: DLA Piper https://www.dlapiperdataprotection.com/index.html?c=SA&t=law ; Mayer Brown (2023, 2024); Latham & Watkins (2023).
-- Cloud regions: Google https://docs.cloud.google.com/docs/dammam-region-access ; Oracle https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm ; Microsoft (rechecked 26 Oct 2026: still November 2026) https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/ ; AWS https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia
-- **Unverified** or **secondary-only**: SAMA Cyber Security Framework details beyond cloud (**secondary-only**); NDMO classification and localization text (**unverified**); whether SDAIA has published an adequacy list; a move of competence to NDMO (**unverified**); the AWS region code and the Alibaba partner operator (**unverified**).
+Citations: `references/citations/compliance/data-protection.md`. Open only to verify or cite a claim.

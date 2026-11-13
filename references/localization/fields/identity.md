@@ -42,7 +42,7 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 
 - Upper case, no spaces, `^[A-Z0-9]{1,9}$` (the ICAO MRZ document-number field). **No Saudi-specific pattern is published.** Store the issuing country and the Gregorian expiry with it.
 - When parsing an MRZ, check every check digit (weights 7-3-1; A=10…Z=35; `<`=0).
-- **Copying gate first:** collect a passport or ID image only where a law or a competent public entity requires it (PDPL Art. 28, Implementing Regulation Art. 31), and destroy it when the purpose ends unless a law requires keeping it. Where permitted, the image is personal data, and sensitive (biometric) once processed to identify someone, such as face matching: `../../compliance/data-protection.md`. Handle it with the stricter controls either way.
+- **Copying gate first:** collect a passport or ID image only where a law or a competent public entity requires it (PDPL Art. 28, Implementing Regulation Art. 31), and destroy it when the purpose ends unless a law requires keeping it. Where permitted, the image is personal data, and sensitive (biometric) once processed to identify someone, such as face matching: `references/compliance/data-protection.md`. Handle it with the stricter controls either way.
 
 ### GCC IDs (shape only; warn and still accept)
 
@@ -69,13 +69,13 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 - `بن` / `بنت` (son / daughter of) is usually omitted between parts; keep it only if the document has it. `آل` ("family of") and `ال` belong to the family name: keep them attached, whole.
 - `عبدالله` and `عبد الله` both occur; the convention is **not publicly documented**.
 - Honorifics and titles (الأمير، الشيخ، د.، م.) are not name parts; use a separate optional title field.
-- **Search and dedupe:** fold `أ إ آ ٱ` → `ا`, `ة` → `ه`, `ى ئ ی` → `ي`, `ؤ` → `و`, `ک` → `ك`, strip spaces, tatweel and diacritics. (Plates use their own fold onto ى: `../license-plates.md`.) Store the folded key separately; the name stays as typed.
+- **Search and dedupe:** fold `أ إ آ ٱ` → `ا`, `ة` → `ه`, `ى ئ ی` → `ي`, `ؤ` → `و`, `ک` → `ك`, strip spaces, tatweel and diacritics. (Plates use their own fold onto ى: `references/localization/license-plates.md`.) Store the folded key separately; the name stays as typed.
 - When the English field is empty, an app may offer a transliterated Latin name labelled as a suggestion to match against the passport, submitted only once the user confirms it. On identity-grade forms the user types it. Store a user-supplied transliteration with its source (`user`), separate from an official name (`document` or `issuer`); never present it as the official name.
 
 ### Gender and nationality
 
 - Gender: `"male" | "female"`, labels ذكر / Male, أنثى / Female (ICAO `M`/`F`; no gov.sa form specification was found). Prefer gender-neutral copy over asking for gender to fix grammar.
-- Nationality: ISO 3166-1 alpha-2, with labels (GASTAT names, curated gendered adjectives) from `lists.md`, not `Intl.DisplayNames`. Order: Saudi first, then GCC, then the rest by collation. It is sensitive when it reveals ethnic origin (`../../compliance/data-protection.md`).
+- Nationality: ISO 3166-1 alpha-2, with labels (GASTAT names, curated gendered adjectives) from `references/localization/fields/lists.md`, not `Intl.DisplayNames`. Order: Saudi first, then GCC, then the rest by collation. It is sensitive when it reveals ethnic origin (`references/compliance/data-protection.md`).
 - Gender is self-declared, not inferred from the name; say so where it helps («لا نستنتجه من اسمك»). A professional's displayed role (مدرب / مدربة) is a separate field from whom they serve (رجال / نساء / مجموعات مختلطة).
 - Display people by first name plus family name («فيصل الحربي»), not an initial.
 
@@ -87,9 +87,4 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 
 ## Sources
 
-Re-check the SAMA appendix and any new NIC guidance before tightening validation. A valid shape is self-asserted; only Yakeen/Nafath or Absher, server-side, verifies identity.
-
-- SAMA Account Opening Rules, Appendix C: https://rulebook.sama.gov.sa/en/node/2420
-- Community Luhn validator (unofficial): https://github.com/alhazmy13/Saudi-ID-Validator
-- ICAO Doc 9303 Parts 3 and 4 (names, MRZ; Part 4 4.2.3.1(f), no secondary identifier): https://www.icao.int/sites/default/files/publications/DocSeries/9303_p4_cons_en.pdf ; PDPL Art. 28 and Implementing Regulation Art. 31: `../../compliance/data-protection.md`; GASTAT National Code of Countries and Nationalities (2017).
-- **Secondary-only**: the border number's 3/4 first digit; the four-part name convention as a general rule. Full record: `research/sources-and-research.md`.
+Citations: `references/citations/localization/fields/identity.md`. Open only to verify or cite a claim.

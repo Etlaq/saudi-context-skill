@@ -1,6 +1,6 @@
 # Product research for Saudi apps
 
-Turn an app or product brief into researched, traceable requirements. This file owns the method; the linked files own the Saudi facts it routes to. Launch checklist: `../localization/digital-product-launch.md`. Claim labels and source precedence: `../core/sources.md`.
+Turn an app or product brief into researched, traceable requirements. This file owns the method; the linked files own the Saudi facts it routes to. Launch checklist: `references/localization/digital-product-launch.md`. Claim labels and source precedence: `references/core/sources.md`.
 
 ## Defaults
 
@@ -9,7 +9,7 @@ Turn an app or product brief into researched, traceable requirements. This file 
 3. **Never invent proof.** No invented competitors, customers, testimonials, market sizes, prices, partners or compliance claims. Use placeholders for facts the product owner must supply and flag them as unresolved.
 4. **Keep unknowns as gates, not silent assumptions.** An unanswered question that changes the product stays a labelled conditional requirement, not a quietly picked default.
 5. **Preserve the user's intent.** The output is a proposed build specification for review. Flag every change to the business model; keep the original brief recoverable.
-6. **Search Arabic and English.** Translate the brief into query families in both languages; strip secrets, personal data, internal URLs and unpublished identifiers before public search. Record failed and blocked retrievals; many government sites block automated fetching (`../core/sources.md`, Decision guide).
+6. **Search Arabic and English.** Translate the brief into query families in both languages; strip secrets, personal data, internal URLs and unpublished identifiers before public search. Record failed and blocked retrievals; many government sites block automated fetching (`references/core/sources.md`, Decision guide).
 
 ## Decision guide
 
@@ -20,13 +20,13 @@ The question map. Investigate each dimension; mark what does not apply "not rele
 - Demand signals and their limits (cautions below).
 - Direct and adjacent competitors; benchmark grid below.
 - Pricing and willingness-to-pay hypotheses.
-- Acquisition and trust channels (channel facts: `marketing.md`).
+- Acquisition and trust channels (channel facts: `references/business/marketing.md`).
 - Local workflows, operations and fulfilment feasibility.
-- Language, RTL and accessibility (`../localization/digital-product-launch.md`, Accessibility).
+- Language, RTL and accessibility (`references/localization/digital-product-launch.md`, Accessibility).
 - Data and integration dependencies; which are proven and which assumed.
 - Sector compliance questions, routed by activity (below).
 
-Asking users directly (recruiting, moderation, language, consent): `marketing.md` (Research with Saudi users).
+Asking users directly (recruiting, moderation, language, consent): `references/business/marketing.md` (Research with Saudi users).
 
 **Prioritize by decision impact.** Spend retrieval effort on facts that could change the MVP, data collection, the business model, payments or a launch constraint. One more example of a known pattern is worth less than resolving who fulfils the service.
 
@@ -38,13 +38,13 @@ Asking users directly (recruiting, moderation, language, consent): `marketing.md
 
 Classify the activity and data flow before adding requirements, then route:
 
-- Checkout through a licensed PSP is not operating a payment service (`../sectors/fintech.md`); PSP roles and payment states: `sales-ecommerce.md` (Payment states).
-- ZATCA e-invoicing binds the actual taxable invoicing context, not every app (`../compliance/tax-einvoicing.md`).
-- Identity-grade checks (Nafath, National ID) only where the activity needs them (`../localization/digital-product-launch.md`, `../localization/forms-and-fields.md`).
-- Data-transfer and residency analysis is conditional on the actual flow (`../compliance/data-protection.md`); there is no blanket residency rule.
-- Sector obligations: the matching file under `../sectors/`.
+- Checkout through a licensed PSP is not operating a payment service (`references/sectors/fintech.md`); PSP roles and payment states: `references/business/sales-ecommerce.md` (Payment states).
+- ZATCA e-invoicing binds the actual taxable invoicing context, not every app (`references/compliance/tax-einvoicing.md`).
+- Identity-grade checks (Nafath, National ID) only where the activity needs them (`references/localization/digital-product-launch.md`, `references/localization/forms-and-fields.md`).
+- Data-transfer and residency analysis is conditional on the actual flow (`references/compliance/data-protection.md`); there is no blanket residency rule.
+- Sector obligations: the matching file under `references/sectors/`.
 
-An official service page or a provider's marketing does not establish that an API is public, that the product is eligible, or that a feature works or converts. A government portal is discovery, not API rights (`sales-ecommerce.md`, Buying centre and claims).
+An official service page or a provider's marketing does not establish that an API is public, that the product is eligible, or that a feature works or converts. A government portal is discovery, not API rights (`references/business/sales-ecommerce.md`, Buying centre and claims).
 
 ### Evidence types
 
@@ -57,16 +57,16 @@ Classify each claim for the reviewer:
 | Recommendation | Proposed product choice | State benefit, cost and validation |
 | Unknown | Missing or conflicting evidence | Research, ask, constrain or defer |
 
-Labels on repetition follow `../core/sources.md` (**verify**, **inferred**, **product default**, **unverified**, **secondary-only**); do not redefine them here. Resolve contradictions by scope: period, population, geography, definition, legal status. Keep competing claims with their scope instead of averaging incompatible figures.
+Labels on repetition follow `references/core/sources.md` (**verify**, **inferred**, **product default**, **unverified**, **secondary-only**); do not redefine them here. Resolve contradictions by scope: period, population, geography, definition, legal status. Keep competing claims with their scope instead of averaging incompatible figures.
 
 ### Market-evidence cautions
 
-- National adoption, penetration and download counts are not this product's demand, TAM or willingness to pay. Size a segment from the user's own data or a scoped source (`marketing.md`; segmenting: `cultural-differences.md`).
-- Survey figures describe stated behaviour of the sampled population; measured series describe events. Keep the two apart (`cultural-differences.md`, stated vs measured).
+- National adoption, penetration and download counts are not this product's demand, TAM or willingness to pay. Size a segment from the user's own data or a scoped source (`references/business/marketing.md`; segmenting: `references/business/cultural-differences.md`).
+- Survey figures describe stated behaviour of the sampled population; measured series describe events. Keep the two apart (`references/business/cultural-differences.md`, stated vs measured).
 
 ### Saudi-first benchmarking
 
-Pick references that solve a similar job for a similar user. Record per reference: market, customer, product model, the journey actually inspected, evidence date, access limits and why it is comparable. Do not invent local competitors to fill a quota; where no Saudi reference exists, say so and fall back to GCC then global with the reason logged. Starting list of Saudi apps: `consumer-apps.md`.
+Pick references that solve a similar job for a similar user. Record per reference: market, customer, product model, the journey actually inspected, evidence date, access limits and why it is comparable. Do not invent local competitors to fill a quota; where no Saudi reference exists, say so and fall back to GCC then global with the reason logged. Starting list of Saudi apps: `references/business/consumer-apps.md`.
 
 | Dimension | Inspect | Output |
 |---|---|---|
@@ -84,7 +84,7 @@ Convert findings into a buildable blueprint before writing any enhanced prompt:
 
 - Roles, permissions, core entities and the main journey from first use to recovery, not only the home path.
 - Screen or route inventory with navigation and completion criteria; name what is excluded from the MVP and why.
-- State and copy per screen: `../localization/forms-and-fields.md` (State and copy inventory per screen).
+- State and copy per screen: `references/localization/forms-and-fields.md` (State and copy inventory per screen).
 - Integration boundaries with required credentials or eligibility; mocks stay labelled and no success response is fabricated.
 - Content: terminology, tone and translation ownership. No invented testimonials, prices or compliance statements; use placeholders.
 
@@ -104,6 +104,4 @@ Each high-impact requirement traces to the normalized brief, a piece of evidence
 
 ## Sources
 
-Verify the product's actual obligations against the authorities named in `../core/sources.md` (which authority to check) and the current texts linked from each routed reference: SAMA via `../sectors/fintech.md`, ZATCA via `../compliance/tax-einvoicing.md`, SDAIA via `../compliance/data-protection.md`.
-
-- Etlaq internal product-research specification v1.0 (26 Oct 2026), not public: the method here (normalize, question map, Saudi-first benchmarking, evidence types, blueprint, traceability).
+Citations: `references/citations/business/product-research.md`. Open only to verify or cite a claim.
