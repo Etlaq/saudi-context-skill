@@ -4,7 +4,7 @@ description: >-
   Apply Saudi language, cultural, business and product conventions when writing for Saudi audiences, localising apps,
   planning campaigns, or researching Saudi operations, regulation, investment, pilgrimage and public services.
 ---
-<!-- Maintenance: Last reviewed 2026-10-25. Review procedure: repository README, Maintenance section. -->
+<!-- Maintenance: Last reviewed 2026-10-25. Review procedure: repository AGENTS.md, Monthly source review. -->
 
 # Saudi context
 

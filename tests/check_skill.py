@@ -1,6 +1,7 @@
 """Check the shipped guide index, citation pairs and local Markdown file links."""
 from pathlib import Path
 import re
+import subprocess
 from urllib.parse import unquote, urlsplit
 
 REPO = Path(__file__).resolve().parents[1]
@@ -32,8 +33,13 @@ def check():
     for citation in CITATIONS.rglob("*.md"):
         if REFERENCES / citation.relative_to(CITATIONS) not in guides:
             errors.append(f"Orphan citation file {citation.relative_to(ROOT)}")
-    for page in [index, REPO / "README.md", REPO / "AGENTS.md", ROOT / "scripts/README.md",
-                 *(REPO / "plugins/skills").glob("*.md"), *REFERENCES.rglob("*.md")]:
+    pages = subprocess.check_output(
+        ["git", "-C", str(REPO), "ls-files", "--cached", "--others", "--exclude-standard", "-z", "--", "*.md"]
+    ).decode().split("\0")
+    for name in filter(None, pages):
+        page = REPO / name
+        if not page.is_file():
+            continue
         for target in local_links(page):
             if not target.exists():
                 errors.append(f"Broken link in {page.relative_to(REPO)} to {target}")

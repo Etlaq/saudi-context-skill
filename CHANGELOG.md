@@ -4,6 +4,8 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 
 ## 2026-11-22
 
+- Updated review prompts and scenario links for the nested skill directory. The link check now covers tracked Markdown throughout the checkout.
+
 - The README covers installation and exports. AGENTS.md collects editing and review instructions. Plugin packages use the green Najdi tower with one violet window.
 
 - Plugin exports now install five specialist skills with a shared reference library. The manual skill export packages the full Saudi Context guide as one skill.

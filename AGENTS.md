@@ -4,7 +4,7 @@ Work in this project's normal local environment. Run the commands below from the
 
 ## Where to edit
 
-- Edit shared guidance in `skills/saudi-context/references/`. Keep each rule in one guide and link other guides to it. Update its companion under `references/citations/` and preserve the evidence label. [Source conventions](skills/saudi-context/references/core/sources.md)
+- Edit shared guidance in `skills/saudi-context/references/`. Keep each rule in one guide and link other guides to it. Update its companion under `skills/saudi-context/references/citations/` and preserve the evidence label. [Source conventions](skills/saudi-context/references/core/sources.md)
 - Route new guides from the standalone [skill index](skills/saudi-context/SKILL.md) and the relevant specialist in `plugins/skills/`. The exporter turns each specialist Markdown file into its own skill and rewrites links to the packaged library.
 - Edit platform manifests in `plugins/<platform>/`. A new adapter needs an `export.json` with the host’s parent skills directory in `skills_path` and a list of manifest files relative to the adapter. [Claude adapter](plugins/claude/export.json)
 - Keep the release icon in `plugins/assets/icon.png`. Generate archives on demand with `python3 scripts/export_plugin.py skill` or `python3 scripts/export_plugin.py all`. Git ignores the default output directory, `dist/`.

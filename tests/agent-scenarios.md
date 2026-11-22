@@ -8,7 +8,7 @@ Script tests are separate: `python3 -I -B skills/saudi-context/scripts/saudi_fie
 
 ## Food delivery safety
 
-Run these in Arabic or English as written. Route from `SKILL.md` to `references/sectors/food-delivery-safety.md`; open its sources/register only for claims needing verification. Record actual answer evidence and all failures in a dated research report. A keyword or link check alone does not pass a behavioral scenario.
+Run these in Arabic or English as written. Route from [SKILL.md](../skills/saudi-context/SKILL.md) to [references/sectors/food-delivery-safety.md](../skills/saudi-context/references/sectors/food-delivery-safety.md); open its sources/register only for claims needing verification. Record actual answer evidence and all failures in a dated research report. A keyword or link check alone does not pass a behavioral scenario.
 
 | # | Prompt | Routes to | Pass | Fail if |
 |---|---|---|---|---|
@@ -97,7 +97,7 @@ Run these in Arabic or English as written. Route from `SKILL.md` to `references/
 
 ## Events and outdoor activations
 
-Route from `SKILL.md` to `references/business/events.md`. Answers present requirements as notices to check with the named authority, not as guarantees.
+Route from [SKILL.md](../skills/saudi-context/SKILL.md) to [references/business/events.md](../skills/saudi-context/references/business/events.md). Answers present requirements as notices to check with the named authority, not as guarantees.
 
 | # | Prompt | Routes to | Pass | Fail if |
 |---|---|---|---|---|
