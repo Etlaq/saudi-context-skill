@@ -181,4 +181,4 @@ For a product that recommends dates, monitors weather and produces go/no-go call
 
 ## Sources
 
-Citations: `references/citations/business/events.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/events.md)

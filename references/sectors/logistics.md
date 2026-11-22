@@ -72,4 +72,4 @@ Ask whether the business runs its own drivers or mixes Saudi freelancers with co
 
 ## Sources
 
-Citations: `references/citations/sectors/logistics.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/sectors/logistics.md)

@@ -76,4 +76,4 @@ Ask for advertiser type (broker, developer or owner), location (Riyadh rent free
 
 ## Sources
 
-Citations: `references/citations/sectors/real-estate.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/sectors/real-estate.md)

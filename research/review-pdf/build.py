@@ -45,13 +45,15 @@ GROUPS = [
               "references/language/communication-defaults.md", "references/language/copywriting.md",
               "references/language/transcreation.md", "references/language/arabic-slop.md",
               "references/language/poetry.md", "references/language/religious-text.md",
-              "references/business/content-production.md"])),
+              "references/business/content-production.md", "references/language/speech-technology.md"])),
     ("Business and markets", "Marketing, apps, sales, operations, practice, Vision 2030, culture, ownership and documents.",
      present(["references/business/marketing.md", "references/business/consumer-apps.md",
               "references/business/sales-ecommerce.md", "references/business/operations.md",
               "references/business/best-practices.md", "references/business/vision-2030.md",
               "references/business/business-culture.md", "references/business/cultural-differences.md",
-              "references/business/company-ownership.md", "references/business/official-documents.md"])),
+              "references/business/company-ownership.md", "references/business/official-documents.md",
+              "references/business/events.md", "references/business/product-research.md",
+              "references/business/energy-utilities.md"])),
     ("Sectors", "Sector rules that sit on top of the general references.", ls("references/sectors")),
     ("Law and compliance", "The legal system, tax and e-invoicing, data protection and sources.",
      present(["references/compliance/legal-system.md", "references/compliance/tax-einvoicing.md",
@@ -59,10 +61,18 @@ GROUPS = [
     ("Software", "Launching products, developer resources, Arabic UI, search, forms, fields and tools.",
      present(["references/localization/digital-product-launch.md", "references/localization/developer-resources.md",
               "references/localization/arabic-ui.md", "references/localization/search-and-discovery.md",
-              "references/localization/forms-and-fields.md", "references/localization/license-plates.md"])
+              "references/localization/forms-and-fields.md", "references/localization/license-plates.md",
+              "references/localization/cloud-and-ai-providers.md"])
      + ls("references/localization/fields") + present(["references/core/tools.md", "scripts/README.md"])),
     ("Worked examples", "Complete deliverables to adapt, not copy.", ls("references/examples")),
 ]
+
+for area in ("core", "language", "business", "sectors", "compliance", "localization"):
+    directory = f"references/citations/{area}"
+    files = ls(directory)
+    if area == "localization":
+        files += ls(f"{directory}/fields")
+    GROUPS.append((f"Sources: {area}", "Evidence for the corresponding topic guides.", files))
 
 listed = [f for _, _, fs in GROUPS for f in fs]
 all_refs = sorted(os.path.relpath(os.path.join(d, f), REPO)
@@ -107,11 +117,15 @@ def style_labels(text):
     for seg in re.split(r"(```.*?```|`[^`\n]*`)", text, flags=re.S):
         if seg.startswith("`"):
             out.append(seg); continue
-        seg = re.sub(r"\*\*(verify|unverified|secondary-only|inferred|de facto|product default|not publicly documented)\*\*",
-                     lambda m: chip(m.group(1)), seg, flags=re.I)
-        seg = re.sub(r"(?<![\w-])(secondary-only|unverified)(?![\w-])", lambda m: chip(m.group(1)), seg)
-        seg = re.sub(r"(?<=[(;,] )(inferred|de facto|verify)(?=[);,])|(?<=\()(inferred|de facto|verify)(?=[);,])",
-                     lambda m: chip(m.group(1) or m.group(2)), seg)
+        # Match the source text once so generated label markup stays intact.
+        seg = re.sub(
+            r"\*\*(verify|unverified|secondary-only|inferred|de facto|product default|not publicly documented)\*\*"
+            r"|(?<![\w-])(secondary-only|unverified)(?![\w-])"
+            r"|(?:(?<=[(;,] )|(?<=\())(inferred|de facto|verify)(?=[);,])",
+            lambda m: chip(m[m.lastindex]),
+            seg,
+            flags=re.I,
+        )
         seg = re.sub(r"«[^«»\n]*[؀-ۿ][^«»\n]*»", lambda m: f'<bdi dir="rtl" lang="ar">{m.group(0)}</bdi>', seg)
         seg = seg.replace("[verify]", '<span class="lbl lbl-verify">verify</span>')
         out.append(seg)
@@ -183,7 +197,7 @@ def render(pages):
 <section class="howto"><h2 class="pageh">How to read and review</h2><div class="cols"><div>
 <h3>How the skill works</h3>
 <p>Agents load <b>SKILL.md</b> first. Its routing table, grouped by area, sends each task to the references it needs, so a Ramadan campaign reads marketing, content production, copywriting and the calendar, while a sign-up form reads forms, Arabic UI and data protection.</p>
-<p>Every reference has the same five parts: <span class="secname">Defaults</span>, <span class="secname">Decision guide</span>, <span class="secname">Core knowledge</span>, <span class="secname">Check before delivering</span> and <span class="secname">Sources</span>.</p>
+<p>Topic guides generally have five parts: <span class="secname">Defaults</span>, <span class="secname">Decision guide</span>, <span class="secname">Core knowledge</span>, <span class="secname">Check before delivering</span> and <span class="secname">Sources</span>.</p>
 <h3>What we'd like from you</h3>
 <ul><li>Facts that are wrong, missing or out of date.</li><li>Arabic that reads as translated, non-Saudi or unnatural.</li><li>Rules that conflict across chapters.</li><li>Advice a Saudi practitioner would disagree with.</li></ul>
 <p>Please cite the chapter number and the line.</p></div>

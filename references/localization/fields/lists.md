@@ -4,7 +4,7 @@ Bilingual option lists for Saudi forms.
 
 ## Defaults
 
-- Store the stable `id` (ISO code where one exists) and show the label in the UI language. Labels change with language and renames.
+- Store the stable ID. Display the label in the selected UI language.
 - Arabic nationality labels agree with the person's gender when it is known (سعودي / سعودية).
 
 ## Core knowledge
@@ -13,25 +13,25 @@ Bilingual option lists for Saudi forms.
 
 The 13 administrative regions by ISO 3166-2:SA (there is no SA-13). What each region and city is known for: `references/core/country-primer.md`. The postal first digit is an **unofficial** mapping: a soft hint only.
 
-| ID | Arabic | English | Capital | Postal first digit |
+| ID | Arabic | English | Capital city ID | Postal hint |
 |---|---|---|---|---|
-| `SA-01` | منطقة الرياض | Riyadh | riyadh | 1 |
-| `SA-02` | منطقة مكة المكرمة | Makkah | makkah | 2 |
-| `SA-03` | منطقة المدينة المنورة | Madinah | madinah | 4 |
-| `SA-04` | المنطقة الشرقية | Eastern Province | dammam | 3 |
-| `SA-05` | منطقة القصيم | Al-Qassim | buraydah | 5 |
-| `SA-06` | منطقة حائل | Hail | hail | 5 |
-| `SA-07` | منطقة تبوك | Tabuk | tabuk | 4 |
-| `SA-08` | منطقة الحدود الشمالية | Northern Borders | arar | 7 |
-| `SA-09` | منطقة جازان | Jazan | jazan | 8 |
-| `SA-10` | منطقة نجران | Najran | najran | 6 |
-| `SA-11` | منطقة الباحة | Al-Bahah | al-bahah | 6 |
-| `SA-12` | منطقة الجوف | Al-Jawf | sakaka | 7 |
-| `SA-14` | منطقة عسير | Asir | abha | 6 |
+| `SA-01` | الرياض | Riyadh | riyadh | 1 |
+| `SA-02` | مكة المكرمة | Makkah | makkah | 2 |
+| `SA-03` | المدينة المنورة | Madinah | madinah | 4 |
+| `SA-04` | الشرقية | Eastern Province | dammam | 3 |
+| `SA-05` | القصيم | Al-Qassim | buraydah | 5 |
+| `SA-06` | حائل | Hail | hail | 5 |
+| `SA-07` | تبوك | Tabuk | tabuk | 4 |
+| `SA-08` | الحدود الشمالية | Northern Borders | arar | 7 |
+| `SA-09` | جازان | Jazan | jazan | 8 |
+| `SA-10` | نجران | Najran | najran | 6 |
+| `SA-11` | الباحة | Al-Bahah | al-bahah | 6 |
+| `SA-12` | الجوف | Al-Jawf | sakaka | 7 |
+| `SA-14` | عسير | Asir | abha | 6 |
 
 ### Cities
 
-A curated starter list of major cities; fetch SPL's full list with an SPL API key. Spellings follow SPL and GASTAT where they agree.
+A curated starter list of major cities; fetch SPL's full list with an SPL API key. Spellings follow SPL and GASTAT where they agree. Al-Ahsa is a governorate. Preserve its existing ID for legacy selections and select the actual city for delivery.
 
 | ID | Arabic | English | Region |
 |---|---|---|---|
@@ -49,7 +49,8 @@ A curated starter list of major cities; fetch SPL's full list with an SPL API ke
 | `dammam` | الدمام | Dammam | `SA-04` |
 | `khobar` | الخبر | Al-Khobar | `SA-04` |
 | `dhahran` | الظهران | Dhahran | `SA-04` |
-| `al-ahsa` | الأحساء | Al-Ahsa | `SA-04` |
+| `al-ahsa` | الأحساء | Al-Ahsa (governorate) | `SA-04` |
+| `al-hofuf` | الهفوف | Al-Hofuf | `SA-04` |
 | `jubail` | الجبيل | Jubail | `SA-04` |
 | `qatif` | القطيف | Qatif | `SA-04` |
 | `hafar-al-batin` | حفر الباطن | Hafar Al-Batin | `SA-04` |
@@ -68,6 +69,12 @@ A curated starter list of major cities; fetch SPL's full list with an SPL API ke
 | `abha` | أبها | Abha | `SA-14` |
 | `khamis-mushait` | خميس مشيط | Khamis Mushait | `SA-14` |
 | `bisha` | بيشة | Bisha | `SA-14` |
+| `sabya` | صبيا | Sabya | `SA-09` |
+| `abu-arish` | أبو عريش | Abu Arish | `SA-09` |
+| `samtah` | صامطة | Samtah | `SA-09` |
+| `duba` | ضباء | Duba | `SA-07` |
+| `umluj` | أملج | Umluj | `SA-07` |
+| `tabarjal` | طبرجل | Tabarjal | `SA-12` |
 
 ### Gender
 
@@ -145,7 +152,7 @@ The Arabic labels are translations made here, not ValueSet displays. ZATCA buyer
 
 ### University grades
 
-Unified Undergraduate Study and Examinations Regulation (Council of Universities Affairs, 1444/9/1), Art. 38 and Annex 1. Each university picks the 5- or 4-point scale: store the scale with the GPA. A percentage gets the first grade whose minimum it reaches.
+Unified Undergraduate Study and Examinations Regulation (Council of Universities Affairs, 1444), Art. 38 and Annex 1. Each university picks the 5- or 4-point scale: store the scale with the GPA. A percentage gets the first grade whose minimum it reaches.
 
 | Code | Arabic code | Arabic label | English label | Min % | 5-point | 4-point |
 |---|---|---|---|---|---|---|
@@ -177,4 +184,4 @@ Graduation classification (Art. 37), lower bounds inclusive:
 
 ## Sources
 
-Citations: `references/citations/localization/fields/lists.md`. Open only to verify or cite a claim.
+[Sources for this guide](../../citations/localization/fields/lists.md)

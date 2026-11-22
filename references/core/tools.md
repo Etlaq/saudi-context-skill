@@ -55,4 +55,4 @@ Re-probe endpoints before use; community servers change or disappear (**verify**
 
 ## Sources
 
-Citations: `references/citations/core/tools.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/core/tools.md)

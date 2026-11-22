@@ -92,4 +92,4 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
 
 ## Sources
 
-Citations: `references/citations/compliance/tax-einvoicing.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/compliance/tax-einvoicing.md)

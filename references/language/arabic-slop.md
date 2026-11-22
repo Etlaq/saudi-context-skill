@@ -132,4 +132,4 @@ Run this on every Arabic deliverable:
 
 ## Sources
 
-Citations: `references/citations/language/arabic-slop.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/language/arabic-slop.md)

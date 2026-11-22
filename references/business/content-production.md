@@ -121,4 +121,4 @@ Annual calendar: `references/business/marketing.md`; dates: `references/core/cal
 
 ## Sources
 
-Citations: `references/citations/business/content-production.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/content-production.md)

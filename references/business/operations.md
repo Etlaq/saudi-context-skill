@@ -146,4 +146,4 @@ Use the company's approved templates where they exist, and `references/language/
 
 ## Sources
 
-Citations: `references/citations/business/operations.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/operations.md)

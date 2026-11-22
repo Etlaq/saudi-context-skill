@@ -180,4 +180,4 @@ Ramadan product copy. Describe the plan, schedule or offer, never the person's o
 
 ## Sources
 
-Citations: `references/citations/language/copywriting.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/language/copywriting.md)

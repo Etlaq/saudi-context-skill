@@ -216,4 +216,4 @@ Government Tenders and Procurement Law (about Jan 2027): `references/business/sa
 
 ## Sources
 
-Citations: `references/citations/compliance/legal-system.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/compliance/legal-system.md)

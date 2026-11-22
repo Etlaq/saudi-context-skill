@@ -208,4 +208,4 @@ Appears in usernames, hashtags, gaming, youth chat and search queries; never in 
 
 ## Sources
 
-Citations: `references/citations/language/glossary.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/language/glossary.md)

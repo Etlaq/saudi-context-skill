@@ -4,12 +4,12 @@ Licensing, visas and operations for stays, travel, tours, Umrah and Hajj, season
 
 ## Defaults
 
-- The Ministry of Tourism (وزارة السياحة, MT) licenses through its Tourism Activities Licensing portal (TLG). The Saudi Tourism Authority (الهيئة السعودية للسياحة, STA) promotes tourism and runs Visit Saudi (visitsaudi.com), not licensing (**inferred** from MT regulations). Name the right body.
-- Paid stays need a licence or permit. Furnished private tourist units need an MT permit; operating without one, after expiry or during suspension is barred (Private Tourist Accommodation Facility Regulations, Art. 3).
-- Hajj and Umrah fall under a separate Ministry of Hajj and Umrah (MoHU) and Nusuk regime. A tourism licence does not cover pilgrim services.
-- Holiday homes offer the tourist's choice of Arabic or English and Hijri or Gregorian for official dealings and publications. Price lists use Arabic and English and include fees and taxes (Art. 11.8, 13). Treat this as the sector baseline for all stays (**inferred**). VAT-inclusive display: `references/business/marketing.md`.
-- Limit pilgrim copy to service information and greetings. Seasonal copy: `references/language/copywriting.md`; imagery restrictions: `references/business/business-culture.md`. Hajj and Umrah dates stay provisional and keep MoHU's exact Gregorian milestones (`references/core/calendar-time.md`).
-- Say "integrated with Nusuk, Shomoos or NTMP" only when live (`references/core/sources.md`).
+- The Ministry of Tourism licenses tourism activities. The Saudi Tourism Authority promotes destinations.
+- Confirm the MT permit or licence for the property and service offered.
+- Check pilgrim-service requirements with the Ministry of Hajj and Umrah.
+- For private tourist accommodation, apply the language, calendar and price rules in arts. 11.8 and 13.
+- Separate announced operating cutoffs from observance dates awaiting confirmation.
+- Claim a Nusuk, Shomoos or NTMP integration only with evidence of live use.
 
 ## Decision guide
 
@@ -21,7 +21,7 @@ Licensing, visas and operations for stays, travel, tours, Umrah and Hajj, season
 | Tour operator, DMC, travel agency | MT Travel and Tourism Services licence in the right category, with a bank guarantee (below) |
 | Tour-guide marketplace | Guides hold an MT tourist-guide licence; Saudi nationals only (Tour Guide Regulations, Art. 5) |
 | Inbound tourist journey | eVisa via Visit Saudi; Umrah booked in Nusuk; Hajj excluded |
-| Umrah or Hajj product | MoHU licence for Umrah companies or foreign-pilgrim service companies; Nusuk for permits; never sell on a tourist visa during Hajj |
+| Umrah or Hajj product | Confirm the provider’s pilgrim-service authorisation and the traveller’s eligibility. A tourist visa does not authorise Hajj. |
 | AlUla business | Royal Commission for AlUla (RCU) issues commercial licences there, including a tourism company licence (rcu.gov.sa e-services) |
 | Event-led campaign (Riyadh Season etc.) | Season dates from the organiser's announcement; event venues and permits: General Entertainment Authority (GEA) |
 
@@ -45,32 +45,48 @@ Source: Private Tourist Accommodation Facility Regulations.
 MT categories: General Travel and Tourism Services, Tour Operations, Travel and Tourism Agencies, Accommodation Unit Booking. Bank guarantee SAR 800,000 (General) or SAR 50,000 (Tour Operations) (**verify**). Only General licensees arrange inbound visas or market Saudi destinations to visitors. Tourism programmes need MT approval.
 
 ### Tourist visas
-All **unverified** (search extracts only).
-- The eVisa is one-year multiple-entry, with stays up to 90 days. The eligible-country count differs between pages (49 vs 66–68, **verify**). Fees differ by route: SAR 535 for the standard eVisa (Saudi embassy page) and SAR 300 plus insurance on the GCC-resident route (**verify**).
-- Umrah is allowed on the tourist visa outside Hajj season; Hajj is not.
-- Stopover (transit) visa up to 96 hours with partner airlines; Umrah or Ziyarah needs a Nusuk booking first (**verify**).
+- Check the official portal for the traveller’s nationality, route, permitted stay, price and current seasonal restrictions (**verify**). A tourist eVisa can permit Umrah subject to the season’s rules. Hajj requires its own authorisation. [Official eVisa terms](https://visa.visitsaudi.com/Home/TermsConditions)
+- For a stopover, check the carrier’s visa conditions and the current permit requirements for the specific visit.
 
 ### Umrah and Hajj
 - 1448 AH Umrah season (MoHU, official): visas and entry from 31 May 2026; Makkah entry and Nusuk Umrah permits from 1 Jun 2026; last visa issue 9 Mar 2027, last entry 23 Mar 2027, last departure 7 Apr 2027 (**verify**). Umrah companies and external agents contract and design packages through MoHU's Electronic Path.
-- Rawdah visit permit: free, booked in Nusuk app or website with a Nafath login, for citizens, residents, visitors and GCC citizens (haj.gov.sa).
+- For a Rawdah visit, check the current Nusuk permit and account route for the traveller’s status (**verify**). An overseas visitor may need a visitor account.
 - MoHU licenses companies serving pilgrims from abroad per Hajj season (haj.gov.sa notice for 1448).
-- **No Hajj without a permit.** Makkah is closed to visit-visa holders from 1 Dhu al-Qi'dah to 14 Dhu al-Hijjah; fines up to SAR 20,000 per violator and up to SAR 100,000 for those transporting or housing them, deportation and 10-year bans (**secondary-only**, 1447 season; **verify** each year). Hotels in Makkah must not house visit-visa holders in that window.
+- **Hajj requires a permit.** For each season, check the Ministry of Interior notice for Makkah entry or stay, its dates, affected visa categories, exemptions and permit routes. Use the current notice before accepting a booking or quoting a penalty.
+- Only Muslims may enter Makkah city. Jeddah and Taif are in the same administrative region and are separate cities. In Madinah, the eVisa terms specify the Prophet’s Mosque and its premises. Follow local signs for the boundary. [MOFA tourist visa handbook](https://embassies.mofa.gov.sa/sites/Mauritius/EN/AboutDiplomaticMission/Consulates/Documents/KSA%20Tourist%20visa%20handbook_v24_English.pdf) [Official eVisa terms, section 12](https://visa.visitsaudi.com/Home/TermsConditions)
 - Nusuk Hajj sells packages to pilgrims from countries without official Hajj missions; serviced-country list at hajj.nusuk.sa (**secondary-only**).
 
 ### Saudization
-MT and HRSD localise 41 tourism professions in three phases from 22 Apr 2026, 3 Jan 2027 and 2 Jan 2028; phase one is already in effect and includes hotel receptionist at 100% (HRSD tourism-localisation guide, 2025; **verify**). General rules: `references/business/operations.md`.
+For covered private tourism establishments, HRSD’s schedule lists hotel receptionist (422401) at 100% from 22 April 2026. Other jobs have their own rates. The later phases are scheduled for 3 January 2027 and 2 January 2028. Check the occupation code, establishment and latest decision (**verify**). General Saudization rules are in `references/business/operations.md`. [HRSD procedural guide](https://www.hrsd.gov.sa/sites/default/files/2026-06/tra00856_en-b-d-altrjmt.pdf)
 
 ### Seasons and destinations
-Riyadh Season 2026 was announced to start 21 Oct for 10 weeks (GEA via SPA, 26 Sep 2026; **verify** current operating dates). Visit Saudi's Arabic page repeats this but displays 20 Oct 2026 to 28 Feb 2027 in its date fields. The conflicting operating calendar remains **unverified**; confirm venue dates before booking. Other city seasons (Jeddah and others) follow their organisers' announcements. AlUla is run by RCU; Red Sea Global (PIF) develops The Red Sea and AMAALA (**unverified**). Calendar weight: `references/business/marketing.md`.
+Check each organiser's dated event calendar and the actual venue before booking. For NEOM, The Red Sea, AMAALA and other Vision 2030 projects, distinguish an announcement, a phased opening and a currently bookable service. See `references/business/vision-2030.md`.
+
+World Heritage properties listed by UNESCO, checked 22 November 2026. Recheck the inscription record before publication. [UNESCO country record](https://whc.unesco.org/en/statesparties/sa)
+
+| Site | Region | Inscribed |
+|---|---|---|
+| Hegra / Al-Hijr (Nabataean sandstone tombs) | Madinah | 2008, first Saudi WHS |
+| At-Turaif, Diriyah | Riyadh | 2010 |
+| Historic Jeddah, the Gate to Makkah | Makkah | 2014 |
+| Rock Art in the Hail Region (Jubbah/Shuwaymis) | Hail | 2015 |
+| Al-Ahsa Oasis | Eastern Province | 2018 |
+| Hima Cultural Area | Najran | 2021 |
+| Uruq Bani Ma'arid (natural) | Najran | 2023 |
+| Cultural Landscape of Al-Faw Archaeological Area | Riyadh | 2024 |
+
+UNESCO’s Tentative List includes Rijal Almaa and Zee Ain (2015), the Farasan Islands Protected Area (2019), the Ancient Walled Oases of Northern Arabia and the Darb Zubaydah pilgrimage routes (2022). Identify the entry and its status when describing a site. Farasan's biosphere reserve designation is a separate programme. [UNESCO Tentative List](https://whc.unesco.org/en/statesparties/sa)
+
+For the reserve’s location see the [National Center for Wildlife directory](https://www.ncw.gov.sa/en/protected-areas). For other regional place context see `references/core/country-primer.md`.
 
 ## Check before delivering
 
 - [ ] Every stay, tour, guide or agency in the product holds the right MT licence or permit; the right body (MT, STA, MoHU, RCU, GEA) is named.
 - [ ] Holiday-home listings carry permit data, real photos and capacity; payment runs through a licensed provider; check-in verifies the original ID without storing a copy; guest data stays private.
-- [ ] Prices and terms are bilingual and include taxes and fees.
-- [ ] Pilgrim copy is service and greeting only, with no Kaaba or Haram imagery; Hajj and Umrah dates are MoHU's, marked provisional; nothing sells Hajj on a visit visa or Makkah stays to visit-visa holders in the Hajj window.
+- [ ] The property meets the language, calendar and price requirements for its licence category.
+- [ ] Pilgrim bookings use the announced operating dates and the current season’s access and permit rules.
 - [ ] Every fee, guarantee, visa figure, deadline and Saudization quota carries **verify**.
 
 ## Sources
 
-Citations: `references/citations/sectors/tourism-hospitality.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/sectors/tourism-hospitality.md)

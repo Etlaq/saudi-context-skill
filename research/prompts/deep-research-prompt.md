@@ -1,8 +1,8 @@
 # Deep research brief: Saudi Arabia context skill, verification and gap-filling (October 2026)
 
-You are researching for an AI-agent skill that gives agents Saudi Arabia context (language, business, law, government services, everyday life, software). The skill already exists. Your job is to **verify specific claims** and **fill specific gaps**, using **official Saudi sources first** (gov.sa domains, Umm al-Qura gazette uqn.gov.sa, Bureau of Experts laws.boe.gov.sa, SPA spa.gov.sa, regulator sites), **in Arabic and English**. Use secondary sources (Saudipedia, Big Four, law firms, Reuters, Arab News, Argaam, Okaz, Sabq) only when no official source exists, and say so.
+You are researching for an AI-agent skill that gives agents Saudi Arabia context (language, business, law, government services, everyday life, software). Check the claims and questions below using **official Saudi sources first** (gov.sa domains, Umm al-Qura gazette uqn.gov.sa, Bureau of Experts laws.boe.gov.sa, SPA spa.gov.sa, regulator sites), **in Arabic and English**. Use secondary sources (Saudipedia, Big Four, law firms, Reuters, Arab News, Argaam, Okaz, Sabq) only when no official source exists, and say so.
 
-Today's date for "current" is **24 October 2026**. Report what is true **now**, with the date each fact took effect, and note anything announced but not yet in force.
+This brief uses **24 October 2026** as its historical cutoff. For a new review, specify a new cutoff. Report what was in force on the selected date, with the date each fact took effect, and note anything announced but not yet in force.
 
 ## Output format (strict)
 

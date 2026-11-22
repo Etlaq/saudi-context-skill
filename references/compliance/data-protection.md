@@ -108,7 +108,7 @@ Mask identifiers in lists and logs to the last four characters. Field formats: `
 | CST cloud regulations | Providers register by class (A, B, C); the class decides which data and sectors they may serve (**secondary-only**): `references/localization/cloud-and-ai-providers.md`. |
 | SAMA | Cyber Security Framework 3.4.3; public and hybrid cloud use needs SAMA approval before contracting (private cloud is out of scope), and in principle only cloud services located in Saudi Arabia; services outside need explicit SAMA approval (SAMA Rulebook, Cloud Computing; **verify** the current version). |
 
-Region status (live vs announced; Azure Saudi Arabia East was announced for November 2026 but not yet in Microsoft's region list on 10 Nov 2026, AWS targets December 2026), CST classes and in-Kingdom AI options: `references/localization/cloud-and-ai-providers.md`. An announcement does not prove that a service or model is available in-region.
+For current region and service availability, CST classes and AI processing locations, consult the [cloud provider guide](../localization/cloud-and-ai-providers.md). Check the exact service and deployment before promising local processing.
 
 ### Engineering checklist
 
@@ -130,4 +130,4 @@ Region status (live vs announced; Azure Saudi Arabia East was announced for Nove
 
 ## Sources
 
-Citations: `references/citations/compliance/data-protection.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/compliance/data-protection.md)

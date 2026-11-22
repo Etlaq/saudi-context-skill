@@ -135,4 +135,4 @@ Test in a real browser, not by reading the source: Arabic RTL at 320, 375, 768 a
 
 ## Sources
 
-Citations: `references/citations/localization/arabic-ui.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/localization/arabic-ui.md)

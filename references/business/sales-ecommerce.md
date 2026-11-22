@@ -151,4 +151,4 @@ B2B proposal outline (follow the buyer's RFP template when there is one):
 
 ## Sources
 
-Citations: `references/citations/business/sales-ecommerce.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/sales-ecommerce.md)

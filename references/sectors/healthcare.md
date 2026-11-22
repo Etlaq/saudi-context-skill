@@ -69,4 +69,4 @@ Pharmacy and laboratory annexes, health-data hosting, NPHIES integration, health
 
 ## Sources
 
-Citations: `references/citations/sectors/healthcare.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/sectors/healthcare.md)

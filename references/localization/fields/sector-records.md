@@ -52,4 +52,4 @@ Vehicle (plates: `references/localization/license-plates.md`), health, education
 
 ## Sources
 
-Citations: `references/citations/localization/fields/sector-records.md`. Open only to verify or cite a claim.
+[Sources for this guide](../../citations/localization/fields/sector-records.md)

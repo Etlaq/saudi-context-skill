@@ -106,4 +106,4 @@ Scheduled maintenance, Sunday 01:00–03:00:
 
 ## Sources
 
-Citations: `references/citations/language/communication-defaults.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/language/communication-defaults.md)

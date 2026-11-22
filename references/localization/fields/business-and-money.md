@@ -61,4 +61,4 @@ Formats for CR, Unified National Number, VAT and IBAN fields, plus bank labels a
 
 ## Sources
 
-Citations: `references/citations/localization/fields/business-and-money.md`. Open only to verify or cite a claim.
+[Sources for this guide](../../citations/localization/fields/business-and-money.md)

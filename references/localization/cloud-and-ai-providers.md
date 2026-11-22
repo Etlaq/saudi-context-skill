@@ -54,7 +54,7 @@ Hosting and AI-provider choice for Saudi clients: CST cloud registration, in-Kin
 | Oracle OCI | Jeddah `me-jeddah-1`; Riyadh `me-riyadh-1` | Jeddah 2020 (**secondary-only**); Riyadh 31 Jul 2024 (Oracle release note; press launch Oct 2024) | Live | C (Oracle blog, **secondary-only**: page returned 403) | Both hosted in center3 data centres (**secondary-only**) |
 | Huawei Cloud | Riyadh | Launched Sep 2023 (**secondary-only**) | Live (**secondary-only**) | C (Huawei FAQ; no date) | Hosted in a center3 facility (**secondary-only**) |
 | Alibaba Cloud via SCCC (stc-led JV) | Riyadh, two data centres | Jun 2022 (**secondary-only**) | Reported live | Registered (CST Nov 2023 release); class **unverified** | Buy through SCCC |
-| Microsoft Azure | Saudi Arabia East, Eastern Province, 3 AZs | Announced 31 Aug 2026 for November 2026 | Announced; **not listed** in Azure's region list (page updated 10 Nov 2026) | **unverified** | Microsoft: "supported Microsoft cloud and AI services"; no service list |
+| Microsoft Azure | Dammam, `saudiarabiaeast`, 3 availability zones | Directory checked 22 Nov 2026 | Preview (**verify**). Confirm subscription access and the required service with Microsoft. | **unverified** | The August announcement targeted November. |
 | AWS | Saudi Arabia region | Announced Mar 2024; "on track to launch in December 2026" (31 Aug 2026) | Announced | **unverified** | Region code not published (**unverified**) |
 | stc: stc cloud, stc Alloy | In-Kingdom (sites **unverified**) | stc Alloy (Oracle Alloy) announced 23 Apr 2024 (**secondary-only**) | **unverified** | **unverified** | stc's own cloud brand; class not found on any page read |
 | center3 (stc) | 25+ data centres incl. Riyadh, Jeddah, Dammam (**secondary-only**) | – | Live (colocation) | Data-centre operator; cloud class **unverified** | Hosts Oracle and Huawei regions; colocation, not a public cloud |
@@ -66,7 +66,7 @@ Hosting and AI-provider choice for Saudi clients: CST cloud registration, in-Kin
 
 - **No closed frontier model was confirmed to process inside KSA on 13 Nov 2026.** Every route below is either unconfirmed per model or future.
 - **Google Vertex AI (Dammam):** "core offerings" went live in Dammam in May 2024 (Google blog, 20 Aug 2024). Google's generative-AI locations page has a Dammam column, but no model availability was readable there on 13 Nov 2026, and it states "Endpoints don't guarantee data residency or in-region ML processing." Gemini or partner models in `me-central2`: **unverified**. Check the locations and data-residency pages for the exact model version.
-- **Azure OpenAI / Foundry in Saudi Arabia East:** **unverified**; the region was not yet listed. Global deployment types are not in-region processing.
+- **Azure OpenAI / Foundry in Saudi Arabia East:** model availability and in-region processing remain **unverified**. Check the model, deployment type and contractual processing location.
 - **Amazon Bedrock in the Saudi region:** future. AWS says the region will provide "access to leading AI services like Amazon Bedrock" and that HUMAIN's ALLaM "will soon be available through Amazon Bedrock"; neither is a launch-day commitment.
 - **HUMAIN Node:** OpenAI-compatible API (`https://api.node.humain.com/v1`), `humain-m3` in limited preview (access and feature limits per press coverage, **secondary-only**); broader access "opening soon"; no pricing shown. It advertises "Global, in-Kingdom, or sovereign hosting" per workload, but does not say where a given request runs: get it in writing. ALLaM is not named there; ALLaM 34B powers HUMAIN Chat (`references/localization/developer-resources.md`).
 - **Self-hosting open weights on in-Kingdom compute** is the only route where you control the processing location yourself (**inferred**). Check the licence first.
@@ -95,4 +95,4 @@ Draft Responsible AI Policy as summarised by AS&H Clifford Chance (4 Nov 2026, *
 
 ## Sources
 
-Citations: `references/citations/localization/cloud-and-ai-providers.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/localization/cloud-and-ai-providers.md)

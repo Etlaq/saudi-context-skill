@@ -160,4 +160,4 @@ stc (MySTC), Mobily (موبايلي) and Zain (زين) apps handle bills, top-up
 
 ## Sources
 
-Citations: `references/citations/business/consumer-apps.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/consumer-apps.md)

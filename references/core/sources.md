@@ -70,4 +70,4 @@ Starting points; verify current mandates and scope:
 
 ## Sources
 
-Citations: `references/citations/core/sources.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/core/sources.md)

@@ -77,4 +77,4 @@ Most search engines ship an Arabic analyser that does steps 2–3 (for example E
 
 ## Sources
 
-Citations: `references/citations/localization/search-and-discovery.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/localization/search-and-discovery.md)

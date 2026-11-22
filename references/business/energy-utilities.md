@@ -112,4 +112,4 @@ Breaker bands for the fixed tariff: 20 to under 100 A, 100 to under 200 A, 200 t
 
 ## Sources
 
-Citations: `references/citations/business/energy-utilities.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/energy-utilities.md)

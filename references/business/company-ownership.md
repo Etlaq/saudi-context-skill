@@ -134,4 +134,4 @@ Article references below: **verify**.
 
 ## Sources
 
-Citations: `references/citations/business/company-ownership.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/company-ownership.md)

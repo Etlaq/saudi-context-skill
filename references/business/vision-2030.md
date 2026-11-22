@@ -128,4 +128,4 @@ Better (fill from the live programme page, [verify]): «يسهم المشروع 
 
 ## Sources
 
-Citations: `references/citations/business/vision-2030.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/vision-2030.md)

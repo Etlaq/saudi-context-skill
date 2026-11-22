@@ -1,19 +1,19 @@
 # Product research for Saudi apps
 
-Turn an app or product brief into researched, traceable requirements. This file owns the method; the linked files own the Saudi facts it routes to. Launch checklist: `references/localization/digital-product-launch.md`. Claim labels and source precedence: `references/core/sources.md`.
+Use this guide to turn a Saudi app brief into requirements a product team can review. Launch checklist: `references/localization/digital-product-launch.md`. Claim labels and source precedence: `references/core/sources.md`.
 
 ## Defaults
 
-1. **Normalize the brief first.** Record what is known (product, audience, geography, language, constraints, any existing prompt) and what is unknown. Ask only questions that change the business model, sensitive-data collection, regulated activity or the core journey; keep researching while they stay open.
+1. **Read the brief.** Record what is known (product, audience, geography, language, constraints, any existing prompt) and what is unknown. Ask only questions that change the business model, sensitive-data collection, regulated activity or the core journey; keep researching while they stay open.
 2. **Research Saudi first, then GCC, then global.** Attempt Saudi coverage before any fallback and log why each fallback happened. Local-first is an order of investigation, not a preference for every local pattern.
 3. **Never invent proof.** No invented competitors, customers, testimonials, market sizes, prices, partners or compliance claims. Use placeholders for facts the product owner must supply and flag them as unresolved.
-4. **Keep unknowns as gates, not silent assumptions.** An unanswered question that changes the product stays a labelled conditional requirement, not a quietly picked default.
+4. **Show where a decision changes the build.** For example, if the brief leaves payment timing open, describe what changes at checkout for each option.
 5. **Preserve the user's intent.** The output is a proposed build specification for review. Flag every change to the business model; keep the original brief recoverable.
 6. **Search Arabic and English.** Translate the brief into query families in both languages; strip secrets, personal data, internal URLs and unpublished identifiers before public search. Record failed and blocked retrievals; many government sites block automated fetching (`references/core/sources.md`, Decision guide).
 
 ## Decision guide
 
-The question map. Investigate each dimension; mark what does not apply "not relevant, because…" rather than filling it with generic content:
+Use these questions to plan the research. Give a brief reason for skipping a topic.
 
 - Customer segments and jobs; who fulfils or supplies.
 - Problem frequency and existing alternatives, including offline ones.
@@ -78,9 +78,9 @@ Pick references that solve a similar job for a similar user. Record per referenc
 
 Distinguish an observable feature from the reason it might work. A benchmark transfers as a hypothesis to test, not a rule.
 
-### Blueprint before prompt
+### Writing the build prompt
 
-Convert findings into a buildable blueprint before writing any enhanced prompt:
+Before rewriting the prompt, use the findings to specify what the team should build. Include the following where they affect the brief.
 
 - Roles, permissions, core entities and the main journey from first use to recovery, not only the home path.
 - Screen or route inventory with navigation and completion criteria; name what is excluded from the MVP and why.
@@ -104,4 +104,4 @@ Each high-impact requirement traces to the normalized brief, a piece of evidence
 
 ## Sources
 
-Citations: `references/citations/business/product-research.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/product-research.md)

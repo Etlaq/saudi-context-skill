@@ -55,4 +55,4 @@ Quoting the Quran, tafsir or hadith: verify text and attribution before use. Res
 
 ## Sources
 
-Citations: `references/citations/language/religious-text.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/language/religious-text.md)

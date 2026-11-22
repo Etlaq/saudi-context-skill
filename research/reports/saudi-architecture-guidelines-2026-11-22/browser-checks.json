@@ -1,0 +1,138 @@
+[
+  {
+    "path": "/en/design-guidelines",
+    "width": 1280,
+    "finalURL": "https://architsaudi.dasc.gov.sa/en/design-guidelines",
+    "title": "Design guidelines | العمارة السعودية",
+    "styleCards": 0,
+    "docCards": 0,
+    "scrollWidth": 1280,
+    "dir": "ltr",
+    "h1": [
+      "Design guidelines"
+    ],
+    "controls": []
+  },
+  {
+    "path": "/en/guides",
+    "width": 1280,
+    "finalURL": "https://architsaudi.dasc.gov.sa/en/guides",
+    "title": "Guides | العمارة السعودية",
+    "styleCards": 0,
+    "docCards": 0,
+    "scrollWidth": 1280,
+    "dir": "ltr",
+    "h1": [
+      "Guides"
+    ],
+    "controls": [
+      [
+        "field_design_guidelines_target_id_verf",
+        21,
+        [
+          "- Any -",
+          "العِمَارَة الحجازية الساحلية",
+          "العِمَارَة النجدية",
+          "العِمَارَة النجدية الشرقية",
+          "العِمَارَة النجدية الشمالية",
+          "عِمَارَة أصدار عسير",
+          "عِمَارَة الساحل الشرقي",
+          "عِمَارَة الطائف",
+          "عِمَارَة القطيف",
+          "عِمَارَة المدينة المنورة"
+        ]
+      ],
+      [
+        "sort_bef_combine",
+        4,
+        [
+          "Created تصاعدي",
+          "Created تنازلي",
+          "ُTitle تصاعدي",
+          "ُTitle تنازلي"
+        ]
+      ]
+    ]
+  },
+  {
+    "path": "/ar/design-guidelines",
+    "width": 390,
+    "finalURL": "https://architsaudi.dasc.gov.sa/ar/design-guidelines",
+    "title": "الموجهات التصميمية | العمارة السعودية",
+    "styleCards": 20,
+    "docCards": 0,
+    "scrollWidth": 390,
+    "dir": "rtl",
+    "h1": [
+      "الموجهات التصميمية"
+    ],
+    "controls": []
+  },
+  {
+    "path": "/ar/central-najdi-architecture",
+    "width": 390,
+    "finalURL": "https://architsaudi.dasc.gov.sa/ar/central-najdi-architecture",
+    "title": "العِمَارَة النجدية | العمارة السعودية",
+    "styleCards": 0,
+    "docCards": 8,
+    "scrollWidth": 390,
+    "dir": "rtl",
+    "h1": [
+      "العِمَارَة النجدية"
+    ],
+    "controls": []
+  },
+  {
+    "path": "/ar/guides",
+    "width": 1280,
+    "finalURL": "https://architsaudi.dasc.gov.sa/ar/guides",
+    "title": "الادلة | العمارة السعودية",
+    "styleCards": 0,
+    "docCards": 9,
+    "scrollWidth": 1280,
+    "dir": "rtl",
+    "h1": [
+      "الادلة"
+    ],
+    "controls": [
+      [
+        "field_design_guidelines_target_id_verf",
+        21,
+        [
+          "- اختر -",
+          "العِمَارَة الحجازية الساحلية",
+          "العِمَارَة النجدية",
+          "العِمَارَة النجدية الشرقية",
+          "العِمَارَة النجدية الشمالية",
+          "عِمَارَة أصدار عسير",
+          "عِمَارَة الساحل الشرقي",
+          "عِمَارَة الطائف",
+          "عِمَارَة القطيف",
+          "عِمَارَة المدينة المنورة"
+        ]
+      ],
+      [
+        "sort_bef_combine",
+        4,
+        [
+          "تاريخ الإنشاء تصاعدي",
+          "تاريخ الإنشاء تنازلي",
+          "العنوان تصاعدي",
+          "العنوان تنازلي"
+        ]
+      ]
+    ]
+  },
+  {
+    "path": "https://www.rcmc.gov.sa/urban-design-studio/evidence-and-models",
+    "width": 1280,
+    "finalURL": "https://www.rcmc.gov.sa/urban-design-studio/evidence-and-models",
+    "title": "The URL you requested has been blocked",
+    "styleCards": 0,
+    "docCards": 0,
+    "scrollWidth": 1280,
+    "dir": "",
+    "h1": [],
+    "controls": []
+  }
+]

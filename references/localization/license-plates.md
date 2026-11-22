@@ -83,4 +83,4 @@ Test in a browser under `<html lang="ar" dir="rtl">` and `<html lang="en" dir="l
 
 ## Sources
 
-Citations: `references/citations/localization/license-plates.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/localization/license-plates.md)

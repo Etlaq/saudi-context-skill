@@ -197,4 +197,4 @@ What to research for a new product, and how to turn findings into requirements: 
 
 ## Sources
 
-Citations: `references/citations/business/marketing.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/marketing.md)

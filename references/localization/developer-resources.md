@@ -215,4 +215,4 @@ Pseudo-localisation is the only part not owned elsewhere: before translation, ru
 
 ## Sources
 
-Citations: `references/citations/localization/developer-resources.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/localization/developer-resources.md)

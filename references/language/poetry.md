@@ -105,4 +105,4 @@ Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/144
 
 ## Sources
 
-Citations: `references/citations/language/poetry.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/language/poetry.md)

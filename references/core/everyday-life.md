@@ -6,19 +6,19 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 
 ## Defaults
 
-1. **Assume a car** or ride-hailing outside metro and rail corridors. Don't default to walking, cycling or "a short bus ride", especially from May to September.
-2. Plan around heat, prayer and late evenings. In hot months, outdoor life moves after Maghrib. Shops, malls and restaurants run late; lunch is the main meal and dinner is late (**general knowledge**). Prayer and the Saudi week: `references/core/calendar-time.md`.
-3. Utility bills use an account or subscription number (رقم الحساب / رقم الاشتراك), paid through SADAD in bank apps. Phone lines are tied to the holder's National ID or Iqama.
-4. Design homes, outings, restaurants and listings around families: a guest majlis, weekend istiraha or winter desert trip. Single-person and Western-nuclear-family defaults read as foreign (**inferred**).
-5. Consumer apps and ride-hailing: `references/business/consumer-apps.md`. Payments and cash: `references/business/sales-ecommerce.md`. Delivery habits: same file, Retail and F&B.
+1. Check the actual route, transit coverage, weather and walking distance.
+2. Plan around local prayer times, heat and the household or venue's hours.
+3. Use the biller's account label. For SIM registration, check the user's accepted identity document.
+4. Confirm the household and occasion before choosing a majlis, استراحة or other setting.
+5. For apps see `references/business/consumer-apps.md`. For payments see `references/business/sales-ecommerce.md`.
 
 ## Decision guide
 
 | Task | Do |
 |---|---|
-| A persona, user journey or story set in KSA | Car or ride-hailing transport, evening peaks, family in the household, a phone line on the person's ID; ask nationality and city (`references/business/cultural-differences.md`) |
+| A persona or story | Establish the city, household and daily route. Check transport and work hours against that setting. |
 | A utilities or bill-pay feature | Store the provider's account number as a trimmed string (format **not publicly documented**); pay via SADAD or a bank app; show the biller name in Arabic |
-| A telecom or SIM flow | ID or Iqama, biometric verification at the point of sale (**unverified**), prepaid vs postpaid choice; take SIM-count limits from CST, not memory |
+| A telecom or SIM flow | Use the operator’s current registration route, eligible documents and verification method. |
 | A property listing or rental app | Room counts by Saudi convention (below), furnished flag, families vs singles, Ejar for the contract (`references/sectors/real-estate.md`) |
 | A commute, delivery or field schedule | Car times, traffic peaks, summer heat, the midday outdoor-work ban (`references/business/operations.md`) |
 | Health features | Sehhaty for appointments and records, 937 for advice, insurance card for private care; health record fields: `references/localization/fields/sector-records.md` |
@@ -40,7 +40,7 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 
 - Network operators: STC (اس تي سي), Mobily (موبايلي) and Zain (زين) (**general knowledge**). CST's 2025 market report names four virtual operators (MVNOs): Virgin Mobile, Lebara, Salam Mobile and Red Bull Mobile (**verify**).
 - Prepaid (مسبقة الدفع) and postpaid (مفوتر) both exist; prepaid dominates among lower-income expats and second lines (**inferred**). Data bundles sell heavily in summer (`references/business/marketing.md`).
-- Every SIM is registered to a National ID, Iqama, visitor visa or passport and verified by fingerprint at the shop or through the operator app (**unverified**; CST sets the rules). A per-ID line cap exists, but no current CST figure was found; press figures date from 2017. Don't quote a cap (**unverified**). Users can review active, authenticated phone numbers and data SIMs on their ID through CST's «الاستعلام عن أرقامي» service (**verify**).
+- Check the operator’s registration route for citizens, residents and visitors before specifying a document or biometric step. Users can check numbers registered under their identity through CST’s «الاستعلام عن أرقامي» service (**verify**).
 - eSIM: stc, Mobily, Zain, Lebara, Salam and Red Bull Mobile all offer it on their Saudi sites for compatible phones (operator pages, Oct 2026, **secondary-only**); Virgin Mobile's only Saudi evidence found is a 2021 brochure.
 - Home internet: fibre (ألياف بصرية) in most city districts, sold by the operators; 4G/5G home routers fill gaps and serve renters who move often (**general knowledge**). Check coverage; don't promise fibre at an address.
 - Phone number format and validation: `references/localization/fields/contact-and-address.md`.
@@ -53,7 +53,7 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 - Furnished (مفروشة) units are mostly short-term or serviced; long leases are usually unfurnished (**inferred**).
 - Families vs singles: listings often say «عوائل» (families only) or «عزاب» (singles). Use a neutral filter; check REGA's fair-advertising rules (**inferred**).
 - Rent traditionally falls due upfront, annually or in two instalments; Ejar can set other schedules (**unverified**). Payment channels, the Riyadh rent freeze and broker licensing: `references/sectors/real-estate.md`.
-- Compounds (مجمعات سكنية): gated, serviced communities with pools, gyms and schools nearby, rented mostly by Western and senior expats, often through employers (**general knowledge**).
+- Some residential compounds offer shared facilities and employer-arranged housing. Confirm the actual amenities and tenancy terms.
 
 ### Transport
 
@@ -90,10 +90,10 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 
 ### Food and dining
 
-- Main dishes and regional designations: `references/business/cultural-differences.md` Regions.
+Food designations belong to `references/business/cultural-differences.md`. For a menu or household scene, use the dish name and preparation given by the cook. Kabsa is widely eaten. Its popularity and the Commission's formal designations answer different questions.
 - Breakfast: foul (فول) and tamees (تميس, a flatbread from the neighbourhood bakery), eggs, shakshuka, cheese and olives; in Hijaz also mutabbaq (مطبق) and ma'soob (معصوب) (**general knowledge**). Weekend breakfast outings are popular.
-- Meal times: lunch is the main meal, after Dhuhr and after work or school; dinner is late in the evening, well after Isha (**inferred**). Don't schedule "lunch at 12" or "dinner at 18:30" as the norm.
-- Coffee: Saudi coffee (قهوة سعودية) with dates at home, in offices and at every gathering; naming rule: `references/business/business-culture.md` Etiquette. Specialty coffee has boomed, with drive-through and third-wave cafés in every district (**general knowledge**).
+- Meal times depend on school, work, household and season. During Ramadan, distinguish iftar at sunset from suhoor before dawn.
+- Hosts often serve Saudi coffee with dates. For menu naming, see `references/business/business-culture.md`.
 - Dining customs and hosting: `references/business/business-culture.md`. Delivery: `references/business/sales-ecommerce.md`.
 
 ### Sports and entertainment
@@ -114,23 +114,21 @@ Geography, climate, housing layouts, meal habits and weekly rhythms are stable. 
 
 | Mistake | Fix |
 |---|---|
-| "Walk 10 minutes to the office" or a bike commute in a July persona | Car or ride-hailing; walking only in malls, the metro or cooler evenings |
-| Assuming European transit coverage ("take the bus to any meeting") | Name the actual metro or rail line, or assume a car; check that the route exists |
-| Weekends as brunch, hiking and the cinema for a couple | Family time: mall evenings, the istiraha, a winter kashta, a football night |
-| "Lunch at 12, dinner at 18:30" in a schedule or notification plan | Late lunch after Dhuhr, late dinner; see `references/core/calendar-time.md` quiet hours |
+| Promising a walk, drive or bus ride without checking the route | Check the connection, weather and accessible alternatives. |
+| Assuming every weekend or meal follows one pattern | Use the household's actual plans and the venue's hours. |
 | Generic "Saudi football fan" creative that mixes club colours or mocks a rival | One club with permission, or club-neutral (`references/business/business-culture.md` taboo table) |
 | A flat or utilities form copied from another market | Saudi room counts, families/singles flag, account number as free text, SADAD payment |
 
 ### Examples
 
-Persona, wrong: «يمشي إلى المكتب صباحًا، يتغدى ساندويتش الساعة 12، ويتعشى مع زوجته 6:30». Right (**inferred**): drives or takes the metro to work, prays Dhuhr at the office, has the family lunch at home after work, goes out after Maghrib to the mall or a café, and on Thursday night joins friends at the istiraha for the Hilal–Nassr match.
+For a Riyadh commute, identify the neighbourhoods first. A metro journey may also need a bus, a walk or a ride to the station.
 
 Rental card [verify]: «شقة للإيجار – حي النرجس، الرياض | ٣ غرف وصالة ومجلس مع مدخل مستقل | مطبخ راكب، مكيفات | للعوائل | الإيجار السنوي يُدفع على دفعتين عبر إيجار». Store rooms, majlis, entrance, kitchen and AC, tenant type and payment schedule as structured fields (**inferred**).
 
 ## Check before delivering
 
-- [ ] Transport assumes a car, ride-hailing, or a named metro or rail line; no summer walking or cycling commutes; metro fares given as time passes, re-checked with RCRC.
-- [ ] Meal and outing times follow Saudi habits: late lunch, late dinner, evening shopping, weekend istiraha or desert trips in season.
+- [ ] Transport suits the route and season. Recheck metro fares with RCRC.
+- [ ] Meal and outing times fit the household, venue and season.
 - [ ] Utility, telecom and health fields use the provider's term and stay free text; no invented SIM caps, fuel prices or fees.
 - [ ] Listings use Saudi room conventions and flag furnished, families or singles, and the Ejar route.
 - [ ] Football content names one club only with permission, or stays neutral; no rivalry taunts.
@@ -138,4 +136,4 @@ Rental card [verify]: «شقة للإيجار – حي النرجس، الريا
 
 ## Sources
 
-Citations: `references/citations/core/everyday-life.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/core/everyday-life.md)

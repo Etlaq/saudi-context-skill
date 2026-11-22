@@ -6,13 +6,13 @@ Review history, geography, climate and government structure yearly. Check office
 
 ## Defaults
 
-1. Use Saudi facts, dialect, dress and rules, rather than borrowing from the UAE, Qatar or "the Gulf" (`references/business/cultural-differences.md`).
-2. Riyadh is the capital; Jeddah is the main Red Sea port and commercial city.
-3. Region names, spellings, ISO 3166-2:SA codes and capitals: `references/localization/fields/lists.md`.
-4. Name posts, not people, in fixed text ("the Crown Prince and Prime Minister"), and check the holder on SPA (`references/core/government-directory.md`). Historical kings may be named.
-5. Keep history and government factual. Avoid political, succession or royal-family commentary (`references/business/business-culture.md` Default 5).
-6. Don't assume an audience is Saudi or Muslim. About 44% of residents are non-Saudi (GASTAT 2024 estimate; **verify**; figures and breakdown in `references/business/cultural-differences.md`).
-7. Describe Saudi Arabia as it is in 2026: tourism visas, cinemas, concerts, women driving and mixed workplaces are ordinary.
+1. Use Saudi sources for dress, terms and public practice.
+2. Riyadh is the capital. Jeddah is a major Red Sea port.
+3. Use `references/localization/fields/lists.md` for administrative names and codes.
+4. Use office titles in standing copy. Check current appointments with the issuing authority.
+5. Keep history factual and distinguish Founding Day from National Day.
+6. Establish the audience's language and needs. Residents have different nationalities and religions.
+7. Tourism, concerts, women driving and mixed workplaces are part of contemporary Saudi life.
 
 ## Decision guide
 
@@ -49,46 +49,44 @@ Kings in order: Abdulaziz (1932–1953), Saud (1953–1964), Faisal (1964–1975
 
 ### Government structure
 
-- **The King** heads the state and has final executive, regulatory (legislative) and judicial authority under the Basic Law. Laws issue by royal decree.
+- **The King** is head of state. Basic Law arts. 44 and 46 describe the powers of the state, the King as their point of reference and the independence of the judiciary.
 - **The Crown Prince** («ولي العهد») is the designated successor. Royal Order A/61 of 1/3/1444H (27 Sept 2022) named the Crown Prince **Prime Minister** («رئيس مجلس الوزراء»), as an exception to Basic Law art. 56 and the relevant Cabinet Law provisions. The King chairs Cabinet sessions he attends. Check the current officeholder on SPA (**verify**).
 - **The Council of Ministers** («مجلس الوزراء») sets policy, approves laws article by article and runs the ministries. Two councils sit under it for economy and for security; ministries and authorities: `references/core/government-directory.md`.
 - **The Shura Council** («مجلس الشورى») is appointed by the King to study draft laws and propose amendments. It cannot pass laws alone. There is no elected national legislature (**general knowledge**).
 - **The Basic Law of Governance** («النظام الأساسي للحكم», 1992) is the constitutional text; the Quran and Sunnah are the constitution. Articles and the law-making ladder: `references/compliance/legal-system.md`.
 - **Regions**: each of the 13 regions has an emir («أمير المنطقة»), appointed by royal order, with a regional council. Governorates («محافظات») and centres sit under the region.
-- **Cities**: municipal services, permits and building rules run through amanat («أمانة»; for example «أمانة منطقة الرياض», «أمانة محافظة جدة») and smaller municipalities («بلديات»), under the Ministry of Municipalities and Housing (MOMAH) and its Balady platform (`references/core/government-directory.md`). Municipal councils exist with partly elected members (**general knowledge**, **verify** current rules).
+- **Cities**: municipal services, permits and building rules run through amanat («أمانة»; for example «أمانة منطقة الرياض», «أمانة محافظة جدة») and smaller municipalities («بلديات»), under the Ministry of Municipalities and Housing (MOMAH) and its Balady platform (`references/core/government-directory.md`).
 
 Route shop licences, signage permits and building approvals to the municipality (amanah), CRs to MoC, work visas to HRSD and MOI. Check the level before naming an authority (**inferred**).
 
 ### Regions and cities
 
-The 13 administrative regions («المناطق الإدارية»), Arabic names, ISO codes and capitals: `references/localization/fields/lists.md` Regions. There is no SA-13. Regional background (**general knowledge**):
+For the 13 regions, their capitals, Arabic names and ISO codes, use `references/localization/fields/lists.md`.
 
-| Region | Known for |
+| Region | Place context |
 |---|---|
-| Riyadh | The capital; government, head offices, finance; Diriyah; Riyadh Season events; Najdi heritage |
-| Makkah | Makkah (Masjid al-Haram, Hajj, Umrah); Jeddah (Red Sea port, trade, King Abdulaziz International Airport, historic Al-Balad); Taif (summer resort, roses) |
-| Madinah | Madinah (the Prophet's Mosque); Yanbu (industrial port); AlUla (Hegra, heritage tourism) |
-| Eastern Province | Oil and gas (Saudi Aramco in Dhahran); Dammam, Al-Khobar and Dhahran as one metro; Jubail industry; Al-Ahsa oasis and dates; King Fahd Causeway to Bahrain from Al-Khobar; Gulf-leaning speech |
-| Al-Qassim | Farming heartland; Buraydah date market; Unaizah |
-| Hail | Northern Najd, farming, rock art |
-| Tabuk | Northwest; NEOM and Red Sea coast projects (status **verify**); cold winters inland |
-| Northern Borders | Arar; border with Iraq; phosphate mining |
-| Al-Jawf | Sakaka; olives; Dumat al-Jandal |
-| Jazan | Southwest coast; farming, Khawlani coffee, Farasan Islands |
-| Najran | South; border with Yemen; mud-brick architecture |
-| Al-Bahah | Highlands, forests, domestic summer tourism |
-| Asir | Abha and the Sarawat mountains; cool summers; Al-Qatt Al-Asiri art; domestic summer tourism |
+| Riyadh | Riyadh is the capital. Diriyah is a separate historic centre nearby. |
+| Makkah | Makkah is the pilgrimage city. Jeddah is on the Red Sea. Taif is in the highlands. |
+| Madinah | Madinah, the industrial port of Yanbu and AlUla are distinct destinations. |
+| Eastern Province | Dammam, Al-Khobar and Dhahran are neighbouring cities. Al-Ahsa lies inland. |
+| Al-Qassim | Buraydah and Unaizah are centres for date farming and trade. |
+| Hail | The city lies in northern Najd near the Aja mountains. |
+| Tabuk | The region includes inland highlands and Red Sea coastal towns. |
+| Northern Borders | Arar is near the Iraqi border. Waad Al-Shamal is a mining and industrial centre. |
+| Al-Jawf | Sakaka and Dumat al-Jandal are inland oasis settlements. |
+| Jazan | The region includes a coastal plain, mountain communities and the Farasan Islands. |
+| Najran | The city lies in a valley near the Yemeni border. |
+| Al-Bahah | The highlands are known for forest parks and domestic summer tourism. |
+| Asir | Abha is in the highlands. The region also extends into Tihamah. |
 
-About two-thirds of residents live in the Riyadh, Makkah and Eastern regions (`references/business/cultural-differences.md` Regions).
-
-Holy cities: non-Muslims may not enter Makkah. Madinah access and the unresolved perimeter: `references/core/islam-in-practice.md`, Holy sites. Nusuk handles Hajj and Umrah permits. Hajj-season access controls cover everyone, including residents (`references/sectors/tourism-hospitality.md`). Check the year's Hajj announcements before planning Makkah shoots, events or deliveries.
+For population, dishes, architectural styles and living heritage, use `references/business/cultural-differences.md`. For speech, use `references/language/dialects.md`. For World Heritage, pilgrimage and seasonal access, use `references/sectors/tourism-hospitality.md`. Check project milestones in `references/business/vision-2030.md` before describing visitor access.
 
 ### Geography and climate
 
 For figures, warnings and forecasts use the National Center for Meteorology (ncm.gov.sa).
 
-- Mostly desert: the Nafud in the north, the Rub' al-Khali (Empty Quarter) in the south, the Dahna sand belt between, and the Najd plateau in the centre. The Hijaz and Sarawat mountains run along the west; Asir and Al-Bahah are the green, cooler highlands. There are no permanent rivers; wadis carry water only after rain.
-- Summer (roughly May–September): extreme heat. Riyadh and the interior are dry; Jeddah, Dammam and the coasts are humid. Midday is when outdoor life stops. The summer midday outdoor-work ban: `references/business/operations.md`.
+- Mostly desert: the Nafud in the north, the Rub' al-Khali (Empty Quarter) in the south, the Dahna sand belt between, and the Najd plateau in the centre. The Hijaz and Sarawat mountains run along the west; Asir and Al-Bahah are the green, cooler highlands. There are no permanent rivers; many wadis flood after rain.
+- Summer (roughly May–September): extreme heat. Riyadh and the interior are dry; Jeddah, Dammam and the coasts are humid. Check heat warnings for the actual place and hour. The summer midday outdoor-work ban: `references/business/operations.md`.
 - Winter (roughly November–February): mild days; nights can be cold, especially in the north and highlands, with frost and occasional snow (Tabuk mountains).
 - Rain is low and irregular, mostly between November and April, with summer showers in Asir. Short heavy storms cause flash floods in wadis and in cities with limited drainage (Jeddah's floods are the known example). NCM and Civil Defence issue alerts; schools sometimes switch to remote learning on rain days (**general knowledge**).
 - Spring and early-summer dust and sand storms disrupt visibility, flights and outdoor plans.
@@ -103,12 +101,12 @@ Business implications (**inferred**):
 
 | Item | Fact | Owner or check |
 |---|---|---|
-| Population | ~35.3M (GASTAT 2024 estimate), ~44% non-Saudi (**verify**) | `references/business/cultural-differences.md` |
+| Population | Date the census or estimate and specify its geography | `references/business/cultural-differences.md` |
 | Official language | Arabic; English is common in business and signage; expat communities speak Urdu, Hindi, Bengali, Malayalam, Tagalog and others (**general knowledge**) | `references/language/dialects.md` |
-| Religion | Islam is the state religion; citizens are Muslim, mostly Sunni, with a Shia minority; many residents are not Muslim. Keep sect out of content | `references/business/business-culture.md` |
+| Religion | Islam is the state religion. Establish audience needs without assigning anyone a faith or sect. | `references/core/islam-in-practice.md` |
 | Currency | Saudi riyal (SAR, «ريال سعودي»), 100 halalas; pegged at 3.75 per US dollar (**verify**; SAMA exchange-rate table, checked 25 Oct 2026) | Riyal sign: `references/localization/arabic-ui.md` |
 | Time | Asia/Riyadh, UTC+3, no daylight saving; week starts Sunday, weekend Friday–Saturday (**verify**) | `references/core/calendar-time.md` |
-| Calendar | Gregorian for most business; Hijri (Umm al-Qura) in official and religious contexts | `references/core/calendar-time.md` |
+| Calendar | Follow the issuing body or governing instrument. Distinguish civil dates, religious observances and administrative cutoffs. | `references/core/calendar-time.md` |
 | Driving | Right-hand traffic, left-hand-drive cars; speeds in km/h | |
 | Electricity | 230/400 V, 60 Hz (Gulf low-voltage regulation, SASO). National plug: Type G, three rectangular pins, fused 13 A. Older buildings may still have 127/220 V supply and other sockets; the transition has no confirmed end date | saso.gov.sa |
 | Measures | Metric; fuel in litres, land in square metres, gold in grams | |
@@ -140,7 +138,7 @@ Business implications (**inferred**):
 | Treating Founding Day as "the old National Day" | Two separate days and identities |
 | Summer outdoor launch or delivery promise at midday | Evening, indoor or winter scheduling |
 
-Example (**inferred**): an investor slide could read "Capital: Riyadh. 13 regions. Population ~35M (GASTAT 2024). Currency SAR, pegged to the US dollar. Vision 2030 since 2016". Source each figure, mark the peg rate **verify**, and omit political commentary.
+For an investor slide, date population, exchange-rate and project figures and cite the authority for each.
 
 ## Check before delivering
 
@@ -154,4 +152,4 @@ Example (**inferred**): an investor slide could read "Capital: Riyadh. 13 region
 
 ## Sources
 
-Citations: `references/citations/core/country-primer.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/core/country-primer.md)

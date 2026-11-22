@@ -107,4 +107,4 @@ RTL rendering mechanics, cue formatting and native review (U+200F, Latin-run iso
 
 ## Sources
 
-Citations: `references/citations/language/speech-technology.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/language/speech-technology.md)

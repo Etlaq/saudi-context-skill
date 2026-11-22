@@ -68,4 +68,4 @@ Trim; lower-case the domain; keep the local part as typed; validate with `z.emai
 
 ## Sources
 
-Citations: `references/citations/localization/fields/contact-and-address.md`. Open only to verify or cite a claim.
+[Sources for this guide](../../citations/localization/fields/contact-and-address.md)

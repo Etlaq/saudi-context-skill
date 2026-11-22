@@ -132,4 +132,4 @@ Example. User: "My Iqama is fine but my wife's expires next month and we travel 
 
 ## Sources
 
-Citations: `references/citations/core/government-services.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/core/government-services.md)

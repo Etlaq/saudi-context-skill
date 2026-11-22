@@ -136,4 +136,4 @@ Specify every screen's states and copy, not only its happy path. Per screen, lis
 
 ## Sources
 
-Citations: `references/citations/localization/forms-and-fields.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/localization/forms-and-fields.md)

@@ -81,4 +81,4 @@ Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packa
 
 ## Sources
 
-Citations: `references/citations/sectors/food-and-beverage.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/sectors/food-and-beverage.md)

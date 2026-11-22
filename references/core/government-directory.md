@@ -154,4 +154,4 @@ Official Arabic name patterns: «وزارة …» for ministries; «هيئة …
 
 ## Sources
 
-Citations: `references/citations/core/government-directory.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/core/government-directory.md)

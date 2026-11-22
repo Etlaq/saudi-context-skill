@@ -123,4 +123,4 @@ Dates, hours, working week, scheduling: `references/core/calendar-time.md`. Cond
 
 ## Sources
 
-Citations: `references/citations/business/business-culture.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/business-culture.md)

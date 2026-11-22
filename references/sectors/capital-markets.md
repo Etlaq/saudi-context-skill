@@ -140,4 +140,4 @@ MISA's negative list and the Investment Law date: `references/business/operation
 
 ## Sources
 
-Citations: `references/citations/sectors/capital-markets.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/sectors/capital-markets.md)

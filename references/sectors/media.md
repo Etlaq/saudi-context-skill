@@ -69,4 +69,4 @@ Ask whether content mixes editorial and paid promotion or filming covers several
 
 ## Sources
 
-Citations: `references/citations/sectors/media.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/sectors/media.md)

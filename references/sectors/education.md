@@ -67,4 +67,4 @@ Ask whether the product mixes courses and software or serves public and private 
 
 ## Sources
 
-Citations: `references/citations/sectors/education.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/sectors/education.md)

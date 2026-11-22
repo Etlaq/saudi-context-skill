@@ -120,4 +120,4 @@ First two points and the attestation fee: **verify**.
 
 ## Sources
 
-Citations: `references/citations/business/official-documents.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/official-documents.md)

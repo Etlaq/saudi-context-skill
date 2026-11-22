@@ -87,4 +87,4 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 
 ## Sources
 
-Citations: `references/citations/localization/fields/identity.md`. Open only to verify or cite a claim.
+[Sources for this guide](../../citations/localization/fields/identity.md)

@@ -175,4 +175,4 @@ That example uses S02, S03 and S04 consumer advice. For "هل المندوب م�
 
 ## Sources
 
-Citations: `references/citations/sectors/food-delivery-safety.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/sectors/food-delivery-safety.md)

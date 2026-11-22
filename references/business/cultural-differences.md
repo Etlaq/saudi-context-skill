@@ -4,13 +4,13 @@ Differences inside KSA (region, settlement, generation, Saudis and expats), adap
 
 ## Defaults
 
-1. **Name the nationality and region before the dialect.** About half of the Riyadh and Makkah regions' residents are not Saudi, so a "Riyadh audience" or "Jeddah audience" brief without a nationality is underspecified (**inferred**).
-2. Segment expats by language, household (single worker or family in-country), visa or income band and tenure, not by nationality as personality (**inferred**). Never infer religion from nationality.
-3. Describe differences with census figures and state-designated artefacts. Cite regional heritage by its official name (a designated regional dish, a UNESCO element, an Architecture Map style), never a regional temperament (**inferred**).
-4. Present the 2017–2019 reforms as ordinary, not new: cinema, concerts, women driving and mixed venues are the whole adult life of a 25-year-old Saudi (**inferred**). Baseline: `references/business/business-culture.md` Default 1.
-5. Reframe imported occasions by tier (tiers: `references/business/business-culture.md` taboo table, "Imported occasions"); never import them as-is.
-6. Re-cast rather than re-dub creative made for another Arabic market (**inferred**).
-7. Ask "stated or measured?" of every behavioural claim. Survey responses describe the sampled population; check sampling and weighting before using them for market sizing (**inferred**).
+1. Identify who the brief should reach and which language they use. City of residence alone cannot tell you either.
+2. Ask about household or residency status only when it changes the service.
+3. Use a named local place, practice or artefact. Check official designations with the issuing body.
+4. Treat cinemas, concerts, women driving and mixed venues as ordinary parts of contemporary life.
+5. Check the occasion and audience before adapting a seasonal campaign.
+6. Listen to the voice-over with a reviewer familiar with the intended Saudi audience.
+7. Distinguish survey responses from measured behaviour. Check the sample before sizing a market.
 
 ## Decision guide
 
@@ -18,13 +18,12 @@ Differences inside KSA (region, settlement, generation, Saudis and expats), adap
 
 | Content arrives from | Check first |
 |---|---|
-| Western markets | Dress standard for published content, alcohol cues (clinks, flutes), Christmas/Valentine's/Halloween themes, dark patterns (resetting timers, fake strike-throughs, confirm-shaming), public-by-default sharing |
-| Egyptian or Levantine markets | Religious symbols in Ramadan art, reused pop-song jingles, VO pronunciation, flirting or harassment-as-comedy tropes |
-| Other Gulf markets | "Khaleeji" VO voiced in Dubai or Kuwait, Emirati wardrobe styling, National Day merchandise |
-| Global brand assets | Pride variants and rainbow palettes, talent bios (Israeli military service), sacred items sold as décor |
+| International campaigns | Check the occasion, wardrobe, alcohol cues, product claims and consent in the actual asset. |
+| Arabic-language campaigns | Listen to the voice-over and review the script, casting, music and visuals with the intended Saudi audience. |
+| Other Gulf markets | Check national symbols, local dress and country-specific wording. Shared words need context. |
 
 **Ask the user when:**
-- a regional brief names no nationality (Saudis, Arab expats, South Asian workers, all residents?);
+- the language or intended audience would change the creative or service,
 - an "expat" segment names no language or household type;
 - a heritage motif's region is unknown;
 - a behavioural claim comes only from a survey and will be used to size a market.
@@ -33,22 +32,71 @@ Differences inside KSA (region, settlement, generation, Saudis and expats), adap
 
 ### Regions: population and heritage facts
 
-Census 2022: 32,175,224 residents, 41.6% non-Saudi (GASTAT via GLMM, **verify**; shares computed from the published counts; GASTAT's 2024 estimate is ~44%). Three regions held about 68%:
+The 2022 census counted 32,175,224 residents. The Riyadh, Makkah and Eastern regions together accounted for 21,738,465, or 67.6%. Makkah region had 8,021,463 residents, including Jeddah and Taif. Use the administrative-region table for a regional brief. Health-service regions use different boundaries. [MOH Statistical Yearbook 2022, table 1-12, GASTAT data](https://www.moh.gov.sa/Ministry/Statistics/book/Documents/Statistical-Yearbook-2022.pdf)
 
-| Region | Residents (2022) | Non-Saudi share |
+| Administrative region | Residents, 2022 | Non-Saudi share |
+|---|---:|---:|
+| Riyadh | 8,591,748 | 48.3% |
+| Makkah | 8,021,463 | 48.2% |
+| Eastern Province | 5,125,254 | 42.4% |
+| Madinah | 2,137,983 | 36.8% |
+| Asir | 2,024,285 | 28.6% |
+| Jazan | 1,404,997 | 28.6% |
+| Al-Qassim | 1,336,179 | 30.7% |
+| Tabuk | 886,036 | 28.0% |
+| Hail | 746,406 | 29.3% |
+| Al-Jawf | 595,822 | 26.1% |
+| Najran | 592,300 | 33.3% |
+| Northern Borders | 373,577 | 27.4% |
+| Al-Bahah | 339,174 | 25.9% |
+
+Shares are calculated from the 2022 census counts by nationality, rounded to one decimal place. [GASTAT census table as reproduced by GLMM](https://gulfmigration.grc.net/?p=9681)
+
+The Culinary Arts Commission selected الجريش as the national dish and المقشوش as the national dessert. Its regional selections describe heritage, not what households eat each day.
+
+| Region | Designated dish | Region | Designated dish |
+|---|---|---|---|
+| Riyadh | المرقوق | Makkah | السليق |
+| Madinah | الأرز المديني | Eastern Province | الأرز الحساوي |
+| Al-Qassim | الكليجا | Hail | كبيبة حائل |
+| Tabuk | الصيادية | Northern Borders | المليحية |
+| Al-Jawf | البكيلة | Jazan | المغش |
+| Najran | الرقش | Al-Bahah | خبز المقناة |
+| Asir | الحنيذ | | |
+
+For everyday meals see `references/core/everyday-life.md`. [Culinary Arts Commission announcement via SPA](https://spa.gov.sa/N2146964)
+- For living heritage, check UNESCO's Saudi list and the element record. Examples include Alardah Alnajdiyah (2015), Almezmar (2016), Al-Qatt Al-Asiri (2017), Arabic calligraphy (2021), Khawlani coffee cultivation (2022) and Taif rose practices (2024). Al Sadu weaving and bisht skills have separate records. A shared inscription includes the other participating states. Check the decision year when a nomination has been extended. [UNESCO elements for Saudi Arabia](https://ich.unesco.org/en/state/saudi-arabia-SA?info=elements-on-the-lists)
+- Commercial naming for Arabic coffee: `references/business/business-culture.md` Etiquette (Coffee).
+- For a Saudi setting, locate the town or project on the Saudi Architecture Map before choosing its architectural character. The Arabic index links to 19 profiles and directs Makkah and the Holy Sites to the Royal Commission’s separate design studio. Use the Arabic index for English-language downloads too. [Saudi Architecture profiles](https://architsaudi.dasc.gov.sa/ar/design-guidelines)
+
+Use the following details for illustrations and location briefs. Each Arabic title opens the corresponding profile. The English name follows the cover of its design guide.
+
+| Architectural character | Arabic profile | Local detail |
 |---|---|---|
-| Riyadh | 8.59M | 48.3% |
-| Makkah | 8.02M | 48.2% |
-| Eastern Province | 5.13M | 42.4% |
-| Madinah | 2.14M | 36.8% |
-| Aseer, Jazan, Qassim, Tabuk, Hail, Al-Jouf, Najran, Northern Borders, Al-Baha | not shown here | 26–33% (computed from GASTAT's published regional counts, **verify**) |
+| Abha Highlands | [عِمَارَة مرتفعات أبها](https://architsaudi.dasc.gov.sa/ar/design-guidelines/%D8%B9%D9%90%D9%85%D9%8E%D8%A7%D8%B1%D9%8E%D8%A9-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7%D8%AA-%D8%A3%D8%A8%D9%87%D8%A7) | Stone bases protect earth-built upper walls from rain. Slender windows and projecting horizontal stone courses break up tall, compact elevations. |
+| Farasan Islands | [عِمَارَة جزر فرسان](https://architsaudi.dasc.gov.sa/ar/farsan-islands-architecture) | Coral stone and local plaster appear in symmetrical façades with rectangular or simply arched openings. |
+| Aseer Escarpment | [عِمَارَة أصدار عسير](https://architsaudi.dasc.gov.sa/ar/asdar-asir-architecture) | Tall stone towers rise on steep wooded slopes. Small windows have white plaster surrounds and quartz detailing. |
+| Bisha Desert | [عِمَارَة بيشة الصحراوية](https://architsaudi.dasc.gov.sa/ar/design-guidelines/%D8%B9%D9%90%D9%85%D9%8E%D8%A7%D8%B1%D9%8E%D8%A9-%D8%A8%D9%8A%D8%B4%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A%D8%A9) | Sun-dried mud brick and plaster enclose inward-facing courtyards. Closely grouped buildings offer shade and privacy. |
+| Eastern Najdi | [العِمَارَة النجدية الشرقية](https://architsaudi.dasc.gov.sa/ar/eastern-najdi-architecture) | Thick earthen walls and small geometric vents suit the dry interior between Najd and the eastern coast. Ornament is restrained. |
+| Tuhama Coast | [عِمَارَة ساحل تهامة](https://architsaudi.dasc.gov.sa/ar/tihamah-coastal-architecture) | Settlements cluster near wadis and the Red Sea shore. Low buildings include reed dwellings, earthen huts and stone houses. |
+| Tuhama Foothills | [عِمَارَة سفوح تهامة](https://architsaudi.dasc.gov.sa/ar/tihamah-hills-architecture) | Between the coastal plain and the Sarawat, settlements follow hills and wadis. Stone and local plaster carry fine decorative details. |
+| Madinah Rural | [عِمَارَة ريف المدينة المنورة](https://architsaudi.dasc.gov.sa/ar/rural-medina-architecture) | In agricultural settlements east of Madinah, grey stone bases support earth-toned upper walls. High ceilings aid ventilation. |
+| Tabuk Coast | [عِمَارَة ساحل تبوك](https://architsaudi.dasc.gov.sa/ar/design-guidelines/%D8%B9%D9%90%D9%85%D9%8E%D8%A7%D8%B1%D9%8E%D8%A9-%D8%B3%D8%A7%D8%AD%D9%84-%D8%AA%D8%A8%D9%88%D9%83) | Plain rectangular elevations have small vents above windows and projecting rain spouts. Projecting wooden windows occur in some towns, including Al Wajh. |
+| Hejazi Coast | [العِمَارَة الحجازية الساحلية](https://architsaudi.dasc.gov.sa/ar/hejazi-coastal-architecture) | Coral stone, timber and white plaster recur along the coast. Projecting wooden windows (rawashin) and balconies help air circulate. |
+| Central Najdi | [العِمَارَة النجدية](https://architsaudi.dasc.gov.sa/ar/central-najdi-architecture) | Sun-dried earth, white plaster along stepped parapets, small geometric openings and carved timber doors distinguish the profile. |
+| Al Ahsa Oasis | [عِمَارَة واحات الأحساء](https://architsaudi.dasc.gov.sa/ar/Al-Ahsa-oasis-architecture) | Partly shaded courtyards admit moving air. Raised parapets can carry crown-like ornament in the oasis settlements. |
+| Taif Highlands | [عِمَارَة الطائف](https://architsaudi.dasc.gov.sa/ar/taif-highlands-architecture) | Buildings use local basalt, granite and timber. Neighbourhoods follow slopes and elevated roads. |
+| Najran | [عِمَارَة نجران](https://architsaudi.dasc.gov.sa/ar/najran-architecture) | Tall earthen towers rise from stone and mud construction. Horizontal courses help protect the wall from runoff. |
+| Sarawat Mountains | [عِمَارَة جبال السروات](https://architsaudi.dasc.gov.sa/ar/sarawat-mountains-architecture) | Closely grouped buildings use local stone in several colours. Carved timber posts and external stairs appear on façades. |
+| Al Qatif Oasis | [عِمَارَة القطيف](https://architsaudi.dasc.gov.sa/ar/design-guidelines/%D8%B9%D9%90%D9%85%D9%8E%D8%A7%D8%B1%D9%8E%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81-0) | Semicircular and pointed arches share decorated elevations. High parapets cast shade, and tall narrow windows admit air. |
+| Inner Madinah | [عِمَارَة المدينة المنورة](https://architsaudi.dasc.gov.sa/ar/inner-city-architecture) | Dark basalt at the base contrasts with ivory upper walls. Rectangular rawashin, timber screens and arched doorways appear together. |
+| East Coast | [عِمَارَة الساحل الشرقي](https://architsaudi.dasc.gov.sa/ar/design-guidelines/%D8%B9%D9%90%D9%85%D9%8E%D8%A7%D8%B1%D9%8E%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A) | The profile highlights thick coral-rock walls and white plaster as responses to heat. |
+| Northern Najdi | [العِمَارَة النجدية الشمالية](https://architsaudi.dasc.gov.sa/ar/northern-najdi-architecture) | Thick earthen walls, stepped parapets, small openings and triangular bands provide insulation, shade and privacy. |
 
-
-- Regional dishes (Culinary Arts Commission, 2024; **secondary-only**): one dish per province, among them marqooq (Riyadh), saleeg (Makkah), Hasawi rice (Eastern Province), klija (Qassim), haneeth (Aseer) and maghsh (Jazan). Jareesh is the national dish and maqshush the national dessert. Take the full list from Saudipedia. Kabsa is on neither list; regional attributions for kabsa, mandi, masoob and areeka are **unverified**. Breakfast, meal times and coffee habits: `references/core/everyday-life.md`.
-- UNESCO intangible heritage (**secondary-only**): Saudi elements include the Najdi Ardah (2015), Al-Qatt Al-Asiri (2017), Khawlani coffee from Jazan (2022) and Taif roses (2024). Name elements, never a total. Sources conflict: 16 as of Nov 2025 per Saudipedia and Arab News; Wikipedia adds the bisht and Arabic kohl from 2025; Sadu's co-nominating states differ. "Arabic coffee, a symbol of generosity" is a multinational entry; commercial naming: `references/business/business-culture.md` Etiquette (Coffee).
-- Saudi Architecture Characters Map (launched 16 Mar 2025; **secondary-only**): 19 styles defined by geography and climate, not administrative region, e.g. Central Najdi, Hejazi Coast, Asir Escarpment, Farasan Islands, Al-Ahsa Oasis, Al-Qatif Oasis (spellings vary by outlet). With the King Salman Urban Charter (2021, "Salmani style") it makes regional heritage an official design vocabulary: name the style, and don't present Najdi as all of Saudi Arabia (**inferred**).
+- The King Salman Charter for Architecture and Urbanism describes six values: authenticity, continuity, human-centricity, livability, innovation and sustainability. Cite the charter when discussing those values and the local profile when choosing architectural details. [Saudi Press Agency on the charter award](https://www.spa.gov.sa/en/N2151911)
+- For a building project, use the applicable site map, style guideline and handbook for the building type. The profiles describe vernacular materials. Confirm current requirements for the site and permit with the responsible authority. The FAQ’s first-phase wording predates later rollout announcements. [Guides catalogue](https://architsaudi.dasc.gov.sa/ar/guides) · [Phase-two announcement](https://www.spa.gov.sa/N2412630)
 - Digital use by region: the one usable split is AI-tool use (CST *Saudi Internet 2025*, **verify**): Tabuk 58.5%, Jazan 30.7%, national 45.2%. Adoption does not follow a simple city-versus-periphery line (**inferred**). No Snapchat, TikTok or X use shares by region were found.
-- Regional customs (weddings, hospitality) appear only in single-informant journalism, so they are not rules.
+- Attribute a local custom to the people and occasion documented in the source.
 
 ### Urban and rural audiences: access and evidence gaps
 
@@ -58,9 +106,9 @@ Census 2022: 32,175,224 residents, 41.6% non-Saudi (GASTAT via GLMM, **verify**;
 
 ### Generations and recent reforms
 
-- Census 2022: median age 29; Saudi-only average age 25; 63% of Saudis under 30 (outlets disagree whether the share is of Saudis or all residents; **secondary-only**).
-- Reform dates (all **secondary-only**): cinema ban lifted Dec 2017 (first screenings Apr–May 2018); women's driving in force Jun 2018 (decree Sept 2017); guardianship eased Aug 2019 (passport and travel without permission over 21; weakened, not abolished); separate "singles" and "families" restaurant entrances dropped 8 Dec 2019.
-- Saudi women's labour-force participation (GASTAT LFS): 20.5% in Q1 2019 (pre-revision series, not directly comparable), 36.3% in Q1 2025, 33.9% in Q1 2026 and 33.7% in Q2 2026 (**verify**; MEP's Economic Pulse confirms the Q2 2026 figure and attributes it to GASTAT). Describe it as a plateau since 2022, now slipping, **not a surge**. Women are ~41% of Saudis employed in the private sector (Q1 2025, **secondary-only**).
+- Use the dated GASTAT census table for age. Specify citizens or all residents and distinguish the mean from the median.
+- Reform dates (all **secondary-only**): cinema ban lifted Dec 2017 (first screenings Apr–May 2018); women's driving in force Jun 2018 (decree Sept 2017); guardianship eased Aug 2019 (passport and travel without permission at age 21 and above; weakened, not abolished); separate "singles" and "families" restaurant entrances dropped 8 Dec 2019.
+- Date women’s labour-force participation figures and identify the denominator (Saudi women of working age). Use a consistent GASTAT Labour Force Survey series for comparisons. The share of private-sector employees who are women measures something different (**verify**).
 - Media by age: 18–35s spend 2–6 hours a day on social media against 30 minutes–2 hours for 36–55s (YouGov 2024). AI-tool use falls from 55.7% at 20–29 to 14.8% at 60–74, and women use AI more than men, 52.8% vs 39.4% (CST *Saudi Internet 2025*, **verify**). TV stays cross-generational (BCG, undated, **secondary-only**).
 - No independent, nationally representative survey of values by age was found. The Arab Youth Survey is PR-agency-commissioned and asks about leadership in a constrained speech environment: indicative at most.
 - Gen Z at work (stability, flexibility): `references/business/operations.md`.
@@ -85,23 +133,22 @@ All figures in this section: **verify**.
 | United States | 20,485 | |
 | United Kingdom | 17,865 | |
 
-- Consequences (**inferred**): "expat family" creative fits households with families in-country. The Bangladeshi (92% male) and Nepali (98% male) groups point to single-worker households, so check household type before using family creative. Sizing a "Western expat" market from the 44% non-Saudi share is a large error: US + UK residents number ~38,000, and those two nationalities do not represent all Western residents.
+- Nationality and sex ratios do not establish household composition. Size a campaign using its actual language, household and geographic criteria.
 - Premium Residency: a record 8,074 permits in 2024, with a professional tier (**secondary-only**).
-- Expat-language media is real but thin: SRMG's *Urdu News* and *Malayalam News* (digital-only from 19 Jan 2024; **secondary-only**). Channel rows per nationality: `references/business/marketing.md` (labelled **unverified**).
+- For media in Urdu, Malayalam or another language, check the outlet's current distribution and whether it reaches the intended audience. Channel hypotheses remain **unverified**.
 - Community moderation must cover expat languages, because the cybercrime law reaches posts in any language (`references/business/business-culture.md`).
 
 ### Adaptation pitfalls by source market
 
 | From | Pitfall | Saudi-correct alternative | Evidence |
 |---|---|---|---|
-| Egypt, Levant | Ramadan creative with crescents, mosque silhouettes, religious calligraphy | Lanterns, geometric pattern, food, family; seasonal greetings | MoC Decision 136 (rule and labels: `references/business/business-culture.md` Religious symbols) |
+| Any market | Sacred text or religious symbols used to sell a product | Check the asset and placement against the cited rule. For a meal offer, show the food. | `references/business/business-culture.md` Religious symbols |
 | Egypt | Pop-hit Ramadan jingle reused; Egyptian voice with Saudi words pasted in | Saudi artists, Saudi-dialect lyrics, Saudi VO; review by listening (ج, ق, intonation) | Distinct Egyptian ad-song genre (Orient XXI); check **inferred** |
 | Egypt, Levant | Flirting or harassment-as-comedy tropes | Family and situational humour | Citroën Egypt ad withdrawn (Amr Diab); market pattern **inferred** |
-| Other Gulf | "Khaleeji" VO from Dubai or Kuwait (جذي، شحالك); Emirati ghutra styling | Saudi-born talent and wardrobe; re-cast, don't re-dub | Vendors sell "Saudi and Gulf" VO as one product (Khamsat); wardrobe differences **unverified** |
+| Other Gulf | An Emirati or Kuwaiti performance used for a Saudi character | Cast for the intended speech community. Have a local reviewer listen to the performance. | **inferred** |
 | Other Gulf | National Day merchandise with flag, emblem or leaders | The year's official identity only | MoC ban, Sept 2022; officials' images: Royal Order 3587, enforced Apr 2026 (**verify**) |
 | Global | Flag or Shahada on fashion; prayer mats as décor | Never; classify religious goods correctly | Mowalola apology, Sept 2023; Shein, Jul 2020 |
-| Global | Talent with Israeli military service | Vet talent bios before regional campaigns | Adidas Arabia, early Sept 2026 (**secondary-only**) |
-| Global | Pride variants; rainbow palettes on children's goods | Strip them from Saudi geos | Riyadh shop raids, 2022 (**secondary-only**) |
+| Global | An asset from another market is assumed to be suitable for all Saudi channels | Check the actual content, channel rules and campaign brief. Document any restriction and its source. | **inferred** |
 | Western | Revealing sports or performance wear in mass ads | Modest wardrobe to GAMR's published-content standard | WWE Jeddah apology, Apr 2018; GAMR, Sept 2025 (**secondary-only**) |
 | Western | Christmas, Valentine's, Halloween as themes | Winter or year-end sale; gifting "for someone you love" within family; "scary weekend"; Mother's Day on 21 March (**secondary-only**) | Retail **de facto** open (roses 2023, Christmas goods since ~2020, Riyadh Season "Scary Weekend" 2022) |
 | Western | "Cheers" clinks, champagne pops, flutes even with soft drinks | Gahwa, dates, juice in plain glassware | Alcohol ban reaffirmed, 26 May 2025 (**secondary-only**); glass cue **inferred** |
@@ -109,7 +156,7 @@ All figures in this section: **verify**.
 | Western UX | Resetting countdowns, fake strike-through prices, fake scarcity | Licensed discounts with real dates and genuine before prices (`references/business/marketing.md`) | MoC discount licensing, fines up to SAR 1M (**verify**); timers **inferred** |
 | Western UX | Confirm-shaming; public-by-default profiles; women's real names and photos in social proof | «لاحقاً» / «لا، شكراً»; private-by-default sharing; consented testimonials | Filming without permission is fined (`references/business/business-culture.md`); rest **inferred** |
 
-Two scoping notes (**inferred**). Lanterns are a fine *seasonal* Ramadan motif and a cliché only as a *year-round* brand look. Dogs fit pet-care ads for urban owners (pet numbers reportedly 0.8M → 2.4M, 2020–2023, concentrated in Riyadh and the Eastern Province, **secondary-only**), but stay risky in family-home, food or kitchen scenes for unrelated products.
+Choose motifs that fit the product and setting. A lantern can suit a Ramadan scene. A pet-care campaign can show the animal it serves.
 
 ### What relaxed, what held, what tightened (2017 – Oct 2026)
 
@@ -120,7 +167,7 @@ Public life relaxed at scale; speech, religion, sexuality and symbols held or ti
 | Dec 2017 – May 2018 | Cinemas reopen | Relaxed |
 | Apr 2018 | Regulator apologises for an "indecent scene" of women wrestlers | Held |
 | Jun 2018 | Women drive | Relaxed |
-| Aug 2019 | Guardianship travel rules eased over 21 | Relaxed, not abolished |
+| Aug 2019 | Guardianship travel rules eased at age 21 and above | Relaxed, not abolished |
 | Sept 2019 | Public Decency fine schedule (**verify**; amounts: `references/business/business-culture.md`) | New baseline |
 | Dec 2019 | Restaurant singles/families entrances dropped | Relaxed |
 | c.2020–2023 | Christmas goods and Valentine's roses sold openly | Relaxed in retail (**de facto**) |
@@ -164,7 +211,7 @@ Rule (no scores in deliverables): `references/business/business-culture.md` Busi
 
 ## Check before delivering
 
-- [ ] Audience nationality and region named; "expat" segments name language, household type and size source; no Western-expat sizing from the 44% non-Saudi share.
+- [ ] Audience, location and language fit the brief. Market size uses the relevant population and date.
 - [ ] Regional creative cites a designated artefact, not a temperament; no UNESCO total.
 - [ ] Reforms shown as ordinary; labour figures current, carry "**verify**", no "surging" framing.
 - [ ] Imported occasions reframed: White Friday, 21 March Mother's Day; no Christmas, Valentine's-romance or "Halloween" theming in mass Saudi creative.
@@ -174,4 +221,4 @@ Rule (no scores in deliverables): `references/business/business-culture.md` Busi
 
 ## Sources
 
-Citations: `references/citations/business/cultural-differences.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/cultural-differences.md)

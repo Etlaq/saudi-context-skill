@@ -264,13 +264,15 @@ function mod97(s) {
  * account ownership is confirmed by the bank.
  */
 export function iban(value) {
-  const s = normalizeDigits(value, true).toUpperCase();
+  const normalized = normalizeDigits(value, true);
+  const s = normalized.toUpperCase();
   const fail = (key) => ({ ok: false, error_key: key, value: s, bank_code: null, bank_ar: null, bank_en: null });
   if (hasBidiOverride(value)) return fail("iban.format");
   if (s === "") return fail("iban.required");
   if (!s.startsWith("SA")) return fail("iban.country");
   if (cpLen(s) !== 24) return fail("iban.length");
   if (!/^SA[0-9]{4}[A-Z0-9]{18}$/.test(s)) return fail("iban.format");
+  if (/[^\x00-\x7f]/.test(normalized)) return fail("iban.format");
   // Recalculate rather than testing remainder alone: 00/01/99 can alias
   // canonical check digits 97/98/02 under modulo 97.
   const expectedCheck = String(98 - mod97("SA00" + s.slice(4))).padStart(2, "0");
@@ -642,6 +644,8 @@ function selfTest() {
   check("adv vat override", vatNumber("\u202a300000000000003").error_key, "vat.format");
   check("adv unn override", unifiedNumber("\u202c7001234567").error_key, "unn.format");
   check("adv iban override", iban("\u202eSA0380000000608010167519").error_key, "iban.format");
+  check("iban accepts lowercase ASCII", iban("sa0380000000608010167519").ok, true);
+  check("iban rejects Unicode long s", iban("ſA0380000000608010167519").error_key, "iban.format");
   check("adv iban astral", iban("SA038000000060801016751\u{1d7cf}").error_key, "iban.format");
   check("adv amount 15 digits", parseAmount("9".repeat(15)).halalas, 99999999999999900n);
   for (const inp of ["1" + "0".repeat(15), "1,000,000,000,000,000", "1".repeat(4301), "0".repeat(16)]) {

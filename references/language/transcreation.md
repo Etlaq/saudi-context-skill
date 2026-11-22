@@ -4,12 +4,11 @@ When to transcreate, translate faithfully or skip English; brand voice guide, te
 
 ## Defaults
 
-- Pick the mode before writing (Decision guide). One asset can mix modes: a transcreated ad over a faithfully translated offer condition.
-- **Transcreate from a brief, not from the English sentence.** The writer gets audience, register and the one feeling or action; the English line is reference only.
-- Every Arabic deliverable ships with a back-gloss for non-Arabic reviewers, and native Saudi review before launch (`references/language/dialects.md`).
-- Fill the brand voice guide and the termbase once per brand, before the first batch of copy; every later string follows them.
-- UI strings use one catalog key per complete message with ICU plurals and placeholders (`references/localization/arabic-ui.md`).
-- **Machine and LLM output is a first draft only.** It passes `references/language/arabic-slop.md` and a native check; legal text never ships from it without qualified review.
+- Choose a mode for each asset. Preserve approved claims and binding conditions.
+- Write campaign copy from a Saudi audience brief. Supply a back-gloss when the approval team needs one.
+- Reuse the approved brand voice and terminology. Keep native review flags until the reviewer resolves them.
+- Use complete UI messages with documented placeholders and locale-aware plurals.
+- Machine output is a draft. Route regulated wording to the qualified owner for approval.
 
 ## Decision guide
 
@@ -23,42 +22,40 @@ When to transcreate, translate faithfully or skip English; brand voice guide, te
 | Ramadan, Eid, National Day, local promos, community replies, Saudi-only campaigns | Write Arabic first; skip English | The idea starts in Saudi culture; write the English gloss afterwards if a reviewer needs it |
 | Regulated claims (health, finance, discounts) | Faithful to the approved claim | The approved wording is the claim; licences in `references/business/marketing.md` |
 
-**Ask the user when:** no brand voice guide exists and the copy is customer-facing; the legal owner of a bilingual document is unclear (which language governs); the termbase conflicts with a term the client already uses in its live product.
+For a first draft without a voice guide, use the audience and channel in the brief and flag the wording for Saudi review. Ask the owner when a voice choice changes the message, the governing language is unclear or the termbase conflicts with the live product.
 
 ## Core knowledge
 
-### Workflow
+### Translation workflow
 
-1. English source, frozen and versioned. Mark lines that are legal, regulated or UI-bound: they leave the transcreation track.
-2. Write one intent brief per asset:
-   ```
-   Audience:        who, region, gender skew, age
-   Register:        MSA / neutral Saudi spoken / regional (dialects.md)
-   One feeling:     what the reader should feel
-   One action:      what the reader should do (CTA)
-   Must keep:       brand name, offer, price, dates, legal line, keyword
-   Must not:        claims we can't substantiate, banned words from the voice guide
-   Limits:          characters per field, seconds of VO
-   ```
-3. Write the Arabic fresh from the brief, two or three options per headline. Apply the voice guide and termbase, then the `references/language/arabic-slop.md` pass.
-4. Back-gloss for non-Arabic reviewers: per line, a literal English gloss, then a note on what changed and why («سفرتك جاهزة قبل الأذان» → *Your table is ready before the call to prayer*; note: "dinner" became iftar timing; the offer is unchanged). The back-gloss explains. Reviewers don't approve it word by word.
-5. A Saudi writer from the target region reviews naturalness, register, gender and the [verify] lines, then checks a screenshot or layout. No reviewer: follow `references/language/dialects.md` Defaults.
+For a single line, draft it in context and flag what needs review. For a release, use the steps that apply to the assets being delivered. String and layout checks apply to software.
+
+1. **Intake and source freeze.** Record the owner, audience, region, channel, formats, limits, release version and deadline. Freeze the source, or the approved creative brief for Arabic-first work. Record later changes against that version.
+2. **Prepare files and brief.** Extract complete messages with keys, placeholder types, screen context and screenshots. Select faithful translation, transcreation or Arabic-first writing for each part. Mark regulated wording and the governing legal version. Agree the termbase, voice, numerals and calendars. Separate exact translation-memory matches from fuzzy matches and review both in context.
+3. **Draft and check.** Translate operative terms faithfully. For creative work, write for the intended action and give alternatives where useful. Check names, dates, offer conditions and amounts against the approved source. Label machine drafts.
+4. **Independent bilingual revision.** A second linguist compares both versions for omissions, additions, obligations, numbers and scope. Resolve queries with the source owner. This procedure alone does not establish ISO conformity. Raw machine translation plus post-editing falls outside ISO 17100:2015. [ISO scope](https://www.iso.org/standard/59149.html)
+5. **Saudi language edit.** Read the Arabic on its own. Check register, terms, gender agreement and spoken rhythm against the channel and intended community. Apply `references/language/arabic-slop.md`. Keep [verify] on unresolved lines.
+6. **String QA.** Parse the catalog. Check missing keys, tags, variable names and types against the source. Exercise all six Arabic cardinal branches and every supported gender branch, including the neutral fallback. Use the test values and examples below.
+7. **Layout and formats.** Render the actual digit set, SAR amounts, dates and dynamic names or codes. Isolate mixed-direction values in context. Preserve leading zeros and source identifiers. Follow the issuing template for calendar order. Use Umm al-Qura where specified and label Hijri and Gregorian years. Reconcile converted dates with the approved source.
+8. **In-context review.** Capture RTL screenshots at the smallest supported width and with enlarged text. Include empty, error and success states, long values, punctuation beside Latin codes, plurals and gender variants. Correct the strings or layout and review the new build.
+9. **Sign-off.** The client approves the identified Arabic version and its screenshots. Saudi-qualified counsel signs off the final binding text and governing-language clause. The responsible compliance or clinical owner approves any regulated claims in scope. Record approver, version, date and unresolved issues. Reopen affected approvals after a change.
+10. **Delivery and reuse.** Deliver approved files, screenshots and release notes. Record approved translations in the translation memory and terms in the termbase. Retain context, locale, version, rejected variants and open [verify] items separately. Keep drafts out of the approved translation memory.
 
 ### Brand voice guide template
 
 Fill once per brand; store beside the termbase.
 
 ```
-دليل صوت العلامة — Brand voice guide
+دليل أسلوب العلامة التجارية (Brand voice guide)
 العلامة (Brand):                ……
 الجمهور (Audience):              ……
 المستوى اللغوي حسب القناة (Register per channel):
   الإعلانات والتواصل الاجتماعي:   ……   (neutral Saudi spoken / regional)
   الواجهة (UI labels, errors):    ……   (plain MSA by default)
   خدمة العملاء (Service):         ……
-  القانوني والفواتير (Legal):     MSA فقط
-صيغة المخاطبة (Address form):    أنتَ / أنتِ / أنتم — default and when to switch
-  استراتيجية الجنس (Gender):      generic masculine / feminine brand / neutral nouns / select by declared gender
+  النصوص النظامية والفواتير:      العربية الفصحى
+صيغة المخاطبة (Address form):    أنتَ / أنتِ / أنتم (اختر الصيغة المناسبة للجمهور)
+  التذكير والتأنيث:              صياغة محايدة أو صيغة تناسب المخاطَب
   ممنوع:                          «حضرتك» (dialects.md, communication-defaults.md)
 درجة العامية (Dialect level):    none / light (headlines only) / full in social
 الإيموجي (Emoji):                where allowed, max per post
@@ -74,20 +71,20 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 
 ```
 الجمهور:            مستهلكون في المدن الكبرى، من 22 إلى 40 سنة، رجال ونساء
-الإعلانات:          سعودية محكية محايدة، خفيفة
-الواجهة:            فصحى بسيطة؛ التأكيدات «تم + مصدر»
+الإعلانات:          لهجة سعودية مفهومة لجمهور الحملة
+الواجهة:            فصحى واضحة، مثل «حُفظت التغييرات»
 صيغة المخاطبة:      أنتَ في الإعلانات؛ أسماء محايدة في الواجهة («التجديد تلقائي»)
 ممنوع:              «حضرتك»، «عزيزي العميل»، «قم بـ»
 العامية:            في العناوين والإشعارات فقط
 الإيموجي:           إيموجي واحد على الأكثر في المنشور ☕، لا شيء في الواجهة
 العربيزي:           لا
-نستخدم:             محمصة، حصة الشهر، باقة، توصيل
+نستخدم:             محمصة، بنّ الشهر، باقة، توصيل
 نتجنب:              «بريميوم»، «تجربة فريدة»، «رحلة القهوة»
 الأرقام:            غربية 0-9
 إعلان:              «قهوتك محمّصة هالأسبوع، وتوصلك قبل ما يخلص كيسك»
-إشعار:              «حصتك من البن طلعت للتوصيل ☕»
-خطأ:                «لم يكتمل الدفع ولم يُخصم أي مبلغ. أعد المحاولة»
-خدمة العملاء:       «حيّاك الله، أبشر بنعدّل موعد التوصيل لك»
+إشعار:              «طلبك طلع للتوصيل ☕»
+خطأ:                «تعذّر إتمام الدفع. أعد المحاولة.»
+خدمة العملاء:       «حيّاك الله، نقدر نغيّر لك موعد التوصيل.»
 ```
 
 ### Termbase
@@ -131,10 +128,10 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, a coffee-bea
 | Wallet | المحفظة | الواليت | |
 | Transfer | تحويل | | Banks also say حوالة (e.g. international) |
 | Beneficiary | المستفيد | | Also the government word for the user |
-| IBAN | رقم الآيبان | | Formal: رقم الحساب الدولي (IBAN) **[verify]** |
+| IBAN | رقم الآيبان | | Formal: رقم الحساب المصرفي الدولي (IBAN) **[verify]** |
 | Card | البطاقة | الكارت، فيزا for any card | «البطاقة المنتهية بـ» (`references/language/copywriting.md`) |
 | Pay later / instalments | ادفع لاحقًا / التقسيط | | Timing, not savings (`references/language/copywriting.md`) |
-| Transaction | العملية / العمليات | المعاملة | معاملة is a government transaction **[verify]** (`references/language/glossary.md`) |
+| Transaction | عملية دفع / معاملة بنكية | | Match the bank or payment provider’s field label [verify]. |
 | Download / upload | تنزيل / رفع | داونلود | «حمّل التطبيق» is the usual store CTA; some style guides use تحميل for upload; pick one pair per product **[verify]** |
 | Filter / sort | تصفية / ترتيب | فلتر | فلترة acceptable in casual UI |
 | Address | العنوان / العنوان الوطني | | |
@@ -158,10 +155,10 @@ Plurals. One key, all six branches, one register (plain MSA for UI). Examples ar
 }"
 ```
 
-- Test values: 0 zero, 1 one, 2 two, 3 and 10 few, 11 and 99 many, 100–102 other, **103 few, 111 many**, 1.5 other. Few and many follow `n % 100`, not a ceiling at 99 (CLDR).
+- Test values: 0 zero, 1 one, 2 two, 3 and 10 few, 11 and 99 many, 100–102 other, 103 few, 111 many, 1.5 other. Few and many follow `n % 100`, not a ceiling at 99 (CLDR).
 - Prefer «منتج واحد» and «منتجان» in full sentences. Compact numeric labels need their own grammar and screen review. Don't use one number-plus-singular template for every count.
 - An explicit `=0 {…}` branch overrides `zero`; use one or the other.
-- `#` formats with the locale's numbering system: bare `ar` or `ar-SA` prints ٣. Construct the formatter with `ar-SA-u-nu-latn` or pass a preformatted string (digit default: `references/localization/arabic-ui.md`).
+- Keep the count numeric for plural selection. Pin the numbering system explicitly, for example `ar-SA-u-nu-latn`, and test the rendered `#` in the shipping runtime.
 
 Gender. In order of preference:
 1. Verbal nouns and neutral nouns: «التسجيل مجاني»، «تم حفظ التغييرات».
@@ -194,7 +191,7 @@ Screenshots for review. Approve strings on RTL screens at the smallest supported
 
 - Allowed as a first draft for UI, help content and internal text, and as a source of options for marketing lines.
 - Every draft passes `references/language/arabic-slop.md`, the termbase and the voice guide, then a native Saudi check. Label unreviewed machine Arabic as such (`references/localization/arabic-ui.md`, Review).
-- Never ship legal, financial-disclosure, health or tax text from a machine draft without qualified human review. This skill is orientation, not legal advice.
+- Obtain qualified human approval for legal, financial-disclosure, health and tax wording, including machine-assisted drafts.
 - Feed the model the brief, the voice guide and the termbase, not only the English line; ask for options, not one "translation".
 - After every machine pass, check numbers, prices, dates and names against the source. Models drop or invent them.
 
@@ -211,4 +208,4 @@ Screenshots for review. Approve strings on RTL screens at the smallest supported
 
 ## Sources
 
-Citations: `references/citations/language/transcreation.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/language/transcreation.md)

@@ -138,4 +138,4 @@ For business plans and market-entry memos:
 
 ## Sources
 
-Citations: `references/citations/business/best-practices.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/business/best-practices.md)

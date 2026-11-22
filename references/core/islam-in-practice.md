@@ -146,4 +146,4 @@ Response (**inferred**): halal is the baseline, and a badge adds little. A halal
 
 ## Sources
 
-Citations: `references/citations/core/islam-in-practice.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/core/islam-in-practice.md)

@@ -177,4 +177,4 @@ Treat each prayer as a soft block: meetings, calls and sessions leave room for i
 
 ## Sources
 
-Citations: `references/citations/core/calendar-time.md`. Open only to verify or cite a claim.
+[Sources for this guide](../citations/core/calendar-time.md)

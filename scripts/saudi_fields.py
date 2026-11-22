@@ -320,7 +320,8 @@ def iban(value: str) -> dict[str, Any]:
     (ISO/SWIFT registry, secondary). A mod-97-valid IBAN is still unconfirmed:
     account ownership is confirmed by the bank.
     """
-    s = normalize_digits(value, strip_spaces_dashes=True).upper()
+    normalized = normalize_digits(value, strip_spaces_dashes=True)
+    s = normalized.upper()
     base = {"value": s, "bank_code": None, "bank_ar": None, "bank_en": None}
     if _has_bidi_override(value):
         return _res(False, "iban.format", **base)
@@ -331,6 +332,8 @@ def iban(value: str) -> dict[str, Any]:
     if len(s) != 24:
         return _res(False, "iban.length", **base)
     if not re.fullmatch(r"SA[0-9]{4}[A-Z0-9]{18}", s):
+        return _res(False, "iban.format", **base)
+    if not normalized.isascii():
         return _res(False, "iban.format", **base)
     # Remainder alone accepts 00/01/99 aliases of canonical 97/98/02.
     expected_check = f"{98 - _mod97('SA00' + s[4:]):02d}"
@@ -737,6 +740,8 @@ def _self_test() -> int:
     check("adv vat override", vat_number("\u202a300000000000003")["error_key"], "vat.format")
     check("adv unn override", unified_number("\u202c7001234567")["error_key"], "unn.format")
     check("adv iban override", iban("\u202eSA0380000000608010167519")["error_key"], "iban.format")
+    check("iban accepts lowercase ASCII", iban("sa0380000000608010167519")["ok"], True)
+    check("iban rejects Unicode long s", iban("ſA0380000000608010167519")["error_key"], "iban.format")
     check("adv iban astral", iban("SA038000000060801016751\U0001d7cf")["error_key"], "iban.format")
     check("adv amount 15 digits", parse_amount("9" * 15)["halalas"], 99999999999999900)
     for inp in ["1" + "0" * 15, "1,000,000,000,000,000", "1" * 4301, "0" * 16]:
