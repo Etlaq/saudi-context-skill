@@ -1,5 +1,5 @@
 {
-  "skill_path": "skills/saudi-context",
+  "skills_path": "skills",
   "files": [
     "plugin.json"
   ]

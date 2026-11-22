@@ -32,7 +32,8 @@ def check():
     for citation in CITATIONS.rglob("*.md"):
         if REFERENCES / citation.relative_to(CITATIONS) not in guides:
             errors.append(f"Orphan citation file {citation.relative_to(ROOT)}")
-    for page in [index, REPO / "README.md", ROOT / "scripts/README.md", *REFERENCES.rglob("*.md")]:
+    for page in [index, REPO / "README.md", REPO / "AGENTS.md", ROOT / "scripts/README.md",
+                 *(REPO / "plugins/skills").glob("*.md"), *REFERENCES.rglob("*.md")]:
         for target in local_links(page):
             if not target.exists():
                 errors.append(f"Broken link in {page.relative_to(REPO)} to {target}")
