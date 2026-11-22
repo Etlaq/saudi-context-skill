@@ -4,6 +4,8 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 
 ## 2026-11-22
 
+- Moved the installable skill into `skills/saudi-context/`. Export OpenAI, Claude Code, Grok Build and portable plugin ZIPs with `scripts/export_plugin.py`.
+
 - The release review corrected five architecture links, an obsolete Azure region status, duplicated hosting and marketing-message rules, a Unicode IBAN input defect in both validators, and nested evidence labels in the review PDF. A local check now covers all guide routes and citation pairs. [Whole-skill review](research/reports/whole-skill-release-review-2026-11-22.md)
 
 - Audited the Saudi Architecture portal and indexed its 19 local style profiles and 128 PDF downloads. Corrected the source attribution, English discovery path and guidance on choosing a style for a site. [Audit and inventory](research/reports/saudi-architecture-guidelines-2026-11-22.md)

@@ -4,7 +4,7 @@ Manual validation tests for the skill. Each scenario is a prompt a user might gi
 
 How to run: give the prompt to an agent with the skill installed (or read the routed files yourself), then score each line of "Pass" and "Fail if" as met or not. A scenario passes only when every "Pass" item is met and every "Fail if" item is avoided.
 
-Script tests are separate: `python3 -I -B scripts/saudi_fields.py --test` and `node scripts/saudi-fields.mjs --test`.
+Script tests are separate: `python3 -I -B skills/saudi-context/scripts/saudi_fields.py --test` and `node skills/saudi-context/scripts/saudi-fields.mjs --test`.
 
 ## Food delivery safety
 

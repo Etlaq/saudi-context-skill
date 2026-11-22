@@ -19,3 +19,6 @@ Thumbs.db
 research/review-pdf/fonts/
 research/review-pdf/build/
 research/review-pdf/*.pdf
+
+# Generated skill and plugin ZIPs
+/dist/

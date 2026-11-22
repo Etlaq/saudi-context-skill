@@ -18,7 +18,7 @@ High priority means the instruction can produce a materially wrong legal conclus
 
 ### F01. The expat-contract default reverses the 2025 amendment
 
-Location: [operations.md:33](../../references/business/operations.md).
+Location: [operations.md:33](../../skills/saudi-context/references/business/operations.md).
 
 The text says an omitted contract term follows the Iqama term and identifies this as the 2025 amendment. Current Labor Law Article 37 instead uses one year from the employee's actual commencement, with renewal for the same period if work continues. The old provision referred to the work-permit period. Using the current instruction would produce wrong contract-expiry and renewal logic.
 
@@ -26,7 +26,7 @@ Correction: state the current one-year rule and keep the pre-amendment text clea
 
 ### F02. Mandatory health coverage for Saudi private-sector employees is presented as customary
 
-Location: [operations.md:42](../../references/business/operations.md).
+Location: [operations.md:42](../../skills/saudi-context/references/business/operations.md).
 
 The text says insurance is mandatory for expats and that employers commonly cover Saudi staff too. The applicable health-insurance rules also cover Saudi private-sector employees and specified family members. A budget or onboarding checklist following this distinction could omit required coverage.
 
@@ -34,7 +34,7 @@ Correction: identify the covered employee and dependant categories, with the emp
 
 ### F03. EOSB wage basis is left to an unsupported contractual choice
 
-Location: [operations.md:37](../../references/business/operations.md), particularly the following wage-basis bullet.
+Location: [operations.md:37](../../skills/saudi-context/references/business/operations.md), particularly the following wage-basis bullet.
 
 The text frames basic wage versus actual wage with allowances as disputed and tells the reader to define it in the contract. Articles 84 and 86 establish the wage basis and a narrower agreement concerning variable commissions and similar components. They do not provide a general choice to replace the statutory basis with basic salary alone. Also qualify the assertion that every termination pays the award in full; Article 80 contains specified exceptions.
 
@@ -42,7 +42,7 @@ Correction: describe the statutory basis and the limited exclusions, rather than
 
 ### F04. Sensitive data is incorrectly limited to consent as its only lawful basis
 
-Location: [data-protection.md:8](../../references/compliance/data-protection.md).
+Location: [data-protection.md:8](../../skills/saudi-context/references/compliance/data-protection.md).
 
 The phrase "explicit consent only" excludes lawful processing under other PDPL provisions. Article 6 provides consent exceptions. Its exclusion for sensitive data concerns legitimate interest, rather than every other basis. SDAIA's guidance describes explicit consent when consent is the basis being used.
 
@@ -50,7 +50,7 @@ Correction: assess the lawful basis per processing purpose. Require explicit con
 
 ### F05. Transfer exemptions appear to bypass required safeguards
 
-Location: [data-protection.md:51](../../references/compliance/data-protection.md), including the three-route list.
+Location: [data-protection.md:51](../../skills/saudi-context/references/compliance/data-protection.md), including the three-route list.
 
 The list presents adequacy, safeguards, and narrow exemptions as separate alternatives. Current Transfer Regulation Article 4 retains specified safeguards for its exemption cases. Limited transfers, central group processing, and a service benefiting the individual do not independently authorize transfers without the safeguards specified for each case.
 
@@ -58,7 +58,7 @@ Correction: describe exactly which requirements are exempted and which safeguard
 
 ### F06. Identity-image handling omits the gate on copying official documents
 
-Locations: [data-protection.md:63](../../references/compliance/data-protection.md) and [identity.md:44](../../references/localization/fields/identity.md).
+Locations: [data-protection.md:63](../../skills/saudi-context/references/compliance/data-protection.md) and [identity.md:44](../../skills/saudi-context/references/localization/fields/identity.md).
 
 The recent correction distinguishing ordinary photos from identifying biometric processing is useful. A separate requirement remains absent: PDPL Article 28 and Implementing Regulation Article 31 restrict photographing or copying identifying official documents to the specified authority-request or legal-requirement cases. Consent, masking, and secure storage alone do not establish permission to collect a copy.
 
@@ -66,7 +66,7 @@ Correction: put the collection gate before upload/retention guidance and explain
 
 ### F07. The NPHIES patient list mixes in unrelated identifier schemes
 
-Location: [lists.md:130](../../references/localization/fields/lists.md), repeated as an official list in [sector-records.md:28](../../references/localization/fields/sector-records.md).
+Location: [lists.md:130](../../skills/saudi-context/references/localization/fields/lists.md), repeated as an official list in [sector-records.md:28](../../skills/saudi-context/references/localization/fields/sector-records.md).
 
 The official patient ValueSet contains seven concepts: `NI`, `PRC`, `PPN`, `VP`, `BN`, `DP`, and `MR`. The skill appends eleven tax/business schemes, including `TIN`, `CRN`, `SAG`, and `OTH`, under the same patient heading. These are not members of that ValueSet. A required binding can reject messages that follow the expanded table.
 
@@ -74,7 +74,7 @@ Correction: separate patient and ZATCA/business lists, preserve code-system URIs
 
 ### F08. Four-part bilingual legal names are mandated beyond their applicable schemas
 
-Locations: [identity.md:11](../../references/localization/fields/identity.md) and [forms-and-fields.md:43](../../references/localization/forms-and-fields.md).
+Locations: [identity.md:11](../../skills/saudi-context/references/localization/fields/identity.md) and [forms-and-fields.md:43](../../skills/saudi-context/references/localization/forms-and-fields.md).
 
 The skill requires four parts in each script for every identity-grade record, while also serving visitors and residents with foreign documents. Those documents need not contain a father's name, grandfather's name, or official Arabic name. ICAO includes passports with a primary identifier and no secondary identifier, including mononyms.
 
@@ -82,7 +82,7 @@ Correction: require four-part bilingual names only where the named issuer/API re
 
 ### F09. The copyright section relies on the replaced law
 
-Location: [poetry.md:86](../../references/language/poetry.md), including the penalties and Article 15 reference. The old conclusions also appear in [the research report](arabic-ai-slop-and-poetry.md) and [poetry research notes](../notes/arabic-ai-slop-and-poetry/poetry.md).
+Location: [poetry.md:86](../../skills/saudi-context/references/language/poetry.md), including the penalties and Article 15 reference. The old conclusions also appear in [the research report](arabic-ai-slop-and-poetry.md) and [poetry research notes](../notes/arabic-ai-slop-and-poetry/poetry.md).
 
 Royal Decree M/169 was published in February 2026 and is in force by this audit date. Articles 59 and 61 replace the M/41 law after the stated commencement period. The current law addresses quotation in Article 27 and sets different penalties in Articles 47–48, including up to one year and SAR 1 million for the specified violations. Life plus 50 years remains correct under Article 22.
 
@@ -92,7 +92,7 @@ Correction: replace the legal authority, penalty figures, and quotation referenc
 
 ### F10. The universal halala/two-decimal model loses valid unit-price precision
 
-Locations: [business-and-money.md:10](../../references/localization/fields/business-and-money.md), its amount-input rule at line 50, [forms-and-fields.md:52](../../references/localization/forms-and-fields.md), and [tax-einvoicing.md:14](../../references/compliance/tax-einvoicing.md).
+Locations: [business-and-money.md:10](../../skills/saudi-context/references/localization/fields/business-and-money.md), its amount-input rule at line 50, [forms-and-fields.md:52](../../skills/saudi-context/references/localization/forms-and-fields.md), and [tax-einvoicing.md:14](../../skills/saudi-context/references/compliance/tax-einvoicing.md).
 
 ZATCA XML v1.2 distinguishes unit-price amounts from rounded line/document amounts. Section 7.3 permits more than two decimals for unit prices; its example includes `10000.1234`. A blanket integer-halala storage rule cannot preserve that value.
 
@@ -100,7 +100,7 @@ Correction: use the required precision for each monetary type, with explicit rou
 
 ### F11. Weekend payroll rules collapse Friday and Saturday
 
-Locations: [operations.md:99](../../references/business/operations.md), its default at line 10, and [marketing.md:72](../../references/business/marketing.md).
+Locations: [operations.md:99](../../skills/saudi-context/references/business/operations.md), its default at line 10, and [marketing.md:72](../../skills/saudi-context/references/business/marketing.md).
 
 The checklist still moves every weekend payday to Thursday. The government salary schedule moves Friday to the preceding Thursday and Saturday to the following Sunday. June 2026 is an explicit example. The softer "common practice" wording elsewhere does not fix the unconditional checklist.
 
@@ -108,7 +108,7 @@ Correction: state the government rule accurately and keep private-sector contrac
 
 ### F12. E-invoicing instructions omit seller applicability
 
-Locations: [tax-einvoicing.md:9](../../references/compliance/tax-einvoicing.md) and the store checklist in [sales-ecommerce.md:100](../../references/business/sales-ecommerce.md).
+Locations: [tax-einvoicing.md:9](../../skills/saudi-context/references/compliance/tax-einvoicing.md) and the store checklist in [sales-ecommerce.md:100](../../skills/saudi-context/references/business/sales-ecommerce.md).
 
 The broad checklist requires a Fatoora invoice without first resolving the seller's VAT and residency status. The e-invoicing rules apply to the specified resident taxable persons and parties invoicing on their behalf; nonresident taxable persons are excluded. The skill explicitly serves freelancers and cross-border sellers too.
 
@@ -116,7 +116,7 @@ Correction: add the applicability gate before the invoice requirements. Evidence
 
 ### F13. The Zakat rate omits its year-length basis
 
-Location: [tax-einvoicing.md:62](../../references/compliance/tax-einvoicing.md), read with the Gregorian fiscal-year default.
+Location: [tax-einvoicing.md:62](../../skills/saudi-context/references/compliance/tax-einvoicing.md), read with the Gregorian fiscal-year default.
 
 An unqualified 2.5% rate is insufficient for Gregorian-period calculations. Current ZATCA guidance applies an actual-day adjustment; its 365-day example gives 2.5777%.
 
@@ -124,7 +124,7 @@ Correction: identify 2.5% with its Hijri-year basis and direct calculations to t
 
 ### F14. The foreign-bidder checklist loses RHQ exceptions
 
-Locations: [sales-ecommerce.md:13](../../references/business/sales-ecommerce.md), its eligibility checklist at line 108, and its final check at line 136.
+Locations: [sales-ecommerce.md:13](../../skills/saudi-context/references/business/sales-ecommerce.md), its eligibility checklist at line 108, and its final check at line 136.
 
 These require Saudi presence/RHQ categorically, while operations correctly notes exceptions. Etimad documents an active process through which government entities request RHQ exceptions before or during a tender. Platform access, tender participation, and contract-award eligibility are separate questions.
 
@@ -132,7 +132,7 @@ Correction: require an assessment of the applicable entity, service, tender, cur
 
 ### F15. The MISA registration correction has not propagated to sales
 
-Location: [sales-ecommerce.md:79](../../references/business/sales-ecommerce.md), compared with the corrected operations reference.
+Location: [sales-ecommerce.md:79](../../skills/saudi-context/references/business/sales-ecommerce.md), compared with the corrected operations reference.
 
 The general requirement is still called a MISA licence in sales. Current investment guidance uses registration, with activity-specific approvals retained where applicable.
 
@@ -140,7 +140,7 @@ Correction: use the same scoped terminology throughout the skill. Evidence: [MIS
 
 ### F16. A draft supports an absolute current cloud-hosting claim
 
-Location: [data-protection.md:92](../../references/compliance/data-protection.md).
+Location: [data-protection.md:92](../../skills/saudi-context/references/compliance/data-protection.md).
 
 The cited Cloud First PDF is marked February 2019 DRAFT. It also describes conditional decisions and approved internal-hosting exceptions. It does not establish the current unconditional rule asserted in the table.
 
@@ -148,7 +148,7 @@ Correction: obtain the current issued authority and preserve its scope and excep
 
 ### F17. The authority map still assigns insurance to SAMA
 
-Location: [sources.md:48](../../references/core/sources.md).
+Location: [sources.md:48](../../skills/saudi-context/references/core/sources.md).
 
 The Insurance Authority is the current insurance regulator. Its FAQ identifies its licensing/supervision role and the transfer of health-insurance mandates. Existing SAMA/CHI instruments can remain relevant without making those bodies the current regulator for every insurance question.
 
@@ -156,7 +156,7 @@ Correction: give insurance its own authority entry and route related source chec
 
 ### F18. VIN checksum geography is incorrect
 
-Locations: [sector-records.md:24](../../references/localization/fields/sector-records.md) and [forms-and-fields.md:65](../../references/localization/forms-and-fields.md).
+Locations: [sector-records.md:24](../../skills/saudi-context/references/localization/fields/sector-records.md) and [forms-and-fields.md:65](../../skills/saudi-context/references/localization/forms-and-fields.md).
 
 The checksum is described as mandatory in North America only. EU Regulation 2021/535 also requires it for the applicable vehicle categories and dates.
 
@@ -164,7 +164,7 @@ Correction: scope strictness by market, vehicle category, and applicable type/re
 
 ### F19. Converter bounds are treated as portable
 
-Locations: [calendar-time.md:45](../../references/core/calendar-time.md), its delivery checklist, and [forms-and-fields.md:53](../../references/localization/forms-and-fields.md).
+Locations: [calendar-time.md:45](../../skills/saudi-context/references/core/calendar-time.md), its delivery checklist, and [forms-and-fields.md:53](../../skills/saudi-context/references/localization/forms-and-fields.md).
 
 ICU's 1300–1600 AH table is correctly described. The recommended Python alternative `hijridate` supports 1343-01-01 through 1500-12-30 AH. The general acceptance checklist can therefore admit dates a recommended backend cannot convert.
 
@@ -172,7 +172,7 @@ Correction: pin and share the chosen converter's actual bounds between frontend 
 
 ### F20. Gregorian storage is conflated with legal-period arithmetic
 
-Location: [calendar-time.md:11](../../references/core/calendar-time.md).
+Location: [calendar-time.md:11](../../skills/saudi-context/references/core/calendar-time.md).
 
 The statement about Gregorian business dates includes contracts and minimizes Hijri to display/religious use. Civil Transactions Law Article 2 uses Hijri for periods and deadlines under that law. Canonical Gregorian storage can coexist with a different governing calculation calendar.
 
@@ -180,7 +180,7 @@ Correction: preserve the contract or statutory calendar when computing periods; 
 
 ### F21. SCFHS guidance both omits and accepts the same field
 
-Location: [sector-records.md:32](../../references/localization/fields/sector-records.md), compared with its checklist at line 46 and the general free-text rule.
+Location: [sector-records.md:32](../../skills/saudi-context/references/localization/fields/sector-records.md), compared with its checklist at line 46 and the general free-text rule.
 
 One rule removes the practitioner-number field because no public format was found. Another accepts it as a trimmed string. A missing public regex does not decide whether the workflow needs the identifier.
 
@@ -188,7 +188,7 @@ Correction: collect it when operationally necessary, preserve its issuer, and av
 
 ### F22. Qafiyah's Nabati coverage is denied incorrectly
 
-Location: [poetry.md:71](../../references/language/poetry.md).
+Location: [poetry.md:71](../../skills/saudi-context/references/language/poetry.md).
 
 The text excludes Nabati. The live first-party taxonomy returned a `nabati` type with 10,932 poems and 576 poets during the audit, and the domain documentation explicitly includes that type. These counts are a dated observation, not permanent catalog guarantees.
 
@@ -196,7 +196,7 @@ Correction: include Nabati discovery while preserving attribution, edition, and 
 
 ### F23. Meter-classification accuracy is used as scansion assurance
 
-Location: [poetry.md:63](../../references/language/poetry.md), with the generation claim in its defaults and supporting research.
+Location: [poetry.md:63](../../skills/saudi-context/references/language/poetry.md), with the generation claim in its defaults and supporting research.
 
 Ashaar's approximately 95% figure measures meter classification on a test corpus. It is not an end-to-end rate for detecting broken generated verse. Its 64.4% generation result also uses a classification-based majority vote, rather than proof that every verse scans.
 
@@ -204,7 +204,7 @@ Correction: name the evaluated task and dataset, and keep human metrical review 
 
 ### F24. Poetry-tool prerequisites and nonexistence claims are too absolute
 
-Locations: [poetry.md:21](../../references/language/poetry.md) and line 67.
+Locations: [poetry.md:21](../../skills/saudi-context/references/language/poetry.md) and line 67.
 
 Ashaar supports automatic diacritization and analysis of unvocalized input, contradicting the statement that both tools require supplied tashkeel. A developer-operated Nabati scanner also exists. Its limited self-reported evaluation does not establish reliability, but it disproves the universal nonexistence claim.
 
@@ -212,7 +212,7 @@ Correction: state the actual prerequisites of each tool and the absence of indep
 
 ### F25. Meter and fixed rhyme are imposed on unmetered poetry
 
-Locations: [poetry.md:8](../../references/language/poetry.md), its drafting instructions, and final checklist.
+Locations: [poetry.md:8](../../skills/saudi-context/references/language/poetry.md), its drafting instructions, and final checklist.
 
 The reference recognizes prose poetry but reserves poem terminology for scanned verse and requires meter/rhyme throughout. An explicit prose-poem request cannot satisfy those checks.
 
@@ -220,7 +220,7 @@ Correction: branch quality checks by the requested form. Apply scansion to meter
 
 ### F26. The mandatory uniqueness pass can remove required text
 
-Location: [arabic-slop.md:123](../../references/language/arabic-slop.md), invoked on every Arabic deliverable by [SKILL.md](../../SKILL.md).
+Location: [arabic-slop.md:123](../../skills/saudi-context/references/language/arabic-slop.md), invoked on every Arabic deliverable by [SKILL.md](../../skills/saudi-context/SKILL.md).
 
 Deleting every sentence that could fit a competitor also targets standard UI text, invoice disclosures, safety wording, legal clauses, and exact quotations. Those texts can legitimately be shared across organizations. This conflicts with other references that require standard labels and faithful quotations.
 
@@ -228,7 +228,7 @@ Correction: apply the uniqueness heuristic to differentiating marketing claims. 
 
 ### F27. An Arabic repair introduces a different meaning
 
-Location: [arabic-slop.md:26](../../references/language/arabic-slop.md); the alternative also appears in [the research report:15](arabic-ai-slop-and-poetry.md).
+Location: [arabic-slop.md:26](../../skills/saudi-context/references/language/arabic-slop.md); the alternative also appears in [the research report:15](arabic-ai-slop-and-poetry.md).
 
 The proposed replacement `يتحدّث التطبيق تلقائيًا` is ambiguous and unsuitable as the MSA repair for automatic updating: the vocalized verb ordinarily means speaking. The supplied alternative `يُحدَّث التطبيق تلقائيًا` preserves the intended meaning.
 
@@ -236,7 +236,7 @@ Correction: retain the unambiguous updating form. Evidence: [Cairo Arabic Academ
 
 ### F28. Payment-failure copy asserts an unconfirmed financial outcome
 
-Location: [copywriting.md:73](../../references/language/copywriting.md).
+Location: [copywriting.md:73](../../skills/saudi-context/references/language/copywriting.md).
 
 The generic example says no money was charged. A timeout, pending payment, or unknown outcome does not establish that fact. The sales reference correctly distinguishes payment states, but the copy example supplies no condition.
 
@@ -244,7 +244,7 @@ Correction: reserve this text for a confirmed outcome that supports it; provide 
 
 ### F29. Practitioner observations become unsupported population conclusions
 
-Locations: [arabic-slop.md:5](../../references/language/arabic-slop.md), its evidence labels, and [marketing.md:60](../../references/business/marketing.md).
+Locations: [arabic-slop.md:5](../../skills/saudi-context/references/language/arabic-slop.md), its evidence labels, and [marketing.md:60](../../skills/saudi-context/references/business/marketing.md).
 
 Statements about what Saudi readers rarely object to, what causes most failures, and regional personality traits exceed the evidence supplied. An agency account, critic's essay, or small model benchmark does not measure national reader preferences. A criticism essay hosted by MoC is also distinct from a ministry language standard.
 
@@ -262,7 +262,7 @@ Correction: name these as practitioner observations or product hypotheses, narro
 
 ## Corrections to the earlier review
 
-- Withdraw the gender/nationality finding. [forms-and-fields.md:29](../../references/localization/forms-and-fields.md) explicitly defines "Derived" as computing the other language from one stored value. Enums fit that definition. The text does not instruct agents to infer gender or nationality from a person's name.
+- Withdraw the gender/nationality finding. [forms-and-fields.md:29](../../skills/saudi-context/references/localization/forms-and-fields.md) explicitly defines "Derived" as computing the other language from one stored value. Enums fit that definition. The text does not instruct agents to infer gender or nationality from a person's name.
 - The ordinary-photo/biometric distinction and the SVG link were corrected before this audit's snapshot. They are not outstanding findings. The separate identity-copying restriction remains F06.
 - MISA registration is corrected in operations; the remaining propagation issue is F15.
 - The date-of-birth calendar default is now described as a changeable guess. Its documentary basis remains unverified, but it is no longer reported as a mandatory derived calendar rule.

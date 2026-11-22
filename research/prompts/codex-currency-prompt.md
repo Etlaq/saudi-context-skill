@@ -1,5 +1,7 @@
 # Check time-sensitive Saudi guidance
 
+Skill paths below are relative to `skills/saudi-context/`. The repository README, changelog and research directory are at the checkout root.
+
 Use the review date in the brief, or today in Asia/Riyadh. Read the Maintenance section of `README.md`, then `SKILL.md`, `references/core/sources.md`, `CHANGELOG.md` and the backlog in `research/coverage-gaps.md`.
 
 1. Review dated claims in `SKILL.md`, `references/` and `scripts/README.md`. Start with deadlines that have passed, then backlog items and claims labelled **verify**, **unverified** or **secondary-only**. Cover rules, fees, thresholds, service and organisation names, officeholders, provider status and market figures.

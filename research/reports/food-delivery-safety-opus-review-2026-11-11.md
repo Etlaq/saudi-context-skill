@@ -6,7 +6,7 @@ Baseline: `37e045f6094624aa5243e8b6bdba70ea2b796d77`. Opus read all 10 initial c
 
 ## Findings and coordinator dispositions
 
-Primary-source identities, direct URLs, dates/status and exact claims: [claim register](../notes/food-delivery-safety/claims.md). This table paraphrases advisory findings and records what was changed after source checks.
+Primary-source identities, direct URLs, dates/status and exact claims: [claim register](../../skills/saudi-context/evidence/food-delivery-claims.md). This table paraphrases advisory findings and records what was changed after source checks.
 
 | Finding | Disposition and evidence |
 |---|---|

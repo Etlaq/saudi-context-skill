@@ -11,7 +11,7 @@ contents page with those numbers.
 import os, re, subprocess, sys, datetime, html, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
+REPO = os.path.abspath(os.path.join(HERE, "..", "..", "skills", "saudi-context"))
 OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(HERE, "saudi-context-review.pdf")
 WORK = os.path.join(HERE, "build")
 os.makedirs(WORK, exist_ok=True)

@@ -1,0 +1,7 @@
+{
+  "skill_path": "skills/saudi-context",
+  "files": [
+    ".codex-plugin/plugin.json",
+    "plugin.json"
+  ]
+}

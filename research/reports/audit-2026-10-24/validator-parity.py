@@ -1,6 +1,6 @@
 import importlib.util,json,subprocess,random,datetime
 from pathlib import Path
-root=Path.cwd()
+root=Path(__file__).resolve().parents[3]/'skills'/'saudi-context'
 spec=importlib.util.spec_from_file_location('sf',root/'scripts/saudi_fields.py');p=importlib.util.module_from_spec(spec);spec.loader.exec_module(p)
 rng=random.Random(241026)
 base=['',None,'1000000008','2000000006','0501234567','+966 05 01234567','جوال: 0501234567','SA0380000000608010167519','١٬٢٣٤٫٥','والمدينة بالرياض','مسؤول بيئة','SA0080000000000000000044','2026-02-31']

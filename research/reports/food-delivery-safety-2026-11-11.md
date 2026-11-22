@@ -24,7 +24,7 @@ The four requested scenarios are in the live reference: chicken/rice at a hypoth
 
 ## Source verification and research method
 
-The [claim register](../notes/food-delivery-safety/claims.md) contains 51 claim records and 37 source records. Join each claim's source ID to its source-catalogue entry for organization/document, direct original URL, publication/update date, effective date and status. Each claim supplies confidence and verification. Missing or conflicting dates remain explicit.
+The [claim register](../../skills/saudi-context/evidence/food-delivery-claims.md) contains 51 claim records and 37 source records. Join each claim's source ID to its source-catalogue entry for organization/document, direct original URL, publication/update date, effective date and status. Each claim supplies confidence and verification. Missing or conflicting dates remain explicit.
 
 Research used Arabic and English searches for Saudi food transport, delivery-container requirements, permits, complaint channels, poisoning enforcement, hot/cold holding, summer exposure, courier hygiene, HungerStation-specific evidence, Saudi restaurant measurements and consumer behaviour. Adopted ministry publications and signed decisions took precedence over consultation text and vendor summaries. Primary international research and public-health guidance supplied mechanisms where Saudi field evidence was absent.
 

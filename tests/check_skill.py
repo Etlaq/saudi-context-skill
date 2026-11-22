@@ -3,7 +3,8 @@ from pathlib import Path
 import re
 from urllib.parse import unquote, urlsplit
 
-ROOT = Path(__file__).resolve().parents[1]
+REPO = Path(__file__).resolve().parents[1]
+ROOT = REPO / "skills" / "saudi-context"
 REFERENCES = ROOT / "references"
 CITATIONS = REFERENCES / "citations"
 
@@ -31,10 +32,10 @@ def check():
     for citation in CITATIONS.rglob("*.md"):
         if REFERENCES / citation.relative_to(CITATIONS) not in guides:
             errors.append(f"Orphan citation file {citation.relative_to(ROOT)}")
-    for page in [index, ROOT / "README.md", ROOT / "scripts/README.md", *REFERENCES.rglob("*.md")]:
+    for page in [index, REPO / "README.md", ROOT / "scripts/README.md", *REFERENCES.rglob("*.md")]:
         for target in local_links(page):
             if not target.exists():
-                errors.append(f"Broken link in {page.relative_to(ROOT)} to {target}")
+                errors.append(f"Broken link in {page.relative_to(REPO)} to {target}")
     return errors
 
 
