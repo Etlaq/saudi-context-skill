@@ -4,21 +4,30 @@ National ID, Iqama, visitor, border, passport, GCC numbers; names, gender, natio
 
 ## Defaults
 
-- Store every MOI number as **10 Western digits in a string**. Accept spaces, dashes, Arabic-Indic and Persian digits and pasted bidi marks.
-- **Derive the holder kind from the first digit** and show it ("مواطن" / "مقيم"); the user picks nothing.
-- **Luhn over the 10 digits is **de facto**, not official.** Use it to catch typos with a calm message and keep an operator override.
-- Visitors take a separate path (passport, optionally border number) that skips the citizen or resident check.
-- **Identity-grade records take the legal name exactly as the document or issuer holds it.** Four parts in both scripts only where the issuer or its API requires them (Saudi ID data; the four-part convention is **secondary-only**). A foreign passport keeps its own structure: primary and secondary identifiers, or a primary identifier only (mononym), and possibly no Arabic name. Everything else takes one name in the script the user prefers.
-- **Don't photograph or copy ID documents by default:** collect the number and verify it with the issuer. Copying gate (PDPL Art. 28): Passport below.
+- Store every MOI number as **10 Western digits in a string**. Accept spaces, dashes, Arabic-Indic
+  and Persian digits and pasted bidi marks; mask IDs in lists and keep them out of URLs and logs
+  (`references/localization/forms-and-fields.md`, `references/compliance/data-protection.md`).
+- **Derive the holder kind from digit 1** and show it ("مواطن" / "مقيم"); the user picks nothing.
+- **Luhn over 10 digits is de facto, not official.** Use it for a calm typo warning; keep an
+  operator override.
+- Visitors take a separate path (passport, optionally border number), skipping citizen/resident ID.
+- **Identity-grade records take the legal name as the document or issuer holds it.** Four parts in
+  both scripts only where required (Saudi ID data; four-part convention is **secondary-only**). A
+  foreign passport keeps its structure (primary + secondary, or mononym, possibly no Arabic).
+  Everything else takes one name in the user's script.
+- **Don't photograph or copy ID documents by default:** collect the number and verify with the
+  issuer. Copying gate (PDPL Art. 28): Passport below.
 - Ask for gender and nationality only when the service needs them.
 
 ## Decision guide
 
-- **Citizen-only flow:** accept only IDs starting with `1`, label "رقم الهوية الوطنية".
-- **Anyone living in the Kingdom:** accept `1` (citizen) and `2` (resident), label "رقم الهوية / الإقامة" / "National ID / Iqama number".
-- **Visitors, pilgrims, GCC citizens:** passport (and border number if needed). A GCC citizen in the Kingdom also has an MOI number starting 3 or 5 (SAMA).
-- **Account display name, greeting, delivery recipient:** one `{ text, script }` field, shown as typed in both UIs.
-- **Luhn rejects a number the issuer says is valid:** keep the override, and loosen the client rule only openly.
+- **Citizen-only flow:** accept `1…` only, label "رقم الهوية الوطنية".
+- **Residents & citizens:** accept `1…` and `2…`, label "رقم الهوية / الإقامة" / "National ID /
+  Iqama number".
+- **Visitors, pilgrims, GCC citizens:** passport (and border number if needed). A GCC citizen in
+  KSA also has an MOI number starting `3` or `5` (SAMA).
+- **Display name, greeting, delivery recipient:** one `{ text, script }` field, shown as typed.
+- **Luhn rejects an issuer-valid ID:** keep the override; loosen client rules only openly.
 
 ## Core knowledge
 
@@ -34,56 +43,75 @@ Official structure: SAMA Account Opening Rules, Appendix C.
 | 6 | Hajj pilgrims | رقم الحاج | Pilgrim number |
 | 7 | Government bodies, companies, charities, missions | الرقم الموحد | Entity number |
 
-- Digits 2–9 are a serial; digit 10 is a verification digit whose formula SAMA says the National Information Center gives on request: **it is not published.**
-- Implementations use plain Luhn over the 10 digits (unofficial, from the community `Saudi-ID-Validator`). Vectors: `1000000008` valid, `1000000000` invalid. Whether Luhn holds for visitor (3, 5) and pilgrim (6) numbers is **unknown**.
-- **Border number** (رقم الحدود): 10 digits, on the visit visa or entry stamp. First digit: SAMA says 3 or 5; secondary sources say "usually 3 or 4". **Unresolved**: validate `^\d{10}$` and treat the first digit as a soft hint. No checksum. Whether it persists across visits: sources disagree.
+- Digits 2–9 are a serial; digit 10 is a verification digit whose formula SAMA says the National
+  Information Center gives on request: **not publicly documented**.
+- Implementations use plain Luhn over 10 digits (unofficial, `Saudi-ID-Validator`): `1000000008`
+  valid, `1000000000` invalid. Whether Luhn holds for visitor (`3`, `5`) and pilgrim (`6`) numbers
+  is **unknown**.
+- **Border number** (رقم الحدود): SAMA’s `3` or `5` applies to the visitor MOI computer number. It gives no separate border-number prefix rule. Secondary sources say "usually 3 or 4". **Unresolved**: validate `^[0-9]{10}$` and use
+  digit 1 as a soft hint only; no checksum; persistence across visits is disputed.
 
-### Passport
+#### Citizen and resident ID validation (`national_id`)
 
-- Upper case, no spaces, `^[A-Z0-9]{1,9}$` (the ICAO MRZ document-number field). **No Saudi-specific pattern is published.** Store the issuing country and the Gregorian expiry with it.
-- When parsing an MRZ, check every check digit (weights 7-3-1; A=10…Z=35; `<`=0).
-- **Copying gate first:** collect a passport or ID image only where a law or a competent public entity requires it (PDPL Art. 28, Implementing Regulation Art. 31), and destroy it when the purpose ends unless a law requires keeping it. Where permitted, the image is personal data, and sensitive (biometric) once processed to identify someone, such as face matching: `references/compliance/data-protection.md`. Handle it with the stricter controls either way.
+Apply the shared contract in `references/localization/forms-validation-and-ux.md` first: strip
+presentation bidi marks, the 26-codepoint whitespace set and permitted dashes, and map Arabic-Indic/Persian digits to ASCII `0-9`. Returns
+`{ ok, value, kind, luhn_ok, error_key }`; first failing check wins:
 
-### GCC IDs (shape only; warn and still accept)
+1. Raw input has `U+202A–U+202E`: `id.format`.
+2. Empty (`""`, `null`, `undefined`): `id.required`.
+3. Fails full-string `^[0-9]{10}$` (controls like `U+001C` fail here): `id.format`.
+4. Digit 1 not `1` or `2` (`3`, `5`, `6`, `7`): `id.kind`.
+5. Derive `kind` (`"citizen"` for `1…`, `"resident"` for `2…`); `citizen_only` rejects `resident`
+   with `id.citizen_only`.
+6. Plain Luhn mod 10: pass gives `ok: true, luhn_ok: true, error_key: null`; failure still gives
+   `ok: true, luhn_ok: false, error_key: "id.checksum"` (soft warning + operator override).
 
-| Country | Shape | Check digit |
-|---|---|---|
-| UAE Emirates ID | 15 digits, `784` + year + serial + check | Luhn (unofficial) |
-| Kuwait Civil ID | 12 digits | mod 11 (unofficial) |
-| Bahrain CPR | 9 digits | not public |
-| Qatar QID | 11 digits | none known |
-| Oman civil number | not documented | not documented |
+Failures at steps 1–4 return `ok: false, kind: null, luhn_ok: null`; `citizen_only` also returns
+`luhn_ok: null`.
 
-### Names
+| Input | Result |
+|---|---|
+| `"1000000008"`, `"١٠٠٠٠٠٠٠٠٨"`, `"1000000008\n"`, `"\ufeff1000000008"`, `"\u00851000000008"`, `"\u20071000000008\u202f"` | `ok: true, kind: "citizen", luhn_ok: true, value: "1000000008"` |
+| `"2000000006"` | `ok: true, kind: "resident", luhn_ok: true` (with `citizen_only`: `id.citizen_only`) |
+| `"1000000000"` | `ok: true, kind: "citizen", luhn_ok: false, error_key: "id.checksum"` |
+| `"3000000004"` | `id.kind` |
+| `"100000000"`, `"\u001c1000000008"`, `"\u202a1000000008"`, `"\u202e1000000008"`, `"1000000008\u202e"` | `id.format` |
+| `""`, `null` | `id.required` |
 
-- The legal Arabic and English names are **independent official values**: the English one is what the civil register holds and the passport prints, not a transliteration. ICAO lists 16 Latin spellings of محمد; no official Saudi transliteration standard was found.
-- **Four parts** in Saudi ID data, first → family in both languages (other documents: keep their own parts):
+### Passport and GCC IDs
 
-| Part | Arabic | English |
-|---|---|---|
-| first | الاسم الأول | First name |
-| father | اسم الأب | Father's name |
-| grandfather | اسم الجد | Grandfather's name |
-| family | اسم العائلة | Family name |
+- For a TD3 passport MRZ, the number occupies nine positions. Decode filler characters according to ICAO. Preserve the printed issuer value separately and verify other document formats against their specifications; **no Saudi-specific pattern is
+  published**. Store issuing country and Gregorian expiry. Check MRZ weights (7-3-1; A=10…Z=35;
+  `<`=0). **Copying gate:** capture an ID/passport image only where law or a competent public
+  entity requires it (PDPL Art. 28, Reg. Art. 31), and destroy it when the purpose ends; biometric
+  matching is sensitive data (`references/compliance/data-protection.md`).
+- **GCC IDs (shape only; warn and still accept):** UAE Emirates ID (`784`+year+serial+check, 15
+  digits, unofficial Luhn); Kuwait Civil ID (12 digits, unofficial mod 11); Bahrain CPR (9 digits,
+  check not public); Qatar QID (11 digits, none known); Oman civil number (**not publicly
+  documented**).
 
-- `بن` / `بنت` (son / daughter of) is usually omitted between parts; keep it only if the document has it. `آل` ("family of") and `ال` belong to the family name: keep them attached, whole.
-- `عبدالله` and `عبد الله` both occur; the convention is **not publicly documented**.
-- Honorifics and titles (الأمير، الشيخ، د.، م.) are not name parts; use a separate optional title field.
-- **Search and dedupe:** fold `أ إ آ ٱ` → `ا`, `ة` → `ه`, `ى ئ ی` → `ي`, `ؤ` → `و`, `ک` → `ك`, strip spaces, tatweel and diacritics. (Plates use their own fold onto ى: `references/localization/license-plates.md`.) Store the folded key separately; the name stays as typed.
-- When the English field is empty, an app may offer a transliterated Latin name labelled as a suggestion to match against the passport, submitted only once the user confirms it. On identity-grade forms the user types it. Store a user-supplied transliteration with its source (`user`), separate from an official name (`document` or `issuer`); never present it as the official name.
+### Names, gender and nationality
 
-### Gender and nationality
-
-- Gender: `"male" | "female"`, labels ذكر / Male, أنثى / Female (ICAO `M`/`F`; no gov.sa form specification was found). Prefer gender-neutral copy over asking for gender to fix grammar.
-- Nationality: ISO 3166-1 alpha-2, with labels (GASTAT names, curated gendered adjectives) from `references/localization/fields/lists.md`, not `Intl.DisplayNames`. Order: Saudi first, then GCC, then the rest by collation. It is sensitive when it reveals ethnic origin (`references/compliance/data-protection.md`).
-- Gender is self-declared, not inferred from the name; say so where it helps («لا نستنتجه من اسمك»). A professional's displayed role (مدرب / مدربة) is a separate field from whom they serve (رجال / نساء / مجموعات مختلطة).
-- Display people by first name plus family name («فيصل الحربي»), not an initial.
-
-## Check before delivering
-
-- [ ] Luhn is called **de facto** and a failure leaves an override; visitors and GCC citizens have a path past the 1/2-prefix check; passports are checked only against `^[A-Z0-9]{1,9}$`.
-- [ ] Legal names follow the document's structure (four bilingual parts only where the issuer requires them; mononyms accepted), with `بن` only where the document has it and `آل` kept.
-- [ ] Transliterations are stored as user-supplied, not official; no ID or passport copy is collected without a law or authority request; IDs are strings, masked in lists.
+- Legal Arabic and English names are **independent official values** (English matches civil
+  register/passport, not a transliteration; ICAO lists 16 Latin spellings of محمد; no official
+  Saudi transliteration standard found).
+- **Four parts** in Saudi ID data, first → family in both scripts (other documents keep their own):
+  1 `الاسم الأول` / First name; 2 `اسم الأب` / Father's name; 3 `اسم الجد` / Grandfather's name;
+  4 `اسم العائلة` / Family name.
+- `بن`/`بنت` is usually omitted; keep only if on the document. Keep `آل` and `ال` attached to the
+  family name. `عبدالله` and `عبد الله` both occur (**not publicly documented**). Honorifics
+  (الأمير، الشيخ، د.، م.) go in a separate optional title field.
+- **Search and dedupe:** fold `أ إ آ ٱ`→`ا`, `ة`→`ه`, `ى ئ ی`→`ي`, `ؤ`→`و`, `ک`→`ك`; strip
+  spaces, tatweel and diacritics (plates fold onto `ى`:
+  `references/localization/license-plates.md`). Store the folded key separately; keep typed name.
+- Optional Latin transliteration suggestion when English is empty: label as a suggestion to check
+  against the passport, store source `user` vs `document`/`issuer`, never present as official.
+- **Gender:** `"male" | "female"` (`ذكر` / Male, `أنثى` / Female) where the service specifically requires those categories. Read passport sex from its own field. ICAO TD3 allows `M`, `F` or `<` (unspecified). Self-declared, never inferred from name («لا نستنتجه من اسمك»). Separate a role
+  (`مدرب`/`مدربة`) from who is served (`رجال`/`نساء`/`مجموعات مختلطة`). Display people as
+  first + family name («فيصل الحربي»), not initials.
+- **Nationality:** ISO 3166-1 alpha-2 with labels from [nationalities](nationalities.md), not
+  `Intl.DisplayNames`. Order: Saudi, GCC, then collated. Sensitive if it reveals ethnic origin
+  (`references/compliance/data-protection.md`).
 
 ## Sources
 

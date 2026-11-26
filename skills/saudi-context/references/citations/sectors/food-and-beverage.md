@@ -12,4 +12,10 @@ Verify on Balady (licences, health certificates, permits), MOMAH (restaurant req
 - SFDA, menu requirements from 1 Jul 2025 (18 Jun 2025): https://www.sfda.gov.sa/ar/news/18680 ; technical regulations: https://mwasfah.sfda.gov.sa/Home
 - ZATCA sweetened-drink tiers (2026): https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?cat=4
 - SFDA news (workshop on menu calorie and activity labelling, Sep 2025): https://oldsfda.sfda.gov.sa/en/news/4714987
-- **Secondary-only**: Foodics on the July 2025 menu rules: https://www.foodics.com/calorie-counts-on-menus-new-sfda-regulations-for-restaurants/ ; 2021 national restaurant and café localisation (Argaam, Gulf News); TGA delivery rules (Argaam, Gulf News, Zawya).
+- **Secondary-only**: Foodics on the July 2025 menu rules: https://www.foodics.com/calorie-counts-on-menus-new-sfda-regulations-for-restaurants/ ; TGA delivery rules (Argaam, Gulf News, Zawya).
+
+[HRSD’s national restaurant and café decision](https://www.hrsd.gov.sa/media-center/news/899711) gives the shift thresholds, premises categories and exemptions. Check the applicable national and regional decisions and Balady’s current fee before use.
+
+Access on 27 Nov 2026: the MOMAH restaurant PDF, both Balady English pages and the Mwasfah standards store timed out. The Monsha’at manual could not be retrieved. The fee, renewal window, technical standards and extra permits remain **verify**.
+
+SFDA marks its [06 Sep 2026 halal-mark circular](https://sfda.gov.sa/ar/circulars/19735) inactive. The attached text gives 1 Jan 2027 for optional halal wording or logos on products made locally or imported. Recheck status before applying that date.

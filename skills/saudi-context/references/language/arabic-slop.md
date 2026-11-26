@@ -2,24 +2,25 @@
 
 Tells to check in generated or translated Arabic page content, UI and copy. Register: `references/language/dialects.md`; formulas: `references/language/copywriting.md`; UI mechanics: `references/localization/arabic-ui.md`.
 
-Practitioner observation (a Saudi agency and a press columnist, not reader research): AI Arabic draws complaints less for grammar than tone: correct but cold, «ركيك», translated in feel. Likely causes: English structures carried into Arabic, and register drift.
+Practitioner observation (agency and press, not reader research): AI Arabic draws complaints less for grammar than tone: correct but cold, «ركيك», translated in feel, from English structures and register drift.
 
-Evidence tags: **[A]** Arabic language authority, error manual or the Microsoft Saudi Arabic style guide; **[D]** measured in AI-text detection research; **[P]** practitioner or press; **[W]** practice only, no Arabic source found. [P] and [W] are practitioner observations, and [D] measures model output; none measures what Saudi readers prefer.
+Evidence tags: **[A]** Arabic language authority, error manual or Microsoft Saudi Arabic style guide; **[D]** AI-text detection research; **[P]** practitioner or press; **[W]** practice only, no Arabic source found. [P] and [W] are practitioner observations, and [D] measures model output; none measures Saudi reader preference.
 
 ## Defaults
 
-- Draft from the facts: what the product does, for whom, with which numbers. Never invent numbers, features, customers or reviews to fill a template; models do.
-- Check sentence order. A verb-first sentence often makes an announcement direct: «أعلنت الشركة اليوم إطلاق…». Subject-first order is also valid when the subject is the topic or emphasis. Judge in context; neither order proves translation [A].
-- Concrete over grand. A number, a place, a time or a named feature beats abstract praise.
-- Hold the register. Asked for Saudi dialect, models (ALLaM included) slide into MSA, a formal MSA–dialect hybrid, or English; frontier models scored about half on an expert Saudi-dialect rubric in one 31-prompt benchmark [D], which measures models, not readers. Name the region, then re-read every line for register (`references/language/dialects.md`).
-- **Judge clusters, not single words.** «تم»، «خلال»، «تواجد»، «اعتبر» and «يمكن» are normal in human Gulf prose. Review patterns in context; don't reject a word on sight.
-- Run the slop pass below on every Arabic page, screen or post, then have a native Saudi writer read anything published.
+- Draft from facts: what the product does, for whom, with which numbers. Never invent numbers, features, customers or reviews; models do.
+- Check sentence order. Verb-first often makes announcements direct («أعلنت الشركة اليوم إطلاق…»). Subject-first is also valid for topic or emphasis; neither proves translation [A].
+- Concrete over grand: a number, place, time or named feature beats abstract praise.
+- Hold the register. Asked for Saudi dialect, models (ALLaM included) slide into MSA, a hybrid, or English; frontier models scored about half on an expert Saudi-dialect rubric in one 31-prompt benchmark [D] (measures models, not readers). Name the region and re-read every line (`references/language/dialects.md`).
+- **Judge clusters, not single words.** «تم»، «خلال»، «تواجد»، «اعتبر» and «يمكن» are normal in human Gulf prose; read in context.
+- Run the slop pass below on every Arabic deliverable, then have a native Saudi writer read anything published.
+- Don't use an AI detector as a quality gate [D]. In ALHD, zero-shot and few-shot LLM judges scored ~0.45–0.51 accuracy (chance), and fine-tuned BERT fell to 0.617 cross-genre. Social posts are harder to detect than formal abstracts, polished human text looks most human, and machine text runs shorter (confounding length). Detector scores do not measure naturalness.
 
 ## Core knowledge
 
 ### Structural calques (best evidenced)
 
-English grammar in Arabic words: the tells Arabic editors name first, plus a criticism essay on «العربية الأعجمية» hosted by the Ministry of Culture (an essay, not a ministry language standard).
+English grammar in Arabic words: tells Arabic editors name first, plus an essay on «العربية الأعجمية» hosted by the Ministry of Culture (an essay, not a ministry standard).
 
 | Tell | Slop | Rewrite | Tag |
 |---|---|---|---|
@@ -30,24 +31,24 @@ English grammar in Arabic words: the tells Arabic editors name first, plus a cri
 | «من قِبَل» as the passive agent | «دُوّنت الملاحظات من قِبَل اللجنة» | «دوّنت اللجنة الملاحظات» | [A] |
 | «أكثر + صفة» for the elative | «تجربة أكثر سلاسة وأكثر أمانًا» | «تجربة أسلس وأكثر أمانًا» | [A] |
 | «كـ» for "as" | «أنا كمصمم…»؛ «نحن كفريق نؤمن…» | «بصفتي مصممًا…»؛ «نؤمن…» | [A] |
-| Two nouns sharing one genitive (common on service pages) | «تصميم وتطوير التطبيقات» | «تصميم التطبيقات وتطويرها» | [A] |
-| Serial comma before the last «و» in a list of words | «سريع، آمن، وموثوق» | «سريع وآمن وموثوق» (repeat «و») | [A] |
+| Two nouns sharing one genitive | «تصميم وتطوير التطبيقات» | «تصميم التطبيقات وتطويرها» | [A] |
+| Serial comma before final «و» in word list | «سريع، آمن، وموثوق» | «سريع وآمن وموثوق» (repeat «و») | [A] |
 | «سوف لن» | «سوف لن نتوقف» | «لن نتوقف» | [A] |
 | «كلما… كلما» | «كلما قرأت، كلما زادت حصيلتك» | «كلما قرأت زادت حصيلتك» | [A] |
 | «ضد» for protection | «حماية ضد الفيروسات» | «حماية من الفيروسات» | [A] |
-| «عبر» for "via" in conversational copy (fine in formal text) | «تواصل معنا عبر البريد» | «راسلنا بالبريد» | [A] |
-| «بالنسبة لـ» as a topic opener | «بالنسبة للأسعار، فقد انخفضت» | «أما الأسعار فقد انخفضت» | [A] |
+| «عبر» for "via" in chatty copy (fine in formal) | «تواصل معنا عبر البريد» | «راسلنا بالبريد» | [A] |
+| «بالنسبة لـ» as topic opener | «بالنسبة للأسعار، فقد انخفضت» | «أما الأسعار فقد انخفضت» | [A] |
 | «وبالتالي» | «وبالتالي توفّر الوقت» | «لذا / ومن ثَمّ / وبذلك توفّر وقتك» | [A] |
-| «على الرغم من… إلا أن» | «على الرغم من صعوبة السوق، إلا أن الشركة ربحت» | «ربحت الشركة رغم صعوبة السوق» / «مع أن السوق صعبة فقد ربحت الشركة» | [A], contested: Microsoft's Saudi guide accepts the form |
-| Fronted adverbial, pronoun before its referent | «في تصريح له، قال الوزير…» | «قال الوزير في تصريح له…» | [A] |
+| «على الرغم من… إلا أن» | «على الرغم من صعوبة السوق، إلا أن الشركة ربحت» | «ربحت الشركة رغم صعوبة السوق» | [A], contested: Microsoft Saudi guide accepts it |
+| Fronted adverbial, pronoun before referent | «في تصريح له، قال الوزير…» | «قال الوزير في تصريح له…» | [A] |
 | Padding | «في تمام الساعة العاشرة»؛ «بقية الدول الأخرى» | «الساعة العاشرة»؛ «بقية الدول» | [A] |
-| «يلعب دورًا محوريًا» | «تلعب التقنية دورًا محوريًا في…» | Say what it does; or «أسهمت التقنية في…» / «أدّت دورًا» | [A], contested: the Cairo Academy is reported as both rejecting and permitting «لعب دورًا» |
+| «يلعب دورًا محوريًا» | «تلعب التقنية دورًا محوريًا في…» | Say what it does; or «أسهمت التقنية في…» / «أدّت دورًا» | [A], contested: Cairo Academy both rejects & permits «لعب دورًا» |
 
-Short UI status lines are not chains: «تم الحفظ» and «تم الإرسال» are the standard confirmation pattern (`references/localization/arabic-ui.md`). Flag «يتم» in running prose.
+Short UI confirmations («تم الحفظ», «تم الإرسال») are standard (`references/localization/arabic-ui.md`); flag «يتم» in running prose. In news copy Al Jazeera's guide avoids the passive unless necessary because it hides the actor [A]. In product copy, name the actor and use a true passive («يُحدَّث التطبيق») only when the actor is unknown or unimportant.
 
 ### Formal filler
 
-Words that make product copy sound like an official circular. Microsoft's Saudi Arabic guide swaps them [A]:
+Swaps from Microsoft's Saudi Arabic guide [A]:
 
 | Instead of | Write |
 |---|---|
@@ -59,10 +60,10 @@ Words that make product copy sound like an official circular. Microsoft's Saudi 
 
 ### Density words
 
-Detection research finds these overused in LLM Arabic compared with human text [D]: «بشكل»، «تعزيز»، «تسليط الضوء على»، «أهمية»، «تهدف إلى»، «يبرز»، «يمكن»، «يتم». LLM Arabic also leans on its top few words and uses fewer rare ones.
+Detection research finds these overused in LLM Arabic vs human text [D]: «بشكل»، «تعزيز»، «تسليط الضوء على»، «أهمية»، «تهدف إلى»، «يبرز»، «يمكن»، «يتم». LLM abstracts also repeat top words (>3,000 occurrences each vs <2,000 in human abstracts), with title-only generation repeating most [D].
 
 > Slop: «تهدف هذه المبادرة إلى تعزيز الوعي وتسليط الضوء على أهمية الاستدامة»
-> Rewrite: say who does what: «تُعلّم المبادرة أصحاب المتاجر فرز النفايات وتقليل التغليف»
+> Rewrite: «تُعلّم المبادرة أصحاب المتاجر فرز النفايات وتقليل التغليف»
 
 ### Discourse tells
 
@@ -71,37 +72,39 @@ Detection research finds these overused in LLM Arabic compared with human text [
 | Meta-commentary | «من المهم أن نلاحظ أن الأسعار قد ترتفع»؛ «كما رأينا»؛ «تجدر الإشارة» | «قد ترتفع الأسعار» | [P] |
 | «الغوص في» (delve) | «دعونا نغوص في عالم التسويق الرقمي» | «نشرح هنا أساسيات التسويق الرقمي» | [P] |
 | «ليس مجرد… بل» | «التطبيق ليس مجرد أداة، بل رفيقك اليومي» | «يذكّرك التطبيق بمواعيدك ويرتّب مهامك» | [P] |
-| Stacked essay connectors | «علاوة على ذلك»، «بالإضافة إلى ذلك»، «من ناحية أخرى» between short paragraphs | Join with «و / ثم / مع أن», or start a new paragraph | [P][A] |
-| «في الختام» summary | A closing paragraph restating the intro | End on the last concrete point or the CTA | [P] |
+| Stacked essay connectors | «علاوة على ذلك»، «بالإضافة إلى ذلك»، «من ناحية أخرى» | Join with «و / ثم / مع أن», or new paragraph | [P][A] |
+| «في الختام» summary | Closing paragraph restating the intro | End on last concrete point or CTA | [P] |
 | Over-signposting | «أولًا… ثانيًا… النقطة الأساسية هي…» | Let the structure carry itself | [P] |
 | Fragments, performed candour | «هذا قوي. أنت لا تتغير فقط. أنت تتطور.»؛ «وبصدق؟»؛ «لن أكذب» | Full sentences, plain claims | [P] |
 | Em dash asides | «التقنية — كما نعلم — تغيّر كل شيء» | Commas, or «، إذ…» | [P] |
 | Emoji bullets | ✅ 🔹 🚀 on every line | Plain lists; emoji only in social copy | [P] |
-| Uniform paragraphs | Same opener, length and closing line every paragraph | Vary length; stop when the fact ends | [P] |
-| Rhetorical-question opener | «هل تساءلت يومًا…؟»، «هل تبحث عن…؟» | The offer itself | [W] |
-| Triads | «الابتكار والتميز والاستدامة»؛ three cards per section | As many items as the facts give | [W] |
+| Uniform paragraphs | Same opener, length and closing every paragraph | Vary length; stop when facts end | [P] |
+| Headed-bullet scaffolding | Intro, three bold-headed bullets, summary, for a 2-sentence point | Prose; headings only for scanning | [P] |
+| Costume without payload | Classical/ceremonial frame («أما بعد…»، «سمعت وأطعت») with no clear status or request | Put status/request first; pastiche only if invited (`references/language/writing-styles.md`) | [W] |
+| Rhetorical-question opener | «هل تساءلت يومًا…؟»، «هل تبحث عن…؟» | State the offer | [W] |
+| Triads | «الابتكار والتميز والاستدامة»؛ three cards per section | Match count to facts | [W] |
 | Epic marketing vocabulary | «انطلق في رحلة لاكتشاف عالم…»، «أطلق العنان لشغفك»، «بوابتك إلى…» | «جرّب ثلاث محاصيل إثيوبية هذا الشهر» | [W] |
 | Scene-setting openers | «في عالمنا المتسارع»، «في العصر الرقمي» | Start with the point | [W] |
 | Throat-clearing | «لا يخفى على أحد»، «مما لا شك فيه» | Delete | [W] |
 | Stock metaphors | «حجر الزاوية»، «نسيج»، «منارة» | Literal wording | [W] |
 
-The [W] rows are calques of known English AI tells; no Arabic study lists them yet, but reviewers flag them.
+[W] rows are calques of English AI tells; no Arabic study lists them yet, but reviewers flag them.
 
 ### Page content
 
-Generated landing pages share a template; Saudi brand sites use the clichés too (Salla's «الرائدة» and «شركاء النجاح», Foodics's «الحل الأمثل»), so "a Saudi site does it" is no defence. Prefer a supported detail and a register that fits the audience. Examples: Tamara «قسّم مدفوعاتك حتى 24 شهر!» (MSA agreement would be «24 شهرًا»), Tabby «ادفع على مهلك», Foodics «أكثر من 40,000 مطعم» («أكثر من» with a number is fine; the tell is «أكثر» plus an adjective).
+Saudi brand sites also use clichés (Salla's «الرائدة» and «شركاء النجاح», Foodics's «الحل الأمثل»); "a Saudi site does it" is no defence. Examples of concrete copy: Tamara «قسّم مدفوعاتك حتى 24 شهر!» (MSA: «24 شهرًا»), Tabby «ادفع على مهلك», Foodics «أكثر من 40,000 مطعم» («أكثر من» + number is fine; the tell is «أكثر» + adjective).
 
 | Section | Slop version | Better default |
 |---|---|---|
-| Hero | «اكتشف مستقبل التسوق الذكي» | The benefit with a number: «مقاضيك عند بابك خلال 30 دقيقة في الرياض» |
-| Subhead | A restatement of the hero | Who it is for, or the one proof point |
-| Features | Three cards: «سرعة»، «أمان»، «موثوقية» with one line each | The real features, named as the user would name them |
-| About | «نحن شركة رائدة تسعى جاهدة لتقديم أفضل الحلول» | Founding date, location, verified customer count and relevant registration or licence; CR and VAT numbers are identifiers |
+| Hero | «اكتشف مستقبل التسوق الذكي» | Benefit + number: «مقاضيك عند بابك خلال 30 دقيقة في الرياض» |
+| Subhead | Restates the hero | Who it is for, or one proof point |
+| Features | Three cards: «سرعة»، «أمان»، «موثوقية» | Real features, named as users name them |
+| About | «نحن شركة رائدة تسعى جاهدة لتقديم أفضل الحلول» | Founding date, location, verified count, licence/CR/VAT |
 | Testimonials | Invented names and quotes | Real, attributed reviews only |
-| FAQ | Questions nobody asks | What support actually gets: delivery, returns, payment, VAT invoice |
-| Closing CTA | «انضم إلينا في هذه الرحلة» | One verb from the CTA set in `references/language/copywriting.md` |
+| FAQ | Questions nobody asks | Delivery, returns, payment, VAT invoice |
+| Closing CTA | «انضم إلينا في هذه الرحلة» | Verb from `references/language/copywriting.md` |
 
-Forms: imperative for marketing CTAs («حمّل التطبيق»، «تسوّق الحين»), verbal noun for system labels, navigation and tooltips («تسجيل الدخول»، «عرض الصفحات بأكملها»). Counts follow Arabic number grammar: «لا يوجد طلاب»، «طالب واحد»، «طالبان», then CLDR plurals (`references/localization/arabic-ui.md`).
+Forms: imperative for marketing CTAs («حمّل التطبيق»، «تسوّق الحين»), verbal noun for UI labels and tooltips («تسجيل الدخول»، «عرض الصفحات بأكملها»). Counts follow Arabic number grammar: «لا يوجد طلاب»، «طالب واحد»، «طالبان», then CLDR plurals (`references/localization/arabic-ui.md`).
 
 ### Example
 
@@ -113,22 +116,13 @@ Rewritten (MSA):
 
 ## Slop pass
 
-Run this on every Arabic deliverable:
-
-1. Search for «الخاص ب»، «قم ب»، «قام ب»، «يتم»، «بشكل»، «من قبل»، «أكثر» + adjective, «سوف لن»، «بالتالي»، a comma before the last «و» in a list of single words («سريع، آمن، وموثوق»; a comma between clauses is fine) and the phrases in the tables. Rewrite each hit in prose or justify it; short UI status lines («تم الحفظ») stay.
-2. Count the density words: several in one paragraph means rewrite the paragraph around concrete verbs.
-3. Check sentence openings: mostly verbs or the subject the reader cares about, not a fronted adverbial or «إنّ» repeated.
-4. Count list items, cards and adjectives: the count matches the facts.
-5. Check register line by line against the requested register and region.
-6. In differentiating marketing claims, rewrite or cut any sentence that would fit a competitor unchanged; delete every number you cannot source. Functional UI text, required disclosures, legal and safety wording, factual specs and exact quotations are exempt.
-7. Read it aloud in the intended register; conversational copy should sound natural, formal notices formal.
-
-## Check before delivering
-
-- [ ] The slop pass ran; every remaining tell has a reason.
-- [ ] Every claim is concrete and sourced; nothing invented.
-- [ ] Register, gender and dialect follow the request and `references/language/dialects.md` in every line; digits follow `references/localization/arabic-ui.md` (Western by default in digital).
-- [ ] Published copy has been read by a native Saudi writer, or the delivery says it still needs that review.
+1. Search for «الخاص ب»، «قم ب»، «قام ب»، «يتم»، «بشكل»، «من قبل»، «أكثر» + adjective, «سوف لن»، «بالتالي», a comma before final «و» in a single-word list («سريع، آمن، وموثوق»), and the table phrases; rewrite in prose or justify (keep «تم الحفظ»).
+2. Count density words: several in one paragraph means rewrite around concrete verbs.
+3. Check sentence openings: mostly verbs or the reader's subject, not repeated «إنّ» or fronted adverbials.
+4. Match list items, cards and adjectives to facts; cut any differentiator that fits a competitor unchanged and delete unsourced numbers (UI, legal, safety, specs and exact quotes exempt).
+5. Check register line by line against requested register and region; read aloud.
+6. Check punctuation and digits: «،» «؟» «؛» and one quote style in Arabic prose (Latin `,` `?` is a translation tell, **unverified** as AI-detection evidence); digits per `references/localization/arabic-ui.md` (Western by default in digital).
+7. Have published copy read by a native Saudi writer, or note that review is still pending.
 
 ## Sources
 

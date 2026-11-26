@@ -6,4 +6,8 @@ Verify on tga.gov.sa (regulations, licences) and spa.gov.sa (announcements). Ask
 
 - TGA, implementing regulation for order delivery, board decision dated 24 Aug 2025 (scanned PDF; Art. 3 on p. 6: licensing conditions, 60-day restricted licence and 3-year term): https://www.tga.gov.sa/WebSiteFile/f1711830-fb1b-4569-a6c1-7f4778f9e02c
 - SPA, six regulatory decisions for the delivery sector (Jan 2024): https://spa.gov.sa/N2034788
-- **Unverified**: commencement date, regional rollout of driver rules, own-fleet and parcel-courier licensing, freight.
+- **Unverified**: operator-specific transition, regional rollout of driver rules, own-fleet and parcel-courier licensing, freight.
+
+[Umm Al-Qura issue 5104, page 34](https://www.uqn.gov.sa/cdn/?url=wp-content%2Fuploads%2F2025%2F9%2F%D8%A7%D9%84%D8%B9%D8%AF%D8%AF+5104.pdf%D8%A7%D9%84%D8%B9%D8%AF%D8%AF+5104.pdf) records the order-delivery decision and its effective date of 2 September 2025. Check the current TGA regulation and operator-specific transition rules before launch.
+
+On 27 Nov 2026 the direct TGA PDF timed out and the SPA link exposed no article text. The Gazette publication above supplies the regulation.

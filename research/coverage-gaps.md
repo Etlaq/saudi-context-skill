@@ -52,7 +52,7 @@ All Arabic examples, dialect tables, glossary terms and seasonal lines marked [v
 
 ## Validation
 
-Scenario tests live in `tests/agent-scenarios.md`. Script tests run with the scripts' `--test` flags. Record each run's results under `research/reports/`.
+Scenario tests live in `docs/agent-scenarios.md`, and field normalization/validation rules live in `skills/saudi-context/references/localization/forms-and-fields.md`, `forms-validation-and-ux.md`, and `fields/*.md`. Record each run's results under `research/reports/`.
 
 
 ## Added 13 Nov 2026

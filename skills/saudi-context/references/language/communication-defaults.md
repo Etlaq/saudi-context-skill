@@ -6,11 +6,11 @@ Tone and conventions per channel.
 
 - **Arabic first for Saudi consumer and government content.** Any English version carries the same information. Identify the governing language for each legal document from its rules and approved language clause; bilingual documents do not all share one rule.
 - Government tone: formal, impersonal, calm, factual; plain words with no emoji, slang, puns or superlatives. The user is «المستفيد».
-- Consumer tone: use familiar language and situations that fit the audience; keep humour light.
-- Service tone: return greetings («وعليكم السلام»), explain the next step and respond promptly. Mirror the customer's language and register; use their name and title when known.
+- Consumer tone: familiar Saudi phrasing and everyday situations, with light humour.
+- Service tone: return greetings («وعليكم السلام»), say what happens next, and reply promptly. Mirror the customer's language and register; use their name and title when known.
 - Transactional messages: short neutral MSA (or bilingual), state the purpose, Western digits for codes.
-- Humour stays observational, aimed at everyday life; national feeling comes from green and heritage cues. Off-limits topics, flag, emblem and leaders' images: `references/business/business-culture.md`. Humour mechanics: `references/language/copywriting.md`.
-- Respect the rhythm (`references/core/calendar-time.md`): send outside Friday midday prayer and Maghrib/iftar; shift sends later in Ramadan.
+- Humour stays observational, aimed at everyday life; national feeling comes from green and heritage cues. Off-limits topics, flag, emblem and leaders' images: `references/business/imagery-and-taboos.md`. Humour mechanics: `references/language/copywriting.md`.
+- Respect the rhythm (`references/core/prayer-and-ramadan.md`): send outside Friday midday prayer and Maghrib/iftar; shift sends later in Ramadan.
 
 ## Decision guide
 
@@ -41,15 +41,15 @@ Use MSA for notices and obligations (active or passive as the sentence needs); c
 ### Corporate and B2B
 - Arabic-first for consumer-facing firms and government bidders.
 - Show trust signals: CR/Unified Number, VAT number, registered address, a Saudi office and `+966` number, relevant licences/certifications.
-- Use titles in bios («المهندس»، «الدكتور»), order by seniority. Link to Vision 2030 only where genuine.
+- Use titles in bios («المهندس»، «الدكتور»), order by seniority.
 - Claim only what is evidenced: government endorsement only when given, government logos only with approval, "No. 1 in the Kingdom" only when verifiable.
 
 ### Consumer marketing
 - Dialect by target region (`references/language/dialects.md`): national campaigns → neutral Saudi spoken Arabic; Jeddah/Makkah → Hijazi; Eastern Province → Gulf flavour, each reviewed by a local.
-- Seasonal tone and lines (Ramadan without party framing), including keeping Founding Day (22 Feb) and National Day (23 Sep) distinct: `references/language/copywriting.md`.
-- Imagery: contemporary Saudi people and places, women in competent visible roles; taboos in `references/business/business-culture.md`.
-- Regulated areas: ad labelling («إعلان») and the Mawthooq licence, the MoC discount licence and genuine before/after prices, e-commerce disclosures, sector claim approval: the regulatory map in `references/business/marketing.md`, required disclosures in `references/business/sales-ecommerce.md`.
-- Substantiate superlatives, keep urgency genuine, disclose any conditions on "free", certify any «حلال» claim, and compete without disparaging competitors.
+- Seasonal tone and lines (Ramadan without party framing), including keeping Founding Day (22 Feb) and National Day (23 Sep) distinct: `references/language/copywriting-formulas.md`.
+- Imagery: contemporary Saudi people and places, women in competent visible roles; taboos in `references/business/imagery-and-taboos.md`.
+- Regulated areas: ad labelling («إعلان») and the Mawthooq licence, the MoC discount licence and genuine before/after prices, e-commerce disclosures, sector claim approval: the regulatory map in `references/business/marketing-channels-and-compliance.md`, required disclosures in `references/business/sales-ecommerce.md`.
+- Back superlatives with evidence, keep urgency real, state the conditions on "free", certify any «حلال» claim, and don't disparage competitors.
 
 ### Social media
 - X: news, announcements, public complaints. Official accounts post MSA with a label («#تنويه») and a link; acknowledge complaints publicly once, then move to DM. X reach is declining; formal consumer complaints go to MoC («بلاغ تجاري», 1900) (**secondary-only**).
@@ -60,7 +60,7 @@ Use MSA for notices and obligations (active or passive as the sentence needs); c
 - WhatsApp Business is the expected channel; IVR is Arabic-first. Bots must offer a route to a human («التحدث مع موظف»).
 - Phrases: open «حيّاك الله في [العلامة]، معك [الاسم]، كيف أقدر أخدمك؟»; acknowledge «أبشر»; wait «لحظات من وقتك لو سمحت»; apologise «نعتذر لك عن الإزعاج، وحقك علينا»; close «فيه شي ثاني أقدر أخدمك فيه؟» / «في أمان الله».
 - Address by name and title («أستاذ خالد» / «أستاذة نورة») in place of Egyptian «حضرتك» (`references/language/dialects.md`); use neutral phrasing when gender is unknown.
-- Resolve before any regulator escalation, keep disagreement out of public view, compensate discreetly, and leave customers free to use regulator complaint channels (`references/business/sales-ecommerce.md` Complaints).
+- Resolve before any regulator escalation, keep disagreement out of public view, compensate discreetly, and leave customers free to use regulator complaint channels (`references/business/sales-ecommerce.md`, Customer experience and pricing).
 
 ### Transactional messaging
 - SMS is regulated by CST's rules on curbing spam (Oct 2022 version; **verify**). Five message types: promotional «دعائية», service «خدمية», awareness «توعوية», warning «تحذيرية», personal «شخصية». Private companies may send promotional, awareness and service messages; government bodies awareness, service and warning; messages from outside the Kingdom only service or personal.
@@ -83,10 +83,8 @@ Keep the Arabic message within one UCS-2 segment (70 characters; `references/lan
 - Saying no: explain the constraint and offer an alternative («نعتذر منكم، يصعب علينا الالتزام بهذا الموعد، ونقترح…»). Read «نشوف» / «إن شاء الله خير» as "not yet" and ask for a concrete next step. Send recaps as documentation (`references/business/business-culture.md` Meetings).
 
 ### Timing
-- Post on weekday evenings and Friday; peak hours and the push cut-off: `references/business/marketing.md` Default 4 (working week: `references/core/calendar-time.md`).
-- In Ramadan, move activity and support shifts later; content and viewing peak at night. Product notifications follow the Ramadan quiet hours and no-catch-up rule in `references/core/calendar-time.md`.
+- Posting peaks and push cut-offs: `references/business/marketing-channels-and-compliance.md`; working week, Ramadan quiet hours and the no-catch-up rule: `references/core/prayer-and-ramadan.md`.
 - Push and lock-screen text that reveals fasting or prayer (suhoor, iftar, prayer reminders) gets an optional neutral cover, e.g. «عندك تذكير في [اسم التطبيق]».
-- Service messages (order status, security, OTP) can go any time.
 
 ### Same message, three contexts
 Scheduled maintenance, Sunday 01:00–03:00:
@@ -96,12 +94,8 @@ Scheduled maintenance, Sunday 01:00–03:00:
 
 ## Check before delivering
 
-- [ ] Arabic-first, natively written; conversational vocabulary passes the `references/language/dialects.md` checks; each channel matches its Defaults tone (government and legal text free of dialect, emoji and jokes).
 - [ ] Idioms recreated in Arabic; openers are full greetings, not "Hi [Name]!"; the November sale is «الجمعة البيضاء», not "Black Friday".
 - [ ] Honorifics, acronyms and entity names are real and current.
-- [ ] Every discount, influencer post and promotional SMS notes its licence or consent requirement.
-- [ ] Every printed fee, hotline number and URL is checked against its source.
-- [ ] Marketing sends miss Friday prayer and iftar and follow Ramadan quiet hours.
 - [ ] Decisions are confirmed in writing, not by voice note (threshold for signed documents: `references/business/business-culture.md` Contracts).
 
 ## Sources

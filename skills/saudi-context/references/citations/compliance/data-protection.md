@@ -16,4 +16,8 @@ Re-check PDPL guidance, the adequacy list, NDMO localization rules and cloud reg
 - Cloud regions: Google https://docs.cloud.google.com/docs/dammam-region-access ; Oracle https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm ; Microsoft (rechecked 26 Oct 2026: still November 2026) https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/ ; AWS https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia
 - **Unverified** or **secondary-only**: SAMA Cyber Security Framework details beyond cloud (**secondary-only**); NDMO classification and localization text (**unverified**); whether SDAIA has published an adequacy list; a move of competence to NDMO (**unverified**); the AWS region code and the Alibaba partner operator (**unverified**).
 
-- PDPL Art. 1(18)-(19) Arabic terms (secondary-only), checked 13 Nov 2026: https://www.argaam.com/ar/article/articledetail/id/1498349
+- PDPL Art. 1(18)–(19) Arabic terminology. See the [SDAIA controller and processor guide](https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPLCP).
+
+Breach notification triggers and deadlines are distinct for the authority and individuals. See [Implementing Regulation, Art. 24(1) and (5)](https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2). Recheck the regulation when updating the incident runbook.
+
+Direct retrieval of the English transfer-regulation PDF returned a request-rejected page. The Arabic transfer regulation on SDAIA’s Data Governance Platform was readable. The CST cloud regulation and both MCIT policy PDFs timed out. Verify current hosting duties with the responsible regulator.

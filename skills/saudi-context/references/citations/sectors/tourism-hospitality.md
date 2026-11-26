@@ -12,5 +12,11 @@ Verify licensing and fees on the Ministry of Tourism (mt.gov.sa, TLG portal; the
 - Royal Commission for AlUla, e-services: https://www.rcu.gov.sa/en/
 - HRSD, tourism-localisation guide (phase dates and hotel receptionist): https://www.hrsd.gov.sa/sites/default/files/2025-04/الدليل%20الاجرائي%20لقرار%20توطين%20القطاع%20السياحي_1.pdf
 - GEA via SPA, Riyadh Season 2026 announcement (26 Sep 2026): https://www.spa.gov.sa/fa/N2686610 ; season guide (19 Oct 2026): https://spa.gov.sa/N2705172
-- Visit Saudi, Riyadh Season (26 Oct 2026): https://www.visitsaudi.com/ar/see-do/destinations/riyadh/riyadh-season . Its narrative and date fields differ; the SPA announcement remains separately cited above.
-- **Secondary-only**, from search extracts: Hajj-permit fines (Gulf Business, Business Today, May 2026); Nusuk Hajj scope (Wego, Gulf News 2023). Unverified: Visit Saudi eVisa and stopover details (search extracts of visitsaudi.com only).
+- Visit Saudi, Riyadh Season (26 Oct 2026): https://www.visitsaudi.com/ar/seasons/riyadh-season . Its narrative and date fields differ; the SPA announcement remains separately cited above.
+- **Secondary-only**, from search extracts: Hajj-permit fines (Gulf Business, Business Today, May 2026). Check stopover terms with the carrier for the specific itinerary.
+
+Check [eVisa terms](https://visa.visitsaudi.com/Home/TermsConditions), [Nusuk Hajj](https://hajj.nusuk.sa/) and the [ministry’s 1448 Umrah calendar via SPA](https://spa.gov.sa/N2587497) for the visa and season. HRSD’s [English occupation schedule](https://www.hrsd.gov.sa/sites/default/files/2026-06/tra00856_en-b-d-altrjmt.pdf) gives the phase dates. Check each new season, quota, fee and booking window at the issuing body.
+
+Use the [Ministry of Tourism licensing FAQ](https://mt.gov.sa/en/faq/tourism-law) to locate the applicable regulation and current fee table. [UNESCO](https://whc.unesco.org/en/statesparties/sa) maintains the inscription and tentative lists. The [National Center for Wildlife](https://ncw.gov.sa/en/protected-areas) maintains the reserve directory.
+
+On 27 Nov 2026 the three MoHU pages returned 403. SPA’s indexed ministry announcement supports the 1448 dates. The two Riyadh Season SPA links and the Visit Saudi redirect exposed no readable event details. Check the organiser’s live programme before quoting dates.

@@ -1,80 +1,36 @@
 # Fields: lists
 
-Bilingual option lists for Saudi forms.
+Bilingual option lists for Saudi forms (regions, cities, gender, NPHIES IDs, university grades).
+Nationalities list: [nationalities](nationalities.md).
 
 ## Defaults
 
-- Store the stable ID. Display the label in the selected UI language.
-- Arabic nationality labels agree with the person's gender when it is known (سعودي / سعودية).
+- Store the stable ID; display the label in the selected UI language.
 
 ## Core knowledge
 
-### Regions
+### Regions and cities
 
-The 13 administrative regions by ISO 3166-2:SA (there is no SA-13). What each region and city is known for: `references/core/country-primer.md`. The postal first digit is an **unofficial** mapping: a soft hint only.
+13 administrative regions by ISO 3166-2:SA (no `SA-13`). Descriptions:
+`references/core/country-primer.md`. Postal first digit is an **unofficial** soft hint. Cities
+below are a curated starter list (SPL/GASTAT spellings; fetch SPL's full list with an API
+key). Al-Ahsa is a governorate: keep ID for legacy records, pick the actual city for delivery.
 
-| ID | Arabic | English | Capital city ID | Postal hint |
-|---|---|---|---|---|
-| `SA-01` | الرياض | Riyadh | riyadh | 1 |
-| `SA-02` | مكة المكرمة | Makkah | makkah | 2 |
-| `SA-03` | المدينة المنورة | Madinah | madinah | 4 |
-| `SA-04` | الشرقية | Eastern Province | dammam | 3 |
-| `SA-05` | القصيم | Al-Qassim | buraydah | 5 |
-| `SA-06` | حائل | Hail | hail | 5 |
-| `SA-07` | تبوك | Tabuk | tabuk | 4 |
-| `SA-08` | الحدود الشمالية | Northern Borders | arar | 7 |
-| `SA-09` | جازان | Jazan | jazan | 8 |
-| `SA-10` | نجران | Najran | najran | 6 |
-| `SA-11` | الباحة | Al-Bahah | al-bahah | 6 |
-| `SA-12` | الجوف | Al-Jawf | sakaka | 7 |
-| `SA-14` | عسير | Asir | abha | 6 |
-
-### Cities
-
-A curated starter list of major cities; fetch SPL's full list with an SPL API key. Spellings follow SPL and GASTAT where they agree. Al-Ahsa is a governorate. Preserve its existing ID for legacy selections and select the actual city for delivery.
-
-| ID | Arabic | English | Region |
-|---|---|---|---|
-| `riyadh` | الرياض | Riyadh | `SA-01` |
-| `al-kharj` | الخرج | Al-Kharj | `SA-01` |
-| `ad-dawadmi` | الدوادمي | Ad-Dawadmi | `SA-01` |
-| `al-majmaah` | المجمعة | Al-Majmaah | `SA-01` |
-| `makkah` | مكة المكرمة | Makkah | `SA-02` |
-| `jeddah` | جدة | Jeddah | `SA-02` |
-| `taif` | الطائف | Taif | `SA-02` |
-| `al-qunfudhah` | القنفذة | Al-Qunfudhah | `SA-02` |
-| `madinah` | المدينة المنورة | Madinah | `SA-03` |
-| `yanbu` | ينبع | Yanbu | `SA-03` |
-| `al-ula` | العلا | AlUla | `SA-03` |
-| `dammam` | الدمام | Dammam | `SA-04` |
-| `khobar` | الخبر | Al-Khobar | `SA-04` |
-| `dhahran` | الظهران | Dhahran | `SA-04` |
-| `al-ahsa` | الأحساء | Al-Ahsa (governorate) | `SA-04` |
-| `al-hofuf` | الهفوف | Al-Hofuf | `SA-04` |
-| `jubail` | الجبيل | Jubail | `SA-04` |
-| `qatif` | القطيف | Qatif | `SA-04` |
-| `hafar-al-batin` | حفر الباطن | Hafar Al-Batin | `SA-04` |
-| `buraydah` | بريدة | Buraydah | `SA-05` |
-| `unaizah` | عنيزة | Unaizah | `SA-05` |
-| `ar-rass` | الرس | Ar-Rass | `SA-05` |
-| `hail` | حائل | Hail | `SA-06` |
-| `tabuk` | تبوك | Tabuk | `SA-07` |
-| `arar` | عرعر | Arar | `SA-08` |
-| `rafha` | رفحاء | Rafha | `SA-08` |
-| `jazan` | جازان | Jazan | `SA-09` |
-| `najran` | نجران | Najran | `SA-10` |
-| `al-bahah` | الباحة | Al-Bahah | `SA-11` |
-| `sakaka` | سكاكا | Sakaka | `SA-12` |
-| `al-qurayyat` | القريات | Al-Qurayyat | `SA-12` |
-| `abha` | أبها | Abha | `SA-14` |
-| `khamis-mushait` | خميس مشيط | Khamis Mushait | `SA-14` |
-| `bisha` | بيشة | Bisha | `SA-14` |
-| `sabya` | صبيا | Sabya | `SA-09` |
-| `abu-arish` | أبو عريش | Abu Arish | `SA-09` |
-| `samtah` | صامطة | Samtah | `SA-09` |
-| `duba` | ضباء | Duba | `SA-07` |
-| `umluj` | أملج | Umluj | `SA-07` |
-| `tabarjal` | طبرجل | Tabarjal | `SA-12` |
+| ID | Arabic | English | Capital | Postal | Starter cities (`id`: Arabic / English) |
+|---|---|---|---|---|---|
+| `SA-01` | الرياض | Riyadh | `riyadh` | 1 | `riyadh`: الرياض/Riyadh, `al-kharj`: الخرج/Al-Kharj, `ad-dawadmi`: الدوادمي/Ad-Dawadmi, `al-majmaah`: المجمعة/Al-Majmaah |
+| `SA-02` | مكة المكرمة | Makkah | `makkah` | 2 | `makkah`: مكة المكرمة/Makkah, `jeddah`: جدة/Jeddah, `taif`: الطائف/Taif, `al-qunfudhah`: القنفذة/Al-Qunfudhah |
+| `SA-03` | المدينة المنورة | Madinah | `madinah` | 4 | `madinah`: المدينة المنورة/Madinah, `yanbu`: ينبع/Yanbu, `al-ula`: العلا/AlUla |
+| `SA-04` | الشرقية | Eastern Province | `dammam` | 3 | `dammam`: الدمام/Dammam, `khobar`: الخبر/Al-Khobar, `dhahran`: الظهران/Dhahran, `al-ahsa`: الأحساء/Al-Ahsa (gov.), `al-hofuf`: الهفوف/Al-Hofuf, `jubail`: الجبيل/Jubail, `qatif`: القطيف/Qatif, `hafar-al-batin`: حفر الباطن/Hafar Al-Batin |
+| `SA-05` | القصيم | Al-Qassim | `buraydah` | 5 | `buraydah`: بريدة/Buraydah, `unaizah`: عنيزة/Unaizah, `ar-rass`: الرس/Ar-Rass |
+| `SA-06` | حائل | Hail | `hail` | 5 | `hail`: حائل/Hail |
+| `SA-07` | تبوك | Tabuk | `tabuk` | 4 | `tabuk`: تبوك/Tabuk, `duba`: ضباء/Duba, `umluj`: أملج/Umluj |
+| `SA-08` | الحدود الشمالية | Northern Borders | `arar` | 7 | `arar`: عرعر/Arar, `rafha`: رفحاء/Rafha |
+| `SA-09` | جازان | Jazan | `jazan` | 8 | `jazan`: جازان/Jazan, `sabya`: صبيا/Sabya, `abu-arish`: أبو عريش/Abu Arish, `samtah`: صامطة/Samtah |
+| `SA-10` | نجران | Najran | `najran` | 6 | `najran`: نجران/Najran |
+| `SA-11` | الباحة | Al-Bahah | `al-bahah` | 6 | `al-bahah`: الباحة/Al-Bahah |
+| `SA-12` | الجوف | Al-Jawf | `sakaka` | 7 | `sakaka`: سكاكا/Sakaka, `al-qurayyat`: القريات/Al-Qurayyat, `tabarjal`: طبرجل/Tabarjal |
+| `SA-14` | عسير | Asir | `abha` | 6 | `abha`: أبها/Abha, `khamis-mushait`: خميس مشيط/Khamis Mushait, `bisha`: بيشة/Bisha |
 
 ### Gender
 
@@ -83,60 +39,21 @@ A curated starter list of major cities; fetch SPL's full list with an SPL API ke
 | `male` | ذكر | Male | M |
 | `female` | أنثى | Female | F |
 
+A TD3 passport may also record sex as unspecified (`<` in the MRZ). Preserve that document value separately from any self-declared field.
+
 ### Nationalities
 
-ISO 3166-1 alpha-2 as the ID, with GASTAT's country code. Country names follow GASTAT's National Code of Countries and Nationalities (2017) except deliberate short forms: Arabic إندونيسيا, إثيوبيا, سريلانكا, المملكة المتحدة; English Syria, Türkiye, United States, Palestine, United Kingdom. The nationality adjectives are curated: no official Saudi list was found. Take names from this list, not a runtime display-name API. Those vary by engine and give "Palestinian Territories" where GASTAT says دولة فلسطين / Palestine.
-
-| ID | Alpha-3 | GASTAT | Country (Arabic) | Country (English) | Nationality (m / f) | Nationality (English) |
-|---|---|---|---|---|---|---|
-| `SA` | SAU | 1 | المملكة العربية السعودية | Saudi Arabia | سعودي / سعودية | Saudi |
-| `BH` | BHR | 2 | مملكة البحرين | Bahrain | بحريني / بحرينية | Bahraini |
-| `KW` | KWT | 3 | الكويت | Kuwait | كويتي / كويتية | Kuwaiti |
-| `OM` | OMN | 4 | سلطنة عمان | Oman | عماني / عمانية | Omani |
-| `QA` | QAT | 5 | قطر | Qatar | قطري / قطرية | Qatari |
-| `AE` | ARE | 6 | الإمارات العربية المتحدة | United Arab Emirates | إماراتي / إماراتية | Emirati |
-| `DZ` | DZA | 7 | الجزائر | Algeria | جزائري / جزائرية | Algerian |
-| `KM` | COM | 8 | جزر القمر | Comoros | قمري / قمرية | Comorian |
-| `DJ` | DJI | 9 | جيبوتي | Djibouti | جيبوتي / جيبوتية | Djiboutian |
-| `EG` | EGY | 10 | مصر | Egypt | مصري / مصرية | Egyptian |
-| `IQ` | IRQ | 11 | العراق | Iraq | عراقي / عراقية | Iraqi |
-| `JO` | JOR | 12 | الأردن | Jordan | أردني / أردنية | Jordanian |
-| `LB` | LBN | 13 | لبنان | Lebanon | لبناني / لبنانية | Lebanese |
-| `LY` | LBY | 14 | ليبيا | Libya | ليبي / ليبية | Libyan |
-| `MR` | MRT | 15 | موريتانيا | Mauritania | موريتاني / موريتانية | Mauritanian |
-| `MA` | MAR | 16 | المغرب | Morocco | مغربي / مغربية | Moroccan |
-| `PS` | PSE | 17 | دولة فلسطين | Palestine | فلسطيني / فلسطينية | Palestinian |
-| `SO` | SOM | 18 | الصومال | Somalia | صومالي / صومالية | Somali |
-| `SD` | SDN | 19 | السودان | Sudan | سوداني / سودانية | Sudanese |
-| `SY` | SYR | 20 | الجمهورية العربية السورية | Syria | سوري / سورية | Syrian |
-| `TN` | TUN | 21 | تونس | Tunisia | تونسي / تونسية | Tunisian |
-| `YE` | YEM | 22 | اليمن | Yemen | يمني / يمنية | Yemeni |
-| `AF` | AFG | 23 | أفغانستان | Afghanistan | أفغاني / أفغانية | Afghan |
-| `BD` | BGD | 26 | بنغلاديش | Bangladesh | بنغلاديشي / بنغلاديشية | Bangladeshi |
-| `ID` | IDN | 37 | إندونيسيا | Indonesia | إندونيسي / إندونيسية | Indonesian |
-| `IR` | IRN | 38 | إيران | Iran | إيراني / إيرانية | Iranian |
-| `MY` | MYS | 41 | ماليزيا | Malaysia | ماليزي / ماليزية | Malaysian |
-| `NG` | NGA | 46 | نيجيريا | Nigeria | نيجيري / نيجيرية | Nigerian |
-| `PK` | PAK | 47 | باكستان | Pakistan | باكستاني / باكستانية | Pakistani |
-| `TR` | TUR | 53 | تركيا | Türkiye | تركي / تركية | Turkish |
-| `UG` | UGA | 55 | أوغندا | Uganda | أوغندي / أوغندية | Ugandan |
-| `CN` | CHN | 61 | الصين | China | صيني / صينية | Chinese |
-| `IN` | IND | 64 | الهند | India | هندي / هندية | Indian |
-| `NP` | NPL | 72 | نيبال | Nepal | نيبالي / نيبالية | Nepali |
-| `PH` | PHL | 73 | الفلبين | Philippines | فلبيني / فلبينية | Filipino |
-| `LK` | LKA | 75 | سريلانكا | Sri Lanka | سريلانكي / سريلانكية | Sri Lankan |
-| `TH` | THA | 77 | تايلاند | Thailand | تايلاندي / تايلاندية | Thai |
-| `ER` | ERI | 88 | إريتريا | Eritrea | إريتري / إريترية | Eritrean |
-| `ET` | ETH | 89 | إثيوبيا | Ethiopia | إثيوبي / إثيوبية | Ethiopian |
-| `KE` | KEN | 91 | كينيا | Kenya | كيني / كينية | Kenyan |
-| `FR` | FRA | 119 | فرنسا | France | فرنسي / فرنسية | French |
-| `GB` | GBR | 137 | المملكة المتحدة | United Kingdom | بريطاني / بريطانية | British |
-| `CA` | CAN | 167 | كندا | Canada | كندي / كندية | Canadian |
-| `US` | USA | 197 | الولايات المتحدة الأمريكية | United States | أمريكي / أمريكية | American |
+44 curated country and nationality rows (ISO 3166-1 alpha-2, GASTAT 2017 codes and names,
+gendered Arabic adjectives): see [nationalities](nationalities.md).
 
 ### NPHIES patient identifier types
 
-The NPHIES ValueSet `http://nphies.sa/terminology/ValueSet/patient-identifier-type` version 1.0.0 (Healthcare Financial Services IG, Edition 1, v1.0.0 STU) has exactly these seven codes. Send the `system` with the `code`. Check the IG version the payer's NPHIES environment runs before upgrading. Member ID and policy number limits: `references/localization/fields/sector-records.md`.
+NPHIES ValueSet `http://nphies.sa/terminology/ValueSet/patient-identifier-type` v1.0.0 (Healthcare
+Financial Services IG, Edition 1, v1.0.0 STU) has these seven codes; send `system` with `code` and
+verify payer IG version. Member ID/policy limits:
+`references/localization/fields/sector-records.md`. Arabic labels below are translated here, not
+ValueSet displays. ZATCA invoice schemes (`TIN`, `CRN`, `NAT`, `IQA`, `PAS`, `OTH`) are separate:
+`references/compliance/tax-einvoicing.md`.
 
 | Code | System | Arabic | English (ValueSet display) |
 |---|---|---|---|
@@ -148,13 +65,14 @@ The NPHIES ValueSet `http://nphies.sa/terminology/ValueSet/patient-identifier-ty
 | `BN` | `http://nphies.sa/terminology/CodeSystem/patient-identifier-type` | رقم الحدود | Border Number |
 | `DP` | `http://nphies.sa/terminology/CodeSystem/patient-identifier-type` | نازح | Displaced person |
 
-The Arabic labels are translations made here, not ValueSet displays. ZATCA buyer and seller ID schemes (`TIN`, `CRN`, `NAT`, `IQA`, `PAS`, `OTH`…) are a different list for invoices, not patient identifiers: `references/compliance/tax-einvoicing.md`.
-
 ### University grades
 
-Unified Undergraduate Study and Examinations Regulation (Council of Universities Affairs, 1444), Art. 38 and Annex 1. Each university picks the 5- or 4-point scale: store the scale with the GPA. A percentage gets the first grade whose minimum it reaches.
+Unified Undergraduate Study and Examinations Regulation (Council of Universities Affairs, 1444),
+Art. 38 and Annex 1. Store scale (`5` or `4`) with GPA; match first minimum reached. `F` uses `هـ`
+(heh + tatweel) per transcripts: do not confuse with Hijri year (`references/language/glossary.md`);
+verbatim codes are an exception to logos-only tatweel (`references/language/copywriting.md`).
 
-| Code | Arabic code | Arabic label | English label | Min % | 5-point | 4-point |
+| Code | Arabic | Arabic label | English label | Min % | 5-pt | 4-pt |
 |---|---|---|---|---|---|---|
 | A+ | أ+ | ممتاز مرتفع | Exceptional | 95 | 5.0 | 4.0 |
 | A | أ | ممتاز | Excellent | 90 | 4.75 | 3.75 |
@@ -166,21 +84,9 @@ Unified Undergraduate Study and Examinations Regulation (Council of Universities
 | D | د | مقبول | Pass | 60 | 2.0 | 1.0 |
 | F | هـ | راسب | Fail | 0 | 1.0 | 0 |
 
-The F row's Arabic code is heh with a tatweel, the shape Saudi transcripts print for a fail grade. Keep the code as the document shows it, and do not read it as the Hijri-year abbreviation, which uses the same glyph (`references/language/glossary.md`). Tatweel is otherwise logos and display art only (`references/language/copywriting.md`); a verbatim document code is the exception.
-
-Graduation classification (Art. 37), lower bounds inclusive:
-
-| Classification | 5-point GPA | 4-point GPA |
-|---|---|---|
-| ممتاز / Excellent | 4.50 | 3.50 |
-| جيد جدًا / Very Good | 3.75 | 2.75 |
-| جيد / Good | 2.75 | 1.75 |
-| مقبول / Pass | 2.00 | 1.00 |
-| دون الحد الأدنى / Below the minimum | below 2.00 | below 1.00 |
-
-## Check before delivering
-
-- [ ] The city list is treated as a curated starter.
+Graduation classification (Art. 37, lower bounds inclusive): `ممتاز / Excellent` 4.50 (5-pt) / 3.50
+(4-pt); `جيد جدًا / Very Good` 3.75 / 2.75; `جيد / Good` 2.75 / 1.75; `مقبول / Pass` 2.00 / 1.00;
+`دون الحد الأدنى / Below the minimum` below 2.00 / below 1.00.
 
 ## Sources
 

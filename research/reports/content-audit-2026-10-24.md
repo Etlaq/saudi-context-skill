@@ -91,7 +91,6 @@ The raw sweep is a point-in-time inventory. Later corrections and newly added ci
 
 - [Reviewed file hashes](audit-2026-10-24/reviewed-file-hashes.json), binding the inspected working files to checkpoint `82435c4`.
 - [Source availability results](audit-2026-10-24/source-availability.json).
-- [Validator comparison harness](audit-2026-10-24/validator-parity.py). Run from the repository root with Python and Node available. Its calendar comparison requires `hijridate` 2.6.0; missing it stops that phase explicitly.
 - [Recorded comparison output](audit-2026-10-24/validator-results.txt).
 - [Signup desk walkthrough](audit-2026-10-24/signup-walkthrough.md).
 - [Birthdate desk walkthrough](audit-2026-10-24/birthdate-walkthrough.md).

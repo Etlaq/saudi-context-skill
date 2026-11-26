@@ -5,7 +5,7 @@ Home-services sign-up: phone first, address when a visit is booked, ID when a pr
 > **Pattern: adapt, don't copy.** «دبّرها» (Dabbirha), the domain `dabbirha.example` and every identifier are invented. Basis, retention and transfer rows are product decisions for counsel to confirm. Nafath, Yakeen and SPL are "designed against"; claim an integration only once it is live.
 
 **Rules applied**
-- Field shapes, attributes, dynamic input, ask late: [../localization/forms-and-fields.md](../localization/forms-and-fields.md), [../localization/fields/contact-and-address.md](../localization/fields/contact-and-address.md), [../localization/fields/identity.md](../localization/fields/identity.md)
+- Field shapes, attributes, dynamic input, ask late: [../localization/forms-and-fields.md](../localization/forms-and-fields.md), [../localization/forms-validation-and-ux.md](../localization/forms-validation-and-ux.md), [../localization/fields/contact-and-address.md](../localization/fields/contact-and-address.md), [../localization/fields/identity.md](../localization/fields/identity.md)
 - Phone + OTP login, consent before tracking: [../localization/digital-product-launch.md](../localization/digital-product-launch.md)
 - OTP message and limits: [../language/communication-defaults.md](../language/communication-defaults.md) (Transactional messaging)
 - Labels as verbal nouns, impersonal helper text, validation wording, bidi: [../localization/arabic-ui.md](../localization/arabic-ui.md)
@@ -71,7 +71,7 @@ Buttons: «متابعة» / Continue, «إعادة إرسال الرمز» / Res
 | `id.issuer_mismatch` | لم تتطابق البيانات مع سجلات الجهة المصدرة. تأكد من الرقم وأعد المحاولة. | The details didn't match the issuer's records. Check the number and try again. |
 | `network` | تعذّر الاتصال. تحقّق من الإنترنت وأعد المحاولة. | Couldn't connect. Check your internet and try again. |
 
-- `phone.*` and `id.*` keys are the ones `scripts/saudi_fields.py` returns (`phone.incomplete` is held until blur; `id.citizen_only` is unused, since residents can be providers). `otp.*`, `name.*`, `address.*`, `network` and `id.issuer_mismatch` are app or server keys.
+- `phone.*` and the shape-level `id.*` keys (`id.required`, `id.format`, `id.kind`, `id.checksum`) implement the field-validation rules in [../localization/forms-and-fields.md](../localization/forms-and-fields.md) (Dynamic inputs, Wiring), [../localization/fields/contact-and-address.md](../localization/fields/contact-and-address.md) and [../localization/fields/identity.md](../localization/fields/identity.md) (`phone.incomplete` is held until blur; `id.citizen_only` is unused, since residents can be providers). `otp.*`, `name.*`, `address.*`, `network` and `id.issuer_mismatch` are app or server keys.
 - `id.checksum` is the **de facto** Luhn check: calm wording; the user confirms and continues, and the record is flagged for issuer verification, never a hard block.
 - Remaining-attempt counts use CLDR plural keys, one full sentence per form («تبقّت محاولتان»، «تبقّت 3 محاولات»), not `${n}` in one string.
 - `{time}` is formatted in Asia/Riyadh with Western digits (`ar-SA-u-nu-latn`).

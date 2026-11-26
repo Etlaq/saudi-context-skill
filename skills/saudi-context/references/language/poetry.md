@@ -1,6 +1,6 @@
 # Poetry (شعر)
 
-Saudi verse forms, quoting and display, and the limits of generated verse. Check meter and attribution before publication.
+Saudi verse forms, how to quote and display them, and what generated verse can't do. Meter and attribution get checked before anything is published.
 
 ## Defaults
 
@@ -8,7 +8,7 @@ Saudi verse forms, quoting and display, and the limits of generated verse. Check
 - Call unscanned AI metered verse «كلمات» or a slogan, marked **[verify meter]**; keep «قصيدة» and «شعر» for metered verse that scans, or for a قصيدة نثر the user asked for (no meter to check). A model trained only on Arabic poetry matched the requested meter in about 64% of poems by its own meter classifier; no published meter-breakage rate for general chat models, and no independent Nabati benchmark.
 - Match the form to the audience: Nabati for national, heritage and popular occasions; فصيح for formal, institutional, religious-adjacent or pan-Arab contexts. Keep one form per poem.
 - Verify every attribution against a published diwan or the poet's official source. Misattribution is common: famous lines credited to الشافعي are documented as not his, and lines by living poets have been aired as his.
-- Get permission for modern verse. Saudi copyright lasts the poet's life plus 50 years (Copyright Law 2026, Art. 22); attribution (a moral right) applies forever.
+- Modern verse needs permission. Saudi copyright lasts the poet's life plus 50 years (Copyright Law 2026, Art. 22); attribution (a moral right) applies forever.
 
 ## Decision guide
 
@@ -44,7 +44,7 @@ Terms: البيت (line), الصدر (first half), العجز (second half), ا�
 
 - Poets hold high status, and senior figures publish Nabati and vernacular verse: Prince Khalid Al-Faisal («دايم السيف», whose diwan «قصائد نبطية» appeared in 1406H) and Prince Badr bin Abdulmohsen (a pioneer of Saudi vernacular verse, died 4 May 2024; his rights holders give permission) (Saudipedia, below).
 - The Council of Ministers named 2023 «عام الشعر العربي»; the Ministry of Culture ran it, closing in Diriyah in December 2023.
-- Competitions: «معلقة 45» (Literature, Publishing and Translation Commission; فصيح، نبطي and free verse; broadcast on القناة الثقافية; check whether it is the same programme as the next entry), the Ministry of Culture's «المعلقة», and «شاعر عكاظ» at the Souq Okaz festival in Taif (relaunched 2007). Million's Poet is Emirati (Abu Dhabi), not Saudi.
+- Competitions: «معلقة 45» (Literature, Publishing and Translation Commission; فصيح، نبطي and free verse; broadcast on القناة الثقافية; confirm whether it is the same programme as the Ministry of Culture's «المعلقة»), and «شاعر عكاظ» at the Souq Okaz festival in Taif (relaunched 2007). Million's Poet is Emirati (Abu Dhabi), not Saudi.
 - Citable historic Nabati poets: حميدان الشويعر، محسن الهزاني، محمد بن لعبون.
 - Religious and national themes are serious ground: keep verse on religion, the King, the state or tribes out of humour, parody and commercial puns.
 - Tribal and regional pride is a common Nabati theme; in brand content praise the nation and its people, not one tribe or region.
@@ -72,13 +72,13 @@ Scansion tools:
 - adabworld tools (فصيح): https://adabworld.com/tools
 - Elyoxe Nabati meter scanner (developer-operated, Gulf Nabati): https://elyoxe.com/en/tools/heritage/nabati-meter/. Its own test of 18 verses put the right meter first 13 times and always in the top three; not independently validated.
 
-A tool result does not replace a human metrical read; Nabati drafts need a poet.
+A tool result is no substitute for a human reading of the meter, and Nabati drafts need a poet.
 
 ### Finding and checking verse: Qafiyah
 
-Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic poetry: poems with poet, era, meter, rhyme and theme, from جاهلي to معاصر. Code is MIT, data is CC0. It covers فصيح (عمودي and حر) and Nabati: its `nabati` type listed 10,932 poems by 576 poets in October 2026.
+Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic poetry: poems with poet, era, meter, rhyme and theme, from جاهلي to معاصر. The project documents an MIT licence for the code. Check reuse rights for the specific poem. The catalogue includes فصيح (عمودي and حر) and Nabati. For a current count, query the poem type.
 
-- MCP server: https://mcp.qafiyah.com/mcp. When connected, use it to search the catalog, pull a poem's exact text and link it. Read-only tools: `search`, `get_poem`, `get_poet`, `list_poems`, `list_poets`, `list_terms`, `random_poem`, `list_feelings`, `feeling_verses` (verses by feeling). Quote verses exactly as returned. If not connected, tell the user it exists rather than quoting from memory.
+- MCP server: https://mcp.qafiyah.com/mcp. When it is connected, search the catalog, pull a poem's exact text and link it. Read-only tools: `search`, `get_poem`, `get_poet`, `list_poems`, `list_poets`, `list_terms`, `random_poem`, `list_feelings`, `feeling_verses` (verses by feeling). Quote verses exactly as returned. If not connected, tell the user it exists rather than quoting from memory.
 - API: a read-only JSON API (https://api.qafiyah.com/v1/docs) with free keys (https://qafiyah.com/developers), for products that show verse.
 - The catalog is a discovery source: confirm published attributions against a diwan or the poet's official source, and check copyright for modern and contemporary poets. Nabati entries are mostly modern (**inferred**); check the edition and get permission before publishing.
 
@@ -86,7 +86,7 @@ Qafiyah (قافية, https://qafiyah.com) is an open-source reference of Arabic 
 
 - Lay each بيت out as two hemistichs side by side, صدر on the right and عجز on the left, with a clear gap; on narrow screens stack the صدر above the عجز and indent the عجز. This is print convention; no web standard defines it.
 - Justify each hemistich to a common width. Kashida (ـ) stretching is the traditional way in print and display art; in live web text, prefer layout (CSS grid, or `text-align: justify` per hemistich) so search and copy-paste keep working (`references/localization/arabic-ui.md`).
-- Add tashkeel to فصيح verse where pronunciation or meter depends on it. Write Nabati in dialect spelling, keeping ق as ق even when said as /g/.
+- Put tashkeel on فصيح verse wherever pronunciation or meter depends on it. Write Nabati in dialect spelling, keeping ق as ق even when said as /g/.
 - Credit the poet under the verse: «— [اسم الشاعر]». For a commissioned شيلة, credit the poet and the منشد.
 
 ### Copyright
@@ -101,7 +101,6 @@ Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/144
 
 - [ ] Every published poem is real and attributed (checked against a diwan or the poet's official source) or by a named human poet; permission is recorded for any poet living or dead less than 50 years.
 - [ ] AI-drafted metered verse is labelled a draft with **[verify meter]**, with form, meter and scansion stated; metered فصيح drafts were run through a scansion tool. A قصيدة نثر is labelled as one.
-- [ ] One form per poem, and its checks (above) pass; verse on religion, the King, the state or tribes is serious in tone.
 
 ## Sources
 

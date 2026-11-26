@@ -1,0 +1,15 @@
+# Sources: Employment rights and domestic workers
+
+Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+
+Citations for `references/business/employment-rights-and-domestic-workers.md`. Open only to verify or cite a claim. Full claim register: [claims](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/employment-rights-and-domestic-workers/claims.md) (reader returned no page).
+
+- **Labor Law (نظام العمل)** — Royal Decree M/51 (23/08/1426H) as amended through Royal Decree M/44 (08/02/1446H), PDF published Nov 2025 by HRSD (fetched 2026-11-26): https://www.hrsd.gov.sa/sites/default/files/2025-11/labor-law.pdf
+- **HRSD Domestic Workers Rights & Duties Booklet (2nd ed.)** — «حقوق وواجبات أصحاب العمل والعمالة المنزلية», quoting Domestic Workers Regulation (`لائحة العمالة المنزلية ومن في حكمهم`, Ministerial Decision 40676 of 17/03/1445H), PDF published Mar 2025 (fetched 2026-11-26): https://www.hrsd.gov.sa/sites/default/files/2025-03/%D8%AD%D9%82%D9%88%D9%82%20%D9%88%D9%88%D8%A7%D8%AC%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%20%D9%88%D8%B5%D8%A7%D8%AD%D8%A8%20%D8%A7%D9%84%D8%B9%D9%85%D9%84.pdf
+- **HRSD Domestic Workers Leave & Rest (English)** — Arts. 11–13 (authored 2023-09-20, fetched 2026-11-26): https://www.hrsd.gov.sa/en/knowledge-centre/articles/levacation
+- **Musaned FAQs** — contract authentication, domestic-worker salary initiative, complaint channels and 19911 (fetched 2026-11-26): https://musaned.gov.sa/ar/faqs
+- **Secondary-only items** (from search summaries; primary pages not fetched directly due to portal blocking or SPA routing): Mudad WPS compliance thresholds and Musaned service turnaround times. **Verify** them on the live service before advising a worker.
+
+- [HRSD Domestic Workers Regulation](https://www.hrsd.gov.sa/sites/default/files/2023-10/Domestic%20Workers%20List%20and%20Those%20in%20Their%20Jurisdiction.pdf), Arts. 5–6, 9–15 and 22–23. HRSD also publishes the [amendment commencement date](https://www.hrsd.gov.sa/en/media-center/news/وزارة-الموارد-البشرية-والتنمية-الاجتماعية-تعلن-عن-بدء-سريان-تعديلات-نظام-العمل) and the [Friendly Settlement service terms](https://www.hrsd.gov.sa/en/ministry-services/services/269970).
+
+- HRSD [domestic-worker dispute procedure, Decision 147622](https://prod.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/القواعد-والإجراءات-المنظمة-لتسوية-خلافات-العمالة) (HTTP 502), issued 2 May 2026.

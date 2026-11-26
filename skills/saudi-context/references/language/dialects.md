@@ -1,18 +1,16 @@
 # Saudi Arabic: registers and dialects
 
-Speech varies within cities, families and generations. Choose a register for the audience and channel.
+Speech varies within cities, families and generations, so pick the register from the audience and the channel.
 
 ## Defaults
 
-- Use Saudi administrative MSA for official, legal and binding text.
-- Use plain MSA for help, bank messages and verification codes.
-- Use verbal nouns for UI labels, such as «متابعة». Match conversational copy to the brand.
-- Use widely understood Saudi wording for a national conversational brief.
-- Use regional speech when someone familiar with that community writes or reviews it.
+- Official, legal and binding text takes Saudi administrative MSA; help, bank messages and verification codes take plain MSA.
+- UI labels use verbal nouns such as «متابعة». Match conversational copy to the brand.
+- National conversational briefs take widely understood Saudi wording; regional speech needs someone familiar with that community to write or review it.
 - Keep one register per sentence. A button can use a different register from a headline.
-- Use neutral labels. Match gender and number to the person or group addressed.
-- Use «نظام» in Saudi statute titles as issued, «جوال» for mobile and «الهوية الوطنية» or «هوية مقيم» as applicable.
-- Keep [verify] on customer-facing Arabic awaiting native review.
+- Keep labels gender-neutral. Where a noun or verb must agree, match the gender and number of the person or group addressed.
+- Write «نظام» in Saudi statute titles as issued, «جوال» for mobile, and «الهوية الوطنية» or «هوية مقيم» depending on the holder.
+- Keep [verify] on customer-facing Arabic awaiting native review, and record whether local review is complete.
 
 ## Decision guide
 
@@ -25,7 +23,7 @@ Speech varies within cities, families and generations. Choose a register for the
 
 ### Saudi official written style
 
-Official Saudi writing is standard MSA in grammar and spelling. What makes it read as Saudi (not Egyptian, Levantine or Emirati MSA) is its administrative formulae and terms, such as «إفادة»، «المشفوعات»، «حيال»، «ما يلزم».
+Official Saudi writing is standard MSA in grammar and spelling. It reads as Saudi (not Egyptian, Levantine or Emirati MSA) because of its administrative formulae and terms, such as «إفادة»، «المشفوعات»، «حيال»، «ما يلزم».
 
 #### Official letter skeleton (خطاب رسمي)
 Follow the issuing body's own template where one exists.
@@ -51,9 +49,9 @@ Follow the issuing body's own template where one exists.
                                          [الاسم]
                                          [التوقيع]
 ```
-- Use the title-based pronoun throughout («سعادتكم»، «معاليكم»، «سموكم»), not a bare «أنتم».
+- Address the recipient by the title-based pronoun throughout («سعادتكم»، «معاليكم»، «سموكم»). A bare «أنتم» is wrong here.
 - The institution usually speaks in the first-person plural («نفيدكم»).
-- Follow the office template for punctuation. A single full stop is sufficient in the closing.
+- Punctuation follows the office template; a single full stop is enough in the closing.
 - Dates: follow the issuing body's template. Traditionally Hijri first, then «الموافق» and Gregorian; many bodies now lead with Gregorian. Generate Hijri dates in code (`references/core/calendar-time.md`). Keep digits consistent within a document.
 
 #### Standard formulae
@@ -80,17 +78,17 @@ Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُ�
 | Others (formal) | «الأستاذ/ة»، «الدكتور/ة»، «المهندس/ة» | «المحترم/ة» |
 | Organisation | «السادة في [اسم الجهة]» | «المحترمون» when used in a heading |
 
-Use the recipient's current official listing. For a deputy or ambassador, confirm rank and the office's own form of address. Match «المحترم» or «المحترمة» and any prayer formula to the recipient and the office template.
+Take the title from the recipient's current official listing. For a deputy or an ambassador, confirm the rank and the office's own form of address. «المحترم» or «المحترمة» and any prayer formula follow the recipient and the office template.
 
 #### Personal names in address
 Four-part name structure: `references/localization/fields/identity.md`; title plus name, no «حضرتك»: `references/language/communication-defaults.md`. All **inferred**: women professionals take the same titles (الأستاذة، الدكتورة، المهندسة); mirror a kunya («أبو فلان») only when the customer uses it, never assign or guess one; never infer tribe from «آل» or a family name.
 
 ### Widely understood Saudi conversational Arabic
 
-For a national conversational brief, use widely understood urban Saudi wording and don't imitate a regional accent. Campaigns and service channels often sound Najdi, but institutions also use MSA and other registers. "Neutral Saudi spoken Arabic" is **product default**, not a codified linguistic category; the client's voice guide and local reviewer win. Saudi bodies sometimes publish in dialect themselves (NCVC's «دليل الكشتة»): attested usage, not a standard.
-- Use: future «بـ» («بنرسل لك»), «أبغى/تبغى» or «أبي/تبي» (both Saudi; a vendor pairs «تبي» with Riyadh and «تبغى» with Jeddah, **secondary-only**; pick one per brand and keep it), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر» / «أبشري»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك». "We": «حنّا» sounds Najdi, «إحنا» Hijazi or urban; pick one per brand or drop the pronoun («بالخدمة»، «موجودين لك»).
+For a national conversational brief, write widely understood urban Saudi wording and skip regional accent. Campaigns and service channels often sound Najdi, but institutions also use MSA and other registers. "Neutral Saudi spoken Arabic" is **product default**, not a codified linguistic category; the client's voice guide and local reviewer win. Saudi bodies sometimes publish in dialect themselves (NCVC's «دليل الكشتة»): attested usage, not a standard.
+- Safe forms: future «بـ» («بنرسل لك»), «أبغى/تبغى» or «أبي/تبي» (both Saudi; a vendor pairs «تبي» with Riyadh and «تبغى» with Jeddah, **secondary-only**; pick one per brand and stay with it), «وش»، «ليش»، «وين»، «الحين»، «مرّة» (very), negation «ما» (verbs) and «مو» (nouns/adjectives), service phrases «أبشر» / «أبشري»، «حيّاك الله»، «يعطيك العافية»، «ولا يهمك». "We": «حنّا» sounds Najdi, «إحنا» Hijazi or urban; pick one per brand or drop the pronoun («بالخدمة»، «موجودين لك»).
 - Replace with the forms above: kaskasa spellings («عليتس»), heavy Bedouin or local slang, «گ/ڨ» for ق (write ق), «أنتو» in formal channels.
-- Write shared words in familiar Arabic spelling. «مرّة» can mean “very” or “once”. Context distinguishes the meanings.
+- Spell shared words the familiar way. «مرّة» can mean “very” or “once”; context tells them apart.
 
 Service examples awaiting native review:
 
@@ -99,15 +97,15 @@ Service examples awaiting native review:
 - «طلبك انقبل. بنبلغك إذا طلع للتوصيل.» [verify]
 - «يعطيك العافية على صبرك. انحلّت المشكلة. إذا احتجت شي ثاني، تواصل معنا.» [verify]
 
-Use plain MSA for bank alerts and government transactions.
+Bank alerts and government transactions stay in plain MSA.
 
-### Regional dialects (orientation only)
+### Regional dialects
 
-- Najdi (Riyadh, Qassim, Ha'il and several Bedouin varieties): one influence on the national conversational default used here. Don't read social status into a speaker's dialect.
+- Najdi (Riyadh, Qassim, Ha'il and several Bedouin varieties): one influence on the national conversational default used here. Do not read social status into a speaker's dialect.
 - In urban Hijazi conversation, forms such as «إيش»، «فين» and «دحين» can be natural. «حنرسل لك» means “we'll send to you”. Shared words with Egyptian Arabic do not establish an Egyptian voice. [verify]
 - Eastern Province speech varies within Al-Ahsa, Qatif and the Dammam area. A Gulf-shared word can be local to a speaker. Check the whole performance with a reviewer from the intended community. [verify]
-- Jazan, Asir, Al-Bahah and Najran have distinct local varieties. A description of one community's sounds is insufficient for dialogue elsewhere. Keep local lines [verify].
-- Hail, Tabuk, Al-Jawf, Northern Borders and AlUla also need place-specific review. For a broad audience use plain MSA or familiar Saudi conversational wording. Keep proposed regional forms [verify].
+- Jazan, Asir, Al-Bahah and Najran have distinct local varieties. One community's sounds do not carry over to dialogue elsewhere. Keep local lines [verify].
+- Hail, Tabuk, Al-Jawf, Northern Borders and AlUla also need place-specific review. For a broad audience, plain MSA or familiar Saudi conversational wording works. Keep proposed regional forms [verify].
 
 #### High-value vocabulary
 Common, well-attested usage; regional forms outside the table vary by speaker.
@@ -132,16 +130,12 @@ The same message in three registers ("Your request has been approved"):
 - Plain MSA (app/SMS): «تمّت الموافقة على طلبك.»
 - Saudi conversational service reply «طلبك انقبل.» [verify]
 
-Record whether local review is complete. Keep unresolved lines marked [verify].
-
 ## Check before delivering
 
 - [ ] Check for Egyptian «عايز» or «دلوقتي», Levantine «شو» or «هلّق», and Emirati «شحالك» when the brief calls for Saudi speech.
-- [ ] Assess shared forms in context. «شلون» occurs in Saudi varieties. Check voice-over by listening with a local reviewer.
-- [ ] Register: Saudi terms from Defaults in documents; legal, financial and official text MSA throughout; each sentence holds one register.
-- [ ] Use an idiomatic greeting, such as «أهلًا يا أحمد» or «حيّاك الله يا أحمد», when the channel calls for one. [verify]
+- [ ] Judge shared forms in context; «شلون» occurs in Saudi varieties. For voice-over, listen with a local reviewer.
+- [ ] Where the channel calls for a greeting, use an idiomatic one such as «أهلًا يا أحمد» or «حيّاك الله يا أحمد». [verify]
 - [ ] Honorifics: one title and one suffix per recipient; royal and ministerial titles confirmed. Gender: one per message, neutral nouns where they work.
-- [ ] Greetings fit the channel. Everyday courtesies such as «حيّاك الله» can suit service conversations.
 
 ## Sources
 

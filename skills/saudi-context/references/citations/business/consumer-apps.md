@@ -1,5 +1,7 @@
 # Sources: Consumer apps and platforms (KSA)
 
+Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+
 Citations for `references/business/consumer-apps.md`. Open only to verify or cite a claim.
 
 Check each app's own website and its Saudi App Store or Google Play listing; for banks and wallets, SAMA's licensed-entities list; for government apps, `references/core/government-directory.md`.
@@ -12,7 +14,7 @@ Check each app's own website and its Saudi App Store or Google Play listing; for
 - SAMA: barq licence: https://www.sama.gov.sa/en-us/mediacenter/news/pages/news-1009.aspx ; STC Bank operations: https://sama.gov.sa/ar-sa/MediaCenter/News/Pages/news-1071.aspx ; D360: https://sama.gov.sa/en-US/MediaCenter/News/pages/news-1061.aspx ; Vision Bank: https://www.sama.gov.sa/en-us/mediacenter/news/pages/news-1102.aspx ; licensed banks (incl. EZ Bank): https://www.sama.gov.sa/en-us/supervision/licenseentities/pages/licensedbanks.aspx
 - Careem: e& sale to Uber: https://www.eand.com/content/dam/eand/assets/docs/latest-announcements/2026/eand-successfully-completes-the-sale-take-in-careem-technologies-to-uber-en.pdf ; KSA ride terms: https://www.careem.com/en-AE/user-terms-ksa-rides/
 - Operator pages: Keeta https://www.keeta-global.com/SA/en ; HungerStation sole ownership https://www.deliveryhero.com/newsroom/delivery-hero-takes-sole-ownership-of-hungerstation/ ; Ninja https://ananinja.com/sa/en/faq ; Nana https://nana.sa/terms ; Jeeny https://www.jeeny.me/en/terms-of-service ; Bolt https://bolt.eu/en-sa/legal/rides/tnc-drivers/ ; Almosafer https://corporate.almosafer.com/en/about-us ; Wego https://company.wego.com/terms-of-service/ ; Aqar https://sa.aqar.fm ; Bayut https://www.bayut.sa/terms.html
-- Riyadh Air ticket sales and 10 Jun 2026 launch announcement (SPA, 8 Jun 2026): https://www.spa.gov.sa/en/N2608291 ; provider ticket sales: https://www.riyadhair.com/en/media-hub/riyadh-air-ticket-sales-to-five-destinations ; live disruption advisory (25 Oct 2026): https://www.riyadhair.com/en/travel-update ; first flight (Arab News, secondary): https://www.arabnews.com/saudi-arabia/riyadh-air-opens-new-chapter-with-maiden-boeing-787-9-flight-to-london-2646713
-- Jadarat, HRDF: https://www.hrdf.org.sa/products-and-services/programs/individuals/other/jadarat/
+- Riyadh Air ticket sales and 10 Jun 2026 launch announcement (SPA, 8 Jun 2026): https://www.spa.gov.sa/en/N2608291 (no readable page text) ; provider ticket sales: https://www.riyadhair.com/en-sa/media-hub/riyadh-air-ticket-sales-to-five-destinations ; live disruption advisory (checked 27 Nov 2026, changes frequently): https://www.riyadhair.com/en/travel-update (no readable page text) ; first flight (Arab News, secondary): https://www.arabnews.com/saudi-arabia/riyadh-air-opens-new-chapter-with-maiden-boeing-787-9-flight-to-london-2646713
+- Jadarat, HRDF: https://www.hrdf.org.sa/products-and-services/programs/individuals/other/jadarat/ (HTTP 403)
 - Freelance platform, HRSD: https://www.freelance.sa/
 - SAMA licensed entities: https://www.sama.gov.sa/en-US/Supervision/LicenseEntities/Pages/default.aspx; sandbox fintechs: https://www.sama.gov.sa/en-US/Supervision/SandBox/Pages/Permitted-Fintechs.aspx

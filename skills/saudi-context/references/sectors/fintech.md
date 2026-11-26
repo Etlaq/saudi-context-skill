@@ -1,6 +1,6 @@
 # Sector: Fintech (KSA)
 
-Regulators and licences for payments, BNPL, consumer and SME finance, open banking, investment and crowdfunding. Payment UX and PSP roles: `references/business/sales-ecommerce.md`. Ad licensing: `references/business/marketing.md`. Hosting: `references/compliance/data-protection.md`. Nafath: `references/localization/digital-product-launch.md`. Consumer wallets, banks and BNPL brands: `references/business/consumer-apps.md`.
+Regulators and licences for payments, BNPL, consumer and SME finance, open banking, investment and crowdfunding. Payment UX and PSP roles: `references/business/sales-ecommerce.md`. Ad licensing: `references/business/marketing-channels-and-compliance.md`. Hosting: `references/compliance/data-protection.md`. Nafath: `references/localization/digital-product-launch.md`. Consumer wallets, banks and BNPL brands: `references/business/consumer-apps.md`.
 
 ## Defaults
 
@@ -25,7 +25,7 @@ Regulators and licences for payments, BNPL, consumer and SME finance, open banki
 
 Checkout through a licensed PSP differs from operating a payment service. Check the product's activity; PSP roles and payment states: `references/business/sales-ecommerce.md`, Payment states.
 
-Ask the client's licence status before writing copy or designing onboarding and hosting. For Islamic finance, the Shariah committee approves terms and, for banks, ads.
+Ask the client's licence status before writing copy or designing onboarding and hosting; confirm the entity on SAMA's or the CMA's official register. For Islamic finance, the Shariah committee approves terms and, for banks, ads.
 
 ## Core knowledge
 
@@ -37,7 +37,7 @@ Ask the client's licence status before writing copy or designing onboarding and 
 ### Open banking
 - SAMA's Open Banking Framework released account information (release 1) in Nov 2022. Release 2, payment initiation, was announced 2 Sep 2024 (**verify**).
 - An Open Banking Lab offers conformance testing (openbanking.sama.gov.sa).
-- SAMA announced account-information-service licences for Lean and Neotek on 26 Mar 2026 after sandbox testing (**verify**). Tatbiq Darahem/Drahim (May) and Malaa (Jul, AIS) remain **secondary-only** here. Live PIS was not confirmed (**unverified**). Don't promise "pay from your bank account" until the provider's licence covers PIS.
+- SAMA announced account-information-service licences for Lean and Neotek on 26 Mar 2026 after sandbox testing (**verify**). SAMA announced AIS licences for Tatbiq Darahem on 10 May and Malaa on 22 July 2026. Live PIS was not confirmed (**unverified**). Don't promise "pay from your bank account" until the provider's licence covers PIS.
 
 ### BNPL (SAMA)
 - Rules Regulating BNPL Companies (circular 17 Dec 2023, in force). BNPL means financing with no term cost to the consumer. The provider is a SAMA-licensed joint-stock company.
@@ -45,7 +45,7 @@ Ask the client's licence status before writing copy or designing onboarding and 
 - Check credit with consent and report to a licensed credit bureau. Get pop-up consents and a clear signed contract first. Only delay penalties and collection fees are allowed, and certain administrative fees were suspended in 1446H (**verify**).
 - Saudization: 50% Saudi at launch, rising 5 points a year to 75% (**verify**).
 - Counter-Fraud Fundamental Requirements set BNPL controls effective 13 Apr 2026 (**secondary-only**, from a search of the Rulebook).
-- Tabby Finance licensed 11 Oct 2025; Tamara licensed 2025 (**secondary-only**). Confirm any provider on SAMA's licensed-entities list.
+- SAMA lists Tabby Finance and Tamara Finance. Check the activity authorised for the named legal entity in the live finance register (**verify**).
 
 ### Finance advertising and disclosure (SAMA)
 - Rules for Advertising Products and Services Provided by Financial Institutions (circular 44064343, 5 Mar 2023):
@@ -59,17 +59,17 @@ Ask the client's licence status before writing copy or designing onboarding and 
   - The institution answers for third-party channels.
 - Consumer Financing Regulations Art. 17 (2014): creditor name, logo and contact details on the ad; APR, not term cost; no false claims.
 - APR calculation rules (2023) apply to banks and retail finance companies. Fees, insurance and VAT go into the APR, calculated with SAMA's APR calculator.
-- Influencers also need Mawthooq (`references/business/marketing.md`). Whether a creator promoting a finance product counts as the institution's "third party" is **inferred**.
+- Influencers also need Mawthooq (`references/business/marketing-channels-and-compliance.md`). Whether a creator promoting a finance product counts as the institution's "third party" is **inferred**.
 
 ### Crowdfunding and investment
-- Debt crowdfunding (SAMA), rules of 1 Dec 2021 (**verify**): capital SAR 5m, lending up to 40× capital and reserves and SAR 7.5m per MSME, no consumer lending, investor money in a segregated collection account, no cash.
+- Debt crowdfunding (SAMA), rules of 1 Dec 2021 (**verify**): capital SAR 5m, outstanding finance up to 40× capital and reserves unless SAMA gives written non-objection. The SAR 7.5m per-MSME limit has exceptions for licensed real-estate developers or with written SAMA non-objection, no consumer lending, investor money in a segregated collection account, no cash.
 - Equity crowdfunding (CMA): a 2022 amendment to the Capital Market Institutions Regulations lets authorised "arranging" firms run platforms (**secondary-only**).
 - Robo-advice (CMA announcement, 5 Mar 2026): providers need a Managing Investments or Managing Investments and Operating Funds licence; notify strategies and changes to CMA before making them available, test algorithms at least 10 days before client access and show performance net of actual expenses (**verify**).
 - Crowdfunding of debt instruments and sukuk moved from the FinTech Lab into the CMA arranging licence in Sep 2025 (CMA_N_3862, **verify**).
 - CMA FinTech Experimental Permit: the route for models outside the licences above. A permit holder must complete "commencement of business" requirements before going live (CMA announcements, 2025).
 
 ### Identity, AML and KYC
-- Nafath biometric check for remote relationships: SAMA circular 44037856 (26 Nov 2022, in force). Its deadline was 31 Jan 2023, and a 2023 notice repeats the ban (**verify**). Integration claims follow `references/core/sources.md`.
+- Nafath biometric check for remote relationships: SAMA circular 44037856 (26 Nov 2022, in force). Its deadline was 31 Jan 2023, and a 2023 notice repeats the ban (**verify**). Describe Nafath or Yaqeen as integrated only when live (`references/core/sources.md`).
 - Yaqeen (يقين) is Elm's electronic ID-verification service against National Information Center data. SAMA allowed it from 2015, with the customer's prior consent and no fee to the customer. The circular's current status is unstated (**verify**).
 - Restrict new remote accounts (lower limits, for example) until the customer is validated. Verify identity before or during onboarding; deferral is a low-risk exception only (SAMA due-diligence rules, **verify**).
 - Counter-fraud rules require trusted-party phone-ownership checks and multi-factor authentication beyond SMS OTP (**secondary-only**, from a search of the Rulebook).
@@ -79,16 +79,6 @@ Ask the client's licence status before writing copy or designing onboarding and 
 - Islamic windows of conventional banks: the same framework (Art. 17, enforced from 1 Jan 2023) requires Sharia-compliant assets and funding kept apart from the rest, with separate accounts, monthly separate financial statements and an annual internal audit. This is segregation, not blanket AAOIFI adoption.
 - Finance companies: Shariah Governance Instructions (in force 1 Jan 2022). A 2–5-member committee approves product terms and contracts; marketing materials are not named. Applies to the listed lending types (**verify**).
 - Use «متوافق مع أحكام الشريعة» only with committee approval; an unsupported claim is inferred to mislead under advertising rules.
-
-## Check before delivering
-
-- [ ] Regulator and licence type named; "licensed by SAMA/CMA" appears only for entities on the official list.
-- [ ] Finance ads: APR and term, in Arabic, with the supervision statement; no term-cost rate in place of the APR.
-- [ ] BNPL copy shows no consumer fee beyond permitted late or collection charges; instalments ≤ 12; consent pop-ups present.
-- [ ] Remote onboarding uses Nafath biometric; SMS OTP is not the only factor; Yaqeen or Nafath described as integrated only when it is live.
-- [ ] Hosting plan noted; public or hybrid cloud use needs SAMA approval (`references/compliance/data-protection.md`; providers: `references/localization/cloud-and-ai-providers.md`).
-- [ ] Islamic-product names and claims cleared by the Shariah committee; profit wording, not interest.
-- [ ] Every capital, cap, fee and date carries **verify**; open-banking PIS status rechecked.
 
 ## Sources
 

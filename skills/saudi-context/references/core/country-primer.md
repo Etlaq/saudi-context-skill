@@ -1,154 +1,123 @@
 # Country primer
 
-Use Saudi history, government, geography and national symbols to avoid generic "Gulf" or pre-2017 assumptions.
-
-Review history, geography, climate and government structure yearly. Check officeholders, the currency peg, electrical standards, emergency numbers and giga-project status when they matter. Population figures belong to the culture files and change with GASTAT releases.
+History, government, geography and national symbols, so copy and specs avoid generic "Gulf" or pre-2017 assumptions.
 
 ## Defaults
 
 1. Use Saudi sources for dress, terms and public practice.
 2. Riyadh is the capital. Jeddah is a major Red Sea port.
 3. Use `references/localization/fields/lists.md` for administrative names and codes.
-4. Use office titles in standing copy. Check current appointments with the issuing authority.
+4. Use office titles in standing copy; check current appointments with the issuing authority.
 5. Keep history factual and distinguish Founding Day from National Day.
-6. Establish the audience's language and needs. Residents have different nationalities and religions.
-7. Tourism, concerts, women driving and mixed workplaces are part of contemporary Saudi life.
+6. Identify the audience and language; residents span many nationalities and religions.
+7. Tourism, concerts, women driving and workplaces with joint or separate arrangements all exist and vary by owner and place. Rules on religion, royals, the flag and public decency apply.
 
 ## Decision guide
 
 | The task | Do this |
 |---|---|
-| "About Saudi Arabia" page, pitch deck background, explainer | Use the timeline and structure below; cite official sources; stay brief and neutral |
-| A form or dataset with regions or cities | Use the IDs in `references/localization/fields/lists.md`; place descriptions below |
-| Scheduling outdoor work, events, deliveries or shoots | Check the season and climate notes below and the summer work ban in `references/business/operations.md` |
-| Selling hardware or appliances | 230 V, 60 Hz, Type G plugs (Electricity row below); check the product's SASO conformity rules before writing specs |
-| National Day, Founding Day or Flag Day content | Dates in `references/core/calendar-time.md`; framing in `references/language/copywriting.md`; flag and emblem rules in `references/business/business-culture.md` |
-| Travel, pilgrim or holy-city content | Entry rules and seasons in `references/sectors/tourism-hospitality.md` |
-| A question on how laws are made | `references/compliance/legal-system.md` |
+| "About Saudi Arabia" page, pitch deck, explainer | Use the timeline and structure below; cite official sources; stay brief and neutral. Investor slides need a date and cited authority on population, exchange-rate and project figures. |
+| Form or dataset with regions or cities | Use the IDs in `references/localization/fields/lists.md`; place descriptions below |
+| Outdoor work, events, deliveries or shoots | Check season/climate below and the summer work ban in `references/business/hr-and-workforce.md` |
+| Selling hardware or appliances | 230 V, 60 Hz, Type G plugs (below); check SASO conformity rules before writing specs |
+| National Day, Founding Day or Flag Day content | Dates: `references/core/calendar-time.md`; framing: `references/language/copywriting.md`; flag/emblem rules: `references/business/imagery-and-taboos.md` |
+| Travel, pilgrim or holy-city content | Entry rules and seasons: `references/sectors/tourism-hospitality.md` |
+| How laws are made | `references/compliance/legal-system.md` |
 
 ## Core knowledge
 
 ### History: a short timeline
 
-Dates are **general knowledge** unless marked. Check the citations (`references/citations/core/country-primer.md`).
+Dates are **general knowledge** unless marked (`references/citations/core/country-primer.md`).
 
 | Year | Event |
 |---|---|
 | 1727 | Imam Muhammad bin Saud founds the first Saudi state in Diriyah, outside today's Riyadh. Founding Day (22 Feb) marks this |
-| 1818 | The first state ends when an Ottoman-Egyptian campaign takes Diriyah |
-| 1824 | Imam Turki bin Abdullah founds the second Saudi state, with Riyadh as its seat; it ends in 1891 |
-| 1902 | Abdulaziz bin Abdulrahman Al Saud (Ibn Saud) recovers Riyadh and begins the unification campaigns |
-| 1932, 23 Sep | The Kingdom of Saudi Arabia is proclaimed, joining the Hijaz and Najd and their dependencies. National Day marks this |
+| 1818 | First state ends when an Ottoman-Egyptian campaign takes Diriyah |
+| 1824 | Imam Turki bin Abdullah founds the second Saudi state, seated in Riyadh; ends in 1891 |
+| 1902 | Abdulaziz bin Abdulrahman Al Saud (Ibn Saud) recovers Riyadh and begins unification campaigns |
+| 1932, 23 Sep | Kingdom of Saudi Arabia proclaimed, joining Hijaz, Najd and dependencies. National Day marks this |
 | 1937, 11 Mar | King Abdulaziz approves the current flag design; Flag Day marks this (saudiflag.sa) |
-| 1938 | Commercial oil is found at Dammam No. 7, Dhahran |
-| 1992 | The Basic Law of Governance and the Shura Council Law are issued (details: `references/compliance/legal-system.md`). The Law of Regions is issued in the same year; it is not covered in that file, so check the gazette before relying on it |
+| 1938 | Commercial oil found at Dammam No. 7, Dhahran |
+| 1992 | Basic Law of Governance and Shura Council Law issued (`references/compliance/legal-system.md`). Law of Regions issued same year (not covered there; check gazette before relying on it) |
 | 2016, 25 Apr | Vision 2030 launched (official Vision achievements booklet) |
-| 2017–2019 | Social reforms: cinemas, women driving, eased guardianship travel rules (dates and labels: `references/business/cultural-differences.md`) |
+| 2017–2019 | Rule changes: cinemas, women's driving licences, adult passport and travel rules (`references/business/cultural-differences.md`) |
 
-Kings in order: Abdulaziz (1932–1953), Saud (1953–1964), Faisal (1964–1975), Khalid (1975–1982), Fahd (1982–2005), Abdullah (2005–2015), Salman (2015–, as of Oct 2026). Fahd adopted the title «خادم الحرمين الشريفين» (Custodian of the Two Holy Mosques) in 1986, and it has been used since. Honorifics in letters: `references/language/dialects.md`.
+Kings: Abdulaziz (1932–1953), Saud (1953–1964), Faisal (1964–1975), Khalid (1975–1982), Fahd (1982–2005), Abdullah (2005–2015), Salman (2015–, as of Oct 2026). Fahd adopted «خادم الحرمين الشريفين» (Custodian of the Two Holy Mosques) in 1986. Honorifics: `references/language/dialects.md`.
 
 ### Government structure
 
-- **The King** is head of state. Basic Law arts. 44 and 46 describe the powers of the state, the King as their point of reference and the independence of the judiciary.
-- **The Crown Prince** («ولي العهد») is the designated successor. Royal Order A/61 of 1/3/1444H (27 Sept 2022) named the Crown Prince **Prime Minister** («رئيس مجلس الوزراء»), as an exception to Basic Law art. 56 and the relevant Cabinet Law provisions. The King chairs Cabinet sessions he attends. Check the current officeholder on SPA (**verify**).
-- **The Council of Ministers** («مجلس الوزراء») sets policy, approves laws article by article and runs the ministries. Two councils sit under it for economy and for security; ministries and authorities: `references/core/government-directory.md`.
-- **The Shura Council** («مجلس الشورى») is appointed by the King to study draft laws and propose amendments. It cannot pass laws alone. There is no elected national legislature (**general knowledge**).
-- **The Basic Law of Governance** («النظام الأساسي للحكم», 1992) is the constitutional text; the Quran and Sunnah are the constitution. Articles and the law-making ladder: `references/compliance/legal-system.md`.
-- **Regions**: each of the 13 regions has an emir («أمير المنطقة»), appointed by royal order, with a regional council. Governorates («محافظات») and centres sit under the region.
-- **Cities**: municipal services, permits and building rules run through amanat («أمانة»; for example «أمانة منطقة الرياض», «أمانة محافظة جدة») and smaller municipalities («بلديات»), under the Ministry of Municipalities and Housing (MOMAH) and its Balady platform (`references/core/government-directory.md`).
+- **The King** is head of state. Basic Law arts. 44 and 46 set out state powers, the King as reference point and judicial independence.
+- **The Crown Prince** («ولي العهد») is designated successor. Royal Order A/61 of 1/3/1444H (27 Sept 2022) named the Crown Prince **Prime Minister** («رئيس مجلس الوزراء»), as an exception to Basic Law art. 56 and Cabinet Law provisions. The King chairs Cabinet sessions he attends. Check the current officeholder on SPA (**verify**).
+- **Council of Ministers** («مجلس الوزراء»): sets policy, approves laws article by article and runs ministries; two councils sit under it for economy and security (`references/core/government-directory.md`).
+- **Shura Council** («مجلس الشورى»): appointed by the King to study draft laws and propose amendments; cannot pass laws alone. No elected national legislature (**general knowledge**).
+- **Basic Law of Governance** («النظام الأساسي للحكم», 1992): constitutional text; Quran and Sunnah are the constitution (`references/compliance/legal-system.md`).
+- **Regions:** each of the 13 regions has an emir («أمير المنطقة») appointed by royal order and a regional council; governorates («محافظات») and centres sit below.
+- **Cities:** municipal services, permits and building rules run through amanat («أمانة», e.g. «أمانة منطقة الرياض», «أمانة محافظة جدة») and municipalities («بلديات») under MOMAH and Balady (`references/core/government-directory.md`).
 
-Route shop licences, signage permits and building approvals to the municipality (amanah), CRs to MoC, work visas to HRSD and MOI. Check the level before naming an authority (**inferred**).
+Shop licences, signage permits and building approvals go to the amanah, CRs to MoC, work visas to HRSD and MOI. Confirm the level before naming an authority (**inferred**).
 
 ### Regions and cities
 
-For the 13 regions, their capitals, Arabic names and ISO codes, use `references/localization/fields/lists.md`.
+Use `references/localization/fields/lists.md` for the 13 regions, capitals, Arabic names and ISO codes (not 14 regions or "Mecca Province", "Al-Sharqiya Region", "Riyadh Emirate"). Use official spellings Makkah and Madinah, not "Mecca" or "Medina".
 
 | Region | Place context |
 |---|---|
-| Riyadh | Riyadh is the capital. Diriyah is a separate historic centre nearby. |
-| Makkah | Makkah is the pilgrimage city. Jeddah is on the Red Sea. Taif is in the highlands. |
-| Madinah | Madinah, the industrial port of Yanbu and AlUla are distinct destinations. |
-| Eastern Province | Dammam, Al-Khobar and Dhahran are neighbouring cities. Al-Ahsa lies inland. |
+| Riyadh | Riyadh is the capital; Diriyah is a separate historic centre nearby. |
+| Makkah | Makkah is the pilgrimage city; Jeddah is on the Red Sea; Taif is in the highlands. |
+| Madinah | Madinah, industrial port Yanbu and AlUla are distinct destinations. |
+| Eastern Province | Dammam, Al-Khobar and Dhahran neighbour each other; Al-Ahsa lies inland. |
 | Al-Qassim | Buraydah and Unaizah are centres for date farming and trade. |
-| Hail | The city lies in northern Najd near the Aja mountains. |
-| Tabuk | The region includes inland highlands and Red Sea coastal towns. |
-| Northern Borders | Arar is near the Iraqi border. Waad Al-Shamal is a mining and industrial centre. |
+| Hail | Lies in northern Najd near the Aja mountains. |
+| Tabuk | Inland highlands and Red Sea coastal towns. |
+| Northern Borders | Arar is near the Iraqi border; Waad Al-Shamal is a mining/industrial centre. |
 | Al-Jawf | Sakaka and Dumat al-Jandal are inland oasis settlements. |
-| Jazan | The region includes a coastal plain, mountain communities and the Farasan Islands. |
-| Najran | The city lies in a valley near the Yemeni border. |
-| Al-Bahah | The highlands are known for forest parks and domestic summer tourism. |
-| Asir | Abha is in the highlands. The region also extends into Tihamah. |
+| Jazan | Coastal plain, mountain communities and Farasan Islands. |
+| Najran | Lies in a valley near the Yemeni border. |
+| Al-Bahah | Highlands known for forest parks and domestic summer tourism. |
+| Asir | Abha is in the highlands; region extends into Tihamah. |
 
-For population, dishes, architectural styles and living heritage, use `references/business/cultural-differences.md`. For speech, use `references/language/dialects.md`. For World Heritage, pilgrimage and seasonal access, use `references/sectors/tourism-hospitality.md`. Check project milestones in `references/business/vision-2030.md` before describing visitor access.
+For population, dishes, architecture and heritage: `references/business/cultural-differences.md`; speech: `references/language/dialects.md`; World Heritage, pilgrimage and access: `references/sectors/tourism-hospitality.md`; project milestones: `references/business/vision-2030.md`.
 
 ### Geography and climate
 
-For figures, warnings and forecasts use the National Center for Meteorology (ncm.gov.sa).
+Figures, warnings and forecasts: National Center for Meteorology (ncm.gov.sa). Use "Arabian Gulf", not "Persian Gulf" (`references/business/business-culture.md`).
 
-- Mostly desert: the Nafud in the north, the Rub' al-Khali (Empty Quarter) in the south, the Dahna sand belt between, and the Najd plateau in the centre. The Hijaz and Sarawat mountains run along the west; Asir and Al-Bahah are the green, cooler highlands. There are no permanent rivers; many wadis flood after rain.
-- Summer (roughly May–September): extreme heat. Riyadh and the interior are dry; Jeddah, Dammam and the coasts are humid. Check heat warnings for the actual place and hour. The summer midday outdoor-work ban: `references/business/operations.md`.
-- Winter (roughly November–February): mild days; nights can be cold, especially in the north and highlands, with frost and occasional snow (Tabuk mountains).
-- Rain is low and irregular, mostly between November and April, with summer showers in Asir. Short heavy storms cause flash floods in wadis and in cities with limited drainage (Jeddah's floods are the known example). NCM and Civil Defence issue alerts; schools sometimes switch to remote learning on rain days (**general knowledge**).
-- Spring and early-summer dust and sand storms disrupt visibility, flights and outdoor plans.
+- Mostly desert: Nafud (north), Rub' al-Khali (Empty Quarter, south), Dahna sand belt between, Najd plateau (centre). Hijaz and Sarawat mountains run along the west; Asir and Al-Bahah are cooler green highlands. No permanent rivers; wadis flood after rain.
+- Summer (~May–Sep): extreme heat; Riyadh/interior dry, Jeddah/Dammam/coasts humid. Midday outdoor-work ban: `references/business/hr-and-workforce.md`.
+- Winter (~Nov–Feb): mild days; cold nights in the north and highlands, with frost and occasional snow (Tabuk mountains).
+- Rain is low and irregular (mostly Nov–Apr; summer showers in Asir). Heavy storms cause flash floods in wadis and cities with limited drainage (e.g. Jeddah). NCM and Civil Defence issue alerts; schools sometimes switch to remote learning on rain days (**general knowledge**).
+- Spring and early-summer dust/sand storms disrupt visibility, flights and outdoor plans.
 
 Business implications (**inferred**):
-- Deliveries: cold chain for food and medicines in summer; rider heat breaks; delivery peaks move to the evening and late night.
-- Events and outdoor shoots: schedule October to April; summer events go indoors or late at night; keep rain and dust contingency days. Permits, heat stress and weather triggers: `references/business/events.md`.
-- Outdoor ads: high sun and dust wash out fine detail and low contrast; summer footfall is in malls, not streets.
-- Seasons: many residents travel in the summer school holiday; domestic summer tourism goes to Taif, Abha and Al-Bahah (`references/business/marketing.md`).
+- Deliveries: summer cold chain for food/medicines; rider heat breaks; evening and late-night peaks.
+- Events/shoots: schedule Oct–Apr; summer events indoors or late at night; rain/dust contingency days (`references/business/events-weather-and-safety.md`).
+- Outdoor ads: high sun and dust wash out fine detail and low contrast; summer footfall moves to malls.
+- Seasons: residents travel in the summer school holiday; domestic tourism goes to Taif, Abha and Al-Bahah (`references/business/marketing.md`).
 
 ### Everyday facts
 
 | Item | Fact | Owner or check |
 |---|---|---|
-| Population | Date the census or estimate and specify its geography | `references/business/cultural-differences.md` |
-| Official language | Arabic; English is common in business and signage; expat communities speak Urdu, Hindi, Bengali, Malayalam, Tagalog and others (**general knowledge**) | `references/language/dialects.md` |
-| Religion | Islam is the state religion. Establish audience needs without assigning anyone a faith or sect. | `references/core/islam-in-practice.md` |
-| Currency | Saudi riyal (SAR, «ريال سعودي»), 100 halalas; pegged at 3.75 per US dollar (**verify**; SAMA exchange-rate table, checked 25 Oct 2026) | Riyal sign: `references/localization/arabic-ui.md` |
-| Time | Asia/Riyadh, UTC+3, no daylight saving; week starts Sunday, weekend Friday–Saturday (**verify**) | `references/core/calendar-time.md` |
-| Calendar | Follow the issuing body or governing instrument. Distinguish civil dates, religious observances and administrative cutoffs. | `references/core/calendar-time.md` |
-| Driving | Right-hand traffic, left-hand-drive cars; speeds in km/h | |
-| Electricity | 230/400 V, 60 Hz (Gulf low-voltage regulation, SASO). National plug: Type G, three rectangular pins, fused 13 A. Older buildings may still have 127/220 V supply and other sockets; the transition has no confirmed end date | saso.gov.sa |
-| Measures | Metric; fuel in litres, land in square metres, gold in grams | |
+| Population | Date GASTAT release and specify geography | `references/business/cultural-differences.md` |
+| Official language | Arabic; English common in business/signage; expats speak Urdu, Hindi, Bengali, Malayalam, Tagalog and others (**general knowledge**) | `references/language/dialects.md` |
+| Religion | Islam is state religion. Ask audience needs; never assume faith or sect | `references/core/islam-in-practice.md` |
+| Currency | Saudi riyal (SAR, «ريال سعودي»), 100 halalas; pegged at 3.75/USD (**verify**; SAMA table, checked 25 Oct 2026) | Riyal sign: `references/localization/arabic-ui.md` |
+| Time | `Asia/Riyadh`, UTC+3, no DST; week starts Sunday, weekend Fri–Sat (**verify**) | `references/core/calendar-time.md` |
+| Calendar | Follow issuing body/instrument; separate civil dates, observances and cutoffs | `references/core/calendar-time.md` |
+| Driving | Right-hand traffic, left-hand-drive; km/h | |
+| Electricity | 230/400 V, 60 Hz (SASO). Type G plug (3 rectangular pins, 13 A fused). Older buildings may have 127/220 V and other sockets; transition has no confirmed end date | saso.gov.sa |
+| Measures | Metric; fuel in litres, land in m², gold in grams | |
 | Phone | +966; mobiles start 05 locally | `references/localization/fields/contact-and-address.md` |
 | Internet | `.sa`, `.com.sa` and `.السعودية` via SaudiNIC | `references/localization/search-and-discovery.md` |
-| Emergency | 911 centres in Makkah, Madinah, Riyadh and the Eastern Region (SPA, 18 Jun 2026); 999 police, 997 ambulance, 998 Civil Defence. Do not claim nationwide 911 (**verify**; `references/localization/fields/contact-and-address.md`) | |
+| Emergency | 911 in Makkah, Madinah, Riyadh, Eastern Region (SPA, 22 Nov 2026); 999 police, 997 ambulance, 998 Civil Defence. Do not claim nationwide 911 (**verify**) | `references/localization/fields/contact-and-address.md` |
 
 ### National symbols
 
-- **Flag** («العلم»): green, with the Shahada «لا إله إلا الله محمد رسول الله» in white above a drawn sword; width two-thirds of the length (saudiflag.sa). The Shahada makes it sacred text. Usage rules, including half-mast, commercial use and merchandise: `references/business/business-culture.md`.
-- **Emblem** («الشعار»): two crossed swords under a palm tree. Not for commercial use (`references/business/business-culture.md`).
-- **Anthem**: «النشيد الوطني», opening «سارعي للمجد والعلياء» (**general knowledge**). Don't use it as a jingle or remix it.
-- **National days**: Founding Day 22 Feb and National Day 23 Sep are public holidays; Flag Day 11 Mar is a commemoration, not a day off (`references/core/calendar-time.md`). Distinguish Founding Day (1727, Diriyah, heritage) from National Day (1932, unification) (`references/language/copywriting.md`).
-
-### Common mistakes agents make
-
-| Mistake | Correct |
-|---|---|
-| Treating KSA as interchangeable with the UAE or "the Gulf": Emirati dress, Dubai prices, Khaleeji VO, UAE free-zone rules | Saudi-specific rules, talent and sources (`references/business/cultural-differences.md`) |
-| Jeddah as the capital, or "the Saudi government in Jeddah" | Riyadh is the capital; Jeddah is the port and commercial city |
-| Pre-2017 rules: no women drivers, no cinemas, segregated restaurant entrances, no tourist visas | Current baseline (`references/business/cultural-differences.md`) |
-| The opposite error: assuming everything relaxed | Religion, royals, the flag and public decency rules held or tightened |
-| "Mecca" and "Medina" in Saudi-facing copy | Makkah and Madinah, the official spellings |
-| Wrong regions: "Mecca Province", "Al-Sharqiya Region", "Riyadh Emirate", counting 14 regions | Names and count from `references/localization/fields/lists.md` |
-| Assuming every user is Saudi, Arabic-speaking and Muslim | Name the audience: citizens, Arab expats, South Asian workers, Western professionals |
-| Describing the King as Prime Minister today | Crown Prince is Prime Minister (**verify**) |
-| Calling the Shura a parliament that passes laws | Appointed consultative council |
-| "Persian Gulf" on maps or in copy | "Arabian Gulf" (`references/business/business-culture.md`) |
-| Treating Founding Day as "the old National Day" | Two separate days and identities |
-| Summer outdoor launch or delivery promise at midday | Evening, indoor or winter scheduling |
-
-For an investor slide, date population, exchange-rate and project figures and cite the authority for each.
-
-## Check before delivering
-
-- [ ] Riyadh named as capital; no UAE or generic Gulf facts; region names match `references/localization/fields/lists.md`, 13 regions.
-- [ ] Officeholders described by post, holder checked on SPA; the Crown Prince as Prime Minister checked if stated.
-- [ ] History neutral; Founding Day and National Day kept distinct.
-- [ ] Peg rate, emergency numbers and project status carry their labels or were checked; electrical specs allow for legacy 127/220 V buildings.
-- [ ] Audience not assumed Saudi or Muslim; holy-city entry stated correctly.
-- [ ] Flag, emblem and anthem use passes `references/business/business-culture.md`.
-- [ ] Outdoor plans checked against season, Hajj and the summer work ban.
+- **Flag** («العلم»): green, Shahada «لا إله إلا الله محمد رسول الله» in white above a drawn sword; width two-thirds of length (saudiflag.sa). Sacred text; usage, half-mast and commercial rules: `references/business/imagery-and-taboos.md`.
+- **Emblem** («الشعار»): two crossed swords under a palm tree. Not for commercial use (`references/business/imagery-and-taboos.md`).
+- **Anthem**: «النشيد الوطني», opening «سارعي للمجد والعلياء» (**general knowledge**). Do not use as a jingle or remix.
+- **National days**: Founding Day 22 Feb and National Day 23 Sep are public holidays; Flag Day 11 Mar is not a day off (`references/core/calendar-time.md`). Distinguish Founding Day (1727, Diriyah, heritage) from National Day (1932, unification) (`references/language/copywriting.md`).
 
 ## Sources
 

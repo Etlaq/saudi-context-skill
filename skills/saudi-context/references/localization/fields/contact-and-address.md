@@ -1,21 +1,36 @@
 # Fields: contact and address
 
-Phone, email, National Address. Rendering LTR values in Arabic: `references/localization/arabic-ui.md`.
+Phone, email, National Address. Rendering LTR values in Arabic:
+`references/localization/arabic-ui.md`.
 
 ## Defaults
 
-- **Store phones as E.164**: mobile `+9665XXXXXXXX`. Accept `05…`, `5…`, `9665…`, `+966…`, `00966…`, spaces, dashes, brackets, Arabic-Indic digits and bidi marks. Use `libphonenumber` (region `SA`) when more than Saudi mobiles are accepted. As-you-type behaviour: `references/localization/forms-and-fields.md` (Dynamic inputs).
-- **Validate a mobile as `5` + 8 digits** after stripping the country code and trunk `0`. Leave operator prefixes out of validation: numbers are portable and allocations change.
+- **Store phones as E.164**: mobile `+9665XXXXXXXX`. Accept `05…`, `5…`, `9665…`, `+966…`, `00966…`,
+  spaces, dashes, brackets, Arabic-Indic digits and bidi marks. Use `libphonenumber` (region `SA`)
+  when more than Saudi mobiles are accepted. As-you-type behaviour:
+  `references/localization/forms-validation-and-ux.md` (Dynamic inputs).
+- **Validate a mobile as `5` + 8 digits** after stripping the country code and trunk `0`. Leave
+  operator prefixes out of validation: numbers are portable and allocations change.
 - **Display LTR**: `050 123 4567` locally, `+966 50 123 4567` internationally.
-- **Accept only mobiles for anything that receives SMS or OTP**; accept landlines only where they fit (a business contact).
-- **Collect the National Address as SPL components**, with the additional number as its own labelled field. Store city (and district, when picked from SPL's list) as ids.
-- **Collect the full structured address only when delivery or invoicing needs it**, as ZATCA B2B invoices do (`references/compliance/tax-einvoicing.md`).
+- **Accept only mobiles for anything that receives SMS or OTP**; accept landlines only where they
+  fit
+  (a business contact).
+- **Collect the National Address as SPL components**, with the additional number as its own «الرقم
+  الإضافي» field, separate from "address line 2" or "apartment". Store city (and district, when
+  picked from SPL's list) as ids.
+- **Collect the full structured address only when delivery or invoicing needs it**, as ZATCA B2B
+  invoices do (`references/compliance/tax-einvoicing.md`).
 
 ## Decision guide
 
-- The app can call SPL from a backend (API key on the server): let the user enter the short address and fill the rest in both languages. Otherwise collect the components.
-- Full city and district coverage needed: the city list in `references/localization/fields/lists.md` is a curated starter; fetch SPL's city and district lookups in both languages at build time with your own key and freeze them.
-- A map pin is collected in addition to the address.
+- The app can call SPL from a backend (API key on the server): let the user enter the short address
+  and fill the rest in both languages. Otherwise collect the components.
+- Full city and district coverage needed: the city list in `references/localization/fields/lists.md`
+  is a curated starter; fetch SPL's city and district lookups in both languages at build time with
+  your own key and freeze them.
+- A map pin is collected alongside the address: store the pin coordinates separately from the
+  structured National Address components and any typed free text
+  (`references/localization/developer-resources.md`).
 
 ## Core knowledge
 
@@ -29,16 +44,76 @@ Phone, email, National Address. Rendering LTR values in Arabic: `references/loca
 | Unified | `9200 XXXXX` | `^92(?:00\|11\|22)\d{5}$` | Shared-cost business numbers. |
 | Emergency and short codes | 911, 112, 999, 998, 997, 937, 993 | not a form value | Reject as a contact number. |
 
-- A well-formed number is still **unverified**. Only an OTP proves the user controls it, and only at that moment. Keep OTP codes out of logs.
+- A well-formed number is still **unverified**. Only an OTP proves the user controls it, and only at
+  that moment. Keep OTP codes out of logs.
 - **Unverified**: whether 800 and 9200 numbers can be dialled from abroad.
 - Help numbers to show in health or safety features (**verify** before each release):
-  - 911 unified emergency: SPA (Jun 2026) names operating 911 centres in Makkah, Madinah, Riyadh and the Eastern Region and says expansion continues. Don't claim nationwide 911.
-  - The national platform's emergency directory (my.gov.sa, updated 10 Dec 2024) still lists 999 police, 997 ambulance, 998 civil defence and 993 traffic accidents beside 911. Show the specialist number wherever 911 coverage isn't confirmed.
-  - 937 MOH; 920033360 NCMH mental-health line, 08:00–20:00 and Saturday 13:00–20:00, not 24 hours (as cited by a Saudi app's safety specification from SRCA, 998.gov.sa, MOH and NCMH).
+  - 911 unified emergency: SPA (22 Nov 2026) names operating 911 centres in Makkah, Madinah, Riyadh and
+    the Eastern Region and says expansion continues. Don't claim nationwide 911.
+  - The national platform's emergency directory (my.gov.sa, updated 10 Dec 2024) still lists 999
+    police, 997 ambulance, 998 civil defence and 993 traffic accidents beside 911. Show the
+    specialist number wherever 911 coverage isn't confirmed.
+  - 937 MOH; 920033360 NCMH mental-health line, 08:00–20:00 and Saturday 13:00–20:00, not 24 hours
+    (as cited by a Saudi app's safety specification from SRCA, 998.gov.sa, MOH and NCMH).
+
+#### Mobile normalization and state machine
+
+Start from the shared bidi-override, presentation-mark, 26-codepoint whitespace, dash and digit
+rules in `references/localization/forms-validation-and-ux.md`. The result is
+`{ ok, state, e164, error_key }`. `state` is `"partial"`, `"complete"` or `"invalid"`, and `ok` is
+`true` only when `state === "complete"`. An interactive UI holds `"partial"` errors
+(`phone.required`, `phone.incomplete`) until blur
+(`references/localization/forms-validation-and-ux.md`, Dynamic inputs). Single-shot validation
+returns `ok: false` for `"partial"`.
+
+The steps run in this order:
+
+1. Check the raw input for bidi overrides `U+202A–U+202E` **before** stripping a leading pasted
+   label. Otherwise `^[^0-9+]*` would strip a leading `\u202e` and hide the spoofing. A hit is
+   `invalid`, `phone.format`.
+2. Normalize digits and strip presentation bidi marks
+   (`references/localization/forms-validation-and-ux.md`), trim outer shared
+   whitespace, and strip a leading non-digit, non-`+` label (`^[^0-9+]*`, such as `"جوال: "` or
+   `"Mobile -"`). Then strip phone separators: shared whitespace, permitted dashes, `(`, `)` and
+   `.`.
+3. Empty (`""`, `null` or `undefined`): `partial`, `phone.required`.
+4. Not a full-string match of `^\+?[0-9]*$` (for example `"05o1234567"` or an extra `+`):
+   `invalid`, `phone.format`.
+5. Route the prefix into `intl` or `national`:
+   - Starts with `+`: `intl = s[1:]`.
+   - Else starts with `00`: `intl = s[2:]`.
+   - Else starts with `920` (no `+` or `00`): `invalid`, `phone.not_mobile`. It reads as a Saudi
+     unified `9200xxxxx` number, not Pakistan `+92`. `+92…` and `0092…` route through `+` or `00`
+     and end in `phone.country`.
+   - Else starts with `9`: `intl = s`.
+   - Else: `national = s`, with no country prefix.
+6. When `intl` is set and shorter than 3 characters, return `partial`, `phone.incomplete` if
+   `"966"` starts with `intl` (`+`, `+9`, `00`, `009`, `9`, `96`), otherwise `invalid`,
+   `phone.country` (`95`, `92`). If `intl` is 3 or more characters and does not start with `"966"`
+   (`+44…`, `+9675`, `+92…`, `0092…`), return `invalid`, `phone.country`. Otherwise
+   `national = intl[3:]`.
+7. Strip one leading trunk `"0"` from `national`. This handles `05…` and `+966 05…`.
+8. Empty `national` (`"+966"`, `"00966"`, `"0"`): `partial`, `phone.incomplete`.
+9. `national[0] !== "5"`: `invalid`, `phone.not_mobile`. Landlines (`011…`, `+966 11…`,
+   `0096611…`), `800…`, `966920033360` and `+966 9200 33360` all end here.
+10. `len(national) < 9` is `partial`, `phone.incomplete`. `len(national) > 9` is `invalid`,
+    `phone.too_long`. `len(national) === 9` is `complete`, with `e164: "+966" + national` and
+    `error_key: null`.
+
+| Outcome | Inputs |
+|---|---|
+| Complete, `e164: "+966501234567"` | `"0501234567"`, `"501234567"`, `"966501234567"`, `"+966501234567"`, `"00966501234567"`, `"+966 0501234567"`, `"+966 50 123 4567"`, `"050-123-4567"`, `"(050) 123 4567"`, `"٠٥٠١٢٣٤٥٦٧"`, `"۰۵۰۱۲۳۴۵۶۷"`, `"\u200e+966 50 123 4567\u200f"`, `"جوال: 0501234567"`, `"0501234567\u0085"`, `"\ufeff0501234567"`, `"\u00a0050\u2007123\u202f4567"` |
+| Partial, `phone.required` | `""`, `null` |
+| Partial, `phone.incomplete` | `"+"`, `"0"`, `"00"`, `"9"`, `"96"`, `"05"`, `"+966"`, `"00966"`, `"+9665"`, `"050123"` |
+| Invalid, `phone.country` | `"95"`, `"92"`, `"+44 7700 900123"`, `"+9675"`, `"+92 300 1234567"`, `"0092 300 1234567"` |
+| Invalid, `phone.not_mobile` | `"0112345678"`, `"+966 11 234 5678"`, `"00966112345678"`, `"8001244444"`, `"800 124 4444"`, `"920033360"`, `"9200 33360"`, `"966920033360"`, `"+966 9200 33360"` |
+| Invalid, `phone.too_long` | `"05012345678"` |
+| Invalid, `phone.format` | `"05o1234567"`, `"\u202e0501234567"`, `"\u202d0501234567"`, `"\u202eجوال: 0501234567"`, `"0501234567\u202c"` |
 
 ### Email
 
-Trim; lower-case the domain; keep the local part as typed; validate with `z.email()`. The Arabic TLD `.السعودية` exists next to `.sa`; accept IDN domains only if your sender can deliver to them.
+Trim; lower-case the domain; keep the local part as typed; validate with `z.email()`. The Arabic TLD
+`.السعودية` exists next to `.sa`; accept IDN domains only if your sender can deliver to them.
 
 ### National Address (SPL)
 
@@ -52,19 +127,16 @@ Trim; lower-case the domain; keep the local part as typed; validate with `z.emai
 | 6 | المدينة | City | city id | from a list |
 | 7 | الرمز البريدي | Postal code | 5 digits | `^\d{5}$` |
 
-- Short address: 4 letters (region, branch, division, a distinguishing letter) and the 4-digit building number. The letter-to-region table is **not published**: store it normalized, without decoding it or cross-checking it against the city.
-- Postal code first digit → region (1 Riyadh … 8 Jazan) comes from Wikipedia citing older SPL pages, **not SPL's current page**: a soft hint at most.
-- SPL's API returns one language per call; English values look machine-transliterated. A bilingual list needs two calls joined by id.
+- Short address: 4 letters (region, branch, division, a distinguishing letter) and the 4-digit
+  building number. The letter-to-region table is **not published**: store it normalized, without
+  decoding it or cross-checking it against the city.
+- Postal code first digit → region (1 Riyadh … 8 Jazan) comes from Wikipedia citing older SPL pages,
+  **not SPL's current page**: a soft hint at most.
+- SPL's API returns one language per call; English values look machine-transliterated. A bilingual
+  list needs two calls joined by id.
 - Keep the street name as typed, untranslated (SPL keeps one name per record).
-- Example Arabic display, with each number isolated LTR: `2929 طريق الملك فهد، العليا، الرياض 12211 - 7788`.
-
-## Check before delivering
-
-- [ ] Phones use `type="tel"` (`type="number"` drops the `0` and the `+`).
-- [ ] The additional number has its own «الرقم الإضافي» label, separate from "address line 2" or "apartment".
-- [ ] Short-address letters stay undecoded; the postal-code region digit blocks nothing.
-- [ ] The SPL API key stays on the server.
-- [ ] A number counts as verified only after an OTP to an SMS-capable mobile.
+- Example Arabic display, with each number isolated LTR:
+  `2929 طريق الملك فهد، العليا، الرياض 12211 - 7788`.
 
 ## Sources
 

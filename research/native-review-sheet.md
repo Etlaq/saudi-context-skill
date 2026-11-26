@@ -387,3 +387,44 @@ Same three questions for each.
 6. `references/examples/ramadan-campaign.md` VO: «الطريق زحمة، والعزيمة عندك الليلة.» Natural?
 7. `references/examples/store-policies.md`: «حق فسخ العقد (الإرجاع خلال 7 أيام)» and «ما لا يشمله حق الفسخ» as consumer-facing headings. Clear to shoppers?
 8. `references/examples/signup-flow.md`: «جهة التحكم (المسؤول عن بياناتك)» in a privacy notice. Clear?
+
+## Writing styles, added 26 Nov 2026
+
+Source: `references/language/writing-styles.md`, "Sample lines" and "Pair", all marked **[verify]**. Model editing only; native review pending. Same three questions for each.
+
+1. Chancery pastiche: «أما بعد، فقد أتممتُ ما أُمرتُ به، والأمر إلى مولانا.» Correct classical idiom?
+2. Scholarly pastiche: «فإن قيل: لِمَ فشل الاختبار؟ قلنا: لأن الشرط لم يتحقق.» Natural?
+3. Newspaper headline: «إطلاق خدمة جديدة لتتبّع الطلبات». Reads as press style?
+4. UX error: «تعذّر الإرسال. أعد المحاولة.» Clear and gender-neutral enough?
+5. Children's line: «قطّتي الصغيرة، تقفز فوق الحصيرة.» Natural for early readers?
+6. Pastiche pair, personal channel: «أما بعد، فقد أتممتُ المهمة، ورفعتُ التعديلات إلى GitHub. فإن وجدتَ خللًا، فالعذر والتصحيح عليّ.» Costume correct and funny, not wrong?
+7. Plain pair, customer or team: «اكتملت المهمة، ورُفعت التعديلات إلى GitHub. إن وجدت خللًا، أبلغنا لنصلحه.» Natural?
+8. «الأخطاء (Bugs)» vs «الـ Bug»: which renders and reads better in a notification?
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+## RTL testing example, added 26 Nov 2026
+
+Source: `references/localization/rtl-frameworks-and-testing.md`. Model editing only; native review pending.
+
+1. Date strings «26 نوفمبر 2026» for `ar` and `ar-AE`: natural for Saudi readers, or prefer another month name?
+2. List example «أ وب وج» (`Intl.ListFormat('ar')`): is the attached و read correctly?
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Change to: ______________________
+
+
+## Emergencies and safety, added 26 Nov 2026
+
+Source: `references/core/emergencies-and-safety.md` ("What to say on the call"), marked **[verify]**. Model editing only; native review pending. Same three questions for each.
+
+1. Ambulance: «أحتاج إسعافًا. الموقع: [المدينة، الحي، الشارع أو المعلم].» Natural and clear for dispatchers?
+2. Fire: «حريق في [المبنى/الطابق].» Natural?
+3. Traffic accident: «حادث مروري، يوجد مصابون.» Natural?
+4. Condition: «الشخص لا يستجيب / لا يتنفس / ينزف.» Natural and clear?
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________

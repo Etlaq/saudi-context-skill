@@ -1,23 +1,23 @@
 # Sources
 
-Source precedence, labels and authorities. Each reference lists its sources; research record: [sources-and-research](https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md) (repo root).
+Source precedence, evidence labels and the authority for each area. Every reference lists its own sources; the research record is [sources-and-research](https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md) (repo root).
 
 ## Defaults
 
 - Look up regulated or current claims: law, regulation, government services, taxes, fees, licences, identity, telecom, payments, addresses, market size, prices, providers and consequential cultural claims.
-- Classify consequential statements: verified fact (current authoritative source, within scope); domain requirement (sector, entity or workflow); product decision; default (reversible assumption); unknown (missing, stale or conflicting evidence). Keep unknowns marked; never fill them with stereotypes.
+- Classify consequential statements: verified fact (current authoritative source, within scope); domain requirement (sector, entity or workflow); product decision; default (reversible assumption); unknown (missing, stale or conflicting evidence). Mark unknowns as unknown. Don't fill them with stereotypes.
 - Keep each claim's label wherever the claim is repeated:
   - **verify**: a regulated figure to re-check at the official source before use.
   - **unverified**: the official source could not be reached or does not confirm the claim.
   - **secondary-only**: supported only by news, vendors, libraries, law-firm summaries or other secondary sources.
   - **inferred**: derived here from a source, not stated by it.
   - **de facto**: common practice with no official basis. The National ID Luhn check is **de facto**.
-  - **product default**: a shipped Saudi product's specification or review supplies the value or pattern, with no official source. Make it configurable. Research notes may call recommendations "**product default**"; relabel these inferred in references unless sourced from a shipped product.
+  - **product default**: a shipped Saudi product's specification or review supplies the value or pattern, with no official source. Make it configurable. Recommendations not sourced from a shipped product take **inferred**, not **product default**.
   - **not publicly documented**: no public format exists; keep the field free text.
   - **[verify]**: a copy line whose naturalness a native Saudi copywriter should check; **[verify meter]** is the same for verse (`references/language/poetry.md`).
   - **general knowledge**: widely known, not tied to a fetched source.
   - Evidence tiers [A] [D] [P] [W] for Arabic-style tells are defined in `references/language/arabic-slop.md`.
-- Keep de facto and secondary rules at their label; only an official source upgrades them.
+- A **de facto** or **secondary-only** rule keeps its label until an official source confirms it.
 - Apply the integration-claim rule (`SKILL.md`, default 7) to "approved" and "government-verified" claims, including Nusuk, Etimad, Nafath, Absher, ZATCA and SPL. Mocks, link-outs, login screens and redirects are not integrations.
 
 ## Decision guide
@@ -40,18 +40,18 @@ Government sites may block automated fetching through a WAF or have TLS problems
 
 ### Where to look first
 
-Starting points; verify current mandates and scope:
+Starting points. Confirm each authority's current mandate and scope:
 
 | Area | Authority |
 |---|---|
 | Personal data | SDAIA (National Data Governance Platform) |
 | Banking, payments, the riyal sign | SAMA (and its Rulebook) |
-| Insurance, including health insurance | Insurance Authority (regulator since Nov 2023; took over CHI's health-insurance mandate in Mar 2024). Older SAMA and CHI instruments may still apply |
+| Insurance, including health insurance | Insurance Authority (insurer regulator since Nov 2023, including health insurance supervision from Mar 2024. CHI oversees mandatory coverage, healthcare-provider accreditation and NPHIES). Older SAMA and CHI instruments may still apply |
 | Tax, customs, e-invoicing | ZATCA |
 | Telecom, numbering, cloud licensing | CST |
 | Government digital channels, accessibility | DGA |
 | National Address | SPL |
-| Commerce, consumer protection, CR | Ministry of Commerce (MoC), Saudi Business Center |
+| Commerce, consumer protection, CR | Ministry of Commerce (MoC), Saudi Center for Competitiveness and Business |
 | Employment, social insurance | Ministry of Human Resources and Social Development (HRSD), Qiwa, GOSI |
 | Capital markets, listed companies, investment licences | CMA (consultations on Istitlaa), Saudi Exchange (market notices, foreign ownership report), Edaa |
 | Food, drugs, cosmetics, medical devices | SFDA |
@@ -63,10 +63,8 @@ Starting points; verify current mandates and scope:
 
 ## Check before delivering
 
-- [ ] Vendor blogs and law-firm summaries carry secondary-source labels.
-- [ ] Portals, login screens and API pages are pointers, not proof of access, an SLA or integration.
-- [ ] Changing fees, thresholds, holiday dates and wave deadlines carry dates and re-check pointers.
-- [ ] Source disagreements are recorded.
+- [ ] Give every regulated claim a date, scope and evidence label, and record any source disagreement.
+- [ ] Cite portals, login screens and API pages as pointers only, never as proof of access, an SLA or live integration.
 
 ## Sources
 

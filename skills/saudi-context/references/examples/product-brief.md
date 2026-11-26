@@ -7,7 +7,7 @@ A worked pass of `references/business/product-research.md` on one brief. It show
 **Rules applied**
 - Normalize, question map, Saudi-first benchmarking, rules by activity, evidence types, traceability: [../business/product-research.md](../business/product-research.md)
 - Field minimisation, address components, ask-late: [../localization/forms-and-fields.md](../localization/forms-and-fields.md), [../localization/fields/contact-and-address.md](../localization/fields/contact-and-address.md)
-- State and copy per screen: [../localization/forms-and-fields.md](../localization/forms-and-fields.md) (State and copy inventory per screen)
+- State and copy per screen: [../localization/forms-validation-and-ux.md](../localization/forms-validation-and-ux.md) (Screen state and copy inventory)
 - RTL, riyal sign, honest states: [../localization/arabic-ui.md](../localization/arabic-ui.md)
 - Payment roles and states: [../business/sales-ecommerce.md](../business/sales-ecommerce.md) (Payment states); provider docs: [../localization/developer-resources.md](../localization/developer-resources.md)
 - Field privacy and residency: [../compliance/data-protection.md](../compliance/data-protection.md)
@@ -76,4 +76,4 @@ Skip what changes nothing structural: branding, the exact service list, launch d
 
 ## What stays open
 
-Fulfilment model, payment timing, seller of record, provider identity checks, demand, competitors and pricing remain gates. A real run researches the Saudi category first, records each benchmark's journey and date, and keeps each unresolved item a labelled conditional, never a silent default.
+Fulfilment model, payment timing, seller of record, provider identity checks, demand, competitors and pricing remain gates. A real run researches the Saudi category first and records each benchmark's journey and date. It keeps each unresolved item as a labelled conditional, not a silent default.

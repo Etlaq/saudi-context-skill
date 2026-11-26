@@ -1,218 +1,76 @@
 # Saudi legal system
 
-Cite law, check status, route disputes and draft B2B contracts. Dated 24 Oct 2026. Other owners: PDPL `references/compliance/data-protection.md`; VAT, zakat and e-invoicing `references/compliance/tax-einvoicing.md`; E-Commerce Law, consumer terms and procurement `references/business/sales-ecommerce.md`; labour and the CR rules `references/business/operations.md`; Evidence Law and online content `references/business/business-culture.md`; copyright term `references/language/poetry.md`; entity names and domains `references/core/government-directory.md`; documents and attestation `references/business/official-documents.md`; capital markets and CRSD detail `references/sectors/capital-markets.md`; the Companies Law and ownership `references/business/company-ownership.md`.
+Cite law, check status, route disputes and find official texts. Dated 24 Oct 2026. Contracts, Enforcement Law 2026 and SCCA arbitration: `references/compliance/contracts-and-arbitration.md`. Regulatory compliance map (anti-bribery, AML, product safety, cyber, copyright) and pending drafts: `references/compliance/compliance-laws-map.md`. Other owners: PDPL `references/compliance/data-protection.md`; VAT/zakat `references/compliance/tax-einvoicing.md`; E-Commerce/procurement `references/business/sales-ecommerce.md` and `references/business/b2b-b2g-sales.md`; labour/CR `references/business/operations.md` and `references/business/hr-and-workforce.md`; Evidence Law/online content `references/business/business-culture.md` and `references/business/imagery-and-taboos.md`; copyright term `references/language/poetry.md`; entities `references/core/government-directory.md`; documents `references/business/official-documents.md`; capital markets `references/sectors/capital-markets.md`; Companies Law `references/business/company-ownership.md`.
 
 ## Defaults
 
-1. **Give legal information, not advice.** The Law Practice Code covers pleading for others and "Sharia and statutory consultations" (الاستشارات الشرعية والنظامية) in Art. 1. Art. 18 reserves pleading for others to registered lawyers; Art. 37 penalises impersonation or practice contrary to the Code (**verify**). No official text defines the boundary between legal information, consultation and AI assistance; any boundary drawn here is **inferred**. Cite sources, never pose as a lawyer, and refer advice on specific facts or representation to a Najiz-directory practising lawyer.
-2. Cite the Arabic title, English rendering, instrument number, Hijri date and Gregorian equivalent, article, and BOE or Umm al-Qura URL. Decree numbers repeat across years (Citing a law).
-3. Arabic controls. Label quoted English translations unofficial; MoJ's own translations read "provided for guidance. The governing text is the Arabic official text."
-4. Check status before citing ("Is it in force?"). Label any computed commencement date **inferred**; prefer an official announcement.
-5. Istitlaa drafts are not law. If BOE and Umm al-Qura searches fail, report "not found; status unknown". Both have retrieval limits; BOE lags. A missing result does not prove a law does not exist.
-6. A statute is a نظام, rendered "Law", never «قانون»; an implementing regulation is a لائحة.
+1. **Provide cited legal information, without posing as a lawyer or advising on specific facts.** Law Practice Code Art. 1 covers pleading and "Sharia and statutory consultations" (الاستشارات الشرعية والنظامية); Art. 18 reserves pleading to registered lawyers; Art. 37 penalises impersonation or unauthorised practice (**verify**). No official text defines the boundary between legal information, consultation and AI assistance (**inferred**). Cite sources; refer specific-fact advice or representation to a practising lawyer in the Najiz directory.
+2. Cite Arabic title, English rendering, instrument number, Hijri and Gregorian dates, article, and BOE or Umm al-Qura URL (decree numbers repeat across years).
+3. Arabic controls. Label quoted English translations unofficial (MoJ note: "provided for guidance. The governing text is the Arabic official text.").
+4. Check status before citing. Label computed commencement dates **inferred**; prefer official announcements.
+5. Istitlaa drafts are not law. BOE and Umm al-Qura have retrieval limits and BOE lags; if neither lists a law, report "not found; status unknown".
+6. A statute is نظام ("Law", never «قانون»); an implementing regulation is لائحة.
 
 ## Decision guide
 
-Route by forum (routing **inferred** from Judiciary Law Art. 9, Board of Grievances Law Art. 13, Commercial Courts Law Art. 16 and the committees' own sites):
+Forum routing (**inferred** from Judiciary Law Art. 9, Board of Grievances Law Art. 13, Commercial Courts Law Art. 16 and committee sites):
 
 | Matter | Forum |
 |---|---|
 | Marriage, divorce, custody, inheritance | Personal status court |
 | Employer and employee | Labour court |
-| Disputes between merchants; claims against a merchant on a commercial contract above SAR 100,000 (**verify**: the SJC may raise it); companies, bankruptcy, IP | Commercial court |
+| Merchant disputes; claims vs merchant on commercial contract >SAR 500,000 in the original claim (Implementing Regulation Art. 31); companies, bankruptcy, IP | Commercial court |
 | Crimes | Criminal court |
 | Other civil claims | General court |
-| Executing judgments and enforcement instruments; from M/237, quasi-judicial committee decisions too | Enforcement court, requests filed on Najiz |
-| Claims against government bodies, government-contract disputes, challenges to final administrative or committee decisions | Board of Grievances administrative courts |
-| Securities | CRSD (crsd.gov.sa) |
-| Zakat, tax, customs | GSTC, cases filed and appealed through its Hiyad portal (gstc.gov.sa) |
-| Banking and finance | SAMA committees (**unverified**; not retrieved) |
+| Executing judgments, enforcement instruments, and (from M/237) quasi-judicial committee decisions | Enforcement court (Najiz) |
+| Claims vs government bodies, government contracts, challenges to final administrative/committee decisions | Board of Grievances administrative courts |
+| Securities | CRSD (`crsd.gov.sa`) |
+| Zakat, tax, customs | GSTC via Hiyad (`gstc.gov.sa`) |
+| Banking and finance | Banking Disputes Committee for bank disputes. Check the competent committee for a financing claim. |
 
-Arbitration or court: for Saudi counterparties and Saudi assets, SCCA arbitration seated in Riyadh; for foreign assets or a foreign governing law, an offshore seat (ICC, LCIA, DIFC) (**inferred**). KSA enforcement still requires Sharia public policy compliance; interest components are at risk.
-
-Clarify these cases:
-- a dispute is live or a claim has been served: give the routing and refer to counsel;
-- the counterparty is a government body: Board of Grievances and the procurement law in `references/business/sales-ecommerce.md`;
-- the deal is above SAR 100,000: the writing rule in `references/business/business-culture.md` (Evidence Law Art. 66) applies;
-- the business may be a DNFBP under the AML Law: see AML under Compliance map.
+Arbitration or court: SCCA Riyadh for Saudi counterparties/assets; offshore seat (ICC, LCIA, DIFC) for foreign assets/law (**inferred**). KSA enforcement still requires Sharia public policy compliance; interest is at risk. Priority routing: live dispute -> route and refer to counsel; government counterparty -> Board of Grievances and procurement law (`references/business/b2b-b2g-sales.md`); deal >SAR 100,000 -> Evidence Law Art. 66 writing rule (`references/business/business-culture.md`); DNFBP -> `references/compliance/compliance-laws-map.md`.
 
 ## Core knowledge
 
 ### Hierarchy and precedent
 
-The Basic Law of Governance (Royal Order A/90 of 27/8/1412H, 1 Mar 1992) makes the Quran and Sunnah the constitution (Art. 1) and the governing reference over the Basic Law and every state law (Art. 7). Courts apply Sharia and "laws issued by the ruler that do not conflict with the Quran and Sunnah" (Art. 48). Laws are issued and amended by royal decree (Art. 70) and take effect on gazette publication unless they say otherwise (Art. 71) (all **verify**).
+Basic Law of Governance (Royal Order A/90 of 27/8/1412H, 1 Mar 1992): Quran and Sunnah are the constitution (Art. 1) and govern the Basic Law and all state laws (Art. 7). Courts apply Sharia and ruler-issued laws consistent with it (Art. 48). Laws issue/amend by royal decree (Art. 70) and take effect on gazette publication unless stated otherwise (Art. 71) (all **verify**).
 
-Hierarchy **inferred** from those articles and decree preambles: Quran and Sunnah; basic laws by royal order ("A/" numbers); ordinary laws by royal decree ("M/" numbers, each paired with a Council of Ministers resolution); implementing regulations and authority rules (لائحة، قواعد، ضوابط); circulars (تعميم). A circular's lack of independent legislative force is also **inferred**; no text defines it.
+Hierarchy (**inferred**): Quran and Sunnah; basic laws by royal order ("A/"); ordinary laws by royal decree ("M/", paired with Council of Ministers resolution); implementing regulations and authority rules (لائحة، قواعد، ضوابط); circulars (تعميم; lack independent legislative force, **inferred**). Under Judiciary Law (M/78 of 19/9/1428H), Supreme Court General Assembly sets "general principles" (Art. 13); circuits departing from one must refer to it (Art. 14) (**verify**). Board of Grievances has its own apex court.
 
-Under the Judiciary Law (M/78 of 19/9/1428H), the Supreme Court's General Assembly sets "general principles" (Art. 13), and a circuit that wants to depart from one must refer the question to it (Art. 14) (**verify**). Practical departure from principles and lower-court judgments' binding force are unknown. State only the referral rule. The Board of Grievances has its own apex court; the Supreme Court's principles cover the general judiciary only.
+### Making laws, checking status and citing
 
-### How a law is made
-
-A minister (Council of Ministers Law Art. 22) or Shura (Shura Council Law Art. 23) proposes a draft. The Bureau of Experts studies it, often with the Council of Economic and Development Affairs. The Council of Ministers votes article by article (Art. 21); Shura studies it (Art. 18). It then issues by royal decree, published in Umm al-Qura (**verify**). Recent laws mostly start 90 or 180 days after publication.
-
-Drafts for comment appear on Istitlaa (istitlaa.ncc.gov.sa, "Public Consultation Platform"; footer names the Saudi Competitiveness and Business Center, observed 24 Oct 2026). Legal basis and minimum comment period not found.
-
-### Is it in force?
-
-1. Find the law on BOE and read its status field: ساري (in force), ساري بعد مدة (in force after a period), لاغي (repealed), مسودة (draft), تحت الإجراء (in process).
-2. Read the commencement article, usually the last one, and compute publication + N days (**inferred**). Law-firm dates can differ by a day (codification table below).
-3. Read the per-article notes (تعديلات المادة، مادة معدلة، مادة ملغية). Amendments often arrive in another law's decree: M/191 repealed Law Practice Art. 25 and Sharia Procedure Arts. 212–217.
-4. Check later decrees and the decree's transition items. If BOE is silent or unreachable, check Umm al-Qura.
-
-### Where official text lives
-
-- BOE (laws.boe.gov.sa) consolidates laws: Hijri and Gregorian dates, status, issuing instruments, per-article amendments, original documents, versions, often an English "Translated document", and notifications.
-- Umm al-Qura (uqn.gov.sa) is the gazette of record and the fallback.
-- BOE updates unevenly; silence proves little. On 24 Oct 2026 it still listed the 2003 Copyright Law (M/41 of 2/7/1424H) as in force two months after its replacement took effect, yet already showed the April 2026 AML amendment.
-- BOE can fail TLS verification (incomplete certificate chain **inferred**). Use Umm al-Qura or the authority's Arabic PDF; keep certificate checks enabled.
-
-### Citing a law
-
-M/ numbers restart every Hijri year; a bare number can name several laws:
-- M/36: Anti-Bribery Law (1412H) and the Product Safety and Standards decree (1446H);
-- M/38: Law Practice Code (1422H) and a bribery amendment (1443H);
-- M/19: Anti-Commercial Fraud Law (1429H), the PDPL and the Investment Law;
-- M/148: the PDPL amendment (1444H, **verify**) and the Whistleblower Law (1445H, dated 8/8/1445H).
-
-Pattern (**inferred**): «نظام المعاملات المدنية» (Civil Transactions Law), Royal Decree M/191 dated 29/11/1444H (18 Jun 2023), Art. 97, plus the BOE URL, and say whether you quote a translation.
+- **Law-making:** minister (Council of Ministers Law Art. 22) or Shura (Shura Council Law Art. 23) proposes; Bureau of Experts studies (often with CEDA); Council of Ministers votes article by article (Art. 21); Shura studies (Art. 18); royal decree issues and publishes in Umm al-Qura (**verify**). Recent laws mostly start 90 or 180 days post-publication. Consultation drafts appear on Istitlaa (`istitlaa.ncc.gov.sa`, footer: Saudi Competitiveness and Business Center, 24 Oct 2026); legal basis/minimum period not found.
+- **Status check:** (1) Check BOE status: ساري (in force), ساري بعد مدة, لاغي (repealed), مسودة (draft), تحت الإجراء. (2) Read commencement article and compute publication + N days (**inferred**). (3) Check per-article notes (تعديلات المادة/مادة معدلة/ملغية)—e.g. M/191 repealed Law Practice Art. 25 and Sharia Procedure Arts. 212–217. (4) Check later decrees and transitions.
+- **Official texts:** BOE (`laws.boe.gov.sa`) consolidates laws and per-article amendments (updates unevenly: on 24 Oct 2026 it still showed the 2003 Copyright Law M/41 as in force despite its replacement, while already showing the Apr 2026 AML amendment; may fail TLS due to incomplete chain **inferred**—keep checks on and use `uqn.gov.sa` or authority Arabic PDFs). Umm al-Qura (`uqn.gov.sa`) is the gazette of record.
+- **Repeated M/ numbers:** restart each Hijri year—e.g. M/36 (Anti-Bribery 1412H vs Product Safety 1446H), M/38 (Law Practice 1422H vs bribery amendment 1443H), M/19 (Anti-Commercial Fraud 1429H, PDPL, Investment Law), M/148 (PDPL amendment 1444H **verify** vs Whistleblower Law 1445H). Pattern (**inferred**): «نظام المعاملات المدنية» (Civil Transactions Law), Royal Decree M/191 dated 29/11/1444H (18 Jun 2023), Art. 97, plus BOE URL and translation note.
 
 ### The codification laws
 
-Three of the four codes announced on 8 Feb 2021 show ساري on BOE (**verify**); computed commencement dates are **inferred**:
+Three of the four codes announced 8 Feb 2021 show ساري on BOE (**verify**); computed dates **inferred**:
 
 | Law | Instrument | Published | Commencement |
 |---|---|---|---|
-| Evidence Law (نظام الإثبات) | M/43 of 26/5/1443H (30 Dec 2021) | 7 Jan 2022 | 180 days (Art. 129). Computed 6 Jul 2022; secondary sources give 8 Jul and 23 Jun |
-| Personal Status Law (نظام الأحوال الشخصية) | M/73 of 6/8/1443H (9 Mar 2022) | 18 Mar 2022 | 90 days (Art. 252). Computed 16 Jun 2022; Al Tamimi says 17 Jun |
-| Civil Transactions Law (نظام المعاملات المدنية) | M/191 of 29/11/1444H (18 Jun 2023), CoM Resolution 820 | 19 Jun 2023 | 180 days (Art. 721). 16 Dec 2023, computed and reported by Covington (**secondary-only**) |
+| Evidence Law (نظام الإثبات) | M/43 of 26/5/1443H (30 Dec 2021) | 7 Jan 2022 | 180d (Art. 129): computed 6 Jul 2022; secondary gives 8 Jul / 23 Jun |
+| Personal Status Law (نظام الأحوال الشخصية) | M/73 of 6/8/1443H (9 Mar 2022) | 18 Mar 2022 | 90d (Art. 252): computed 16 Jun 2022; Al Tamimi says 17 Jun |
+| Civil Transactions Law (نظام المعاملات المدنية) | M/191 of 29/11/1444H (18 Jun 2023), CoM Res. 820 | 19 Jun 2023 | 180d (Art. 721): 16 Dec 2023, computed & Covington (**secondary-only**) |
 
-The fourth, a Penal Code for discretionary (ta'zir) crimes, is not on BOE: call it **unverified**, neither "issued" nor "not issued" (Not found, status unknown).
-
-### Enforcement Law 2026
-
-The new Enforcement Law (نظام التنفيذ; Umm al-Qura, 1 May 2026; decree no. M/237 of 3/11/1447H, **secondary-only**) has applied since **29 Oct 2026** (Art. 65(2): 180 days after publication), with its 54-article implementing regulation (Umm al-Qura, 23 Oct 2026). It replaces the 1433H Enforcement Law (M/53 of 13/8/1433H; Art. 65(1)). Cite the new law; keep M/53 only for these transition items:
-- Earlier judgments, orders and decisions stay valid.
-- Enforcement courts execute quasi-judicial committee decisions.
-- The old chapters on precautionary attachment and insolvency continue until replacement laws arrive.
-- Bills of exchange and promissory notes issued before commencement that meet the other legal conditions but are not registered on the national e-platforms stay enforcement instruments for one year after it (decree item 5, **verify**), to 29 Oct 2027 by calculation. New unregistered notes are excluded. The platform's name is unknown.
-
-Licensed enforcement-service providers face fines up to SAR 300,000, suspension or cancellation (**verify**).
+The fourth, a Penal Code for discretionary (ta'zir) crimes, is not on BOE: call it **unverified** ("Not found, status unknown").
 
 ### Courts, committees and Najiz
 
-- General judiciary (Judiciary Law Art. 9): Supreme Court in Riyadh, appeal courts, and first-instance general, criminal, personal status, commercial and labour courts.
-- Board of Grievances (M/78 of 19/9/1428H; **verify**, the same number as the Judiciary Law above): High Administrative Court, administrative appeal courts and administrative courts.
-- Commercial Courts Law, M/93 of 15/8/1441H (8 Apr 2020): jurisdiction in Art. 16 (**verify** the SAR 100,000 threshold).
-- Arabic is the official language of the courts. Non-Arabic speakers are heard through an interpreter, and foreign-language documents need a certified Arabic translation (Sharia Procedure Law, M/1 of 22/1/1435H, Art. 23; **verify**).
-- Najiz (najiz.sa), MoJ's e-justice platform: e-services, verification services, a public directory of practising lawyers (دليل المحامين الممارسين), enforcement-service providers, marriage officiants, and the 1950 justice line (+966 920001950 from abroad). Its developer portal lists API products for judiciary (63), enforcement (21), real-estate exchange (27) and notarisation (49). DGA platform registration no. 20260705051.
-- Taradhi (taradhi.moj.gov.sa, «مصالحة | تراضي») is MoJ's settlement platform; its scope is **unverified**.
+- **General judiciary (Judiciary Law Art. 9):** Supreme Court (Riyadh), appeal courts, and first-instance general, criminal, personal status, commercial and labour courts.
+- **Board of Grievances** (M/78 of 19/9/1428H; **verify**, same number as Judiciary Law): High Administrative Court, administrative appeal courts and administrative courts.
+- **Commercial Courts Law (M/93 of 15/8/1441H, 8 Apr 2020):** Art. 16(2) permits the Supreme Judicial Council to increase the statutory SAR 100,000 threshold. Implementing Regulation Art. 31 sets it at more than SAR 500,000 for a commercial-contract claim against a merchant. Check the applicable jurisdictional category before using this threshold.
+- **Court language:** Arabic (Sharia Procedure Law, M/1 of 22/1/1435H, Art. 23; **verify**); non-Arabic speakers use an interpreter, foreign documents need certified Arabic translation.
+- **Najiz (`najiz.sa`) & Taradhi:** MoJ's e-justice platform (services, verification, practising lawyers directory دليل المحامين الممارسين, enforcement providers, marriage officiants; helpline 1950 / +966 920001950; DGA reg. 20260705051). Check the live Najiz developer catalogue for available judiciary, enforcement, real-estate and notarisation APIs (**verify** coverage and access for the intended service). Taradhi (`taradhi.moj.gov.sa`, «مصالحة | تراضي») is MoJ's settlement platform; scope **unverified**.
 
 ### The legal profession
 
-**verify** unless labelled otherwise. The Law Practice Code is M/38 of 28/7/1422H, amended by M/61 of 14/10/1437H, M/66 of 15/7/1443H, M/52 of 14/4/1445H and M/21 of 26/1/1447H.
-- Only lawyers on MoJ's practising register may practise (Art. 3) or plead for others (Art. 18 as amended in 1447H). The exceptions are relatives to the fourth degree, a legal person's statutory representative, and guardians in their own matters.
-- Art. 37: up to one year in prison and/or a fine «لا تقل عن» SAR 30,000 for impersonating a lawyer or practising contrary to the Code; M/61 added publication of the judgment. It reads "not less than". Check the gazette before calling SAR 30,000 a minimum or maximum.
-- Foreign firms practise as a professional company with Saudi lawyers or as a branch. Since M/52 of 1445H a branch may advise on Saudi law only through a lawyer on the Saudi register (Arts. 50–51). The 2022 MoJ regulation for foreign firms was reportedly repealed when the Saudi Bar Association's executive regulations took effect on 15 Jan 2025 (**secondary-only**). The 2024 draft for fully foreign-owned firms is not in the BOE text (**unverified**).
-
-### Contracts under the Civil Transactions Law
-
-The CTL's 721 articles codify Hanbali-fiqh rules. It covers earlier contracts, except where a party invokes a conflicting statute or judicial principle, and limitation periods already running (**secondary-only**). Gaps fall to the 41 maxims in Art. 720, then the most appropriate Sharia rules. Periods are counted in Hijri (Art. 2). Riba and excessive gharar stay banned.
-
-BOE Arabic text (**verify**):
-- Art. 97, hardship: the debtor may call for renegotiation but keeps performing. Failing agreement the court may reduce the obligation; any contrary agreement is void.
-- Art. 179, agreed compensation: nothing is due if the debtor proves no harm. The court may cut it, or raise it for fraud or gross error (خطأ جسيم). Mandatory.
-- Art. 295: claims not heard after 10 years. Art. 296: 5 years for professionals' fees and periodic rights such as rent and wages. Art. 297: one year for certain merchants' claims. Ghazzawi's reversed 296/297 numbering is wrong.
-
-Table rows are **secondary-only** (IBA, Covington, Gibson Dunn) unless marked.
-
-| Clause | CTL rule | Drafting default |
-|---|---|---|
-| Late payment | Liquidated damages may not attach to a sum of money (Art. 178); riba banned | No interest clause. Use milestones, advances, suspension (Art. 114), a bank guarantee or promissory note, and proof of actual loss (**inferred**) |
-| Liquidated damages | Allowed for non-money obligations; court may cut, refuse or raise them (Art. 179, mandatory) | A defensible pre-estimate for delay; don't promise it is untouchable |
-| Liability cap | Valid in contract (Art. 173(1)), not for fraud or gross error; tort liability can't be excluded in advance (Art. 173(2)) | Carve out fraud and gross error expressly |
-| Hardship | Art. 97 is mandatory | A renegotiation procedure; never a "no hardship" waiver (**inferred**) |
-| Force majeure | Art. 125 can be reallocated by agreement; impossibility rescinds automatically (Art. 110) | Defined events, notice deadline, mitigation, long-stop termination (**de facto**) |
-| Limitation | Parties cannot shorten or extend periods (Art. 305(1)) | No contractual time bar; notice-of-claim conditions are untested (**inferred**) |
-| Notice and termination | Damages need notice unless agreed otherwise (Arts. 175–176); express rescission without court, with notice (Art. 108) | A deemed-notice clause and listed termination events |
-| Negotiation | Bad-faith negotiation attracts damages (Art. 41); silence is not acceptance (Art. 37) | Record who agreed what; never treat silence as assent |
-
-Court language: the certified Arabic translation rule above (Sharia Procedure Art. 23). English can prevail under a prevailing-language clause, but control the certified Arabic translation the court reads. Sharia public order overrides a foreign governing-law clause on riba and on excluding tort liability (both **inferred**). Default to a bilingual contract with an express prevailing-language clause; choose SCCA or offshore arbitration for foreign governing law. The CTL gives its adjustment powers to the "court or arbitrator", so arbitration does not escape Arts. 97 and 179.
-
-Commercial agency follows the 1962 law (M/11 of 1382H): Saudi agent, Ministry of Commerce registration within three months; courts read exclusivity broadly and termination narrowly against the principal (**secondary-only**). Treat the 2022–23 amendments as a draft; sources conflict, two against one.
-
-The Commercial Register Law and Trade Names Law are in force (Royal Decree M/83 of 19/03/1446H per SAMA circular 106900951; verify on Umm al-Qura: Clyde & Co's "enacted 21 Jan 2025" conflicts). Rules: `references/business/operations.md`. Verifying a CR: `references/business/official-documents.md`.
-
-### Arbitration (SCCA)
-
-SCCA's 2023 Rules apply to arbitrations commenced from 1 May 2023 (**verify**):
-- emergency arbitrator appointed within one business day, decision within 14 days;
-- expedited procedure automatic up to SAR 4m, award within 30 days of closing;
-- third-party funders disclosed; parties choose the governing law (Art. 37); anonymised awards published unless the parties opt out (Art. 36(3)).
-
-Small Claims Appendix IV replaced the 2018 e-arbitration rules on 1 Aug 2026: claims up to SAR 200,000, usually documents-only, award within 30 days of appointment (**verify**). SCCA also issued 2026 Mediation Rules. The model clause begins «تُسوَّى أي منازعة أو خلاف أو مطالبة، تنشأ عن هذا العقد أو تتعلق به…»; add the number of arbitrators, seat, language and governing law. Arbitration Law, M/34 of 24/5/1433H, published 8 Jun 2012, in force 30 days later (BOE text, **verify**): the agreement must be in writing; personal-status matters and matters not open to settlement cannot be arbitrated; the clause is separable and the tribunal rules on its own jurisdiction; parties set the procedure within mandatory rules. Only limited-ground annulment is available, within 60 days of notification; no merits appeal. Enforcement needs consistency with Sharia and public policy, proper notification, and no conflict with a Saudi judgment.
-
-New York Convention: Saudi accession 19 Apr 1994, in force 18 Jul 1994. Its sole reservation limits coverage to awards from another contracting state, reciprocally (WIPO treaty record). No commercial-only reservation is recorded.
-
-Foreign judgments, from 29 Oct 2026 (Enforcement Law 1447H **Art. 9**; Art. 7(1)(ز) makes them executory, **verify**): treaties first. Otherwise reciprocity, and (a) not within exclusive Saudi jurisdiction, (b) no earlier similar case pending in KSA, (c) proper summons, representation and defence, (d) final under the issuing court's rules, (e) no conflict with a prior Saudi judgment on the same subject, (f) no breach of Saudi public order. Art. 9(2) applies the same conditions to foreign arbitral awards and settlement agreements, subject to treaties; Art. 9(3) covers foreign notarised instruments (reciprocity). Requests filed before 29 Oct 2026 followed old Arts. 11–12 (transition **verify**).
-
-### Compliance map
-
-All rows: BOE text, **verify**. The Copyright row is from the Umm al-Qura text, also **verify**; the safe-harbour, click-wrap and employee-works points and repeat doubling come from law firms (**secondary-only**; `references/language/poetry.md` owns the copyright term).
-
-| Law (instrument, Hijri date) | Who it binds | Headline duty or offence | Ceiling | Naming |
-|---|---|---|---|---|
-| Anti-Bribery Law, M/36 of 29/12/1412H; amended M/4 of 2/1/1440H and M/38 of 27/4/1443H | Officials; staff of joint-stock companies, banks and state-owned firms (Art. 8); foreign officials; private parties | Public bribery; private-sector bribery both ways (Art. 9 bis); trading in influence by "any person" (Art. 5) | 10 yrs / SAR 1m public; 5 yrs / SAR 500k private; a company 10× the bribe and a government-contract bar (Art. 19) | Mandatory (Art. 21) |
-| AML Law, M/20 of 5/2/1439H (25 Oct 2017); amended M/223 of 27/10/1447H | Financial institutions and DNFBPs, including legal and accounting services (Art. 15) | Risk-based CDD, PEPs, records; report suspicion "immediately and directly" to SAFIU | SAR 5m per administrative violation; a legal person SAR 50m and at least 2× the funds; unexplained-wealth confiscation (Art. 33 as amended) | Optional (Art. 32) |
-| Product Safety Law, M/36 of 29/1/1446H (4 Aug 2024) | Makers, importers, authorised reps; online sales included (Art. 3); SFDA products excluded | No unsafe product made, sold or advertised (Art. 5) | SAR 10m; closure up to 1 yr | Optional (Art. 34) |
-| Standards and Quality Law, same decree | Users of SASO marks and certificates | Misuse of quality marks | SAR 1m; certificate suspension or cancellation | Optional (Art. 22) |
-| Anti-Commercial Fraud Law, M/19 of 23/4/1429H; BOE status "text being updated" | Anyone dealing in products | Fraud, deception, counterfeits | SAR 1m / 3 yrs where health is harmed; closure up to 1 yr | Not seen |
-| Anti-Cyber Crime Law, M/17 of 8/3/1428H | Everyone | Unauthorised access, defamation via IT (Art. 3), content against public order, religious values or morals (Art. 6) | SAR 5m / 10 yrs (Art. 7); site closure | Optional (Art. 6 as amended) |
-| Telecom and IT Act, M/106 of 2/11/1443H (1 Jun 2022) | Providers, including offshore digital content platforms, which need an authorisation (تصريح) | Licence, registration or authorisation | SAR 25m; service suspension; platform blocking | Not seen |
-| Competition Law, M/75 of 29/6/1440H | All undertakings | Anti-competitive agreements (Art. 5), abuse of dominance (Art. 6), notify GAC at least 90 days before a concentration (Arts. 7, 11) | 10% of annual sales, or SAR 10m, or 3× gains (Art. 19) | Not seen |
-| Whistleblower, Witness, Expert and Victim Protection Law, M/148 of 8/8/1445H | Authorities, courts and employers | Identity protection; no adverse employment action against protected persons | Not read | Not seen |
-| Copyright Law, M/169 of 14/8/1447H (2 Feb 2026), CoM Decision 560 of 8/8/1447H, gazette 25/8/1447H (13 Feb 2026); in force 180 days after publication (Art. 61), 12 Aug 2026 by calculation | Everyone; platforms; employers | AI-development exception (Art. 26(4)); notice-and-takedown safe harbour; click-wrap licences enforceable; employee works to the employer | Up to 1 yr and/or SAR 1m (Art. 47); doubling for repeats **secondary-only** | Not reported |
-
-Most listed laws allow public naming (التشهير) at the violator's cost; the Anti-Bribery Law requires it. Nazaha's own law: M/25 of 23/1/1446H.
-
-- Bribery: Art. 8 treats joint-stock company and bank staff as public officials. Gifts to listed-company or bank employees likely fall in the 10-year tier. The Art. 19 contract bar makes a no-gifts policy necessary for B2G sellers. Both points are **inferred**; confirm with counsel.
-- AML: M/223 removed non-profits from Arts. 15 and 18 and rewrote the confiscation and travel-ban articles. Updated implementing regulations (Umm al-Qura, published 26 Jun 2026, **verify**) cover these DNFBPs: real-estate brokers when dealing in sales and purchases; dealers in gold, precious stones and metals for cash transactions with a customer of SAR 50,000 or more, single or linked; and lawyers and others providing legal or accounting services when preparing or carrying out property purchases or sales, managing client funds including bank accounts or other assets, establishing, operating or managing legal persons or legal arrangements or organising their subscriptions, or buying or selling commercial companies (Art. 1/3, full list read 26 Oct 2026). Suspicions, including attempted transactions, go directly to the General Directorate of Financial Intelligence (الإدارة العامة للتحريات المالية) whatever the amount (Art. 15/1–15/2); the current reporting channel was not verified. MoJ supervises lawyers and licensed notaries for AML; the supervisor for each other DNFBP sector is **unverified**.
-- Mergers: GAC's Economic Concentration Review Guidelines (v5, Apr 2025) reportedly set cumulative thresholds. Acquisition: combined worldwide sales above SAR 200m, the target's worldwide sales above SAR 40m, and combined Saudi sales above SAR 40m. Merger or JV: combined worldwide sales above SAR 200m, at least two parties above SAR 40m each worldwide, and combined Saudi sales above SAR 40m (**unverified**: GAC PDF not read). File at least 90 days before closing; GAC starts the review clock on confirming a complete filing and may suspend it. Elapsed time alone is no clearance.
-- Product builders: the Product Safety Law covers online and social-commerce sellers; advertising unsafe products violates it. Route "can I sell X online" to SASO technical regulations and SABER first (**inferred**). CST can block an offshore content platform without an authorisation; which platforms need one is **unverified**. For copyright safe harbour, user-generated-content platforms need a rights-holder report form and prompt-removal SLA. The AI exception (Art. 26(4)) needs a lawfully published work and a lawfully acquired copy, copied only for AI development. The implementing regulation (31 Jul 2026, Art. 30, **verify**) limits copying and analysis to development needs. It bars republication, distribution and direct exploitation. Developers must record each work's type, source, purpose and use date for competent authorities on request. It does not license scraping. The safe-harbour and AI-exception points are **inferred**. Gowling's "settlement with SAIP up to SAR 2m" exceeds the SAR 1m maximum fine; check it against the text.
-- Online content: rules on reviews, reposts and defamation: `references/business/business-culture.md`.
-
-### Not found, status unknown
-
-Absent from BOE on 24 Oct 2026. Until BOE or Umm al-Qura shows them, call these drafts or "status unknown", not nonexistent (**inferred**):
-- a general Consumer Protection Law (BOE shows only the 2014 Consumer Protection Association organisation). MoC consulted on a draft from 31 Mar to 15 May 2022. Its 23 Sep 2026 update still lists the law among legislation awaiting issuance (**verify**); no later issuance was found;
-- the Global AI Hub Law: a CST draft (private, extended and virtual sovereign data-centre models) whose consultation closed 14 May 2025. It is not a general AI act;
-- the ta'zir Penal Code (النظام الجزائي للعقوبات التعزيرية), announced 2021;
-- the Commercial Agencies amendments.
-
-Government Tenders and Procurement Law (about Jan 2027): `references/business/sales-ecommerce.md`.
-
-### Re-check dates
-
-"About" dates are **inferred**.
-
-| Item | Date | Action |
-|---|---|---|
-| Enforcement Law M/237 commences; M/53 superseded | 29 Oct 2026 (SPA) | Update any M/53 citation; re-check foreign-judgment articles |
-| Unregistered pre-commencement bills and promissory notes lose enforcement status | 29 Oct 2027 (calculated) | Find the national e-platform's name |
-| BOE still lists Copyright Law M/41 | observed 24 Oct 2026 | Cite UQN for M/169 and its 31 Jul 2026 regulation |
-| AML regulations updated 26 Jun 2026 | Activity list read 26 Oct 2026 | Confirm commencement, sector supervisors and reporting channel |
-| GAC merger thresholds | Open | Re-read the v5 guidelines on gac.gov.sa |
-| SCCA Small Claims Appendix IV | from 1 Aug 2026 | Re-check the SAR 200,000 cap yearly |
-| Commercial Courts SAR 100,000; Law Practice Art. 37 «لا تقل عن» | Open | Confirm against the gazette text |
-
-## Check before delivering
-
-- [ ] Cited information, no lawyer persona; AI boundary unknown; specific-facts advice referred to a Najiz-directory lawyer (Law Practice Code Arts. 1, 18 and 37, **verify**).
-- [ ] Every law cited per Defaults 2 and 4 (Arabic title, number, Hijri date, article, BOE or UQN link, status checked, computed dates marked **inferred**).
-- [ ] Enforcement questions cite M/237 from 29 Oct 2026, and M/53 only within the decree's transition carve-outs.
-- [ ] B2B drafts: no interest, hardship waiver or shortened limitation; liquidated damages for non-money obligations only; fraud and gross error excluded from caps; prevailing language stated; certified Arabic translation planned for court.
-- [ ] Consumer Protection Law, AI law, ta'zir code and Commercial Agencies amendments labelled draft or "status unknown" unless shown on UQN or BOE. Database absence proves nothing.
-- [ ] Gifts and hospitality to officials and to counterparties' staff are excluded; staff of joint-stock companies and banks are treated as officials (**inferred**).
-- [ ] English translations labelled unofficial.
+**verify** unless labelled otherwise. Law Practice Code M/38 of 28/7/1422H (amended M/61 of 1437H, M/66 of 1443H, M/52 of 1445H, M/21 of 1447H):
+- Only lawyers on MoJ's practising register may practise (Art. 3) or plead for others (Art. 18 as amended 1447H), except relatives to 4th degree, statutory representatives of legal persons, and guardians in their own matters.
+- Art. 37: up to 1 yr prison and/or fine «لا تقل عن» ("not less than") SAR 30,000 for impersonation/unauthorised practice; M/61 added judgment publication (check gazette before calling SAR 30,000 min or max).
+- Foreign firms practise via professional company with Saudi lawyers or branch; since M/52 of 1445H branches advise on Saudi law only through a Saudi-registered lawyer (Arts. 50–51). The ministerial decision adopting the implementing regulation expressly repealed the separate foreign-firm licensing regulation. On 17 Nov 2026 the Cabinet approved an amendment permitting a foreign law office to establish a professional company subject to conditions. Check the gazetted conditions and commencement before advising on ownership (**verify**).
 
 ## Sources
 

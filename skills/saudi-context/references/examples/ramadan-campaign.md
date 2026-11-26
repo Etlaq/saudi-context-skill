@@ -5,13 +5,13 @@ Ramadan 1448 (2027) food-delivery campaign: brief, 20-second video script, capti
 > **Pattern: adapt, don't copy.** The brand «زادنا» (Zadna) is invented; check any real name for trademarks. Lines show register and structure, not finished copy. Every number marked `[fill]` comes from the brand's own data or is deleted; dates are **provisional** until the official announcement.
 
 **Rules applied**
-- Register, CTAs, seasonal lines, SMS length: [../language/copywriting.md](../language/copywriting.md)
+- Register, CTAs, seasonal lines, SMS length: [../language/copywriting.md](../language/copywriting.md), [../language/copywriting-formulas.md](../language/copywriting-formulas.md)
 - Script beats, captions, creator brief, Ramadan posting windows: [../business/content-production.md](../business/content-production.md)
-- Ramadan phasing, discount and Mawthooq licences, no daytime eating: [../business/marketing.md](../business/marketing.md)
-- Ramadan dates, quiet hours, purchase vs service windows: [../core/calendar-time.md](../core/calendar-time.md)
+- Ramadan phasing, discount and Mawthooq licences, no daytime eating: [../business/marketing-channels-and-compliance.md](../business/marketing-channels-and-compliance.md)
+- Ramadan dates, quiet hours, purchase vs service windows: [../core/prayer-and-ramadan.md](../core/prayer-and-ramadan.md)
 - Neutral Saudi spoken Arabic and the not-Egyptian/Levantine checks: [../language/dialects.md](../language/dialects.md)
 - Riyal in plain text (`60 ر.س`), Western digits: [../localization/arabic-ui.md](../localization/arabic-ui.md)
-- Imagery, flag, religious symbols: [../business/business-culture.md](../business/business-culture.md)
+- Imagery, flag, religious symbols: [../business/imagery-and-taboos.md](../business/imagery-and-taboos.md)
 - Slop pass: [../language/arabic-slop.md](../language/arabic-slop.md)
 
 ## Brief
@@ -30,8 +30,8 @@ Beats follow `references/business/content-production.md`, compressed from a 15�
 | Proof · 15–17 s | Screen-record of the app rating | Text: «تقييم [fill] في App Store» | "Rated [fill] on the App Store" (real figure only, or cut the beat) |
 | CTA · 17–20 s | Wide: family seated at the full mat, hands in laps, waiting; logo; label | VO: «سفرتك جاهزة قبل الأذان. اطلب الحين.» · Text: «اطلب الحين» + «إعلان» | "Your table's ready before the adhan. Order now." |
 
-- No adhan audio, mosque, Quran or prayer scene; the clock carries the time (`references/language/copywriting.md`, religious phrases).
-- The 17:20 clock and half-hour countdown are illustrative. Check the city and date's actual iftar time before filming or scheduling. «قبل الأذان» is a timing promise: show the order cut-off per city in Riyadh time on the offer page, separately from the delivery window (`references/core/calendar-time.md`).
+- No adhan audio, mosque, Quran or prayer scene; the clock carries the time (`references/language/copywriting.md`, Religious and cultural phrases).
+- The 17:20 clock and half-hour countdown are illustrative. Check the iftar time for the city and date before filming or scheduling. «قبل الأذان» is a timing promise: show the order cut-off per city in Riyadh time on the offer page, separately from the delivery window (`references/core/prayer-and-ramadan.md`).
 - Music: deliver a voice-and-ambient cut (no track) as the Ramadan default, plus a licensed-library version for paid placements.
 
 ### Burned-in captions (native-reviewed before export)
@@ -67,7 +67,7 @@ Keep captions inside the safe zone (above the bottom UI, away from the right-han
 
 ## Posting calendar (all dates **provisional**, Asia/Riyadh)
 
-Weeks follow the marketing.md phasing; mid-Ramadan (15–27 Feb) runs always-on ads only. Founding Day (Mon 22 Feb, 15 Ramadan) is a separate occasion: a calm heritage greeting, no offer.
+Weeks follow the `references/business/marketing-channels-and-compliance.md` phasing; mid-Ramadan (15–27 Feb) runs always-on ads only. Founding Day (Mon 22 Feb, 15 Ramadan) is a separate occasion: a calm heritage greeting, no offer.
 
 | Week | Dates (Gregorian · Hijri) | Theme | Posts | Windows |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@ If the start moves by a day, shift every Hijri-anchored row with it; accepted or
 | 2 | 23:00, days 1–7 | سحورك يوصلك والتوصيل علينا، للطلبات فوق 60 ر.س [verify] | Suhoor at your door, delivery on us, orders over SAR 60 |
 | 3 | 11:00, Eid day 1 | عيدكم مبارك، وعساكم من عوّاده 🎉 | Eid Mubarak, and many happy returns |
 
-Pushes 1–2 avoid the 15 minutes either side of iftar and the morning quiet hours; none catches up after a quiet window (`references/core/calendar-time.md`). Push 3 is a greeting with no offer.
+Pushes 1–2 avoid the 15 minutes either side of iftar and the morning quiet hours; none catches up after a quiet window (`references/core/prayer-and-ramadan.md`). Push 3 is a greeting with no offer.
 
 ## SMS (promotional, opted-in users, registered sender ID)
 

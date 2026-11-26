@@ -9,3 +9,5 @@ Verify on moh.gov.sa (licensing annexes, telecare), sfda.gov.sa (digital health 
 - MOH annex 30, telecare: https://www.moh.gov.sa/eServices/Licences/Documents/30.pdf
 - SFDA Guidance on Digital Health Products, MDS-G027 (Aug 2025): https://www.sfda.gov.sa/sites/default/files/2025-08/MDS-G027.pdf
 - **Unverified**: per-hospital cluster transfer dates, the telecare annex's commencement date, SCFHS classification steps, health-data hosting rules.
+
+SCFHS publishes its [fee table](https://scfhs.org.sa/sites/default/files/2024-01/alrswm.pdf). Fees depend on the profession, grade and service. Check the current SCFHS fee before quoting. The 2019 MOH consolidated PDF timed out in the reader. Check the current licensing annexes linked above.

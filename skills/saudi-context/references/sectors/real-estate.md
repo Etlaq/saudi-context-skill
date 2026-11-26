@@ -4,21 +4,21 @@ Listings, brokerage, leasing, off-plan sales and non-Saudi ownership are regulat
 
 ## Defaults
 
-- Broker listings need the REGA advertisement licence before publication (ترخيص إعلان عقاري), issued under the applicable marketing-rights contract. Confirm the direct-owner route with REGA.
+- Broker listings need the REGA advertisement licence before publication (ترخيص إعلان عقاري), issued under the applicable marketing-rights contract.
 - Brokering, marketing and advertising property for others needs a FAL licence (رخصة فال) from REGA (Real Estate Brokerage Law, Art. 4). Property management, facilities management and auctions are for licensed establishments only.
 - Every ad shows the broker's name and licence number (Law Art. 10(7)) and the ad licence number. Link to REGA's public ad-licence inquiry; do not claim "verified".
 - Leases go through Ejar (إيجار) on the unified lease contract; new residential rent is paid through Ejar's digital channels (below).
 - Off-plan sales need a Wafi (وافي) licence with a project escrow account.
 - Property RETT and VAT: `references/compliance/tax-einvoicing.md` (RETT 5%, **verify**). Keep RETT, VAT on commercial rent and the non-Saudi ownership fee distinct.
-- Addresses use the SPL National Address (`references/localization/fields/contact-and-address.md`); deed, Ejar, FAL and ad-licence numbers follow `references/localization/fields/sector-records.md` (trimmed strings, formats not published).
-- Ad copy follows `references/business/marketing.md` (regulatory map) and `references/language/copywriting.md`; no guaranteed-return or "certain profit" wording.
+- Addresses use the SPL National Address (`references/localization/fields/contact-and-address.md`); deed, Ejar, FAL and ad-licence numbers follow `references/localization/fields/sector-records.md` (free-text trimmed strings, formats not published).
+- Ad copy follows `references/business/marketing-channels-and-compliance.md` (regulatory map) and `references/language/copywriting.md`; no guaranteed-return or "certain profit" wording.
 
 ## Decision guide
 
 | Situation | Do |
 |---|---|
 | Portal, app or social account showing listings | Require a FAL number and ad-licence number per listing; build the licence check and takedown flow (Core knowledge, ad rules) |
-| Owner wants to advertise their own unit directly | The ad-licence rules are written for brokers and establishments; ask the user to confirm the owner route with REGA (**unverified**) |
+| Owner wants to advertise their own unit directly | Ad-licence rules are written for brokers and establishments; confirm the direct-owner route with REGA (**unverified**) |
 | Rental product (listing, payment, tenant app) | Route contracts to Ejar; never present an off-platform lease as registered; Riyadh rent rules apply inside Riyadh's urban boundary |
 | Developer selling before completion | Wafi marketing licence (with or without reservations), then sale licence; reservation and escrow rules below |
 | Buyer is not Saudi | Apply the non-Saudi ownership law (below); Makkah and Madinah differ; zones for Riyadh and Jeddah come from the official map |
@@ -55,24 +55,15 @@ Ask for advertiser type (broker, developer or owner), location (Riyadh rent free
 
 ### Non-Saudi ownership
 - The Law of Real Estate Ownership by Non-Saudis entered into force on 22 Jan 2026 (REGA). Non-Saudi individuals (resident or not), companies and entities may own within zones set by Council of Ministers decision. Applications run on REGA's Saudi Properties portal (عقارات السعودية): residents with their Iqama; non-residents after a digital identity from a Saudi mission; foreign entities after MISA registration and a 700 unified number.
-- Makkah and Madinah: REGA says ownership is limited to Saudi companies and Muslim individuals; summaries of the Implementing Regulations differ on non-Saudi-owned companies (**verify** against the text).
+- In Makkah and Madinah the law limits individual non-Saudi ownership to Muslims within approved zones. Under implementing regulation Art. 8, an unlisted Saudi company with non-Saudi shareholders can acquire within an approved zone in either city without separate MISA approval. Check the plot and legal form (**verify**).
 - Listed companies and funds: CMA controls (Jan 2026) limit Makkah and Madinah property to headquarters use unless no foreign strategic investor holds shares and non-Saudi ownership stays at or below 49% (**secondary-only**; `references/sectors/capital-markets.md`).
 - Riyadh and Jeddah: only inside published zones (approved June 2026, **secondary-only**). Riyadh zones include Qiddiya, New Murabba, Sports Boulevard, Diriyah Gate, King Salman Park, Sedra, KAFD, King Salman International Airport and the transit-oriented development site; Jeddah covers Downtown Jeddah and development zones 1–55. Check the plot on REGA's map before quoting.
-- Implementing Regulations (**secondary-only**, Deloitte; approved 23 Jun 2026, published 3 Jul 2026; all **verify**): the law sets a 5% ceiling on the ownership fee, and the applied rate is 2% on disposals in Riyadh, Makkah, Madinah and Jeddah governorate and 0% elsewhere. A resident individual may own one residential property for personal use outside Makkah and Madinah. Penalties reach 5% of the right's value, capped at SAR 10m.
+- Implementing Regulations Arts. 9–10 (**verify**): the non-Saudi disposal fee is 2% in Riyadh, Makkah and Madinah cities and Jeddah governorate. Other locations and specified exempt transactions are zero-rated. Under the law a lawful resident may own one personal residence outside approved zones, except in Makkah and Madinah.
 
 ### Sakani housing support
 - Sakani offers ready-market housing, off-plan units, self-build and residential land, subject to supply and eligibility (**verify**). Non-refundable SAR 100,000 or 150,000 support depends on its matrix; not every citizen receives a grant.
-- The current implementing regulation sets a minimum age of 20 for husbands or fathers, with different conditions for other eligible family representatives (**verify**). Check Saudi nationality, residence, suitable-home ownership and prior support on Sakani; discard the older “married Saudi aged 25+” shortcut.
+- The current implementing regulation sets a minimum age of 20 for husbands or fathers, with different conditions for other eligible family representatives (**verify**). Check Saudi nationality, residence, suitable-home ownership and prior support on Sakani rather than using the older "married Saudi aged 25+" rule.
 - No universal Sakani deadline was established. Project or land-booking windows do not close the programme. Check the live product and eligibility result.
-
-## Check before delivering
-
-- [ ] Every listing shows the ad-licence number and broker name/FAL number (or the QR); unlicensed listings are blocked, not just flagged.
-- [ ] Leases route to Ejar, with residential rent paid through Ejar channels; Riyadh rent logic honours the freeze.
-- [ ] Off-plan copy names the Wafi licence; reservations ≤ 5% and into escrow.
-- [ ] Non-Saudi buyer flows check zone, city (Makkah/Madinah) and buyer type, and point to Saudi Properties.
-- [ ] RETT, VAT and the ownership fee are separate and routed to `references/compliance/tax-einvoicing.md`; every fee, fine and date carries **verify**.
-- [ ] Deed, Ejar, FAL and ad-licence fields stay free-text per `references/localization/fields/sector-records.md`.
 
 ## Sources
 

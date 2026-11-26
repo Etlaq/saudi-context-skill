@@ -1,16 +1,16 @@
 # Sector: Media and entertainment content (KSA)
 
-Licences and permits for media outlets, audiovisual production, podcasts, filming, films and games. Advertising content and the Mawthooq influencer licence: `references/business/marketing.md`. Creator briefs, disclosure, shot lists and community moderation: `references/business/content-production.md`. Dress, symbols, sect and tribe in published content (GAMR's Sept 2025 rules): `references/business/business-culture.md`. Filming members of the public: `references/business/business-culture.md` (Public Decency). Authority names and domains: `references/core/government-directory.md`.
+Licences and permits for media outlets, audiovisual production, podcasts, filming, films and games. Advertising content and the Mawthooq influencer licence: `references/business/marketing-channels-and-compliance.md`. Creator briefs, disclosure, shot lists and community moderation: `references/business/content-production.md`. Dress, symbols, sect and tribe in published content (GAMR's Sept 2025 rules): `references/business/imagery-and-taboos.md`. Filming members of the public: `references/business/imagery-and-taboos.md` (Public Decency). Authority names and domains: `references/core/government-directory.md`.
 
-The General Authority for Media Regulation (GAMR, الهيئة العامة لتنظيم الإعلام) regulates media; the Ministry of Culture's Abdea platform (أبدع) handles cultural licences. Re-check service conditions and fees for each deliverable; details below carry **verify**.
+The General Authority for Media Regulation (GAMR, الهيئة العامة لتنظيم الإعلام) regulates media; the Ministry of Culture's Abdea platform (أبدع) handles cultural licences. Quote service conditions, required documents and fees from the live service page with a check date; details below carry **verify**.
 
 ## Defaults
 
-- Match the activity to GAMR's activity-specific media licences (الرخص الإعلامية), audiovisual production services, and film and game clearance. A CR does not replace the media activity licence (**verify**).
-- GAMR registers audio and video podcast channels and programmes (تسجيل قنوات وبرامج البودكاست الصوتية والمرئية). This differs from the Mawthooq advertising licence.
+- Match the activity to GAMR's activity-specific media licences (الرخص الإعلامية), audiovisual production services, and film and game clearance. Neither a CR nor a social-media account replaces the media activity licence (**verify**).
+- GAMR registers audio and video podcast channels and programmes (تسجيل قنوات وبرامج البودكاست الصوتية والمرئية); podcasts are regulated and are not exempt from registration. Registration differs from the Mawthooq advertising licence.
 - Check separate permissions for cinematic shoots, public-place commercial or media shoots, government sites, private property and aerial filming.
 - Saudi film and game releases need GAMR clearance and Saudi age classification.
-- Public guidance sits on gmedia.gov.sa; licensing and registration run on the E'lam platform (منصة إعلام, elaam.gamr.gov.sa). Both are official (`references/business/marketing.md`).
+- Public guidance sits on gmedia.gov.sa; licensing and registration run on the E'lam platform (منصة إعلام, elaam.gamr.gov.sa). Both domains and `gamr.gov.sa` subdomains such as E'lam are official (`references/business/marketing-channels-and-compliance.md`).
 
 ## Decision guide
 
@@ -19,19 +19,18 @@ The General Authority for Media Regulation (GAMR, الهيئة العامة لت
 | News site, magazine, channel or other media outlet | GAMR activity-specific media licence (**verify** which one) | What is published, in what format, by whom? |
 | Audiovisual production company or service | GAMR audiovisual production services (**verify**) | Production, post-production or equipment? |
 | Podcast channel or programme | GAMR podcast registration via E'lam (**verify**) | Natural or legal person? Which platforms? |
-| Sponsored episode or paid creator post | Podcast registration does not cover ads; Mawthooq and ad rules in `references/business/marketing.md` | Is there a paid promotion? |
+| Sponsored episode or paid creator post | Podcast registration does not cover ads; Mawthooq and ad rules in `references/business/marketing-channels-and-compliance.md` | Is there a paid promotion? |
 | Feature film, series or cinematic shoot | Ministry of Culture Abdea no-objection certificate for cinematic shooting (**verify**) | Screenplay ready? Crew list and nationalities? Schedule? |
 | Commercial or media shoot in a public place | GAMR no-objection certificate for filming, for licensed audiovisual producers (**verify**) | Is the producer GAMR-licensed? |
 | Government site, private property, drone | Site owner or the relevant authority, separately (aerial-permit route **unverified**) | Who owns or controls the location? |
 | Film release or distribution | GAMR film content clearance and age classification (**verify**) | Is there evidence of distribution rights? |
 | Video game release | GAMR age classification for games (**verify**) | Has the game been submitted for Saudi classification? |
 
-Ask whether content mixes editorial and paid promotion or filming covers several locations; permits differ.
+Ask whether the content mixes editorial and paid promotion, or whether filming covers several locations. Permits differ in each case.
 
 ## Core knowledge
 
 ### Licences and registration (GAMR)
-- Use the catalogue service matching the outlet, production or distribution activity.
 - E'lam registers audio and video podcast channels and programmes by natural or legal persons, released as unscheduled episodes on specialist or social platforms (service title confirmed; scope and route **verify**). Fees and documents remain **unverified**.
 
 ### Filming permits
@@ -41,7 +40,7 @@ Ask whether content mixes editorial and paid promotion or filming covers several
 
 ### Classification
 - GAMR assesses local and international films through content clearance and classification (فسح وتصنيف المحتوى السينمائي): age-rated clearance, required edits or refusal. Distribution needs proof of authorisation (**verify**).
-- Age classification also applies to games (GAMR news notice). Show the Saudi rating on store pages and packaging, not a foreign one (**inferred**).
+- Age classification also applies to games (GAMR news notice). Show the Saudi rating on store pages and packaging rather than a foreign rating (**inferred**).
 
 ### Terms for applications and copy
 
@@ -54,18 +53,6 @@ Ask whether content mixes editorial and paid promotion or filming covers several
 | فسح المحتوى | Content clearance |
 | التصنيف العمري | Age classification |
 | منصة إعلام | E'lam, GAMR's licensing platform |
-
-### Common mistakes
-- Treating a social-media account as a media licence or calling podcasts "unregulated".
-- Calling every gamr.gov.sa address unofficial; E'lam is official.
-
-## Check before delivering
-
-- [ ] Each activity (outlet, production, podcast, distribution) is matched to a named GAMR or Abdea service.
-- [ ] Podcast plans include registration and, separately, Mawthooq and ad labelling for paid segments.
-- [ ] Shoot plans list each location's permit owner, including private, government and aerial permissions.
-- [ ] Films and games carry Saudi clearance and age classification before release dates are promised.
-- [ ] Service conditions, documents and fees are quoted from the live service page with a date.
 
 ## Sources
 

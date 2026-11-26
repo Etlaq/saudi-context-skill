@@ -1,41 +1,37 @@
 # Vision 2030
 
-How the national transformation plan is structured, and how to use it accurately in proposals, market sizing, B2G pitches and content. Procurement mechanics (Etimad, RHQ, local content): `references/business/sales-ecommerce.md`; tourism: `references/sectors/tourism-hospitality.md`.
+Vision 2030 programmes, official KPIs and giga-project status, for proposals, market sizing and B2G pitches. The National Transformation Program is one programme, not the whole plan. Procurement: `references/business/b2b-b2g-sales.md`; tourism: `references/sectors/tourism-hospitality.md`.
 
-**Currency.** Stable: the 2016 launch, the three pillars, Vision Realization Programs (VRPs) under the Council of Economic and Development Affairs (CEDA), the PIF as the main investment vehicle. Live, changing every year or two: the current VRP set (restructured since 2021), KPI targets and baselines, giga-project scope and timelines, company ownership, event dates. Re-check status for every deliverable. The VRP list, pillar names and KPIs below come from the Vision 2030 Annual Report 2025 (fetched Oct 2026). Project companies' own sites and news reports stay **secondary-only**.
+VRP list, pillars and KPIs come from the Vision 2030 Annual Report 2025 (fetched Oct 2026); verify current status per deliverable. Project sites and news are **secondary-only**.
 
 ## Defaults
 
-1. Tie a pitch to a named programme and a named KPI, never to "Vision 2030" in general. If you cannot confirm a programme or KPI on vision2030.gov.sa, leave the alignment generic and say so.
-2. Never invent or recall KPI numbers. Quote a target only from the official programme page or document, with its year and the date you checked it, labelled **verify**.
-3. Describe giga-projects by their current published status (open, under construction, phase one, rescoped). Don't present any as finished or at original scope unless the developer says so.
-4. Treat Vision 2030 targets as policy context, not market demand (`references/business/sales-ecommerce.md` "Buying centre and claims").
-5. Use official Vision 2030, PIF or project logos only with the owner's permission (`references/business/marketing.md`, `references/business/business-culture.md`).
-6. Use the Arabic names in Arabic deliverables: «رؤية المملكة 2030» or «رؤية السعودية 2030», «صندوق الاستثمارات العامة», «مجلس الشؤون الاقتصادية والتنمية».
+1. When claiming alignment, name the programme and KPI from `vision2030.gov.sa`. That site could not be fetched on 26 Nov 2026 (HTTP 403), so programme pages are unchecked (**secondary-only**). If unconfirmed, state your own measurable contribution. Many items below (events, clubs, company projects) belong to other owners, not Vision programmes.
+2. Never invent or recall KPI numbers. Quote targets only from official pages/documents, with year and check date, labelled **verify**.
+3. Describe giga-projects by current published status (open, under construction, phase one, rescoped), never as finished or at original scope unless the developer says so.
+4. Vision 2030 targets are policy context, never market demand (`references/business/b2b-b2g-sales.md`).
+5. Use official Vision 2030, PIF or project logos only with owner permission (`references/business/marketing.md`, `references/business/business-culture.md`).
+6. Arabic names: «رؤية المملكة 2030» or «رؤية السعودية 2030», «صندوق الاستثمارات العامة», «مجلس الشؤون الاقتصادية والتنمية».
 
 ## Decision guide
 
 | Task | Do | Avoid |
 |---|---|---|
-| B2G proposal section «المواءمة مع رؤية المملكة 2030» | One or two programmes, the KPI each moves, your concrete contribution (jobs, local spend, training hours) | A paragraph of slogans; listing every pillar |
-| Market sizing | GASTAT and regulator data for demand; Vision targets only as a labelled policy scenario | Using a target ("X million visitors by 2030") as the addressable market |
-| Selling to a giga-project or PIF company | Register on that company's supplier portal; check the project's current phase | Assuming Etimad applies, or that a project is buying at original scope |
-| Content and social | A specific, true contribution («وظّفنا 40 مهندسة سعودية في الرياض») | «نساهم في تحقيق رؤية 2030» with nothing behind it |
-| Investor or board deck | Sector context with sourced, dated figures | Copying headline project budgets as current |
-| Event-linked campaign | Confirm host city, venue and dates with the organiser that year | Assuming a recurring event stays in Riyadh (the 2026 Esports World Cup moved to Paris: `references/business/marketing.md`) |
+| Alignment section «المواءمة مع رؤية المملكة 2030» | Add only when RFP/buyer asks: 1–2 programmes, KPI moved, concrete contribution (jobs, local spend, training). Local content/Saudization are the documented criteria (`references/business/b2b-b2g-sales.md`) | Slogans; listing every pillar |
+| Market sizing | GASTAT/regulator data for demand; Vision targets only as labelled policy scenario | Treating a 2030 target as addressable market |
+| Selling to giga-project / PIF company | Register on that company's portal; check current phase | Assuming Etimad applies or original scope holds |
+| Content and social | Specific, true contribution («وظّفنا 40 مهندسة سعودية في الرياض») | «نساهم في تحقيق رؤية 2030» with nothing behind it |
+| Investor / board deck | Sourced, dated sector figures | Copying headline budgets as current |
+| Event-linked campaign | Confirm host city, venue, dates with organiser | Assuming recurring events stay in Riyadh (2026 Esports World Cup moved to Paris: `references/business/marketing.md`) |
 
 ## Core knowledge
 
 ### Structure
-
-- Launched 25 April 2016 (Saudipedia, **secondary-only**). Three pillars: «مجتمع حيوي، اقتصاد مزدهر، وطن طموح», officially "A Vibrant Society", "A Thriving Economy" and "An Ambitious Nation". "A Vital Society" (Saudipedia, older material) is not the official name.
-- CEDA (مجلس الشؤون الاقتصادية والتنمية), chaired by the Crown Prince and Prime Minister, specified the VRPs on 30 April 2017 and oversees their implementation plans, objectives and KPIs. After a review on 26 April 2021 some programmes were restructured and new ones introduced (Saudipedia, **secondary-only**).
-- VRPs are multi-year plans with their own KPIs, owned by lead ministries or entities. Programme pages on vision2030.gov.sa carry the official names, objectives and targets.
+- Launched 25 Apr 2016 (Saudipedia, **secondary-only**). Three pillars: «مجتمع حيوي، اقتصاد مزدهر، وطن طموح» ("A Vibrant Society", "A Thriving Economy", "An Ambitious Nation"; not "A Vital Society").
+- CEDA (مجلس الشؤون الاقتصادية والتنمية), chaired by the Crown Prince and Prime Minister, specified the VRPs on 30 Apr 2017 and oversees plans, objectives and KPIs; restructured 26 Apr 2021 (Saudipedia, **secondary-only**). VRPs are owned by lead ministries/entities; `vision2030.gov.sa` carries official names, objectives and targets.
 
 ### Vision Realization Programs
-
-The 2025 annual report (released April 2026) lists nine; Arabic names from MISA's Vision Realization Office page. Re-check the set each year (**verify**):
-
+The 2025 annual report (Apr 2026) lists nine programmes (**verify** yearly; Arabic names from MISA):
 1. Financial Sector Development Program «برنامج تطوير القطاع المالي»
 2. Public Investment Fund Program «برنامج صندوق الاستثمارات العامة»
 3. Pilgrim Experience Program «برنامج خدمة ضيوف الرحمن»
@@ -46,85 +42,48 @@ The 2025 annual report (released April 2026) lists nine; Arabic names from MISA'
 8. Human Capability Development Program «برنامج تنمية القدرات البشرية»
 9. National Transformation Program «برنامج التحول الوطني»
 
-The report says the Fiscal Sustainability Program and the Privatization Program "concluded after fulfilling their objectives"; fiscal work moved to the Ministry of Finance, and privatization now runs under the National Privatization Strategy (announced Jan 2026), which is not a VRP (SPA). Lists of eleven programmes, and names such as National Character Enrichment or Strategic Partnerships, are historical.
+Fiscal Sustainability and Privatization concluded after fulfilling objectives; fiscal work moved to MoF, privatization to the National Privatization Strategy (Jan 2026, not a VRP, SPA). Lists of 11 programmes or names like National Character Enrichment / Strategic Partnerships are historical.
 
 ### Citing a programme and KPI
+Record every alignment claim with: Programme; exact published KPI name; Baseline and year; Target and year (**verify**); Source URL and check date; Your measurable contribution.
 
-Record each alignment claim with all of these fields:
-
-| Field | Example (template, not real data) |
-|---|---|
-| Programme | Quality of Life Program |
-| KPI name, as published | [exact wording from the programme page] |
-| Baseline and year | [value, year] |
-| Target and year | [value, year] **verify** |
-| Source URL and date checked | vision2030.gov.sa/…, checked [date] |
-| Your contribution | What your offer changes, in your own measurable terms |
-
-Headline KPIs in the 2025 report, actual → 2030 target (**verify**; 2025 actuals unless stated): Saudi homeownership 66.24% → 70%; female labour-force participation 35.0% → 40%; private-sector share of GDP 51% → 65%; foreign Umrah pilgrims 18.03 million → 30 million; life expectancy 79.7 (2024) → 80. Saudi unemployment was 7.2% against a printed 7% target, while HRSD and SPA describe a revised 5% target; say which one you cite.
-
-The April 2026 progress headline (CEDA, SPA) is 93% of indicators achieving or nearing annual targets and 90% of initiatives complete or on track. Neither means the Vision is 93% done.
-
-Many sector strategies (tourism, logistics, industry, mining) carry their own targets. Cite the strategy's owner, not "Vision 2030", for those.
+Headline KPIs in 2025 report, actual → 2030 target (**verify**; 2025 actuals unless noted): homeownership 66.24% → 70%; female labour participation 35.0% → 40%; private-sector GDP share 51% → 65%; foreign Umrah pilgrims 18.03m → 30m; life expectancy 79.7 (2024) → 80. Unemployment was 7.2% vs printed 7% target, while HRSD/SPA cite a revised 5% target (state which you cite). Apr 2026 progress (CEDA, SPA): 93% of indicators achieving/nearing annual targets, 90% of initiatives complete/on track (not "93% done"). Sector strategies (tourism, logistics, industry, mining) have their own owners—cite the owner, not "Vision 2030".
 
 ### PIF and giga-projects
-
-The Public Investment Fund (صندوق الاستثمارات العامة) is the main investor in the giga-projects and in new-sector champions. Its portfolio companies procure through their own supplier portals (`references/business/sales-ecommerce.md` Government (B2G) sales). Some projects have been scaled back or delayed (`references/business/business-culture.md`).
+PIF (صندوق الاستثمارات العامة) invests in giga-projects and portfolio companies, which procure via their own portals (`references/business/b2b-b2g-sales.md`). Some projects have been scaled back or delayed; check current status before citing timelines or budgets.
 
 | Project | What it is | Status note |
 |---|---|---|
-| NEOM | Region in Tabuk province; neom.com lists five regions, including THE LINE, Oxagon and Trojena | neom.com (Oct 2026): HUMAIN and DataVolt began construction on phase one of a planned 1.5 GW AI data centre at Oxagon |
-| The Line (NEOM) | Linear city; the 2022 design announcement (SPA, 25 Jul 2022) gave 170 km, 200 m wide, 500 m high, 9 million residents. That is the historical masterplan, not the current phase | neom.com calls it "multi-phased" with no revised figures; any reduced first phase is **unverified**. Reuters (4 Oct 2026, unnamed sources, **secondary-only**) reported the NEOM World Cup stadium shelved; cancellation of the whole project is not established |
-| The Red Sea, AMAALA | Red Sea Global (PIF) tourism destinations | Pointer: `references/sectors/tourism-hospitality.md` |
-| Qiddiya | Entertainment, sport and culture city southwest of Riyadh (launched 2017, Saudipedia, **secondary-only**) | Partly open: Six Flags Qiddiya City opened 31 Dec 2025 (SPA); Aquarabia water park 23 Apr 2026 (Qiddiya, **secondary-only**). The city as a whole is still being built |
-| Diriyah | Heritage and mixed-use development around At-Turaif, Diriyah Company | Partly open: At-Turaif and Bujairi Terrace since Dec 2022 (DGDA); construction continues on the wider masterplan |
-| ROSHN | PIF company (roshn.sa); communities named on its site: SEDRA, ALAROUS, WAREFA, ALMANAR, ALDANAH | Phased: SEDRA has residents while later phases sell (**secondary-only**). Also the title sponsor of the Roshn Saudi League |
-| King Salman Park | Large Riyadh park project (launched 2019, Saudipedia, **secondary-only**) | Not open to the public as of Oct 2026; MEED (30 Sep 2026, **secondary-only**) reported a phased soft opening in preparation |
-| New Murabba | Riyadh downtown district; the Mukaab is its centrepiece | Sources conflict: newmurabba.com (Oct 2026) says "The Mukaab is rising"; Reuters (28 Jan 2026, **secondary-only**) reported work beyond groundworks paused pending a financing review. No completion dates; PIF logo in the footer (ownership **inferred**) |
+| NEOM | Tabuk province region; `neom.com` lists 5 regions incl. THE LINE, Oxagon, Trojena | `neom.com` (Oct 2026): HUMAIN & DataVolt began phase 1 of planned 1.5 GW AI data centre at Oxagon |
+| The Line | Linear city; 2022 masterplan (SPA, 25 Jul 2022: 170 km, 200 m wide, 500 m high, 9m residents) is historical | `neom.com` calls it "multi-phased" without figures; reduced phase 1 is **unverified**. Reuters (4 Oct 2026, **secondary-only**) reported World Cup stadium shelved; full cancellation not established |
+| Red Sea, AMAALA | Red Sea Global (PIF) destinations | `references/sectors/tourism-hospitality.md` |
+| Qiddiya | Entertainment/sport/culture city SW of Riyadh (2017, Saudipedia, **secondary-only**) | Partly open: Six Flags opened 31 Dec 2025 (SPA); Aquarabia 23 Apr 2026 (Qiddiya, **secondary-only**); wider city under construction |
+| Diriyah | Heritage/mixed-use around At-Turaif, Diriyah Company | Partly open: At-Turaif and Bujairi Terrace since Dec 2022 (DGDA); wider masterplan under construction |
+| ROSHN | PIF developer (`roshn.sa`): SEDRA, ALAROUS, WAREFA, ALMANAR, ALDANAH | Phased: SEDRA has residents while later phases sell (**secondary-only**) |
+| King Salman Park | Riyadh park (2019, Saudipedia, **secondary-only**) | Not open Oct 2026; MEED (30 Sep 2026, **secondary-only**) reported phased soft opening in preparation |
+| New Murabba | Riyadh downtown district with Mukaab | Conflicting: `newmurabba.com` (Oct 2026) says Mukaab rising; Reuters (28 Jan 2026, **secondary-only**) reported work beyond groundworks paused pending financing review. No dates; PIF logo in footer (**inferred**) |
 
-Project budgets, resident counts and opening years from 2017–2022 coverage are mostly out of date; don't reuse them.
+2017–2022 budgets, resident counts and opening years are mostly stale; don't reuse them.
 
-### Emerging sectors
-
+### Other PIF-backed and sector items (not VRPs)
 - **Tourism**: `references/sectors/tourism-hospitality.md`.
-- **Entertainment and sport**: Riyadh Season and seasons: tourism file and `references/business/marketing.md`. The top football league is branded the Roshn Saudi League (spl.com.sa). Al-Hilal's 1 Sep 2026 announcement confirms completion of Kingdom Holding's 70% acquisition, leaving PIF with 30% (**secondary-only**, club source); PIF's 16 Apr release was the signing announcement, subject to completion conditions. Other current club stakes remain **unverified**. The Ministry of Sport announced five clubs offered to investors on 8 Jun 2026: Riyadh, Abha, Al-Fateh, Al-Tai and Al-Shoulla (**verify**). An offering is not a completed transfer.
-- **Gaming and esports**: Savvy Games Group is backed by PIF; its site names Scopely, ESL FACEIT Group (operator of the Esports World Cup) and Riyadh-based Steer Studios (savvygames.com, Oct 2026). Event venue changes: `references/business/marketing.md`.
-- **Mining**: Ma'aden (maaden.com) calls mining "the third pillar of the economy". PIF holds 63.78% (Ma'aden's financial statements at 31 Dec 2025 and 31 Mar 2026, **secondary-only**); older 65% and 67% figures are stale. Future Minerals Forum 2027: 12–14 Jan 2027, Riyadh, on the FMF 2027 page; the FMF homepage image said 13–15 Jan, so re-check (**verify**).
-- **AI and data centres**: HUMAIN, PIF-owned, launched 12 May 2025 (PIF) for AI infrastructure, cloud, models and apps. Aramco's planned minority stake is a non-binding term sheet (28 Oct 2025), not a completed acquisition. HUMAIN Chat launched 25 Aug 2025 on the ALLaM 34B model (SPA); ALLaM, co-developed with SDAIA, is the model, not another name for the app. SDAIA is the data and AI authority (`references/core/government-directory.md`). 2026 Year of AI: `references/business/marketing.md`.
-- **EVs**: Ceer, an EV brand headquartered in Riyadh; PIF and Foxconn logos on its site (joint venture **inferred**, production dates not stated). Lucid's KAEC plant (AMP-2) has done semi-knocked-down assembly since Sep 2023; Lucid's 4 Aug 2026 update describes the expansion moving into production trials (**secondary-only**). 150,000 vehicles a year is planned capacity, not output. Say "assembly", not "manufacturing", unless Lucid says otherwise.
-- **Defence localisation**: GAMI's site states the aim of "localizing more than 50% of military spending by 2030" (**verify**). It also shows 40.74% labelled "Percentage of local content in military spending", undated; don't present it as a dated achievement.
-- **Logistics**: National Transport and Logistics Strategy, launched 2021; targets the sector at 10% of GDP and about SAR 45bn annual non-oil revenue by 2030 (Saudipedia, **secondary-only**, **verify**).
-- **Renewables and hydrogen**: SPA reported a target of 50% renewable electricity generation by 2030, with the remainder from gas (**verify** current target). This is a target, not an achieved share. Current project capacities, hydrogen targets and implementation status remain **unverified** here; take them from the Ministry of Energy or the developer.
+- **Sport**: Seasons in tourism and `references/business/marketing.md`. Top league: Roshn Saudi League (`spl.com.sa`). Al-Hilal (1 Sep 2026): Kingdom Holding 70%, PIF 30% (**secondary-only**); other club stakes **unverified**. Ministry of Sport offered 5 clubs on 8 Jun 2026 (Riyadh, Abha, Al-Fateh, Al-Tai, Al-Shoulla, **verify**; offering ≠ transfer).
+- **Gaming**: Savvy Games Group (PIF-backed) lists Scopely, ESL FACEIT Group (Esports World Cup) and Steer Studios (`savvygames.com`, Oct 2026). Venue shifts: `references/business/marketing.md`.
+- **Mining**: Ma'aden is 63.78% PIF (financials 31 Dec 2025 / 31 Mar 2026, **secondary-only**; 65%/67% stale). Future Minerals Forum 2027: the organiser’s 2027 brochure schedules 12–14 Jan in Riyadh (**verify** before booking).
+- **AI**: HUMAIN (PIF-owned, launched 12 May 2025) for AI infra, cloud, models, apps. Aramco minority stake is a non-binding term sheet (28 Oct 2025). HUMAIN Chat launched 25 Aug 2025 on ALLaM 34B (SPA; ALLaM, co-developed with SDAIA, is the model, not the app). SDAIA is the authority (`references/core/government-directory.md`). Year of AI: `references/business/marketing.md`.
+- **EVs**: Lucid KAEC (AMP-2) does SKD assembly since Sep 2023; 4 Aug 2026 update shows expansion entering production trials (**secondary-only**). 150,000/yr is planned capacity, not output; say "assembly", not "manufacturing".
+- **Defence**: GAMI aims to localise >50% of military spending by 2030 (**verify**); undated 40.74% figure on site must not be presented as dated.
+- **Logistics**: National Transport and Logistics Strategy (2021) targets reported as 10% GDP and ~SAR 45bn non-oil revenue by 2030 (Saudipedia, **secondary-only**, **verify** with MoT); related VRP is NIDLP.
+- **Renewables**: SPA reported Ministry of Energy target of 50% renewable electricity by 2030, remainder gas (**verify**)—sector target, not VRP KPI or achieved share. Capacities/hydrogen status **unverified**.
 
-### Mega events
-
-- **AFC Asian Cup Saudi Arabia 2027**: scheduled for 7 Jan–5 Feb 2027, in Riyadh, Jeddah and Al-Khobar (SAFF, AFC match schedule; **verify** dates and any organiser updates).
-- **FIFA World Cup 2034**: host announced 11 December 2024; the bid proposed 15 stadiums in five host cities, Riyadh (8), Jeddah (4), al-Khobar, Abha and NEOM (1 each) (Saudipedia, **secondary-only**). Say "proposed": Reuters reported the NEOM stadium shelved in Oct 2026 (**secondary-only**). Check FIFA.
-- **Expo 2030 Riyadh**: 1 October 2030 to 31 March 2031, theme "Foresight for Tomorrow", delivered by the PIF-owned Expo 2030 Riyadh Company (expo2030riyadh.sa, PIF; **verify**).
-
-### Common mistakes
-
-- Inventing a KPI value, or quoting a remembered target ("150 million visits", "30% women") without the programme page.
-- Reading "93% of indicators on track" as "93% of Vision 2030 achieved".
-- Writing "NEOM's The Line, a 170 km city for 9 million" as current fact, or calling any giga-project complete.
-- Naming a VRP that was merged or ended (Fiscal Sustainability, Privatization), or calling the first pillar "A Vital Society".
-- Opening every Arabic paragraph with «انطلاقًا من رؤية المملكة 2030» (`references/language/arabic-slop.md`).
+### Mega events (organiser-owned)
+- **AFC Asian Cup 2027**: 7 Jan–5 Feb 2027, Riyadh, Jeddah, Al-Khobar (SAFF/AFC schedule, **verify**).
+- **FIFA World Cup 2034**: host announced 11 Dec 2024; bid proposed 15 stadiums in 5 cities (Riyadh 8, Jeddah 4, Al-Khobar/Abha/NEOM 1 each; Saudipedia, **secondary-only**). Say "proposed" (Reuters Oct 2026 reported NEOM stadium shelved, **secondary-only**). Check FIFA.
+- **Expo 2030 Riyadh**: 1 Oct 2030–31 Mar 2031, "Foresight for Tomorrow", PIF-owned Expo 2030 Riyadh Company (`expo2030riyadh.sa`, **verify**).
 
 ### Example
-
-Weak: «يتماشى مشروعنا مع رؤية 2030 ويدعم التحول الوطني.»
-Better (fill from the live programme page, [verify]): «يسهم المشروع في مؤشر [اسم المؤشر] ضمن [اسم البرنامج]، عبر تدريب 120 مواطنًا وتوطين 35٪ من الإنفاق التشغيلي خلال سنتين.»
-
-## Check before delivering
-
-- [ ] Each programme named is in the latest annual report's list (nine in the 2025 report); Arabic names copied, not translated.
-- [ ] Each KPI has name, baseline, target, year, URL, date checked and **verify**.
-- [ ] Giga-projects by current published status; no 2017–2022 budgets or populations reused as current.
-- [ ] The Line's 170 km and 9 million given only as the 2022 masterplan; openings limited to the part that opened (Six Flags, not "Qiddiya is open").
-- [ ] Event dates and venues confirmed with the organiser for this year.
-- [ ] Market-size claims rest on GASTAT or regulator data; Vision targets labelled as policy context.
-- [ ] No official logos without permission; B2G letter follows `references/examples/b2g-letter.md`.
-- [ ] Every **secondary-only**, **inferred** and **unverified** label kept.
+Weak: «يتماشى مشروعنا مع رؤية 2030 ويدعم التحول الوطني.» («التحول الوطني» is one programme's name.)
+Better ([verify] from live page): «يسهم المشروع في مؤشر [اسم المؤشر] ضمن [اسم البرنامج]، عبر تدريب 120 مواطنًا وتوطين ٣٥٪ من الإنفاق التشغيلي خلال سنتين.»
 
 ## Sources
 

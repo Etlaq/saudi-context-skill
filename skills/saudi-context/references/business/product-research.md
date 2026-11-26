@@ -5,7 +5,7 @@ Use this guide to turn a Saudi app brief into requirements a product team can re
 ## Defaults
 
 1. **Read the brief.** Record what is known (product, audience, geography, language, constraints, any existing prompt) and what is unknown. Ask only questions that change the business model, sensitive-data collection, regulated activity or the core journey; keep researching while they stay open.
-2. **Research Saudi first, then GCC, then global.** Attempt Saudi coverage before any fallback and log why each fallback happened. Local-first is an order of investigation, not a preference for every local pattern.
+2. **Research Saudi first, then GCC, then global.** Attempt Saudi coverage before any fallback and log why each fallback happened. Local-first sets the order of investigation; it does not mean every local pattern wins.
 3. **Never invent proof.** No invented competitors, customers, testimonials, market sizes, prices, partners or compliance claims. Use placeholders for facts the product owner must supply and flag them as unresolved.
 4. **Show where a decision changes the build.** For example, if the brief leaves payment timing open, describe what changes at checkout for each option.
 5. **Preserve the user's intent.** The output is a proposed build specification for review. Flag every change to the business model; keep the original brief recoverable.
@@ -13,7 +13,7 @@ Use this guide to turn a Saudi app brief into requirements a product team can re
 
 ## Decision guide
 
-Use these questions to plan the research. Give a brief reason for skipping a topic.
+Research questions (log a brief reason for any skipped topic):
 
 - Customer segments and jobs; who fulfils or supplies.
 - Problem frequency and existing alternatives, including offline ones.
@@ -28,9 +28,9 @@ Use these questions to plan the research. Give a brief reason for skipping a top
 
 Asking users directly (recruiting, moderation, language, consent): `references/business/marketing.md` (Research with Saudi users).
 
-**Prioritize by decision impact.** Spend retrieval effort on facts that could change the MVP, data collection, the business model, payments or a launch constraint. One more example of a known pattern is worth less than resolving who fulfils the service.
+**Research what changes decisions first.** Look up the facts that would change the MVP, data collection, business model, payments or launch constraints.
 
-**Stop rule.** Stop when every critical decision has relevant evidence or a documented unresolved status with a safe product consequence. A large source count does not excuse a missed critical question; a budget stop produces explicit gaps, not a claim of exhaustive research.
+**Stop rule.** Stop when each critical decision has evidence or an explicit unresolved status with a safe consequence, not a silent default; under a budget cap, list the open gaps rather than claiming exhaustive coverage.
 
 ## Core knowledge
 
@@ -76,7 +76,7 @@ Pick references that solve a similar job for a similar user. Record per referenc
 | Commercial flow | Pricing disclosure, payment, refund states | Conditional requirements and tradeoffs |
 | Operations | Fulfilment, availability, cancellation | Feasibility and dependency questions |
 
-Distinguish an observable feature from the reason it might work. A benchmark transfers as a hypothesis to test, not a rule.
+Test a benchmarked feature as a hypothesis rather than importing it as a rule.
 
 ### Writing the build prompt
 
@@ -84,23 +84,13 @@ Before rewriting the prompt, use the findings to specify what the team should bu
 
 - Roles, permissions, core entities and the main journey from first use to recovery, not only the home path.
 - Screen or route inventory with navigation and completion criteria; name what is excluded from the MVP and why.
-- State and copy per screen: `references/localization/forms-and-fields.md` (State and copy inventory per screen).
+- State and copy per screen: `references/localization/forms-validation-and-ux.md` (State and copy inventory per screen).
 - Integration boundaries with required credentials or eligibility; mocks stay labelled and no success response is fabricated.
 - Content: terminology, tone and translation ownership. No invented testimonials, prices or compliance statements; use placeholders.
 
 ### Traceability
 
 Each high-impact requirement traces to the normalized brief, a piece of evidence, an explicit user choice or a labelled hypothesis. Qualifiers sit next to the requirement they qualify, not in a closing disclaimer. A reviewer can accept, reject or revise each one.
-
-## Check before delivering
-
-- [ ] Known and unknown are listed; only business-model, sensitive-data, regulated-activity or core-journey questions were asked.
-- [ ] Every market fact resolves to evidence or is removed; Saudi sources were tried first and every regional or global fallback has a logged reason.
-- [ ] Rules were applied by the product's actual activity and data flow; no licensing, identity or invoicing requirement was added by default.
-- [ ] Unresolved decisions appear as conditional gates with a safe consequence, not silent defaults.
-- [ ] The business model is unchanged, or every change is flagged for the user's decision.
-- [ ] No invented competitors, customers, numbers, prices or compliance claims; placeholders are flagged.
-- [ ] Each screen names its states and copy inventory; mocks are labelled.
 
 ## Sources
 

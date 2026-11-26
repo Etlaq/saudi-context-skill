@@ -1,16 +1,13 @@
 # Sector: Education (KSA)
 
-Licensing for private schools, e-learning, edtech, testing and university admission. School calendar, public and private school basics, Madrasati and scholarships: `references/core/everyday-life.md`. Back-to-school timing in campaigns: `references/business/marketing.md`. Qiyas, Tahsili and grade fields: `references/localization/fields/sector-records.md`. Children's data and hosting: `references/compliance/data-protection.md`. Saudization for teachers and staff: `references/business/operations.md`.
-
-Re-check licensing steps, e-learning articles, admission cycles and test rules for each deliverable.
+Licensing for private schools, e-learning, edtech, testing and university admission. School calendar, public and private school basics, Madrasati and scholarships: `references/core/everyday-life.md`. Back-to-school timing in campaigns: `references/business/marketing.md`. Qiyas, Tahsili and grade fields: `references/localization/fields/sector-records.md`. Children's data and hosting: `references/compliance/data-protection.md`. Saudization for teachers and staff: `references/business/hr-and-workforce.md`.
 
 ## Defaults
 
 - MOE licenses private schools and runs unified university admission. The National eLearning Center (NeLC, المركز الوطني للتعليم الإلكتروني) licenses online courses and programmes. The Education and Training Evaluation Commission (ETEC, هيئة تقويم التعليم والتدريب) runs the national tests.
-- A private school's operating licence needs initial approval, a Civil Defense safety licence and, for a new private school, an educational-building licence.
-- Online-course licensing, integration with FutureX (the national e-learning platform) and individual instructors: see E-learning below.
-- Don't assume every education app needs a programme licence. NeLC's licence covers online courses and programmes; a homework tracker, school-management system or tutoring marketplace needs its scope checked (**unverified** case by case).
-- Keep admission cutoffs and weights configurable by university, programme and cycle.
+- A private school's operating licence needs initial approval, a Civil Defense safety licence and, for a new private school, an educational-building licence. A Commercial Register (CR) does not replace an MOE school licence or a NeLC licence.
+- Not every education app needs a programme licence. NeLC's licence covers online courses and programmes. For a homework tracker, school-management system or tutoring marketplace, check scope case by case (**unverified**).
+- Keep admission cutoffs, weights and test fees configurable by university, programme and cycle, labelled with their source and date.
 
 ## Decision guide
 
@@ -23,7 +20,7 @@ Re-check licensing steps, e-learning articles, admission cycles and test rules f
 | Test-prep for Qiyas or Tahsili | ETEC runs the tests; prep providers offering online courses fall under NeLC (**inferred**) | Is prep delivered as an online course? |
 | University or technical-college admission feature | MOE National Unified Admission Platform (المنصة الوطنية للقبول الموحد) | Which cycle and institution rules apply? |
 
-Ask whether the product mixes courses and software or serves public and private schools; licensing and buyers differ.
+If the product mixes courses and software, or serves both public and private schools, the licensing and the buyers differ. Ask which case applies.
 
 ## Core knowledge
 
@@ -40,7 +37,7 @@ Ask whether the product mixes courses and software or serves public and private 
 - ETEC runs standardised higher-education admission tests, including scientific Tahsili (biology, chemistry, physics and mathematics). Test fees, dates and score scales: take them from ETEC each cycle (**verify**).
 - MOE's National Unified Admission Platform covers government universities and Saudi technical colleges. Each institution sets weighted or composite percentages; some add aptitude or achievement tests or interviews. The platform's rollout date was not established.
 - Don't send users to older regional admission portals or present one weighted-score formula as national.
-- Scholarship programmes and where to apply: `references/core/everyday-life.md` (Universities).
+- Take school term dates (`references/core/everyday-life.md`) and admission windows from the current year's MOE announcement, labelled with their source. Scholarship programmes and where to apply: `references/core/everyday-life.md` (Universities).
 
 ### Terms for copy and forms
 
@@ -50,20 +47,9 @@ Ask whether the product mixes courses and software or serves public and private 
 | ترخيص مبدئي / ترخيص تشغيلي | Initial licence / operating licence for a school |
 | التعليم الإلكتروني، التدريب الإلكتروني | E-learning, e-training (NeLC scope) |
 | اختبار التحصيل الدراسي | Tahsili achievement test (ETEC) |
-| اختبار القدرات العامة | General aptitude test, Qudurat (**general knowledge** name; confirm on ETEC) |
+| اختبار القدرات العامة | General aptitude test, Qudurat (ETEC service name) |
 | القبول الموحد | Unified admission (MOE platform) |
 | النسبة الموزونة | Weighted percentage used in admission |
-
-### Common mistakes
-- Treating a CR as a school licence. Check the MOE and NeLC routes above.
-- Reusing admission formulas or last year's school calendar (`references/core/everyday-life.md`).
-
-## Check before delivering
-
-- [ ] MOE, NeLC or ETEC is named for the part of the product it governs.
-- [ ] School projects list all three licences (initial, Civil Defense, educational building) before an opening date; online-course products show the NeLC licence route and FutureX integration plan.
-- [ ] No hard-coded admission cutoffs, weights or test fees; each is a setting with a source and date.
-- [ ] Children's data handling follows `references/compliance/data-protection.md`; term dates and admission windows come from the current year's MOE announcement, labelled with their source.
 
 ## Sources
 

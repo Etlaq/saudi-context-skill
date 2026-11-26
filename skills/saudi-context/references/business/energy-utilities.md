@@ -4,14 +4,14 @@ Electricity, water and district cooling for business premises: regulators, suppl
 
 ## Defaults
 
-- Find the serving utility before pricing anything:
+- Find out who serves the address before you price anything:
   - Saudi Energy Company (se.com.sa, renamed from Saudi Electricity Company in 2026) distributes and retails electricity in most of the Kingdom.
   - Marafiq serves the Jubail, Yanbu, Jazan and Ras Al Khair industrial cities.
   - MODON industrial cities bill their own water/utilities.
 - Electricity is regulated by the Saudi Electricity Regulatory Authority (SERA). Water services are regulated by the Saudi Water Authority (SWA, ex-SWCC; Council of Ministers Decision 918, 1445H), linked to the Minister of Environment, Water and Agriculture; the National Water Company (NWC) is the main retailer. How water policy is split between MEWA and SWA is **unverified**.
 - Prices below are in halala per kWh or SAR and exclude VAT (15%), which providers add to the bill.
-- The tariff category follows the premise's licensed activity, not the tenant's description. When taking over a premise, check the classification on an existing bill.
-- Treat portal calculators and service listings as pointers, not as proof of eligibility or final amounts.
+- The tariff category follows the premise's licensed activity, not the tenant's description. If you take over a premise, read the classification off an existing bill.
+- Portal calculators (including SERA's connection-charge calculator on the National Platform, my.gov.sa) and service listings give estimates only; confirm eligibility and final charges with the serving provider.
 
 ## Decision guide
 
@@ -74,7 +74,6 @@ Breaker bands for the fixed tariff: 20 to under 100 A, 100 to under 200 A, 200 t
   - planning, engineering and supervision SAR 75,000;
   - low-voltage load subdivision for metering SAR 1,000 per meter;
   - high voltage: SAR 150,000 preliminary study and SAR 37,500 for scope/site amendments.
-- SERA's connection-charge calculator on the National Platform (my.gov.sa) gives estimates only.
 - Apply through the serving distributor (Saudi Energy app/site, or Marafiq inside its cities). The approved breaker capacity shows on the account and the monthly bill, and sets the fixed tariff band from 2027.
 - Bills are monthly, paid through SADAD and bank apps. Complain to the provider first, then through SERA's complaint channel. SERA publishes guaranteed service standards with compensation rules.
 
@@ -88,7 +87,7 @@ Breaker bands for the fixed tariff: 20 to under 100 A, 100 to under 200 A, 200 t
 ### Water
 
 - NWC announced an adjusted water and wastewater tariff on 25 October 2026 (SPA). From 1 January 2027 it applies to residential, non-residential and government sectors. Non-residential consumption becomes a single tier, and fixed monthly fees by meter diameter replace monthly meter service fees.
-- Reported 2027 non-residential figures (**verify**: from the official-linked tariff material; confirm on the NWC tariff page or a bill before quoting):
+- NWC’s 2027 non-residential figures (**verify** the meter diameter and wastewater service on the account before quoting):
   - water SAR 8 per m³, wastewater SAR 4 per m³;
   - fixed monthly fees (water + wastewater): 40 + 20 SAR up to 20 mm, 60 + 30 for 21-40 mm, 80 + 40 for 41-65 mm, 100 + 50 for 66-100 mm, 150 + 75 above 100 mm.
 - The pre-2027 non-residential rate is **unverified** here. Confirm it on NWC's tariff page or a recent invoice.
@@ -98,17 +97,6 @@ Breaker bands for the fixed tariff: 20 to under 100 A, 100 to under 200 A, 200 t
 
 - District cooling is licensed by SERA. Its District Cooling Supply Code covers connection applications, technical requirements, metering, billing, payment security, default and disconnection.
 - No national district-cooling tariff is published. The licensed provider's contract sets pricing for each development (**unverified** whether SERA approves individual provider tariffs).
-
-## Check before delivering
-
-- [ ] Serving utility identified for the address (Saudi Energy / Marafiq / MODON / NWC).
-- [ ] Every quoted rate has an as-of date and a **verify** label; both the current and 1 January 2027 tables are used where the horizon crosses the change.
-- [ ] 2027 electricity estimates include the fixed monthly tariff by breaker capacity, not just the consumption rate.
-- [ ] Tariff category confirmed from the licensed activity or an existing bill.
-- [ ] Solar proposals cite the correct framework (≤2 MW PV vs self-consumption) and licence/installer requirements.
-- [ ] Water figures confirmed against NWC's page or a bill; meter diameter identified for the fixed fee.
-- [ ] No claim of a national district-cooling tariff.
-- [ ] VAT handled on top of quoted tariffs.
 
 ## Sources
 

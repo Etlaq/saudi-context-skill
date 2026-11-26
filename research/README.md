@@ -10,10 +10,9 @@ Maintainers only. The skill's reference files are the shipped guidance; this fol
 | `sources-and-research.md` | The research record: source precedence notes, recorded disagreements and the full-record trail behind the claim labels in `references/core/sources.md`. |
 | `native-review-sheet.md` | Arabic lines awaiting a native Saudi reviewer. |
 | `notes/` | Source notes, one folder per project. Each folder holds the claims, figures and caveats gathered for one report. |
-| `notes/food-delivery-safety/claims.md` | Saudi meal-delivery claim register, source dates/status, transport limits, international science and unresolved conflicts. |
+| `notes/food-delivery-safety/claims.md` | Pointer to the claim register, which ships at `skills/saudi-context/evidence/food-delivery-claims.md`. |
 | `reports/` | Dated reports. One file per review or research pass, with what was checked, what changed, what could not be confirmed and the sources used. |
 | `prompts/` | Use the currency prompt for a fresh review. The dated briefs record earlier assignments. Set new dates and output paths before reusing them. |
-| `review-pdf/` | The build script that renders the skill to a PDF for human review. `python3 research/review-pdf/build.py <output.pdf>`; requires Pandoc, Chromium, pdfinfo and pdftotext. |
 
 ## Conventions
 

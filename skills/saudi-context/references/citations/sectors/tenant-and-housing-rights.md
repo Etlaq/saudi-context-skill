@@ -1,0 +1,10 @@
+# Sources: Tenant and housing rights
+
+Citations for `references/sectors/tenant-and-housing-rights.md`. Open only to verify or cite a claim. Full claim register: [claims](../../../../../research/notes/tenant-and-housing-rights/claims.md).
+
+- **REGA, Ejar platform overview & FAQs** — unified contract, Cabinet Resolution 405, 199011, `info@ejar.sa` (fetched 2026-11-27): https://rega.gov.sa/en/rega-services/platforms/ejar/
+- **REGA, Restricting rent payment for residential contracts through digital channels** — mada, SADAD biller 153, 5-business-day settlement, exclusion of commercial leases (published 2024-01-02, fetched 2026-11-27): https://rega.gov.sa/en/media-center/news/restricting-rent-payment-for-residential-contracts-through-digital-channels-starting-15-january/
+- **REGA, Riyadh landlord-tenant regulatory provisions** — 5-year rent freeze from 25 Sep 2025, 60-day notice and registration objection, Riyadh non-renewal grounds, fines up to 12 months' rent and 20% whistleblower reward (published 2025-09-25, fetched 2026-11-27): https://rega.gov.sa/en/media-center/news-announcements/in-line-with-hrh-crown-prince-s-directive-to-take-several-measures-to-achieve-balance-in-the-real-estate-sector-in-riyadh-approval-has-been-issued-for-regulatory-provisions-aimed-at-regulating-the-relationship-between-landlords-and-tenants/
+- **Secondary-only items** (`ejar.sa` returned HTTP 403 on 2026-11-27, so internal manuals could not be fetched directly): detailed deposit settlement procedure, basic vs consumable maintenance split, and executive-deed enforcement on Najiz vs General Court routing.
+
+[REGA brokerage implementing regulations](https://rega.gov.sa/en/rules-regulations-and-guidelines/regulations/implementing-regulations-of-real-estate-brokerage-law/) address deposit custody. [REGA’s Ejar service description](https://rega.gov.sa/en/media-center/news-announcements/documentation-of-8-million-contracts-on-the-ejar-platform/) confirms handover documentation and preservation of deposits. Check current rules and affected municipal boundaries before advising on renewals or rent.

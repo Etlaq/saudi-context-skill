@@ -6,12 +6,12 @@ An unsolicited proposal to a minister, copied to the relevant deputy minister, w
 
 **Rules applied**
 - Letter skeleton, formulae, honorifics, one suffix per recipient: [../language/dialects.md](../language/dialects.md) (Saudi official written style)
-- B2G register, measured tone, context before evidence: [../language/copywriting.md](../language/copywriting.md), [../language/communication-defaults.md](../language/communication-defaults.md) (one-to-one business email)
-- Proposal outline, Etimad, no gifts, inquiry channels: [../business/sales-ecommerce.md](../business/sales-ecommerce.md) (Government sales)
+- B2G register, measured tone, context before evidence: [../language/copywriting.md](../language/copywriting.md), [../language/communication-defaults.md](../language/communication-defaults.md) (One-to-one business communication)
+- Proposal outline, Etimad, no gifts, inquiry channels: [../business/b2b-b2g-sales.md](../business/b2b-b2g-sales.md)
 - Hijri via Umm al-Qura, both calendars: [../core/calendar-time.md](../core/calendar-time.md)
 - Hosting claims: [../compliance/data-protection.md](../compliance/data-protection.md); slop pass: [../language/arabic-slop.md](../language/arabic-slop.md)
 
-**Before writing:** if the subject is already in an open tender on Etimad, don't write to the minister; use the tender's inquiry channel only. Vision 2030 alignment names a real programme and KPI or is left out.
+**Before writing:** if the subject is already in an open tender on Etimad, don't write to the minister; use the tender's inquiry channel only. Add a programme and KPI line only when the entity's strategy or the request calls for it, and take both from the programme page. Official Arabic-only letters often use Arabic-Indic digits (`٠–٩`); this template uses Western `0–9` — match the entity's template or portal and keep one digit system throughout (`references/localization/arabic-ui.md`).
 
 ## Routing choice
 
@@ -39,7 +39,7 @@ An unsolicited proposal to a minister, copied to the relevant deputy minister, w
 
 فيسرّ شركة مرقاة للحلول الرقمية أن تتقدّم إلى معاليكم بمقترح لتشغيل منصة حجز
 مواعيد المستفيدين تشغيلًا تجريبيًا في فرعين من فروع الوزارة، إسهامًا في تحقيق
-مستهدف [اسم المستهدف ورقمه] ضمن [اسم البرنامج المعني من برامج تحقيق رؤية المملكة 2030].
+(اختياري) مستهدف [اسم المستهدف ورقمه] ضمن [اسم البرنامج المعني من برامج تحقيق رؤية المملكة 2030].
 
 ويتضمن المقترح ما يلي:
 1. تشغيلًا تجريبيًا مدته ثلاثة أشهر في فرعين تحددهما الوزارة، وفق ما تقرره

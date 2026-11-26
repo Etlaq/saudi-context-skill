@@ -1,6 +1,0 @@
-{
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "saudi-context",
-  "version": "1.1.0",
-  "description": "Saudi Arabic, cultural, product and business guidance for work in Saudi Arabia."
-}

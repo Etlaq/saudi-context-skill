@@ -7,20 +7,20 @@ Home-goods store: Arabic and English returns policies, delivery terms by region 
 **Rules applied**
 - Statutory withdrawal window, late-delivery right, disclosures, terms checklist, refunds: [../business/sales-ecommerce.md](../business/sales-ecommerce.md)
 - Policies and legal text in MSA: [../language/dialects.md](../language/dialects.md); no «إن شاء الله» hedge on commitments: [../language/copywriting.md](../language/copywriting.md)
-- Discount licence: [../business/marketing.md](../business/marketing.md); credit notes: [../compliance/tax-einvoicing.md](../compliance/tax-einvoicing.md)
-- Ramadan and Eid service windows, Riyadh time: [../core/calendar-time.md](../core/calendar-time.md)
+- Discount licence: [../business/marketing-channels-and-compliance.md](../business/marketing-channels-and-compliance.md); credit notes: [../compliance/tax-einvoicing.md](../compliance/tax-einvoicing.md)
+- Ramadan and Eid service windows, Riyadh time: [../core/prayer-and-ramadan.md](../core/prayer-and-ramadan.md)
 - Riyal plain-text form, Western digits, ranges in words: [../localization/arabic-ui.md](../localization/arabic-ui.md); slop pass: [../language/arabic-slop.md](../language/arabic-slop.md)
 
 ## 1. سياسة الاسترجاع والاستبدال
 
 **آخر تحديث:** 25 أكتوبر 2026م، الإصدار 1.0
 
-1. **حق فسخ العقد (الإرجاع خلال 7 أيام):** يحق لك فسخ العقد وإرجاع المنتج خلال 7 أيام من تاريخ استلامه دون إبداء سبب، بشرط ألا يكون مستخدمًا، وأن يكون بحالته وتغليفه الأصليين (**verify**).
-2. **ما لا يشمله حق الفسخ:** المنتجات المصنوعة أو المعدّلة بناءً على طلبك، والمنتجات سريعة التلف، و[أي استثناء آخر تنص عليه اللائحة التنفيذية لنظام التجارة الإلكترونية] (**verify**). لا تسقط هذه الاستثناءات حقك في إرجاع المنتج المعيب.
+1. **حق فسخ العقد (الإرجاع خلال 7 أيام):** يحق لك فسخ العقد وإرجاع المنتج خلال الأيام السبعة التالية لاستلامه دون إبداء سبب، ما دمت لم تستخدمه أو تنتفع به، ولم ينطبق عليه استثناء نظامي (**verify**).
+2. **ما لا يشمله حق الفسخ:** المنتجات المصنوعة أو المعدّلة بناءً على طلبك، والمنتجات المعرّضة للتلف خلال مدة الفسخ، و[أي استثناء آخر تنص عليه اللائحة التنفيذية لنظام التجارة الإلكترونية] (**verify**). لا تسقط هذه الاستثناءات حقك في إرجاع المنتج المعيب.
 3. **المنتج المعيب أو المخالف للوصف:** نستبدله أو نعيد قيمته كاملة خلال مدة الضمان المذكورة في صفحة المنتج، ونتحمّل تكلفة الشحن في الاتجاهين.
 4. **تأخر التوصيل:** إذا تأخر التوصيل أكثر من 15 يومًا من تاريخ الطلب إن لم يُتفق على موعد للتوصيل، أو أكثر من 15 يومًا عن موعد التوصيل المتفق عليه، يحق لك فسخ الطلب واسترداد ما دفعته، بما فيه رسوم التوصيل وأي تكاليف ترتبت على التأخير، ما لم يكن التأخير بسبب قوة قاهرة. ونبلغك بأي تأخير متوقع (**verify**).
 5. **طريقة الإرجاع:** اختر الطلب من «طلباتي» ثم «إرجاع منتج». يستلم المندوب المنتج من عنوانك خلال [fill] أيام عمل.
-6. **تكلفة الإرجاع عند فسخ العقد:** [fill: مجانًا / 25 ر.س شاملة الضريبة تُخصم من المبلغ المسترد] (**verify** whether a fee is permitted).
+6. **تكلفة الإرجاع عند فسخ العقد:** [fill: مجانًا / 25 ر.س شاملة الضريبة تُخصم من المبلغ المسترد] (**verify** actual costs, disclosed terms and applicable law).
 7. **الاسترداد:** نعيد المبلغ إلى وسيلة الدفع الأصلية خلال [fill] أيام عمل من استلامنا المنتج، ونصدر إشعارًا دائنًا مقابل الفاتورة الأصلية. لا نحوّل المبلغ إلى رصيد في المتجر إلا بطلبك.
 8. **الاستبدال:** يمكنك استبدال المنتج بمقاس أو لون آخر من الصنف نفسه خلال المدة ذاتها، أو بمنتج آخر مع دفع فرق السعر أو استرداده.
 9. **التواصل:** واتساب +966 5X XXX XXXX أو البريد الإلكتروني care@nasaq.example، من الأحد إلى الخميس من 9:00 صباحًا إلى 9:00 مساءً بتوقيت الرياض.
@@ -37,7 +37,7 @@ Show the live last-return date on each order («آخر موعد للإرجاع: 
 | باقي المدن الرئيسية | من 3 إلى 5 أيام | 25 ر.س |
 | المحافظات والمراكز البعيدة | من 5 إلى 7 أيام | 35 ر.س |
 
-All values are `[fill]` from the carrier's contract; publish only zones the carrier actually serves.
+All values are `[fill]` from the carrier's contract; publish only zones the carrier serves.
 
 - أيام العمل: من الأحد إلى الخميس، عدا العطل الرسمية.
 - موعد الشحن: الطلبات المؤكدة قبل الساعة 2:00 ظهرًا بتوقيت الرياض تُشحن في اليوم نفسه.
@@ -50,7 +50,7 @@ All values are `[fill]` from the carrier's contract; publish only zones the carr
 | # | البند | ما يتضمنه |
 |---|---|---|
 | 1 | التعريفات | المتجر، العميل، الطلب، المنتج |
-| 2 | هوية البائع | شركة نسق للأدوات المنزلية، الرقم الموحد 7000000000 (مثال)، الرقم الضريبي 300000000000003 (مثال)، العنوان الوطني، وسائل التواصل، توثيق المتجر في المركز السعودي للأعمال |
+| 2 | هوية البائع | شركة نسق للأدوات المنزلية، الرقم الموحد 7000000000 (مثال)، الرقم الضريبي 300000000000003 (مثال)، العنوان الوطني، وسائل التواصل، توثيق المتجر في المركز السعودي للتنافسية والأعمال |
 | 3 | قبول الشروط | تسري عند إنشاء الحساب أو إتمام الطلب |
 | 4 | الأسعار والدفع | الأسعار شاملة ضريبة القيمة المضافة؛ الإجمالي ورسوم التوصيل ظاهرة قبل الدفع؛ مدى وApple Pay والبطاقات والتقسيط وفق شروط مزوّده |
 | 5 | ملخص الطلب | يعرض المنتجات والإجمالي ومدة التوصيل وحق فسخ العقد خلال 7 أيام، ويؤكده العميل قبل الدفع |
@@ -68,8 +68,8 @@ All values are `[fill]` from the carrier's contract; publish only zones the carr
 ## English counterpart
 
 **Returns and exchanges** (last updated 25 October 2026, version 1.0)
-1. Right of withdrawal: return any item within 7 days of delivery without giving a reason, if it is unused and in its original condition and packaging (**verify**).
-2. Exclusions: items made or altered to your order, perishable items, and [any other exclusion in the E-Commerce Law's Implementing Regulation] (**verify**). Exclusions never remove your right to return a defective item.
+1. Right of withdrawal: return an eligible item in the seven days following delivery without giving a reason, provided you have neither used it nor benefited from it (**verify**).
+2. Exclusions: items made or altered to your order, items liable to spoil within the withdrawal window, and [any other exclusion in the E-Commerce Law's Implementing Regulation] (**verify**). Exclusions never remove your right to return a defective item.
 3. Defective or not as described: we replace or fully refund it within the warranty period shown on the product page, and pay shipping both ways.
 4. Late delivery: if delivery comes more than 15 days after the order where no delivery date was agreed, or more than 15 days after the agreed delivery date, you may cancel and get back what you paid, delivery fee and any costs caused by the delay included, unless the delay is due to force majeure. We tell you of any expected delay (**verify**).
 5. How to return: open the order in "My orders" and choose "Return an item". A courier collects it within [fill] business days.
@@ -87,4 +87,4 @@ Terms skeleton: 1 Definitions · 2 Seller identity (legal name, Unified No., VAT
 - MSA throughout; commitments stated plainly, without «إن شاء الله» or «بإذن الله».
 - No «يتم», «بشكل», «قم بـ», «الخاص بك»; ranges written in words («من يومين إلى 3 أيام»), not `2–3`.
 - Digits Western; prices in plain-text riyal form here, rendered with the SAMA SVG on the site.
-- The E-Commerce Law calls the 7-day right «فسخ العقد» (Art. 13(1), **secondary-only**), not «العدول»; keep the statute's term in headings. [verify] «ما لا يشمله حق الفسخ» as the exclusions heading; a lawyer may prefer «الحالات المستثناة من حق فسخ العقد».
+- The E-Commerce Law calls the 7-day right «فسخ العقد» (Art. 13(1), **verify** against the current law), not «العدول»; keep the statute's term in headings. [verify] «ما لا يشمله حق الفسخ» as the exclusions heading; a lawyer may prefer «الحالات المستثناة من حق فسخ العقد».

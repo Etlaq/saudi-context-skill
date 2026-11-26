@@ -8,19 +8,19 @@ Licences, food-handler records and menu disclosures for restaurants, cafés, clo
 - Every food handler needs a Balady health certificate (الشهادة الصحية) before working; the establishment keeps them on file for inspectors.
 - Menus carry calories and allergens in Arabic (another language may sit beside it), on every menu the outlet offers, including screens and delivery listings (**verify** the digital scope with SFDA).
 - Accept electronic payment; refusal is prohibited. Post accepted methods at the entrance or inside.
-- Plan iftar and suhoor menus, night trading and staff hours around Ramadan (`references/core/calendar-time.md`; copy in `references/language/copywriting.md`).
-- Use approved ingredients and verify suppliers and halal certification claims (`references/business/business-culture.md`). SFDA certificate rules for imports and composite foods, and its halal-mark rule applying from 1 Jan 2027 (announced): `references/core/islam-in-practice.md`.
-- Mark every fee, ratio and date **verify**; orientation, not a licence opinion.
+- Plan iftar and suhoor menus, night trading and staff hours around Ramadan (`references/core/prayer-and-ramadan.md`; copy in `references/language/copywriting.md`).
+- Use approved ingredients and verify suppliers and halal certification claims (`references/business/business-culture.md`). SFDA certificate rules for imports and composite foods, and the status of the circular on optional halal marks for local manufacturers and importers (**verify** before quoting its proposed 1 Jan 2027 date): `references/core/islam-in-practice.md`.
+- Mark every fee, ratio and date **verify**.
 
 ## Decision guide
 
 | Question | Route |
 |---|---|
 | Opening an outlet: CR, MISA, Qiwa, Saudization basics | `references/business/operations.md`, then the licence stack below |
-| Selling through HungerStation, Jahez, Keeta and similar | Channel pricing and commissions: `references/business/sales-ecommerce.md`; marketing levers: `references/business/marketing.md` |
-| Delivery food safety, summer heat, courier bags, temperature limits or suspected poisoning | `references/sectors/food-delivery-safety.md` owns consumer decisions and delivery safety requirements |
-| Running a promotion, discount or influencer campaign | MoC discount licence and Mawthooq: `references/business/marketing.md` |
-| Health or nutrition claims ("low fat", "high protein", "healthy") | SFDA.FD 2333 on health and nutrition claims (cited in the MOMAH requirements; **verify**); ad rules in `references/business/marketing.md` |
+| Selling through HungerStation, Jahez, Keeta and similar | Channel pricing and commissions: `references/business/sales-ecommerce.md`; marketing levers: `references/business/marketing-channels-and-compliance.md` |
+| Delivery food safety, summer heat, courier bags, temperature limits or suspected poisoning | `references/sectors/food-delivery-safety.md` (consumer decisions) and `references/sectors/food-delivery-operations.md` (operator duties) |
+| Running a promotion, discount or influencer campaign | MoC discount licence and Mawthooq: `references/business/marketing-channels-and-compliance.md` |
+| Health or nutrition claims ("low fat", "high protein", "healthy") | SFDA.FD 2333 on health and nutrition claims (cited in the MOMAH requirements; **verify**); ad rules in `references/business/marketing-channels-and-compliance.md` |
 | Menu, ordering or nutrition app fields | Food data and dish names: `references/localization/fields/sector-records.md`; health data privacy: `references/compliance/data-protection.md` |
 | Invoices, VAT-inclusive menu prices | `references/compliance/tax-einvoicing.md`; price display in `references/localization/arabic-ui.md` |
 | Sweetened or energy drinks on the menu | Excise tax: `references/compliance/tax-einvoicing.md` (see the 2026 note below) |
@@ -30,7 +30,9 @@ Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packa
 
 ## Core knowledge
 
-### Licence stack (orientation; verify each with the issuer)
+### Licence stack
+
+Confirm each permit's current conditions with its issuer (**verify**).
 
 - Obtain a CR with the right ISIC activity, then a Balady municipal licence for the premises. Civil Defense (Salamah) safety approval is commonly required (`references/business/operations.md`).
 - The MOMAH restaurant requirements (اشتراطات المطاعم, ministerial decision 4600653138/1 of 15/10/1446H, 2025 edition; verify for a later edition) cover restaurants and cafés with or without table service, cloud kitchens and food kiosks. A separate 2025 document covers fine-dining (المطاعم الفاخرة). Product and fit-out rules:
@@ -40,7 +42,7 @@ Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packa
   - CCTV per the Security Surveillance Cameras Law; no sleeping on premises; smoking only in designated areas.
   - Cloud kitchens need a seated waiting and hand-over area (minimum sizes given for single kitchens and complexes; **verify**) and must manage courier traffic.
   - Labels on prepared food are in Arabic, another language only beside Arabic.
-- Home delivery also needs the municipal delivery permit. Current source/status and courier/temperature duties: [food delivery safety](food-delivery-safety.md#operator-duties), **verify**.
+- Home delivery also needs the municipal delivery permit. Current source/status and courier/temperature duties: [food delivery operations](food-delivery-operations.md#operator-duties), **verify**.
 - Extra permits on Balady cover 24-hour operation and a tobacco permit for shisha or other tobacco products (Monsha'at store manual; conditions on Balady).
 - Live music, singing or stand-up needs a GEA permit through Tarfeeh. A separate recorded-background-music licence remains **unverified**; check GEA and the Music Commission.
 
@@ -60,7 +62,7 @@ Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packa
 ### Saudization
 
 - Localisation ratios vary. Madinah Province (HRSD procedural guide): 40% for restaurants with service, banquet kitchens, fast food and juice shops (from 4 workers per shift), 50% for cafés (from 2), excluded occupations aside (**verify** current text and dates).
-- A 2021 national decision raised ratios in restaurant and café outlets per a procedural guide, reported as 40% and 50% in indoor malls, with restaurant and café manager reserved for Saudis (**secondary-only**). Read the current guide on HRSD before staffing.
+- HRSD’s national decision covers restaurants from four workers per shift and cafés from two. In standalone or mixed-use buildings the rates are 20% and 30% respectively, rising to 40% and 50% in enclosed malls. Check the covered activities, exemptions and current regional rules with HRSD before staffing (**verify**).
 - Delivery: the Transport General Authority licenses order delivery; driver, carrier and app rules are in `references/sectors/logistics.md`. A restaurant's own fleet needs the TGA route checked.
 
 ### Tax and pricing notes
@@ -69,15 +71,8 @@ Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packa
 
 ### Ramadan and marketing
 
-- Daytime dine-in is closed during Ramadan fasting hours for most outlets; trade shifts to iftar, after taraweeh and suhoor, with pre-iftar takeaway and delivery peaks (**de facto**; check any municipal circular for the year). Staff hours for Muslim employees: `references/core/calendar-time.md`.
-- Food creators at openings, Snap Map and delivery-app promos are the usual levers (`references/business/marketing.md`). Licensed creators only; no Kaaba or Haram imagery in Ramadan or Hajj food ads (`references/language/copywriting.md`, `references/business/business-culture.md`).
-
-## Check before delivering
-
-- [ ] Licence stack named for the format: CR, Balady municipal licence, Civil Defense, health certificates, plus 24-hour, tobacco or GEA live-show permits where used.
-- [ ] Every menu surface (print, board, app, delivery listing) shows calories and the 14 allergens in Arabic; the July 2025 salt, caffeine and activity fields follow the current SFDA technical regulations (**verify**).
-- [ ] Meat type and origin display, shopfront QR code and electronic-payment sticker are in the fit-out or listing; staff records hold health-certificate expiry with reminders; localisation ratios come from the current HRSD guide for the region.
-- [ ] Ramadan hours and copy follow `references/core/calendar-time.md` and `references/language/copywriting.md`; every fee, ratio and effective date carries **verify** or its label.
+- Daytime dine-in is closed during Ramadan fasting hours for most outlets; trade shifts to iftar, after taraweeh and suhoor, with pre-iftar takeaway and delivery peaks (**de facto**; check any municipal circular for the year). Staff hours for Muslim employees: `references/core/prayer-and-ramadan.md`.
+- Food creators at openings, Snap Map and delivery-app promos are the usual levers (`references/business/marketing-channels-and-compliance.md`). Licensed creators only; no Kaaba or Haram imagery in Ramadan or Hajj food ads (`references/language/copywriting.md`, `references/business/imagery-and-taboos.md`).
 
 ## Sources
 

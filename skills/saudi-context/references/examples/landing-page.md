@@ -1,12 +1,12 @@
 # Example: Arabic-first landing page for a grocery app
 
-Arabic and English page copy and metadata for a grocery-delivery app; section order follows `references/business/marketing.md`.
+Arabic and English page copy and metadata for a grocery-delivery app; section order follows `references/business/marketing-channels-and-compliance.md`.
 
 > Pattern: adapt, don't copy. «رفّ» (Raff) and every identifier below are invented placeholders. Each `[fill]` is a real figure from the business or the line is cut; reviews are real, attributed customers or nothing. Legal text needs a lawyer's review.
 
 **Rules applied**
-- Section order, trust strip, delivery and returns: [../business/marketing.md](../business/marketing.md) (Landing pages)
-- Lines: Saudi spoken H1, verb-first CTAs, MSA FAQ: [../language/copywriting.md](../language/copywriting.md)
+- Section order, trust strip, delivery and returns: [../business/marketing-channels-and-compliance.md](../business/marketing-channels-and-compliance.md) (Landing pages)
+- Lines: Saudi spoken H1, verb-first CTAs, MSA FAQ: [../language/copywriting.md](../language/copywriting.md), [../language/copywriting-formulas.md](../language/copywriting-formulas.md)
 - Required disclosures, 7-day window, B2C VAT-inclusive prices: [../business/sales-ecommerce.md](../business/sales-ecommerce.md)
 - Riyal sign, Western digits, bidi isolation, RTL: [../localization/arabic-ui.md](../localization/arabic-ui.md)
 - Arabic title and description, `hreflang`: [../localization/search-and-discovery.md](../localization/search-and-discovery.md)
@@ -49,7 +49,7 @@ Add another benefit only when it describes a real capability and has supporting 
 
 > شركة رفّ للتجارة
 > الرقم الموحد: 7000000000 (مثال)، الرقم الضريبي: 300000000000003 (مثال)
-> متجر موثّق في المركز السعودي للأعمال [شارة business.sa بعد التحقق من طريقة عرضها الحالية]
+> متجر موثّق في المركز السعودي للتنافسية والأعمال [شارة التوثيق بعد التحقق من طريقة عرضها الحالية]
 > [شعارات وسائل الدفع: مدى، Apple Pay، Visa، Mastercard، تابي]
 > «[نص مراجعة حقيقية]»، [الاسم الأول] من [المدينة]
 
@@ -63,7 +63,7 @@ Logos stay unmirrored. Real reviews only, with the customer's permission; no sto
 | الرياض، باقي الأحياء | في اليوم التالي | 15 ر.س |
 | خارج الرياض | لا نوصّل حاليًا | |
 
-> **الاسترجاع:** يحق لك إرجاع المنتجات غير القابلة للتلف خلال 7 أيام من الاستلام، بحالتها الأصلية ودون استخدام. تُستثنى الأطعمة الطازجة والمبرّدة من حق فسخ العقد، ويبقى حقك في استبدال التالف أو المعيب منها أو استرداد قيمته. [سياسة الاسترجاع كاملة]
+> **الاسترجاع:** يحق لك إرجاع الصنف خلال الأيام السبعة التالية لاستلامه إذا لم تستخدمه أو تنتفع به ولم ينطبق عليه استثناء نظامي. يُستثنى الصنف المعرّض للتلف خلال هذه المدة، أو الذي يتعذّر بيعه مجددًا لأسباب صحية. وإذا وصلك صنف تالف أو معيب، نستبدله أو نعيد قيمته. [سياسة الاسترجاع كاملة]
 > **الدعم:** واتساب +966 5X XXX XXXX يوميًا من 8:00 صباحًا إلى 12:00 منتصف الليل بتوقيت الرياض.
 
 Map the statutory window and exclusions to the current E-Commerce Law text (**verify**); store policy in `references/examples/store-policies.md`.
@@ -99,7 +99,7 @@ Benefits: *Delivery in 45 minutes* (covered districts, last 90 days: [fill]% del
 
 Trust strip: Raff Trading Company · CR / Unified No. 7000000000 (placeholder) · VAT No. 300000000000003 (placeholder) · Business Platform verified store · payment logos · real reviews with first name and city.
 
-Delivery and returns: covered Riyadh districts within 45 minutes or your slot (SAR 9, free over SAR 150); other Riyadh districts next day (SAR 15); outside Riyadh not yet served. Return non-perishable items unused within 7 days of delivery; fresh and chilled food is excluded from withdrawal, but damaged or defective items are still replaced or refunded. WhatsApp support daily 8 am–midnight, Riyadh time.
+Delivery and returns: covered Riyadh districts within 45 minutes or your slot (SAR 9, free over SAR 150); other Riyadh districts next day (SAR 15); outside Riyadh not yet served. You may return an eligible item in the seven days following delivery if you have neither used it nor benefited from it. The withdrawal right excludes items liable to spoil during those seven days and items that cannot be resold for health reasons. We replace or refund items that arrive damaged or defective. WhatsApp support daily 8 am–midnight, Riyadh time.
 
 **FAQ**
 - How can I pay? mada, Apple Pay, credit cards, or Tabby instalments. We don't take cash on delivery yet.

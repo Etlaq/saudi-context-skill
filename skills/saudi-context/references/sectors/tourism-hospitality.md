@@ -1,6 +1,6 @@
 # Sector playbook: Tourism and hospitality
 
-Licensing, visas and operations for stays, travel, tours, Umrah and Hajj, seasons and destinations. Copy: `references/language/copywriting.md`; imagery and religion: `references/business/business-culture.md`; dates: `references/core/calendar-time.md`.
+Licensing, visas and operations for stays, travel, tours, Umrah and Hajj, seasons and destinations. Copy: `references/language/copywriting.md`; imagery and religion: `references/business/imagery-and-taboos.md`; dates: `references/core/calendar-time.md`.
 
 ## Defaults
 
@@ -54,15 +54,15 @@ MT categories: General Travel and Tourism Services, Tour Operations, Travel and 
 - MoHU licenses companies serving pilgrims from abroad per Hajj season (haj.gov.sa notice for 1448).
 - **Hajj requires a permit.** For each season, check the Ministry of Interior notice for Makkah entry or stay, its dates, affected visa categories, exemptions and permit routes. Use the current notice before accepting a booking or quoting a penalty.
 - Only Muslims may enter Makkah city. Jeddah and Taif are in the same administrative region and are separate cities. In Madinah, the eVisa terms specify the Prophet’s Mosque and its premises. Follow local signs for the boundary. [MOFA tourist visa handbook](https://embassies.mofa.gov.sa/sites/Mauritius/EN/AboutDiplomaticMission/Consulates/Documents/KSA%20Tourist%20visa%20handbook_v24_English.pdf) [Official eVisa terms, section 12](https://visa.visitsaudi.com/Home/TermsConditions)
-- Nusuk Hajj sells packages to pilgrims from countries without official Hajj missions; serviced-country list at hajj.nusuk.sa (**secondary-only**).
+- Nusuk Hajj lists authorised providers and packages for its serviced countries. Check eligibility for the specific Hajj season (**verify**).
 
 ### Saudization
-For covered private tourism establishments, HRSD’s schedule lists hotel receptionist (422401) at 100% from 22 April 2026. Other jobs have their own rates. The later phases are scheduled for 3 January 2027 and 2 January 2028. Check the occupation code, establishment and latest decision (**verify**). General Saudization rules are in `references/business/operations.md`. [HRSD procedural guide](https://www.hrsd.gov.sa/sites/default/files/2026-06/tra00856_en-b-d-altrjmt.pdf)
+For covered private tourism establishments, HRSD’s schedule lists hotel receptionist (422401) at 100% from 22 April 2026. Other jobs have their own rates. The later phases are scheduled for 3 January 2027 and 2 January 2028. Check the occupation code, establishment and latest decision (**verify**). General Saudization rules are in `references/business/hr-and-workforce.md`. [HRSD procedural guide](https://www.hrsd.gov.sa/sites/default/files/2026-06/tra00856_en-b-d-altrjmt.pdf)
 
 ### Seasons and destinations
-Check each organiser's dated event calendar and the actual venue before booking. For NEOM, The Red Sea, AMAALA and other Vision 2030 projects, distinguish an announcement, a phased opening and a currently bookable service. See `references/business/vision-2030.md`.
+Check each organiser's dated event calendar and the actual venue before booking. For NEOM, The Red Sea, AMAALA and other PIF-backed destinations, distinguish an announcement, a phased opening and a currently bookable service. See `references/business/vision-2030.md`.
 
-World Heritage properties listed by UNESCO, checked 22 November 2026. Recheck the inscription record before publication. [UNESCO country record](https://whc.unesco.org/en/statesparties/sa)
+UNESCO World Heritage properties in Saudi Arabia as of 27 November 2026 ([UNESCO country record](https://whc.unesco.org/en/statesparties/sa)):
 
 | Site | Region | Inscribed |
 |---|---|---|
@@ -77,15 +77,7 @@ World Heritage properties listed by UNESCO, checked 22 November 2026. Recheck th
 
 UNESCO’s Tentative List includes Rijal Almaa and Zee Ain (2015), the Farasan Islands Protected Area (2019), the Ancient Walled Oases of Northern Arabia and the Darb Zubaydah pilgrimage routes (2022). Identify the entry and its status when describing a site. Farasan's biosphere reserve designation is a separate programme. [UNESCO Tentative List](https://whc.unesco.org/en/statesparties/sa)
 
-For the reserve’s location see the [National Center for Wildlife directory](https://www.ncw.gov.sa/en/protected-areas). For other regional place context see `references/core/country-primer.md`.
-
-## Check before delivering
-
-- [ ] Every stay, tour, guide or agency in the product holds the right MT licence or permit; the right body (MT, STA, MoHU, RCU, GEA) is named.
-- [ ] Holiday-home listings carry permit data, real photos and capacity; payment runs through a licensed provider; check-in verifies the original ID without storing a copy; guest data stays private.
-- [ ] The property meets the language, calendar and price requirements for its licence category.
-- [ ] Pilgrim bookings use the announced operating dates and the current season’s access and permit rules.
-- [ ] Every fee, guarantee, visa figure, deadline and Saudization quota carries **verify**.
+For the reserve’s location see the [National Center for Wildlife directory](https://ncw.gov.sa/en/protected-areas). For other regional place context see `references/core/country-primer.md`.
 
 ## Sources
 
