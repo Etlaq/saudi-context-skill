@@ -10,6 +10,8 @@ Citations for `references/core/social-support-and-residency.md`. Open only to ve
 - HRDF job-search allowance: https://www.hrdf.org.sa/products-and-services/programs/individuals/other/job-search-subsidy/ (HTTP 403) ; Citizen's Account: https://portal.ca.gov.sa/ (no readable page text) ; payment date (secondary): https://ajel.sa/thehour/h2eqe695x
 - Balady numbers (MOMAH): https://momah.gov.sa/ar/node/2857 ; Premium Residency: https://pr.gov.sa/ (products, https://pr.gov.sa/faq ; conditions, https://pr.gov.sa/services-terms)
 - Premium Residency Implementing Regulations, arts. 3 and 6 (NCAR English translation): https://ncar.gov.sa/api/index.php/resource/eyJpdiI6InQrTTVlTmc5YTNyTU51SWp1bUtvOWc9PSIsInZhbHVlIjoiQ0VHbXBDWVdIdUJSeWY5MzVXOWhqUT09IiwibWFjIjoiZDY2YjQyMTk0M2M0MDkwNTQxMmRkMDY0NTBhNDJiNzhiZGUxYjU3NDJiM2JiMzhhYzJkNWVhYTM1ZWM0MDBiYiIsInRhZyI6IiJ9/Documents/TranslatedAttachPath (reader timed out) ; five-product launch, 10 Jan 2024 (SPA): https://www.spa.gov.sa/N2026869 (no readable page text)
+- Authority for Persons with Disabilities (`apd.gov.sa`, e-services portal fetched 2026-11-27): https://www.apd.gov.sa/en
+- **Secondary-only additions (27 Nov 2026):** GOSI Saned (`ساند`) unemployment-benefit rules and rates (`gosi.gov.sa/en` JS shell), and Priority Card (`بطاقة أولوية`) details.
 - Domains not confirmed: ca.gov.sa (the portal is portal.ca.gov.sa), sapr.gov.sa (Premium Residency's site is pr.gov.sa), hadaf.gov.sa.
 - Still open: current product-specific Premium Residency eligibility beyond the published regulations.
 - MOH service card for booking and managing primary-care appointments: https://www.moh.gov.sa/en/eservices/sehhaty/pages/appointment-booking-on-sehhaty.aspx

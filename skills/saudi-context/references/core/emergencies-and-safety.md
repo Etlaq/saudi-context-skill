@@ -51,6 +51,7 @@ Most authority sites (moi.gov.sa, my.gov.sa, srca.org.sa, najm.sa) returned 403,
 | 998 | Civil Defence: fire, rescue, hazmat | Same; 998.gov.sa loads and is the safety portal |
 | 999 | Police | Same |
 | 993 | Traffic accidents | Same |
+| 994 | Border Guard (coastal/marine emergencies) | **secondary-only** (where 911 is not active) |
 | 937 | Ministry of Health advice and complaints | Repo: `references/core/social-support-and-residency.md`; never for emergencies |
 | 920033360 | National mental-health line | Hours 08:00–20:00 and Sat 13:00–20:00, not 24h (repo, **secondary-only**) |
 | 1919 | HRSD domestic-violence report line | HRSD confirms a free, nationwide 24-hour line |

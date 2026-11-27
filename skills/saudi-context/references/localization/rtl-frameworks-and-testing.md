@@ -86,20 +86,27 @@ Node v22.23.1 (ICU 78.2, CLDR 48.0, Unicode 17.0), 26 Nov 2026. Re-run on every 
   blocked.
 - Test bidi fixtures ([arabic-ui](arabic-ui.md) Bidi) and synthetic IDs/personas
   ([arabic-nlp-and-test-data](arabic-nlp-and-test-data.md)). Latin-only checkers miss Arabic copy.
+- **Font coverage checks:** before shipping a subsetted Arabic font, inspect supported code points
+  and OpenType shaping (`fc-query` for coverage, `hb-shape` for joining/ligatures, `pyftsubset` to
+  keep Arabic Presentation Forms `U+FB50–U+FDFF`, `U+FE70–U+FEFF` and `U+20C1`; **inferred**).
 - Compare structure (digit set, calendar, direction) across ICU updates; strip U+200E, U+200F and
   U+061C first. Pseudo-localisation: [arabic-nlp-and-test-data](arabic-nlp-and-test-data.md) (QA
   checklist).
 
-### Accessibility
+### Accessibility & screen-reader test script
 
 - WCAG 2.2 is the W3C Recommendation; ISO/IEC 40500:2025 matches the Oct 2023 text. Saudi
   regulator/client level was not checked; ask and see
   [government-directory](../core/government-directory.md) for DGA. Use `dir="auto"` or `<bdi>` for
   unknown-direction text (W3C i18n).
-- VoiceOver and TalkBack Arabic behaviour (digit-by-digit OTPs, prices, dates, English-device
-  voice fallback) has **no primary source** here; run
-  [digital-product-launch](digital-product-launch.md) checks on real iOS and Android devices set
-  to Arabic.
+- **VoiceOver (iOS) / TalkBack (Android) manual script:** behaviour has **no primary source** here
+  (**secondary-only**); test on real devices with OS language set to Arabic (English OS falls back
+  to wrong voice) alongside [digital-product-launch](digital-product-launch.md):
+  1. **OTPs, phones & IDs:** verify digit-by-digit reading, not one large integer.
+  2. **SAR amounts:** verify SAMA SVG `aria-label` reads currency + amount cleanly (no raw "SVG").
+  3. **Dates & mixed bidi:** verify slash dates are not read as fractions and LTR brand/order IDs
+     read in order without skipping words.
+  4. **Focus & arrows:** verify swipe/focus order moves right-to-left and tabs/carousels match.
 
 ### Agent skills and MCP servers for Arabic
 

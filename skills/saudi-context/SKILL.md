@@ -32,57 +32,57 @@ Start with the deliverable. Use the brief's audience, language and format; if op
 
 | Task | Start here |
 |---|---|
-| UI, RTL, fonts, design | [Arabic UI](references/localization/arabic-ui.md), [Arabic typography](references/localization/arabic-typography.md), [Arabic design](references/localization/arabic-design.md), [RTL frameworks & testing](references/localization/rtl-frameworks-and-testing.md) |
-| Forms, IDs, IBAN, dates | [forms and fields](references/localization/forms-and-fields.md), [calendar time](references/core/calendar-time.md) |
-| Launch, cloud/AI, SEO | [digital product launch](references/localization/digital-product-launch.md), [cloud and AI providers](references/localization/cloud-and-ai-providers.md), [search and discovery](references/localization/search-and-discovery.md) |
-| Agents, emergencies, scams, visitors | [agent operations](references/core/agent-operations.md), [emergencies and safety](references/core/emergencies-and-safety.md), [scams and fraud](references/compliance/scams-and-fraud.md), [visitor legal risk](references/compliance/visitor-legal-risk.md) |
-| Consumer, Ejar, health, work | [consumer rights](references/compliance/consumer-rights.md), [tenant and housing rights](references/sectors/tenant-and-housing-rights.md), [health insurance and care](references/sectors/health-insurance-and-care.md), [employment & domestic workers](references/business/employment-rights-and-domestic-workers.md), [family law and life events](references/core/family-law-and-life-events.md) |
-| Arabic copy, unslop, quotes | [transcreation](references/language/transcreation.md), [Arabic style guide](references/language/arabic-slop.md), [writing styles](references/language/writing-styles.md), [religious text](references/language/religious-text.md) |
-| Campaign, sign-up, B2G | [Ramadan campaign](references/examples/ramadan-campaign.md), [sign-up flow](references/examples/signup-flow.md), [ministry letter](references/examples/b2g-letter.md) |
-| Founder, store, events, food | [operations](references/business/operations.md), [sales ecommerce](references/business/sales-ecommerce.md), [events](references/business/events.md), [food delivery safety](references/sectors/food-delivery-safety.md) |
+| UI, RTL, fonts, design | [Arabic UI](references/localization/arabic-ui.md), [typography](references/localization/arabic-typography.md), [design](references/localization/arabic-design.md), [RTL & testing](references/localization/rtl-frameworks-and-testing.md) |
+| Forms, IDs, IBAN, dates | [forms & fields](references/localization/forms-and-fields.md), [calendar](references/core/calendar-time.md) |
+| Launch, cloud/AI, SEO | [launch](references/localization/digital-product-launch.md), [cloud & AI](references/localization/cloud-and-ai-providers.md), [search & SEO](references/localization/search-and-discovery.md) |
+| Agents, safety, scams, visitors | [agent ops](references/core/agent-operations.md), [emergencies](references/core/emergencies-and-safety.md), [scams](references/compliance/scams-and-fraud.md), [visitor risk](references/compliance/visitor-legal-risk.md) |
+| Consumer, Ejar, health, work | [consumer](references/compliance/consumer-rights.md), [housing](references/sectors/tenant-and-housing-rights.md), [health](references/sectors/health-insurance-and-care.md), [employment](references/business/employment-rights-and-domestic-workers.md), [family](references/core/family-law-and-life-events.md) |
+| Arabic copy, unslop, quotes | [transcreation](references/language/transcreation.md), [Arabic style](references/language/arabic-slop.md), [writing styles](references/language/writing-styles.md), [religious text](references/language/religious-text.md) |
+| Campaign, sign-up, B2G | [Ramadan](references/examples/ramadan-campaign.md), [sign-up](references/examples/signup-flow.md), [B2G letter](references/examples/b2g-letter.md) |
+| Founder, store, events, food | [operations](references/business/operations.md), [ecommerce](references/business/sales-ecommerce.md), [events](references/business/events.md), [food delivery](references/sectors/food-delivery-safety.md) |
 
 **Country and daily life**
 
 - [country primer](references/core/country-primer.md): regions, climate, symbols
-- [everyday life](references/core/everyday-life.md): utilities, telecom, housing
-- [government services](references/core/government-services.md), [social support & residency](references/core/social-support-and-residency.md): Absher, Balady, residency
+- [everyday life](references/core/everyday-life.md), [outdoors, desert & beaches](references/core/outdoors-desert-and-beaches.md), [entertainment & dining](references/core/entertainment-and-dining.md): utilities, camping, beaches, dining
+- [government services](references/core/government-services.md), [social support & residency](references/core/social-support-and-residency.md): Absher, Balady
 - [government directory](references/core/government-directory.md): ministries, domains
-- [Islam in practice](references/core/islam-in-practice.md): ruling vs custom vs law
-- [agent operations](references/core/agent-operations.md): automate/ask/never, Nafath/OTP
+- [Islam in practice](references/core/islam-in-practice.md), [Hajj & Umrah](references/core/hajj-and-umrah-logistics.md): ruling vs custom, Nusuk, Miqat
+- [agent operations](references/core/agent-operations.md): automate/ask/never, OTP
 - [emergencies and safety](references/core/emergencies-and-safety.md): numbers, heat, Najm
 - [family law and life events](references/core/family-law-and-life-events.md): marriage, divorce, births
 - [calendar time](references/core/calendar-time.md), [prayer & Ramadan](references/core/prayer-and-ramadan.md): Hijri, holidays, prayer
 
 **Language and content**
 
-- [dialects](references/language/dialects.md): register, letters, honorifics
+- [dialects](references/language/dialects.md): register, honorifics
 - [glossary](references/language/glossary.md), [everyday glossary](references/language/glossary-everyday.md): terms, slang, Arabizi
-- [communication defaults](references/language/communication-defaults.md): tone by channel
-- [copywriting](references/language/copywriting.md), [copywriting formulas](references/language/copywriting-formulas.md): headlines, CTAs
-- [transcreation](references/language/transcreation.md), [termbase & UI strings](references/language/termbase-and-ui-strings.md): EN–AR, voice, plurals
+- [communication defaults](references/language/communication-defaults.md): channel tone
+- [copywriting](references/language/copywriting.md), [formulas](references/language/copywriting-formulas.md): headlines, CTAs
+- [transcreation](references/language/transcreation.md), [termbase & UI](references/language/termbase-and-ui-strings.md): EN–AR, plurals
 - [Arabic style guide](references/language/arabic-slop.md): translated/AI Arabic
-- [writing styles](references/language/writing-styles.md): taxonomy, pastiche, plain
-- [poetry](references/language/poetry.md): quoting, commissioning
-- [religious text](references/language/religious-text.md): Quran, tafsir, hadith
+- [writing styles](references/language/writing-styles.md): pastiche, plain
+- [poetry](references/language/poetry.md): quoting, verse
+- [religious text](references/language/religious-text.md): Quran, hadith
 - [content production](references/business/content-production.md): scripts, creators
-- [speech technology](references/language/speech-technology.md): STT/TTS, dialect, voice
+- [speech technology](references/language/speech-technology.md): STT/TTS, dialect
 
 **Business and markets**
 
-- [product research](references/business/product-research.md): scoping, benchmarks
-- [events](references/business/events.md), [events weather & safety](references/business/events-weather-and-safety.md): permits, seating, weather
-- [marketing](references/business/marketing.md), [channels & compliance](references/business/marketing-channels-and-compliance.md): channels, tracking, B2B
-- [consumer apps](references/business/consumer-apps.md): delivery, mobility, wallets
-- [sales ecommerce](references/business/sales-ecommerce.md), [B2B & B2G sales](references/business/b2b-b2g-sales.md): store, payments, Etimad
-- [operations](references/business/operations.md), [HR & workforce](references/business/hr-and-workforce.md): setup, HRSD, Qiwa, Iqama, GOSI
-- [employment & domestic workers](references/business/employment-rights-and-domestic-workers.md): contracts, WPS, Musaned
-- [best practices](references/business/best-practices.md): market entry, contracting
+- [product research](references/business/product-research.md): scoping
+- [events](references/business/events.md), [weather & safety](references/business/events-weather-and-safety.md): permits, seating, heat
+- [marketing](references/business/marketing.md), [channels & compliance](references/business/marketing-channels-and-compliance.md): channels, tracking
+- [consumer apps](references/business/consumer-apps.md): delivery, wallets
+- [sales ecommerce](references/business/sales-ecommerce.md), [B2B & B2G](references/business/b2b-b2g-sales.md): store, Etimad
+- [operations](references/business/operations.md), [HR & workforce](references/business/hr-and-workforce.md): HRSD, Qiwa, Iqama, GOSI
+- [employment & domestic](references/business/employment-rights-and-domestic-workers.md): contracts, WPS, Musaned
+- [best practices](references/business/best-practices.md): market entry
 - [Vision 2030](references/business/vision-2030.md): VRPs, KPIs, PIF
-- [business culture](references/business/business-culture.md), [imagery & taboos](references/business/imagery-and-taboos.md): etiquette, symbols, taboos
-- [cultural differences](references/business/cultural-differences.md), [adaptation & norms](references/business/adaptation-and-norms.md): regions, expats, rules
-- [company ownership](references/business/company-ownership.md): cap tables, shares
+- [business culture](references/business/business-culture.md), [imagery & taboos](references/business/imagery-and-taboos.md): etiquette, symbols
+- [cultural differences](references/business/cultural-differences.md), [adaptation & norms](references/business/adaptation-and-norms.md): regions, expats
+- [company ownership](references/business/company-ownership.md): cap tables
 - [official documents](references/business/official-documents.md): IDs, CR, POAs
-- [energy utilities](references/business/energy-utilities.md): electricity, water
+- [energy utilities](references/business/energy-utilities.md): tariffs
 
 **Sectors**
 
@@ -92,44 +92,45 @@ Start with the deliverable. Use the brief's audience, language and format; if op
 - [tenant and housing rights](references/sectors/tenant-and-housing-rights.md): Ejar, deposits, freeze
 - [tourism hospitality](references/sectors/tourism-hospitality.md): licences, visas, stays
 - [fintech](references/sectors/fintech.md): SAMA, payments, BNPL
-- [capital markets](references/sectors/capital-markets.md): Tadawul, CMA, investing
+- [capital markets](references/sectors/capital-markets.md): Tadawul, CMA
 - [healthcare](references/sectors/healthcare.md): clinics, telehealth
-- [health insurance and care](references/sectors/health-insurance-and-care.md): CHI, Sehhaty, Wasfaty
+- [health insurance and care](references/sectors/health-insurance-and-care.md): CHI, Sehhaty
 - [education](references/sectors/education.md): schools, edtech
-- [logistics](references/sectors/logistics.md): TGA licences, fleets
-- [media](references/sectors/media.md): licences, filming, games
+- [logistics](references/sectors/logistics.md): TGA, fleets
+- [media](references/sectors/media.md): filming, games
 
 **Law and compliance**
 
 - [legal system](references/compliance/legal-system.md), [contracts & arbitration](references/compliance/contracts-and-arbitration.md), [compliance map](references/compliance/compliance-laws-map.md): courts, SCCA
-- [tax einvoicing](references/compliance/tax-einvoicing.md): ZATCA, VAT, e-invoicing
-- [data protection](references/compliance/data-protection.md): PDPL, privacy, residency
-- [consumer rights](references/compliance/consumer-rights.md): returns, GACA, 1900/1929
-- [scams and fraud](references/compliance/scams-and-fraud.md): phishing, 330330, Kollona
-- [visitor legal risk](references/compliance/visitor-legal-risk.md): meds, narcotics, customs
-- [sources](references/core/sources.md): precedence, labels, authorities
+- [tax einvoicing](references/compliance/tax-einvoicing.md): ZATCA, VAT
+- [data protection](references/compliance/data-protection.md): PDPL, residency
+- [consumer rights](references/compliance/consumer-rights.md): GACA, 1900/1929
+- [scams and fraud](references/compliance/scams-and-fraud.md): 330330, Kollona
+- [personal finance & remittance](references/compliance/personal-finance-and-remittance.md): SIMAH, Najiz, Zakat/Ehsan
+- [visitor legal risk](references/compliance/visitor-legal-risk.md): meds, customs
+- [sources](references/core/sources.md): precedence, labels
 
 **Software**
 
-- [digital product launch](references/localization/digital-product-launch.md): launch
+- [digital product launch](references/localization/digital-product-launch.md), [payment UX](references/localization/payment-ux-and-integration.md): launch, mada/Apple Pay, 3DS2, BNPL
 - [cloud and AI providers](references/localization/cloud-and-ai-providers.md): hosting, AI
-- [developer resources](references/localization/developer-resources.md), [platforms & shipping](references/localization/developer-platforms-and-shipping.md), [Arabic NLP & test data](references/localization/arabic-nlp-and-test-data.md): APIs, carriers, ZATCA, NLP
+- [developer resources](references/localization/developer-resources.md), [platforms & shipping](references/localization/developer-platforms-and-shipping.md), [Arabic NLP & data](references/localization/arabic-nlp-and-test-data.md): APIs, carriers, ZATCA, NLP
 - [Arabic UI](references/localization/arabic-ui.md): RTL, bidi, digits, riyal
-- [Arabic typography](references/localization/arabic-typography.md): fonts, weights, numerals
-- [Arabic design](references/localization/arabic-design.md): mirroring, flags, review
-- [RTL frameworks and testing](references/localization/rtl-frameworks-and-testing.md): UI libs, Intl, tests
-- [search and discovery](references/localization/search-and-discovery.md): SEO, search, domains
-- [forms and fields](references/localization/forms-and-fields.md), [validation & UX](references/localization/forms-validation-and-ux.md): rules, normalization
-- Fields: [identity](references/localization/fields/identity.md), [contact and address](references/localization/fields/contact-and-address.md), [business and money](references/localization/fields/business-and-money.md), [sector records](references/localization/fields/sector-records.md), [lists](references/localization/fields/lists.md), [nationalities](references/localization/fields/nationalities.md)
+- [Arabic typography](references/localization/arabic-typography.md), [documents & email](references/localization/arabic-documents-and-email.md): fonts, PDF/A-3, RTL email
+- [Arabic design](references/localization/arabic-design.md): mirroring, flags
+- [RTL frameworks & testing](references/localization/rtl-frameworks-and-testing.md), [GCC deltas](references/localization/gcc-localization-deltas.md): UI libs, Intl, GCC
+- [search and discovery](references/localization/search-and-discovery.md): SEO, search
+- [forms and fields](references/localization/forms-and-fields.md), [validation & UX](references/localization/forms-validation-and-ux.md): normalization
+- Fields: [identity](references/localization/fields/identity.md), [contact/address](references/localization/fields/contact-and-address.md), [business/money](references/localization/fields/business-and-money.md), [sector](references/localization/fields/sector-records.md), [lists](references/localization/fields/lists.md), [nationalities](references/localization/fields/nationalities.md)
 - [license plates](references/localization/license-plates.md): plates, ALPR
 - [tools](references/core/tools.md): live data, text
 
-Examples: [landing page](references/examples/landing-page.md), [store policies](references/examples/store-policies.md), [product brief](references/examples/product-brief.md).
+Examples: [landing page](references/examples/landing-page.md), [store policies](references/examples/store-policies.md), [product brief](references/examples/product-brief.md), [transactional messaging](references/examples/transactional-messaging-and-states.md).
 
 ## Before delivering
 
 - Mark customer-facing Arabic for native review.
-- Say whether each date is announced or estimated.
-- Check [religious text](references/language/religious-text.md) before quoting Quran, tafsir or hadith.
-- Never give a personal investment recommendation.
-- For official documents, check the issuer's live record; format does not prove identity.
+- State whether each date is announced or estimated.
+- Check [religious text](references/language/religious-text.md) before quoting Quran or hadith.
+- Never give personal investment advice.
+- For official documents, check the issuer's live record.

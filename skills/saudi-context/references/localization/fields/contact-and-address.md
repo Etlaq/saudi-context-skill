@@ -12,14 +12,15 @@ Phone, email, National Address. Rendering LTR values in Arabic:
 - **Validate a mobile as `5` + 8 digits** after stripping the country code and trunk `0`. Leave
   operator prefixes out of validation: numbers are portable and allocations change.
 - **Display LTR**: `050 123 4567` locally, `+966 50 123 4567` internationally.
-- **Accept only mobiles for anything that receives SMS or OTP**; accept landlines only where they
-  fit
-  (a business contact).
+- **Accept only mobiles for anything that receives SMS or OTP**; landlines only where fit.
 - **Collect the National Address as SPL components**, with the additional number as its own «الرقم
   الإضافي» field, separate from "address line 2" or "apartment". Store city (and district, when
   picked from SPL's list) as ids.
 - **Collect the full structured address only when delivery or invoicing needs it**, as ZATCA B2B
   invoices do (`references/compliance/tax-einvoicing.md`).
+- **Rural, unnumbered-street and compound fallbacks:** outside numbered urban grids, streets may
+  lack names/numbers and gated compounds use internal villa/building numbers. Allow a landmark or
+  compound-unit note in street free text and pair with a map pin (**inferred**).
 
 ## Decision guide
 
@@ -47,14 +48,10 @@ Phone, email, National Address. Rendering LTR values in Arabic:
 - A well-formed number is still **unverified**. Only an OTP proves the user controls it, and only at
   that moment. Keep OTP codes out of logs.
 - **Unverified**: whether 800 and 9200 numbers can be dialled from abroad.
-- Help numbers to show in health or safety features (**verify** before each release):
-  - 911 unified emergency: SPA (22 Nov 2026) names operating 911 centres in Makkah, Madinah, Riyadh and
-    the Eastern Region and says expansion continues. Don't claim nationwide 911.
-  - The national platform's emergency directory (my.gov.sa, updated 10 Dec 2024) still lists 999
-    police, 997 ambulance, 998 civil defence and 993 traffic accidents beside 911. Show the
-    specialist number wherever 911 coverage isn't confirmed.
-  - 937 MOH; 920033360 NCMH mental-health line, 08:00–20:00 and Saturday 13:00–20:00, not 24 hours
-    (as cited by a Saudi app's safety specification from SRCA, 998.gov.sa, MOH and NCMH).
+- Help numbers for health/safety (**verify** before release): 911 in Makkah, Madinah, Riyadh,
+  Eastern Region (SPA, 22 Nov 2026; not nationwide); my.gov.sa (10 Dec 2024) lists 999 police,
+  997 ambulance, 998 civil defence, 993 traffic beside 911 (show specialist numbers where 911
+  unconfirmed); 937 MOH; 920033360 NCMH (08:00–20:00, Sat 13:00–20:00, **secondary-only**).
 
 #### Mobile normalization and state machine
 
@@ -134,6 +131,10 @@ Trim; lower-case the domain; keep the local part as typed; validate with `z.emai
   **not SPL's current page**: a soft hint at most.
 - SPL's API returns one language per call; English values look machine-transliterated. A bilingual
   list needs two calls joined by id.
+- **Google Places vs SPL district drift:** map-pin reverse-geocoding (e.g. Google Places) often
+  returns informal or English-transliterated neighbourhood names that differ from SPL's official
+  district list; keep the SPL district ID canonical and never overwrite it silently from a map
+  lookup (**inferred**).
 - Keep the street name as typed, untranslated (SPL keeps one name per record).
 - Example Arabic display, with each number isolated LTR:
   `2929 طريق الملك فهد، العليا، الرياض 12211 - 7788`.

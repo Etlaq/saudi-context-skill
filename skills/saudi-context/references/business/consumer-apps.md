@@ -109,6 +109,7 @@ Hotels, holiday homes, Hajj/Umrah: `references/sectors/tourism-hospitality.md`.
 - Property: Aqar (عقار), Bayut (بيوت, Dubizzle Group), Haraj licensed real-estate section (**secondary-only**). Sakani and Ejar: `references/sectors/real-estate.md`.
 - Jobs: Jadarat (جدارات, المنصة الوطنية الموحدة للتوظيف, HRDF under Cabinet Decision 241 of 18/3/1445H, launched Aug 2024, **verify**); Qiwa (`references/business/hr-and-workforce.md`); LinkedIn, Bayt (`بيت.كوم`, **general knowledge**); Freelance platform (`freelance.sa`, HRSD, issues `وثيقة العمل الحر` with linked bank/payment/verification, **verify**; e-store use in `references/business/sales-ecommerce.md`).
 - Social (**general knowledge**): Snap Map (busy cafés/events); WhatsApp groups (family/neighbourhood/school/business, rumours); X (news/sport/official announcements); Thmanyah (ثمانية, podcast/media, details **unverified**).
+- Local venue discovery and why Google Maps stars/hours are unreliable: `references/core/entertainment-and-dining.md`.
 - Loyalty: Qitaf (قطاف, stc), Neqaty (نقاطي, Mobily), Mokafaa (مكافأة, owner **unverified**), Alfursan (الفرسان, Saudia, **unverified**). Figures: `references/business/marketing.md`.
 - Telecom super-apps: MySTC, Mobily, Zain (**general knowledge**, features **unverified**); stc spans telecom, STC Bank and loyalty (**inferred**). MVNOs: `references/core/everyday-life.md`.
 

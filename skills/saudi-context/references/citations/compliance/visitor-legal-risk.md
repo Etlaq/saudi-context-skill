@@ -25,6 +25,9 @@ Full claim register: `research/notes/visitor-legal-risk/claims.md`. Accessed 202
 - The specific criminal penalties for drug offences depend on the offence, intent and aggravating circumstances. Consult the [bilingual statute hosted by SFDA](https://www.sfda.gov.sa/sites/default/files/2021-11/NarcoticDrugsPsychotropicSubstances.pdf), especially Arts. 37–42 and 56.
 - Prohibited/restricted list (drones, wireless gear): search summary citing
   `saudiarabiaairports.com`.
+- Personal parcel imports (SAR 1,000 CIF duty threshold, SAR 15 fee, 0.15% service fee, 15% VAT)
+  and tourist VAT refund (Global Blue, 90-day export, SAR 500 min): search summaries citing
+  `zatca.gov.sa`, `traddal.com`, `vatcalc.com`, `globalblue.com`.
 
 ## Inherited from sibling guides
 

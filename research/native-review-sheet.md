@@ -428,3 +428,31 @@ Source: `references/core/emergencies-and-safety.md` ("What to say on the call"),
 - Natural: ☐ yes ☐ no ☐ depends on region
 - Register right: ☐ yes ☐ no
 - Change to: ______________________
+
+
+## Transactional messaging and UI states, added 27 Nov 2026
+
+Source: `references/examples/transactional-messaging-and-states.md`, all Arabic lines marked **[verify]**. Native review pending. Same three questions for each.
+
+1. Auth OTP: «رمز التحقق لتسجيل الدخول إلى مرساة: {code}. صالح لمدة 5 دقائق. لا تشاركه مع أحد.»
+2. Payment OTP: «رمز تأكيد الدفع بمبلغ {amount} ر.س لدى مرساة: {code}. صالح لمدة 5 دقائق. لا تشاركه مع أحد.»
+3. Order confirmed: «تأكّد طلبك رقم {order_id} بمبلغ {amount} ر.س. يمكنك متابعة حالة الطلب من التطبيق.»
+4. Out for delivery: «طلبك {order_id} في الطريق إليك. سيصلك إشعار عند الوصول.»
+5. Email receipt table (Subject «إيصال الدفع — الطلب {order_id}», Heading «تم استلام الدفع», Body «شكرًا لاستخدامك مرساة…», Payment line «وسيلة الدفع: البطاقة المنتهية بـ {last4}», Tax note «هذا الإيصال لإثبات الدفع وليس فاتورة ضريبية.», Support «للمساعدة، تواصل مع خدمة العملاء: {support_url}»).
+6. UI states table (Empty «لا توجد طلبات حتى الآن» / «تصفّح الخدمات», Offline «لا يوجد اتصال بالإنترنت» / «إعادة المحاولة», 404 «الصفحة غير موجودة» / «العودة إلى الرئيسية», Nafath pending «بانتظار تأكيد نفاذ» / «افتح تطبيق نفاذ واختر الرقم {nafath_num} لإتمام التحقق. لا تغلق هذه الصفحة.»).
+
+- Natural: ☐ yes ☐ no ☐ depends on region
+- Register right: ☐ yes ☐ no
+- Change to: ______________________
+
+## GCC localization deltas, added 27 Nov 2026
+
+Source: `references/localization/gcc-localization-deltas.md` ("Lexical shifts in UI copy and forms"), marked **[verify]**. Native GCC review pending.
+
+1. Mobile: SA «رقم الجوال», AE «رقم المتحرك», KW/OM «رقم النقال», BH/QA «رقم الجوال / النقال».
+2. Civil ID: SA «رقم الهوية الوطنية / الإقامة», AE «رقم الهوية», KW/OM «الرقم المدني», BH/QA «الرقم الشخصي (CPR / QID)».
+3. Postal/address: SA «الرمز البريدي + الرقم الإضافي», AE «الرمز البريدي / صندوق البريد», KW/OM «الرمز البريدي / صندوق البريد (المنطقة، قطعة)», BH/QA «الرمز البريدي».
+4. Sub-region: SA «المنطقة», AE «الإمارة», KW/OM «المحافظة», BH/QA «المحافظة / البلدية».
+
+- Natural per market: ☐ yes ☐ no
+- Change to: ______________________

@@ -1,0 +1,37 @@
+# Sources: Outdoors: desert camping and beaches
+
+Citations for `references/core/outdoors-desert-and-beaches.md`. Open only to verify or cite a
+claim. Access attempts on 27 Nov 2026. Research notes:
+`research/notes/desert-camping-outdoor-2026-11-27.md` and
+`research/notes/beaches-corniches-coastal-2026-11-27.md`.
+
+## Reached portals (existence and mandate only, 27 Nov 2026)
+
+- NCVC (`https://ncvc.gov.sa/`, `https://ncvc.gov.sa/ar/Services/Pages/default.aspx`,
+  `https://nabati.ncvc.gov.sa/ncvc/?id=ncvc_home`): HTTP 200; SharePoint/JS portals.
+- NCEC (`https://ncec.gov.sa/`): HTTP 200; environmental reporting and permits shell.
+- NCW (`https://ncw.gov.sa/`): HTTP 200; terrestrial/marine conservation, protected areas, Fitri.
+- Imam Turki bin Abdullah Royal Reserve (`https://itba.gov.sa/`): HTTP 200; dynamic portal.
+- GACA (`https://www.gaca.gov.sa/`): HTTP 200; drone subpages not fetched.
+- Civil Defense (`https://998.gov.sa/`): HTTP 200 (`references/core/emergencies-and-safety.md`).
+- Border Guard (`fg.gov.sa`), MEWA (`mewa.gov.sa`): portal shells without rule text.
+
+## Unreachable on 27 Nov 2026
+
+- King Salman Royal Reserve (`https://kbrr.gov.sa/`), King Abdulaziz Royal Reserve
+  (`https://karreserve.gov.sa/`), Saudi Red Sea Authority (`https://redsea.gov.sa/`,
+  `https://eservices.redsea.gov.sa/`): HTTP 000 / timeout.
+
+## secondary-only and unverified (web search summaries, 27 Nov 2026)
+
+- Desert fines, local firewood/charcoal ban, *rawdah* protection, Nabati/Royal Reserve permit
+  details, GACA drone weight/altitude/radius rules, regional camping spots/seasons, and camp
+  etiquette: **secondary-only** (summaries citing NCVC, MEWA, Ajel, Arab News, Saudipedia,
+  EasyCarvan, VisitSaudi).
+- Border Guard `994` and designated-beach rules, SRSA `930` licensing, municipal corniche fines,
+  Public Decency public-vs-private beach dress norms, Farasan/marine reserve fines, and Red Sea vs
+  Gulf seasonal water/air figures: **secondary-only** (summaries citing Arab News, VisitSaudi,
+  Saudipedia, Gulf News, ArabiaWeather, Accor).
+- Shisha in municipal parks/corniches: **unverified** (municipal bylaw not seen).
+- Wadi flash-flood avoidance, CO danger from indoor charcoal/gas, desert 2-vehicle/water prep:
+  **general knowledge** + **secondary-only**.

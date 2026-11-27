@@ -75,7 +75,7 @@ Background for answers, apps and designs touching daily life in KSA. Check trans
 
 - Prayer, weekends, work hours, Ramadan: `references/core/calendar-time.md` and `references/core/prayer-and-ramadan.md`.
 - Shops often open late morning, slow afternoon, stay open late; malls/cafés run late (esp. Thu–Fri), some 24h (**inferred**; check city/business). Summer heat pushes life indoors until Maghrib and drives travel to Abha, Taif, Al-Baha or abroad (**general knowledge**; `references/core/country-primer.md`).
-- Weekends: malls (`references/business/sales-ecommerce.md`), istiraha (استراحة, rented rest-house with garden/majlis/pool), cooler-month desert trips («كشتة», «طلعة بر»), city seasons (`references/business/marketing.md`). Gaming/esports are popular; cinemas and concerts are ordinary (`references/business/business-culture.md`).
+- Weekends: malls (`references/business/sales-ecommerce.md`), istiraha (استراحة, rented rest-house with garden/majlis/pool), desert trips («كشتة») and beaches (`references/core/outdoors-desert-and-beaches.md`), city seasons (`references/business/marketing.md`). Gaming/esports are popular; cinemas and concerts are ordinary (`references/business/business-culture.md`).
 
 ### Food and dining
 
@@ -90,8 +90,8 @@ Dish designations: `references/business/cultural-differences.md`; use the cook's
 
 ### Money in daily life
 
-- Card/phone payments dominate (`references/business/sales-ecommerce.md`). Salaries pay via bank transfer/Mudad (`references/business/hr-and-workforce.md`); government salaries land on the 27th (**verify**; `references/business/marketing.md`), with spending rising ~25th–1st (**de facto**).
-- Gold jewellery from souqs/chains is a common store of value and wedding gift (**general knowledge**); 21-carat common (**unverified**). Priced by weight + making charge; bargaining applies (`references/business/sales-ecommerce.md`). Expat remittances run monthly post-payday; corridors (South Asia, Egypt, Philippines, etc.) shape language and timing (**inferred**).
+- Card/phone payments dominate (`references/business/sales-ecommerce.md`). Salaries pay via bank/Mudad (`references/business/hr-and-workforce.md`); government salaries land on the 27th (**verify**; `references/business/marketing.md`), with spending rising ~25th–1st (**de facto**).
+- Gold jewellery from souqs/chains is a store of value and wedding gift (**general knowledge**); 21-carat common (**unverified**). Priced by weight + making charge; bargaining applies (`references/business/sales-ecommerce.md`). Expat remittances run monthly post-payday; corridors shape language and timing (**inferred**).
 
 ### Example
 

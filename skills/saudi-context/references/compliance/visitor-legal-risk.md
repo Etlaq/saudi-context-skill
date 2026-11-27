@@ -76,6 +76,14 @@ Rules that belong to sibling guides stay there: emergency numbers in
 - On departure, currencies, bearer instruments, gold bars, precious metals, gemstones and
   jewellery at or above SAR 40,000 must still be declared (**verified**).
 - Under AML Implementing Regulations Art. 23/6, the first non-declaration or false declaration carries a 10–25% fine on the seized value if ZATCA accepts the reasons and rules out criminal suspicion. A repeat carries 50%. Suspected criminal proceeds go to Public Prosecution (Art. 23/7).
+- **Personal parcel imports (couriers/post):** shipments under SAR 1,000 (CIF: goods + shipping +
+  insurance) are exempt from customs duty, but pay a SAR 15 declaration fee and 15% VAT on total
+  value; shipments >= SAR 1,000 pay category customs duty, a 0.15% import service fee and 15% VAT
+  (**secondary-only**). Controlled/narcotic medicines cannot be shipped by courier
+  (**secondary-only**).
+- **Tourist VAT refund:** non-resident visitors (18+) exporting personal goods (commonly within
+  90 days, min SAR 500 cited) can request tax-free forms at participating stores (e.g. Global Blue)
+  and validate at airport kiosks/desks before departure (**secondary-only**).
 - Alcohol is banned nationwide ([imagery and taboos](../business/imagery-and-taboos.md)). Drones and
   wireless communication equipment require prior approval (**secondary-only**).
 
