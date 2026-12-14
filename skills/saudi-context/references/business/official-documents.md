@@ -56,7 +56,7 @@ What MOFA's Apostille search returns: certificate number, issue date, ratificati
 ### Company documents
 
 - The CR rules (no expiry, annual confirmation, the UNN starting with 7) are owned by `references/business/operations.md`. A PDF says nothing about current status; use the QR code, an MoC inquiry or Wathq.
-- Wathq (developer.wathq.sa) sells self-serve API packages, 24 APIs in all: Commercial Register and Company Contracts (MoC), Judicial Powers of Attorney and Real Estate Deeds (MoJ), National Address (SPL), employee data (GOSI), foreign-investing entities (MISA). Prices are not on the landing page.
+- Wathq (wathq.sa) sells self-serve API packages, 24 APIs in all: Commercial Register and Company Contracts (MoC), Judicial Powers of Attorney and Real Estate Deeds (MoJ), National Address (SPL), employee data (GOSI), foreign-investing entities (MISA). Prices are not on the landing page.
 - Other company certificates, **general knowledge** and unsourced: VAT and zakat certificates from ZATCA, the GOSI certificate from GOSI, the Nitaqat certificate from Qiwa, chamber membership from the regional chamber, the municipal licence from Balady. Which of these Etimad bids and bank KYC require is **unverified**.
 - MOFA attests commercial documents, including MoC registrations. Chamber attestation before MOFA is reported as common practice (**unverified**).
 

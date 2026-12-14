@@ -6,7 +6,7 @@ Citations for `references/business/content-production.md`. Open only to verify o
 
 Influencer licensing and ad labelling: General Authority of Media Regulation (GAMR, formerly GCAM). Podcast registration and media licences: `references/sectors/media.md`. Synthetic media: SDAIA. Platform specs change often: check each platform's ad-spec page before final export.
 
-- GAMR: https://gmedia.gov.sa ; its E'lam platform (منصة إعلام), an official gamr.gov.sa address for registration services such as media professions and podcasts (SPA, 9 Jan 2025): https://elaam.gamr.gov.sa (HTTP 502) , https://www.spa.gov.sa/N2240143 (no readable page text)
+- GAMR [service directory](https://gmedia.gov.sa/ar/services/) and [SPA announcement](https://www.spa.gov.sa/N2240143). On 14 Dec 2026 the old E’lam application host did not resolve. Verify the route for each service.
 - SDAIA Deepfakes Guidelines, official publications index (15 May 2025): https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/Pages/SDAIAPublications.aspx ; document: https://sdaia.gov.sa/en/SDAIA/about/Files/File0001.pdf
 - SDAIA Deepfakes Guidelines coverage: https://www.arabnews.com/node/2642878 ; https://www.biometricupdate.com/202608/saudi-arabia-issues-deepfake-guidelines-as-ai-driven-identity-threats-rise
 - Mawthooq licence background: https://www.arabnews.com/node/2176661/media ; https://www.clydeco.com/en/insights/2022/09/new-social-media-requirements-for-saudi-arabia

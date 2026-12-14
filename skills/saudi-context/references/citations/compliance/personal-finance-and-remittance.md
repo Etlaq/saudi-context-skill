@@ -6,8 +6,8 @@ Citations for `references/compliance/personal-finance-and-remittance.md`. Open o
 
 - Ehsan National Platform for Charitable Work: https://ehsan.sa/ (HTTP 200)
 - National Center for Non-Profit Sector (NCNP): https://ncnp.gov.sa/en (HTTP 200)
-- ZATCA Zakat portal: https://zatca.gov.sa/en/Zakat/Pages/default.aspx (HTTP 200)
-- Ministry of Justice (Najiz parent): https://www.moj.gov.sa/en/Pages/default.aspx (HTTP 200)
+- ZATCA Zakaty portal user guide (March 2025): https://www.zatca.gov.sa/en/HelpCenter/guidelines/Documents/ZakatyManual.pdf
+- Ministry of Justice (Najiz parent): https://www.moj.gov.sa/ar/Pages/default.aspx
 
 ## Blocked or unreachable (27 Nov 2026)
 

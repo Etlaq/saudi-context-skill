@@ -10,7 +10,7 @@ or cite a claim. Checked 13 Nov 2026 unless noted.
 - Aramex developer hub: https://www.aramex.com/sa/en/developers-solution-center/aramex-apis ; manual: https://www.aramex.com/content/uploads/109/232/42194/shipping-services-api-manual.pdf ; credentials process (**secondary-only**): https://support.aftership.com/en/shipping/articles/15380678-aramex-developer-guide-and-api-credentials
 - SMSA via Salla: https://help.salla.sa/en/article/direct-integration-with-smsa-express/a5sl5s3v2mfwhomnoof3b7lo ; tracking (**secondary-only**): https://www.aftership.com/carriers/smsa-express/api
 - J&T (**secondary-only**): https://www.tryoto.com/integrations/j-t-express ; https://anchanto.com/integration/jt-express/ ; https://gulftoday.ae/Business/2024/03/15/Firm-deepens-ties-with-E-commerce-platforms (reader returned no page)
-- OTO, public order operations and API catalogue: https://help.tryoto.com/en/support/solutions/folders/150000545667 (direct reader could not open the page) and https://help.tryoto.com/en/support/solutions/articles/150000213808-orders-apis (reader returned no page) ; Torod: https://api.torod.co/en/about-us ; https://help.torod.co/
+- OTO, public order operations and API catalogue: https://support.tryoto.com/orders-apis and https://apis.tryoto.com/ ; Torod: https://api.torod.co/en/about-us ; https://help.torod.co/
 - Salla: https://docs.salla.dev ; https://docs.salla.dev/llms.txt
 - Zid: https://docs.zid.sa/zid-apps-overview ; https://docs.zid.sa/authorization ; https://help-partner.zid.sa/en/articles/8486221-what-is-the-oauth-flow-used-by-zid-for-authorizing-apps
 - ZATCA Solution Providers Directory: https://zatca.gov.sa/en/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx

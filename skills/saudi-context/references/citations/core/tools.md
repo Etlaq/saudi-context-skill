@@ -12,9 +12,9 @@ Each tool's own documentation is the authority for its access terms and limits.
 - Aladhan API: https://aladhan.com/prayer-times-api
 - GASTAT: https://www.stats.gov.sa (reader timed out)
 - National Open Data Portal: https://open.data.gov.sa (reader timed out)
-- Wathq developer portal: https://developer.wathq.sa
+- Wathq developer portal: https://wathq.sa
 - SPL National Address: https://splonline.com.sa/en/national-address-1/ ; developer portal: https://api.address.gov.sa/ (products: https://api.address.gov.sa/apis ; terms: https://api.address.gov.sa/termsofuse)
-- Wathq pricing: https://developer.wathq.sa/en/Pricing
+- Wathq pricing (**verify**). The previous pricing URL returned the portal homepage on 14 Dec 2026. Confirm a current quote.
 - Nafath via Elm (Yakeen products): https://elm.sa/ar/media-center/news/Pages/Elm-showcases-its-cutting-edge-fintech-innovations-and-solutions-at-Seamless-Saudi-Arabia-2024.aspx (HTTP 502)
 - SAMA bank holiday schedules: https://www.sama.gov.sa/ar-sa/Supervision/Pages/holidayschedules.aspx
 

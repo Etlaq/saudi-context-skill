@@ -11,7 +11,7 @@ Dialect usage is practice-based, not codified. Confirm official titles against t
 - Wikipedia, Gulf Arabic: https://en.wikipedia.org/wiki/Gulf_Arabic
 - Wikipedia, House of Saud (royal styles): https://en.wikipedia.org/wiki/House_of_Saud
 - Saudi administrative letter phrasing: https://tryadel.sa/blog/دليل-صياغة-الخطابات-والمكاتبات-الادارية-الاحترافية
-- Ministry of Finance leadership page (title usage example): https://mof.gov.sa/en/about/Ministryleaders/Pages/default.aspx
+- Ministry of Finance leadership page (title usage example): https://www.mof.gov.sa/en/ministry-leaders
 - «تبي» / «تبغى» by city (vendor blog, HalaAI): https://halaai.sa/blog/ai-arabic-nlp-saudi ; NCVC camping guide in dialect: https://ncvc.gov.sa/ar/Documents/camping2025/CampingCaravanGuide2025.pdf (reader size limit)
 - Census 2022 by region and nationality (GLMM reproducing GASTAT): https://gulfmigration.grc.net/?p=9681 ; https://gulfmigration.grc.net/?p=9655 (reader returned no page)
 

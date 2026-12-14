@@ -28,7 +28,7 @@ Citations for `references/compliance/consumer-rights.md`. Open only to verify or
 
 Complaint channels and statutory deadlines can change. Consult the [MoC commercial report service](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?siD=55), [SAMA complaint and follow-up contacts](https://www.sama.gov.sa/en-US/PortalServices/Pages/contactus.aspx?displaycomplaints=true), and [CST provider complaint and escalation time limits](https://www.cst.gov.sa/en/services/Telecom-Complaints-Escalation). See the [MoC notice on commencement and replacement laws](https://mc.gov.sa/ar/mediacenter/News/Pages/10-11-26-02.aspx) before applying new consumer rights.
 
-Direct access to the original GACA landing page and Arabic PDFs timed out during the repeat check. GACA’s [English regulation](https://gaca.gov.sa/-/media/Files/PDF/LawsAndRegulation/Consumer-Protection/Passenger-Rights-Protection-Regulations-EN.pdf?as=0&hash=CAA102A31F884894A517602A4264F99C) and [passenger guide](https://www.gaca.gov.sa/-/media/Files/PDF/Content--Pages/Know-your-rights-En.pdf) carry the corresponding provisions. The linked MoC pages were indexed with service details but intermittently returned HTTP 502 on direct retrieval.
+On 14 Dec 2026 the GACA landing page and Arabic booklet were accessible. [Page 13](https://gaca.gov.sa/-/media/Files/PDF/Content--Pages/Know-your-rights-AR.pdf#page=13) ties escalation to the original 60-day limit and describes acceptable proof. GACA’s [English regulation](https://gaca.gov.sa/-/media/Files/PDF/LawsAndRegulation/Consumer-Protection/Passenger-Rights-Protection-Regulations-EN.pdf?as=0&hash=CAA102A31F884894A517602A4264F99C) covers the substantive rights. The former English booklet URL redirected to the homepage. The linked MoC pages were indexed with service details but intermittently returned HTTP 502 on direct retrieval.
 
 MoC publishes the [E-Commerce Law and Implementing Regulations](https://mc.gov.sa/ar/ECC/pages/default.aspx). Check Art. 13 and Regulation Art. 11(a) for the withdrawal conditions and perishable-goods exclusion.
 
@@ -39,6 +39,6 @@ See [ICAO’s revised Montreal Convention limits](https://www.icao.int/sites/def
 
 [MoC FAQ](https://mc.gov.sa/ar/faq/pages/default.aspx) describes repair for a covered manufacturing fault and escalation through بلاغ تجاري. It does not establish an immediate refund for every defect. For the transaction date see [consumer-law transition sources](compliance-laws-map.md).
 
-[Montreal Convention](https://www.icao.int/sustainability/economic-policy/Documents/Montreal-Convention-1999.pdf), Arts. 17(3) and 31(2–4) (14 Dec 2026). Distinguish the loss threshold from written notice to the carrier for damage or delay. Check coverage and any exception before advising on a disputed deadline.
+[Montreal Convention](https://www.legislation.gov.uk/uksi/2002/263/schedule/1/made), Arts. 17(3) and 31(2–4) (14 Dec 2026). Distinguish the loss threshold from written notice to the carrier for damage or delay. Check coverage and any exception before advising on a disputed deadline.
 
 GACA English regulation linked above, Arts. 3, 12, 15, 20 and 28, inspected 14 Dec 2026. Article 12(6) uses 14 days in both adjacent bands. Confirm the precise boundary with GACA.

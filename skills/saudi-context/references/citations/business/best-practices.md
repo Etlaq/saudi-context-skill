@@ -14,8 +14,8 @@ Verify on MISA (misa.gov.sa), the Ministry of Commerce and Saudi Business Center
 - Commercial Courts Law (BOE): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/38334008-3b70-4c6c-b3af-aba3016a8061/1 (reader timed out) ; SCCA 2023 Rules: https://sadr.org/arbitration-rules/2023-arbitration-rules
 - Competition Law (BOE): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e3605c0d-ef87-4cff-b5da-aa3f0102bbb4/1 (reader timed out) ; Telecom and IT Act (BOE): https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae610645-e094-48ef-814e-aeb4009d244f/1 (reader timed out)
 - CR Law circular (annual confirmation, 90-day suspension): https://rulebook.sama.gov.sa/en/emphasizing-implementation-provisions-commercial-register-law-and-law-tradenames
-- Commercial agency (**secondary-only**): Vanzbon https://www.vanzbonsa.com/en/saudi-arabia-trade-distribution-guide/ ; Bremer via Mondaq https://www.mondaq.com/saudiarabia/contracts-and-commercial-law/1598058/amendments-to-the-saudi-commercial-agency-law
-- Istitlaa: https://istitlaa.ncc.gov.sa/en/Pages/default.aspx
+- Commercial agency (**secondary-only**): Vanzbon https://www.vanzbonsa.com/en/saudi-arabia-trade-distribution-guide/ ; Bremer via Legal 500 https://www.legal500.com/intelligence/saudi-arabia/corporate-commercial-law/amendments-to-the-saudi-commercial-agency-law
+- Istitlaa: https://istitlaa.scbc.gov.sa/en/Pages/default.aspx
 - Nitaqat and productivity (BU GDP Center): https://www.bu.edu/gdp/2021/10/19/the-costs-of-using-quotas-to-nationalize-the-labor-force-evidence-from-saudi-arabia (reader returned no page)
 - MoC complaints, Q3 2026 (Sabq): https://sabq.org/article/7omswt4
 - Adidas Arabia (Khaleej Times): https://www.khaleejtimes.com/lifestyle/adidas-apology-amputee-campaign-israeli-soldier-backlash
@@ -26,3 +26,5 @@ Verify on MISA (misa.gov.sa), the Ministry of Commerce and Saudi Business Center
 See [enforcement sources](../compliance/contracts-and-arbitration.md) for the transition and Nafith service scope.
 
 See [GAC threshold sources](../compliance/compliance-laws-map.md) before filing.
+
+14 Dec 2026 · The BOE Sharia Procedure link encountered an error during review. Check the current Gazette text before citing the article.

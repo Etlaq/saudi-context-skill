@@ -41,8 +41,7 @@ private resort.
 ### Desert rules, permits and fines
 
 Portal existence verified 27 Nov 2026 for NCVC (`ncvc.gov.sa`), Nabati (`nabati.ncvc.gov.sa`),
-NCEC (`ncec.gov.sa`), NCW (`ncw.gov.sa`), ITBA (`itba.gov.sa`) and GACA (`gaca.gov.sa`);
-`kbrr.gov.sa` and `karreserve.gov.sa` were unreachable. Figures below are **secondary-only**:
+NCEC (`ncec.gov.sa`), NCW (`ncw.gov.sa`), ITBA (`itba.gov.sa`) and GACA (`gaca.gov.sa`). Fine estimates below are **secondary-only**.
 
 - **Local firewood/charcoal:** cutting, transporting, storing or selling local wood/charcoal is
   banned (reported fines: SAR 5,000/m³; SAR 10,000/m³ commercial; SAR 2,000 for unlicensed
@@ -51,9 +50,9 @@ NCEC (`ncec.gov.sa`), NCW (`ncw.gov.sa`), ITBA (`itba.gov.sa`) and GACA (`gaca.g
   uprooting plants, or littering violates Environmental Law (reported fines: littering up to SAR
   2,000; unlicensed park camping SAR 500–3,000; unauthorised fires/damage up to SAR 3,000; repeat
   offences within 1 year doubled).
-- **Royal Reserves:** rules differ by authority. King Abdulaziz Reserve requires instant e-permits
-  (day use 06:00–18:00 Summan/Dahna, 06:00–00:00 south; overnight/caravans generally banned).
-  ITBA requires a site permit (caravans only if specified). King Salman Reserve requires advance
+- **King Abdulaziz Royal Reserve** (day-visit rules effective 20 Nov 2026, Arts. 1, 4–8, 14). An ordinary electronic permit covers permitted recreation only. Camping and overnight stays require a separate check. Confirm closures and permit boundaries. Art. 5 exceptions include registered local residents and qualifying bookings with authorised providers. Restricted zones need separate authority approval.
+  - Summan and Dahna run 06:00–18:00. Other eligible areas run 06:00–midnight. For exceptional hours in Summan or Dahna or access to restricted zones, apply at least one day ahead. Allow two working days from a complete application for a decision. Wait for approval.
+- **Other reserves** (**secondary-only**). ITBA requires a site permit (caravans only if specified). King Salman Reserve requires advance
   permits for core zones (Harrat Al-Harrah, Al-Tubayq, Al-Khunfah).
 - **Wildlife & drones:** unlicensed hunting or reserve entry off-track is penalised (NCW). GACA
   requires registration for drones ≥ 250 g or with cameras, customs clearance on import, daylight
@@ -80,7 +79,7 @@ All operational details below are **secondary-only** (`redsea.gov.sa` timed out 
 - **Border Guard (`994` / `911`):** swim only at designated, monitored beaches and obey warning
   flags (red = rough currents/storms); rocky shores, ports, shipping lanes and military/security
   perimeters are off-limits.
-- **SRSA (`eservices.redsea.gov.sa`, `930`):** licenses Red Sea charter operators, vessels, diving
+- **SRSA (check current channels on `redsea.gov.sa`):** licenses Red Sea charter operators, vessels, diving
   and jet-ski ("water toys") operations in designated zones.
 - **Municipal corniches:** littering (SAR 500/1,000), uncleaned pet waste (SAR 100/200), ground
   BBQs/fires (SAR 500–3,000), and arbitrary overnight tents/camping (SAR 3,000+) are fined. Shisha

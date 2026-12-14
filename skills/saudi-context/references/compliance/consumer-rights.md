@@ -24,7 +24,7 @@ For seller-side e-commerce obligations, checkout and payment states, see
 | Faulty, fake or misdescribed item | Preserve evidence. Check warranty repair for faults and report suspected fraud | MoC **1900** or «بلاغ تجاري» app | Report promptly (**inferred**) |
 | Online order withdrawal (unused) | Written notice to store | MoC **1900** / «بلاغ تجاري» | **7 days** from receipt (**verify**; [sales and e-commerce](../business/sales-ecommerce.md)) |
 | Online delivery >15 days late | Rescind and claim refund | MoC **1900** / «بلاغ تجاري» | >15 days past date or contract (**verify**) |
-| Flight delay, cancellation or baggage | File claim with airline; get reference number | GACA: **1929**, `+966 11 525 3333`, `gaca.gov.sa` | Report baggage in writing immediately (see below). General GACA route ≤60 days, escalate unresolved cases after 7 days |
+| Flight delay, cancellation or baggage | File claim with airline; get reference number | GACA: **1929**, `+966 11 525 3333`, `gaca.gov.sa` | Report baggage in writing immediately (see below). Allow 7 days for airline handling and escalate within 60 days of the incident |
 | Bank or payment dispute | File with bank; get reference number | SAMA e-services, follow-up **800 125 6666** | After the applicable bank response window (**verify**) |
 | Insurance claim dispute | File with insurer | Insurance Authority (`ia.gov.sa`, **verify**) | Per `references/core/sources.md` |
 | Telecom / internet dispute | File with operator (stc, Mobily, Zain) | CST: **19966** or `cst.gov.sa` (Nafath) | Escalate on closure without resolution or after **5 days** unresolved |
@@ -71,10 +71,7 @@ IMF Special Drawing Rights (SDR). Use the exchange rate applicable to the claim 
     for loss, up to **1,288 SDR** for damage (check prior value declarations and inherent defects).
   - For international carriage covered by the Montreal Convention, Art. 22(2) separately limits baggage liability to **1,519 SDR per passenger** from 28 Dec 2024. Check the itinerary, applicable claim route and evidence of loss before quoting a recovery amount (**verify**).
   - **Written notice (Montreal Art. 31).** For covered checked baggage, send the carrier a written complaint immediately on discovering damage, within **7 days of receipt** at the latest. For delay, send it within **21 days of the bag being made available**. Keep proof of dispatch. Report missing bags immediately. The loss threshold and the GACA complaint process have separate clocks.
-- **How to escalate through GACA:** Preserve any earlier notice deadline above. File with the airline within **60 days** of the incident and get a reference
-  number. The airline has **7 days** to resolve. If unresolved or refused, escalate to GACA
-  (`gaca.gov.sa`, **1929**, `+966 11 525 3333`, `@gacacare`) with the reference number. Do not
-  file the same complaint in two countries simultaneously.
+- **GACA escalation (passenger guide p. 13, checked 14 Dec 2026).** Complain to the airline promptly. Allow seven days for resolution and escalate unresolved cases to GACA **within the same 60 days from the incident**. A late filing does not reset the clock. If time is short or the carrier obstructs filing, contact GACA immediately for instructions (1929, `+966 11 525 3333`). Keep the complaint reference or proof of receipt and document any carrier-caused inability to obtain it. Do not file the same complaint in two countries. Preserve shorter treaty notices above.
 
 ### Banking, insurance and telecom disputes
 

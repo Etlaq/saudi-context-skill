@@ -7,10 +7,10 @@ Citations for `references/language/poetry.md`. Open only to verify or cite a cla
 Nabati meter names and mappings vary by source and region; confirm with the poet. Confirm competition names and seasons before citing them, and read Article 27 of the 2026 Copyright Law before relying on the quotation exception. Full evidence: [arabic-ai-slop-and-poetry](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/arabic-ai-slop-and-poetry.md) (reader returned no page).
 
 - Year of Arabic Poetry 2023: https://www.aljazeera.net/culture/2023/2/9/احتفاء-بقيمته-المحورية-في-الثقافة ; https://aawsat.com/node/4761411 (reader returned no page)
-- Nabati poetry and meters: https://ar.wikipedia.org/wiki/شعر_نبطي ; https://sotor.com/بحور-الشعر-النبطي/ (**secondary-only**) ; Asian Ethnology: https://asianethnology.org/article/1016/download (reader returned no page)
-- شيلة definition: https://www.su.edu.sa/ar/colleges/college-science-and-humanities-shaqra/%D8%A7%D9%84%D8%B4%D9%8A%D9%84%D8%A9
+- Nabati poetry and meters: https://ar.wikipedia.org/wiki/شعر_نبطي ; https://sotor.com/بحور-الشعر-النبطي/ (**secondary-only**) ; Palva, Bedouin metre study (**secondary-only**): https://asianethnology.org/article/148817.pdf
+- شيلة definition (**verify**). The Shaqra University page returned 404 on 14 Dec 2026. Confirm regional usage with a practitioner.
 - العرضة النجدية, UNESCO decision 10.COM: https://ich.unesco.org/en/Decisions/10.COM/10.b.26 (no readable page text)
-- Competitions: https://sabq.org/article/nVFtZ9N (reader returned no page) ; https://aawsat.com/node/4894851 (reader returned no page) ; https://www.almowaten.net/?p=1817818 (reader returned no page)
+- Competitions: https://sabq.org/article/nVFtZ9N (reader returned no page) ; https://aawsat.com/node/4894851 (reader returned no page) ; Al-Mowaten article 1817818 (homepage returned on 14 Dec 2026, **verify**)
 - Qafiyah (فصيح and Nabati reference, API and MCP server): https://qafiyah.com ; https://api.qafiyah.com/llms.txt (reader returned no page) ; https://mcp.qafiyah.com/mcp (reader returned no page) ; poem types: https://api.qafiyah.com/v1/poem-types (reader returned no page)
 - Ashaar paper (meter classification §4.1 Table 2, diacritization §5, generation 64.4% §7.3 Table 7): https://arxiv.org/html/2307.06218v1 ; repository: https://github.com/ARBML/Ashaar ; Fann or Flop (EMNLP 2025): https://aclanthology.org/2025.emnlp-main.1023/ ; instruction-guided Arabic poetry generation (ACL Findings 2026; no comparable meter-breakage rate): https://arxiv.org/abs/2604.27766
 - Nabati scanner (self-reported evaluation): https://elyoxe.com/en/tools/heritage/nabati-meter/

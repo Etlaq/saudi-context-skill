@@ -2,7 +2,7 @@
 
 Who to call, first actions, heat and flood safety, and road accidents. Written for agents helping someone in trouble and products showing help numbers. Status as of 26 Nov 2026. Sources and labels in [the companion](../citations/core/emergencies-and-safety.md).
 
-Most authority sites (moi.gov.sa, my.gov.sa, srca.org.sa, najm.sa) returned 403, no connection or script-only pages. Numbers below carry the label of the best source reached; re-check before shipping.
+Access to some authority sites was limited. The Saudi Red Crescent dispatch report confirmed 997 on 14 Dec 2026. Numbers below carry the label of the best source reached; re-check before shipping.
 
 ## Quick answer
 
@@ -47,7 +47,7 @@ Most authority sites (moi.gov.sa, my.gov.sa, srca.org.sa, najm.sa) returned 403,
 | Number | Service | Scope and label |
 |---|---|---|
 | 911 | Unified emergency centre | Operating in Makkah, Madinah, Riyadh and the Eastern Region as of 22 Nov 2026 (SPA). Not confirmed nationwide: **verify** |
-| 997 | Saudi Red Crescent ambulance | my.gov.sa directory (10 Dec 2024), recorded in repo; srca.org.sa unreachable on 26 Nov 2026 |
+| 997 | Saudi Red Crescent ambulance | my.gov.sa directory (10 Dec 2024), recorded in repo; Saudi Red Crescent dispatch report checked 14 Dec 2026 |
 | 998 | Civil Defence: fire, rescue, hazmat | Same; 998.gov.sa loads and is the safety portal |
 | 999 | Police | Same |
 | 993 | Traffic accidents | Same |

@@ -4,7 +4,7 @@ B2B contracts under the Civil Transactions Law, Enforcement Law 2026 and SCCA ar
 
 ## Commercial Transactions Law
 
-As of 14 Dec 2026 the new law is published and awaiting commencement. See the [transition calendar](compliance-laws-map.md#re-check-dates). Art. 269 repeals the old Commercial Court Law (1350H), Commercial Papers Law and Commercial Books Law on commencement. Check the accounting-record regulations due within 180 days of publication and applicable from commencement (Arts. 270–271). SAMA retains its supervisory powers.
+As of 14 Dec 2026 the new law is published and awaiting commencement. See the [transition calendar](compliance-laws-map.md#re-check-dates). Art. 269 repeals the old Commercial Court Law (1350H), Commercial Papers Law and Commercial Books Law on commencement. Check the accounting-record regulations due within 180 days of publication and applicable from commencement (Arts. 270–271). Royal Decree M/132 preserves SAMA’s supervisory remit and replaces statutory references to commercial books with accounting records at commencement.
 
 For a promissory note, establish issue date, parties and governing rules. Check the decree and transition for existing notes. Where the new law applies, check mandatory particulars and exceptions (Arts. 218–219) separately from platform registration and eligibility for direct enforcement below.
 

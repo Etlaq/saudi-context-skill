@@ -7,6 +7,8 @@ Access attempts on 26 Nov 2026. Claim register: (repository only, `research/note
 
 ## Reached and read
 
+- [Ministry of Education on the child helpline](https://www.moe.gov.sa/ar/updates-and-media/updates/k-1443-2). The previous NFSP host did not resolve.
+- [Saudi Red Crescent dispatch report](https://www.srca.gov.sa/news/medical-dispatch-center-riyadh-calls-2025/) identifies 997 for ambulance requests. Checked 14 Dec 2026.
 - WHO, Heat and health fact sheet (published 31 Jul 2026; page text mostly scripts, a
   "Signs of heat stroke" download is listed):
   https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health
@@ -24,11 +26,9 @@ Access attempts on 26 Nov 2026. Claim register: (repository only, `research/note
 ## Not reachable (no claim rests on them alone)
 
 - my.gov.sa emergency directory: HTTP 403 (https://my.gov.sa/ar/emergency-numbers (reader returned no page)).
-- Saudi Red Crescent: https://www.srca.org.sa/ar (HTTP 502) and /en returned no connection.
 - Najm: https://www.najm.sa/ (HTTP 403) and /en return HTTP 200 but only scripts and styles.
 - MOI home loads (https://moi.gov.sa (reader timed out)) but script-only; no emergency text read.
 - MOH heat-stroke pages: HTTP 404 at the two URLs tried.
-- NFSP: https://www.nfsp.org.sa/ (reader returned no page) no connection.
 
 ## secondary-only (web search summaries, 26 Nov 2026)
 

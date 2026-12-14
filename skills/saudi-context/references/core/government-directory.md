@@ -105,7 +105,7 @@ The Supreme Court (general) and the High Administrative Court (administrative) s
 | Balady | MOMAH | balady.gov.sa | 940 municipal reports, 199040 Balady support (`references/core/social-support-and-residency.md`) |
 | Etimad | MoF | etimad.sa → login.etimad.sa | |
 | Fatoora | ZATCA | fatoora.zatca.gov.sa | |
-| Wathq | Data from MoC, MoJ, SPL, GOSI, MISA (Thiqah logo) | developer.wathq.sa | |
+| Wathq | Data from MoC, MoJ, SPL, GOSI, MISA (Thiqah logo) | wathq.sa | |
 | Ejar | REGA | ejar.sa | |
 | Nusuk | Ministry of Hajj and Umrah | www.nusuk.sa | Use the www host |
 | my.gov.sa (National Portal) | DGA | my.gov.sa | |

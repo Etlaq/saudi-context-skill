@@ -11,8 +11,10 @@ Procurement: Ministry of Finance (Etimad) and the local content authority (LCGPA
 - Local Content & Government Procurement Authority: https://lcgpa.gov.sa
 - Etimad, RHQ exception service manual (Nov 2025): https://portal.etimad.sa/getattachment/e00fb2ec-bb7a-4c6e-9be0-4bb4e2c2c24d/usermanual0712usermanual0712.pdf?disposition=attachment
 - New procurement law, gazetted 4 Sep 2026 (Arts. 100–101): https://www.uqn.gov.sa/decisions-and-regulations/4001762 ; Cabinet Decision 199, transition rules: https://www.uqn.gov.sa/decisions-and-regulations/4001760
-- New procurement law approval: https://www.mof.gov.sa/en/mediacenter/News/Pages/News_05082026.aspx (reader returned no page)
+- New procurement law approval: See the gazetted approval below. The former ministry release redirects to the news index.
 - Government Tenders and Procurement Law (M/76, Decision 199) and Etimad, checked 13 Nov 2026: https://www.uqn.gov.sa/decisions-and-regulations/4001759 ; https://www.uqn.gov.sa/decisions-and-regulations/4001760
 - Etimad supplier registration (secondary-only) and bank-guarantee check, checked 13 Nov 2026: MoF announcement of Etimad bank-guarantee verification (search result, full URL not captured; search mof.gov.sa) ; https://labeeb.ae/ar/saudi-arabia-ar/supplier-registration/
 
 - Checked 27 Nov 2026. Article 101 in the gazetted Arabic text above specifies 120 days after publication. Check Decision 199 against the procurement launch date.
+
+14 Dec 2026 · [Finance Minister Decision 443](https://www.uqn.gov.sa/decisions-and-regulations/4002572), item 2, and [implementing regulation](https://www.uqn.gov.sa/decisions-and-regulations/4002573), gazetted 4 Dec. Check M/76 items 2–5 and Arts. 99–101 of the law above for start and transition.

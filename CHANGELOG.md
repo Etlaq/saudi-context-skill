@@ -4,6 +4,8 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 
 ## 2026-12-14
 
+- [Rechecked public links and legal updates](research/reports/link-check-2026-12-14.md) with five OpenCode GLM-5.4 reviewers. Updated procurement, legal practice, commercial records, complaint deadlines, reserve permits and service routes. Repaired citations, recorded access gaps and added five scenarios.
+
 - Applied the [Codex CLI Astra 6.3 audit](research/reports/astra-audit-2026-12-14.md). Corrected flight remedies, tracked the commercial-law transition, prevented unsafe phone matching and duplicate fulfilment, clarified Arabic email and phone input, and separated signup choices. Added [eight scenarios and verification results](research/reports/astra-review-2026-12-14.md).
 
 - [Audited](research/reports/audit-2026-12-14.md) and [upgraded Saudi Context](research/reports/upgrade-2026-12-14.md) after [AGY Carbon review](research/reports/carbon-review-2026-12-14.md). Corrected regulatory dates, payments, parcel addresses, safety, Arabic and validation guidance. Repaired standalone links, refreshed citations and review queues, and expanded the scenario catalogue from 88 to 108. The full monthly source review remains open.

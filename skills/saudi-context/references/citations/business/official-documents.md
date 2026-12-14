@@ -7,7 +7,7 @@ Citations for `references/business/official-documents.md`. Open only to verify o
 Check status with the issuer and fees on MOFA and HCCH before relying on them. Many of these portals block traffic from outside the Kingdom.
 
 - SAMA circular 106900951 (Commercial Register Law, CR verification): https://rulebook.sama.gov.sa/en/emphasizing-implementation-provisions-commercial-register-law-and-law-tradenames
-- Wathq developer portal: https://developer.wathq.sa/
+- Wathq developer portal: https://wathq.sa/
 - Najiz: https://najiz.sa/applications/landing ; verification services: https://najiz.sa/applications/help-connect/e-services?verificationServices=true ; developers: https://developers.najiz.sa/ (reader timed out)
 - Real Estate Registry: https://www.rer.sa/
 - MOFA attestation: https://ratification.mofa.gov.sa/ ; Apostille verification: https://ratification.mofa.gov.sa/ApostilleRatification/Search
@@ -21,3 +21,7 @@ Check status with the issuer and fees on MOFA and HCCH before relying on them. M
 - MoJ «فسخ وكالة» e-service, checked 13 Nov 2026: https://www.moj.gov.sa/ar/eServices/pages/98936b42-6b58-47e4-932c-c98840010095.aspx
 
 See [housing evidence](../sectors/tenant-and-housing-rights.md) for enforcement scope (**secondary-only**).
+
+14 Dec 2026 · The developer subdomain redirected to the Wathq portal. Verify current package contents and pricing with the provider.
+
+14 Dec 2026 · The BOE Sharia Procedure link encountered an error during review. Check the current Gazette text before citing the article.

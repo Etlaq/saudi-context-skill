@@ -21,7 +21,7 @@ Get religious text, poetry, dates, statistics, company records and addresses fro
 | Prayer times | Adhan libraries (Umm al-Qura method); Aladhan API | Library; open API | `references/core/prayer-and-ramadan.md`, `references/localization/arabic-nlp-and-test-data.md` |
 | National statistics (population, prices, labour) | GASTAT `stats.gov.sa`, `database.stats.gov.sa` | Web, downloads | `references/core/sources.md` |
 | Government open data | National Open Data Portal `open.data.gov.sa` | Web, downloads, some APIs | `references/core/sources.md` |
-| Verified company data (CR, Unified Number, owners) | Wathq `developer.wathq.sa` | Paid API: free trial, then prepaid packages from SAR 5,000 or an enterprise quote (**verify** current pricing) | `references/business/operations.md` |
+| Verified company data (CR, Unified Number, owners) | Wathq `wathq.sa` | Paid API: free trial, then prepaid packages from SAR 5,000 or an enterprise quote (**verify** current pricing) | `references/business/operations.md` |
 | Laws in force, amendments | BOE `laws.boe.gov.sa`; Umm al-Qura `uqn.gov.sa` | Web | `references/compliance/legal-system.md` |
 | Lawyer directory, POA and deed verification | Najiz `najiz.sa` | Web; API by agreement | `references/business/official-documents.md` |
 | National Address lookup and validation | SPL National Address API `api.address.gov.sa` | Developer account and API key; production tiers need SPL approval | `references/localization/fields/contact-and-address.md` |

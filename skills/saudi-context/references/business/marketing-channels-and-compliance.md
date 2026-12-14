@@ -45,7 +45,7 @@ Verify every licence, claim rule and effective date with the named regulator.
 
 | Topic | What to know | Regulator |
 |---|---|---|
-| Ads & influencers | Paid creators need Mawthooq licence; label ads. No offence to religion, State or public morals; no flag/emblem misuse; protect children | GAMR (formerly GCAM, renamed 2023, **verify**): gmedia.gov.sa; registration on E'lam («منصة إعلام», elaam.gamr.gov.sa) |
+| Ads & influencers | Paid creators need Mawthooq licence; label ads. No offence to religion, State or public morals; no flag/emblem misuse; protect children | GAMR (formerly GCAM, renamed 2023, **verify**): gmedia.gov.sa; open the current Mawthooq service and follow its application link |
 | Discounts & promos | **Licence before advertising discounts.** Show original/sale price, exact %, dates. Competitions/draws licensed | Ministry of Commerce (MoC) |
 | Pricing & language | **Displayed prices include VAT.** Consumer info/terms in Arabic | MoC, ZATCA |
 | E-commerce | Show seller identity, registration, full price, delivery/return terms; no misleading e-ads | MoC (E-Commerce Law as of 27 Nov 2026). Check the [Consumer Protection Law transition](../compliance/consumer-rights.md) for later campaigns |

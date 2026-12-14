@@ -20,3 +20,5 @@ Before shipping, check advertising, discount, influencer, SMS, e-commerce and go
 
 - [Twilio WhatsApp authentication](https://www.twilio.com/docs/content/whatsappauthentication) documents the preset body, code variable, `add_security_recommendation`, `code_expiration_minutes` and localized button. Provider documentation for this integration only. Confirm the selected provider's rules.
 - Showing payment details separately when the template cannot carry them is **inferred** UX guidance. Check the payment provider's requirements.
+
+14 Dec 2026 · The CST page returned a navigation shell to the automated reader. Confirm the underlying document and scope before relying on it (**verify**).

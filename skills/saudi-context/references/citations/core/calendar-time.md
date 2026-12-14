@@ -15,7 +15,7 @@ Holiday dates and lengths, Ramadan hours and work-hour rules are set yearly: con
 - Royal Order A/371 (24/6/1443H), Founding Day: https://www.spa.gov.sa/2324647 (no readable page text) ; National Day, Labor Law Implementing Regulation Art. 24: https://www.hrsd.gov.sa/en/knowledge-centre/articles/322
 - SPA, Supreme Court calls for the 2026 Eids: Eid al-Fitr https://www.spa.gov.sa/en/N2541040 (no readable page text) ; Eid al-Adha https://www.spa.gov.sa/en/N2587986 (no readable page text)
 - ICU `islamic-umalqura` for the 2027 and 2028 Eid dates and the Umm al-Qura conversion of the fixed holidays: https://github.com/unicode-org/icu
-- Umm al-Qura calendar: https://www.ummulqura.org.sa/ (no readable page text)
+- Umm al-Qura calendar: https://ummulqura.org.sa/
 - Civil Transactions Law, Arts. 2 and 12(2): https://www.uqn.gov.sa/details?p=23125
 - ICU `islamcal.cpp` (Umm al-Qura range): https://github.com/unicode-org/icu ; `hijridate` API (range): https://hijridate.readthedocs.io/en/stable/api.html ; IANA tz database: https://www.iana.org/time-zones
 - **Secondary-only**: Gregorian adoption for civil-service pay (2016) and official dealings (2023). Disagreements are recorded in [sources-and-research](https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md) (reader returned no page).

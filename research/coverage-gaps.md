@@ -6,11 +6,13 @@ Maintainers only. What the skill does not yet cover well, what was written witho
 
 See the [upgrade record](reports/upgrade-2026-12-14.md) for changes after the [initial audit](reports/audit-2026-12-14.md). The [URL inventory](reports/audit-2026-12-14-sources.csv) predates these changes. Retry blocked sources and verify the underlying clauses before updating the monthly review date.
 
-- Before the calculated 12 May 2027 commercial transition, confirm the decree, treatment of prior instruments and accounting-record regulations. Verify GACA’s exact 14-day cancellation boundary and current complaint procedure before quoting a deadline. Test IDN mail delivery and payment retries against the actual providers.
+- Before the calculated 12 May 2027 commercial transition, confirm the treatment of prior instruments and accounting-record regulations. Verify GACA’s exact 14-day cancellation boundary before quoting compensation. The passenger booklet confirms the escalation deadline. Test IDN mail delivery and payment retries against the actual providers.
 - Confirm domestic-worker amendment publication and effective date, consumer-law implementation and designated transitional obligations. Recheck event, utility, CMA, Estrdad and procurement deadlines at the year boundary. Keep calculated dates conditional.
 - Check which MOH planning provisions apply to the provider and event. Resolve the S35 complaints article numbering difference with TGA. Check form availability for CHI and whether a live CMA result matches the broker’s actual contracting entity.
 - Confirm current Kuwait VAT implementation with its tax authority, merchant routing with each PSP, and carrier address acceptance during SPL outages. Verify selected WhatsApp authentication templates with the provider.
 - [Carbon review](reports/carbon-review-2026-12-14.md) identifies import clearance, regulated integrations and procurement as further topics. Confirm mandates and document sources before adding step-by-step guidance.
+
+See [December link recheck](reports/link-check-2026-12-14.md) for the two-pass inventory. Follow up on blocked government pages, the E’lam podcast application, exact SASO campaign and kitchen regulation sources, Shaqra’s شيلة entry, VCPEA’s term-sheet article, and the ZATCA restructuring guide. Confirm any article-level BOE errors against the Gazette. Historical receipts retain their original destinations.
 
 ## Why some content is unconfirmed
 

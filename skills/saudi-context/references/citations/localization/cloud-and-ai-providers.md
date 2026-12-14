@@ -28,3 +28,5 @@ Citations for `references/localization/cloud-and-ai-providers.md`. Open only to 
 - Provider records for region availability: [Oracle Jeddah launch](https://docs.oracle.com/en-us/iaas/releasenotes/changes/b38848ee-ecd2-4c36-9491-95628f16dffd/), [Huawei Riyadh launch](https://www.huaweicloud.com/intl/en-us/news/20230904160557526.html), [Alibaba Cloud regions and zones](https://www.alibabacloud.com/help/en/cloud-migration-guide-for-beginners/latest/regions-and-zones).
 
 On 14 Dec 2026 [Microsoft Learn](https://learn.microsoft.com/en-us/azure/reliability/regions-list) marked Saudi Arabia East with the preview icon. [AWS infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/regions_az/) lists plans, and the [AWS region directory](https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html) did not confirm a Saudi region. Recheck by service.
+
+14 Dec 2026 · The CST page returned a navigation shell to the automated reader. Confirm the underlying document and scope before relying on it (**verify**).

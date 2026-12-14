@@ -53,7 +53,7 @@ MT categories: General Travel and Tourism Services, Tour Operations, Travel and 
 - For a Rawdah visit, check the current Nusuk permit and account route for the traveller’s status (**verify**). An overseas visitor may need a visitor account.
 - MoHU licenses companies serving pilgrims from abroad per Hajj season (haj.gov.sa notice for 1448).
 - **Hajj requires a permit.** For each season, check the Ministry of Interior notice for Makkah entry or stay, its dates, affected visa categories, exemptions and permit routes. Use the current notice before accepting a booking or quoting a penalty.
-- Only Muslims may enter Makkah city. Jeddah and Taif are in the same administrative region and are separate cities. In Madinah, the eVisa terms specify the Prophet’s Mosque and its premises. Follow local signs for the boundary. [MOFA tourist visa handbook](https://embassies.mofa.gov.sa/sites/Mauritius/EN/AboutDiplomaticMission/Consulates/Documents/KSA%20Tourist%20visa%20handbook_v24_English.pdf) [Official eVisa terms, section 12](https://visa.visitsaudi.com/Home/TermsConditions)
+- Only Muslims may enter Makkah city. Jeddah and Taif are in the same administrative region and are separate cities. In Madinah, the eVisa terms specify the Prophet’s Mosque and its premises. Follow local signs for the boundary. [Official eVisa terms, section 12](https://visa.visitsaudi.com/Home/TermsConditions)
 - Nusuk Hajj lists authorised providers and packages for its serviced countries. Check eligibility for the specific Hajj season (**verify**).
 
 ### Saudization

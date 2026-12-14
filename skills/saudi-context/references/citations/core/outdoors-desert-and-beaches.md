@@ -16,15 +16,14 @@ claim. Access attempts on 27 Nov 2026. Research notes:
 - Civil Defense (`https://998.gov.sa/`): HTTP 200 (`references/core/emergencies-and-safety.md`).
 - Border Guard (`fg.gov.sa`), MEWA (`mewa.gov.sa`): portal shells without rule text.
 
-## Unreachable on 27 Nov 2026
+## Reserve and coastal sources checked 14 Dec 2026
 
-- King Salman Royal Reserve (`https://kbrr.gov.sa/`), King Abdulaziz Royal Reserve
-  (`https://karreserve.gov.sa/`), Saudi Red Sea Authority (`https://redsea.gov.sa/`,
-  `https://eservices.redsea.gov.sa/`): HTTP 000 / timeout.
+- [King Salman Royal Reserve](https://ksrnr.gov.sa/) and [King Abdulaziz Royal Reserve recreation rules](https://www.uqn.gov.sa/decisions-and-regulations/4002436), checked 14 Dec 2026. Arts. 1, 4–8 and 14 distinguish recreation, access exceptions and special approval. In effect on publication, 20 Nov 2026.
+- [Saudi Red Sea Authority](https://www.redsea.gov.sa/). Access varied on 14 Dec 2026. Verify the service through the authority before booking.
 
 ## secondary-only and unverified (web search summaries, 27 Nov 2026)
 
-- Desert fines, local firewood/charcoal ban, *rawdah* protection, Nabati/Royal Reserve permit
+- Desert fines, local firewood/charcoal ban, *rawdah* protection, other Nabati and reserve permit
   details, GACA drone weight/altitude/radius rules, regional camping spots/seasons, and camp
   etiquette: **secondary-only** (summaries citing NCVC, MEWA, Ajel, Arab News, Saudipedia,
   EasyCarvan, VisitSaudi).

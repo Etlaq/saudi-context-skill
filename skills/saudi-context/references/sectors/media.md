@@ -10,7 +10,7 @@ The General Authority for Media Regulation (GAMR, الهيئة العامة لت
 - GAMR registers audio and video podcast channels and programmes (تسجيل قنوات وبرامج البودكاست الصوتية والمرئية); podcasts are regulated and are not exempt from registration. Registration differs from the Mawthooq advertising licence.
 - Check separate permissions for cinematic shoots, public-place commercial or media shoots, government sites, private property and aerial filming.
 - Saudi film and game releases need GAMR clearance and Saudi age classification.
-- Public guidance sits on gmedia.gov.sa; licensing and registration run on the E'lam platform (منصة إعلام, elaam.gamr.gov.sa). Both domains and `gamr.gov.sa` subdomains such as E'lam are official (`references/business/marketing-channels-and-compliance.md`).
+- Start from the specific service on gmedia.gov.sa. On 14 Dec 2026 the podcast listing linked to a portal that did not resolve. Check with GAMR if the application link fails. A service listing does not establish successful registration. See [advertising licences](../business/marketing-channels-and-compliance.md) separately.
 
 ## Decision guide
 

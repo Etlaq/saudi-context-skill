@@ -20,3 +20,5 @@ Check [eVisa terms](https://visa.visitsaudi.com/Home/TermsConditions), [Nusuk Ha
 Use the [Ministry of Tourism licensing FAQ](https://mt.gov.sa/en/faq/tourism-law) to locate the applicable regulation and current fee table. [UNESCO](https://whc.unesco.org/en/statesparties/sa) maintains the inscription and tentative lists. The [National Center for Wildlife](https://ncw.gov.sa/en/protected-areas) maintains the reserve directory.
 
 On 27 Nov 2026 the three MoHU pages returned 403. SPA’s indexed ministry announcement supports the 1448 dates. The two Riyadh Season SPA links and the Visit Saudi redirect exposed no readable event details. Check the organiser’s live programme before quoting dates.
+
+14 Dec 2026 · The [US State Department visitor advisory](https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html) specifies the Makkah city restriction. The Saudi eVisa terms above, section 12, name the two mosques and their premises. The embassy handbook link redirected to a general portal.

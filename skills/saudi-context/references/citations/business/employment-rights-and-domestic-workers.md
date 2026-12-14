@@ -12,7 +12,7 @@ Citations for `references/business/employment-rights-and-domestic-workers.md`. O
 
 - [HRSD Domestic Workers Regulation](https://www.hrsd.gov.sa/sites/default/files/2023-10/Domestic%20Workers%20List%20and%20Those%20in%20Their%20Jurisdiction.pdf), Arts. 5–6, 9–15 and 22–23. HRSD also publishes the [amendment commencement date](https://www.hrsd.gov.sa/en/media-center/news/وزارة-الموارد-البشرية-والتنمية-الاجتماعية-تعلن-عن-بدء-سريان-تعديلات-نظام-العمل) and the [Friendly Settlement service terms](https://www.hrsd.gov.sa/en/ministry-services/services/269970).
 
-- HRSD [domestic-worker dispute procedure, Decision 147622](https://prod.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/القواعد-والإجراءات-المنظمة-لتسوية-خلافات-العمالة) (HTTP 502), issued 2 May 2026.
+- HRSD [domestic-worker dispute procedure, Decision 147622](https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9), issued 2 May 2026 and accessed 14 Dec 2026.
 
 ## 14 December 2026 review
 
