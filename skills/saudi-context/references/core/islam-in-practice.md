@@ -20,7 +20,7 @@ Check current circulars for retail hours and Ramadan conduct.
 | "Is X halal / allowed in Islam?" | Don't rule; note scholars differ, refer to `alifta.gov.sa` or a scholar |
 | "Is X legal in Saudi Arabia?" | Cite statute (`references/compliance/legal-system.md`), not a fatwa |
 | "Saudis don't do X" / "Islam forbids X" | Classify as custom, ruling or law; rewrite as the right one or drop |
-| Feature touching prayer, fasting or religion | Opt-in, on-device or separate consent (`references/core/calendar-time.md`, `references/compliance/data-protection.md`) |
+| Feature touching prayer, fasting or religion | Opt-in, on-device or separate consent (`references/core/prayer-and-ramadan.md`, `references/compliance/data-protection.md`) |
 | Islamic finance product or copy | Definitions below; Sharia committees: `references/sectors/fintech.md`; stocks: `references/sectors/capital-markets.md` |
 | Campaign timing near a religious date | Calendar below; tone/lines: `references/language/copywriting.md` |
 | Travel, hotel or pilgrim product near Makkah/Madinah | Holy sites below; permits/Nusuk: `references/sectors/tourism-hospitality.md` |
@@ -38,14 +38,14 @@ The Basic Law makes the Quran and Sunnah the constitution; courts apply Sharia, 
 
 | Example | Category | Who decides | Where it lives |
 |---|---|---|---|
-| Five daily prayer times | Religious duty; times calculated | Umm al-Qura method | `references/core/calendar-time.md` |
+| Five daily prayer times | Religious duty; times calculated | Umm al-Qura method | `references/core/prayer-and-ramadan.md` |
 | Shops closing at prayer | Was enforced; since Jul 2021 shops may stay open (**secondary-only**; permission, not law) | Business | `references/core/prayer-and-ramadan.md` |
 | Music at prayer times in public | Legal: Public Decency violation with fine | State | `references/business/imagery-and-taboos.md` |
 | Eating, drinking or smoking in public in Ramadan daylight | Conduct norm (private). No current penalty found (**unverified**; not a finding of lawfulness). Public Decency Reg. omits it (Art. 8 general fine <=SAR 5,000, **verify**). 2013 MOI deportation warnings **secondary-only**, historical; daytime dine-in closure **de facto**. | Custom; penalty is state's | `references/business/business-culture.md`; `references/sectors/food-and-beverage.md` |
 | Fasting in Ramadan | Religious duty for adult Muslims | Individual and scholars | Not inferred or stored without consent |
 | Modest dress in public | Legal floor: Public Decency Reg. (2019). Abaya/hijab: personal choice and custom, not legally required | State (floor); individual above it | `references/business/business-culture.md` |
 | Wardrobe in published content | Legal: GAMR Sept 2025 rules (**secondary-only**) | GAMR | `references/business/business-culture.md` |
-| Individual zakat | Religious duty; ZATCA treats as voluntary (Zakaty app, **verify**) | Individual | `references/compliance/tax-einvoicing.md`; `references/sectors/capital-markets.md` |
+| Individual zakat | Religious duty where applicable. Zakaty is an optional payment channel (**verify**) | Individual | `references/compliance/tax-einvoicing.md`; `references/sectors/capital-markets.md` |
 | Corporate zakat | Legal: ZATCA levy on Saudi/GCC-owned firms | ZATCA | `references/compliance/tax-einvoicing.md` |
 | Halal food | **Product default**: halal food. Check SFDA requirements for imported meat, poultry, gelatine and qualifying composite foods. SFDA’s 6 Sep 2026 circular schedules recognised certification for optional halal labels on local and imported food from 1 Jan 2027. Portal status is inactive; **verify** before use. | Scholars; SFDA | `references/business/business-culture.md`; `references/sectors/food-and-beverage.md` |
 | Riba (interest) in contracts | Religious rule and law: CTL bans riba; interest awards at enforcement risk | Courts | `references/compliance/contracts-and-arbitration.md` |

@@ -30,3 +30,7 @@ Re-check population and labour figures on GASTAT (stats.gov.sa), internet figure
 - GASTAT’s [Livability in Saudi Cities 2025, p. 7](https://www.stats.gov.sa/documents/20117/2435245/GASTAT_LISC%2Breport_2025_EN.pdf/80b46893-12e0-2b26-2a54-70a1553169c1) (HTTP 502) separates the 2022 census count from subsequent annual estimates.
 
 Guide links checked directly: https://www.moh.gov.sa/Ministry/Statistics/book/Documents/Statistical-Yearbook-2022.pdf (reader timed out), https://spa.gov.sa/N2146964 (no readable page text), https://ich.unesco.org/en/state/saudi-arabia-SA?info=elements-on-the-lists (no readable page text).
+
+## 14 December 2026 review
+
+- [Saudi Press Agency gallery](https://cc.spa.gov.sa/ar/section/1191), caption «الرواشين في البلدة القديمة بمحافظة الوجه شمال غربي السعودية (2026)». The indexed caption documents local examples. Dimensions, prevalence and image reuse rights remain **unverified**. Choosing a local façade is **inferred** design advice.

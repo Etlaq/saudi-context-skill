@@ -58,7 +58,8 @@ Typical summer conditions (monthly means, **secondary-only**: NOAA/WMO 1991–20
 
 ### Medical cover, water and crowd
 
-- **MOH resource table** (policy 032, 10-hour event; expected casualties ~1–2% of attendance; a 2024 SALEM guideline may supersede policy 032, **verify**):
+- **Private health institutions** (MOH licensing annex 65, sections 5–7, **verify**). Ask who will provide cover. A private institution must apply for each event separately and submit its SALEM form to the regional Health Affairs Directorate for final assessment. Confirm approved numbers of medical points, ambulance teams, mobile teams and personnel. The event's technical supervisor must be an emergency medicine senior registrar below 10,000 attendees or an emergency medicine consultant at **10,000 or more**.
+- **MOH planning estimates** (policy 032, 10-hour event, expected casualties ~1–2% of attendance). Confirm current requirements with the Directorate. Whether the 2024 SALEM material supersedes policy 032 remains **unverified**. Use the final assessment for staffing.
 
   | Attendance | Ambulances | First-aid posts | Medical staff |
   |---|---|---|---|
@@ -69,9 +70,9 @@ Typical summer conditions (monthly means, **secondary-only**: NOAA/WMO 1991–20
   | 20,000 | 4–8 | 4 | 22 |
   | 50,000 | 10–20 | 4 | 40 |
 
-  Each first-aid post needs ≥2 first-aiders and 1 triage person. Use top of ambulance range for very-high-risk or VIP events. Contract cover from Saudi Red Crescent, private providers or health cluster. Heat-exposed outdoor events should plan at top of each range (**inferred**).
+  Policy 032 calls for ≥2 first-aiders and 1 triage person per first-aid post. Check annex 65 section 4 separately for licensed private medical points. Use the top of the ambulance range for very-high-risk or VIP events. Confirm cover with Saudi Red Crescent, a private provider or the health cluster. Plan at the top of each range for heat-exposed outdoor events (**inferred**).
 - **Drinking water:** no official Saudi ratio found. Set one in the plan, state its basis, keep water free and reachable without leaving shade.
-- **Toilets:** MOMAH ratios in [events](events.md); separate men's and women's facilities required.
+- **Toilets.** Check the [site rules and existing-facilities exception](events.md#conduct-and-audience).
 
 ### Building an event-planning tool
 

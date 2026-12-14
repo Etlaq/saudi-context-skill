@@ -14,3 +14,7 @@ The [gazetted implementing regulation](https://www.uqn.gov.sa/decisions-and-regu
 The [Commercial Transactions Law](https://www.uqn.gov.sa/decisions-and-regulations/4002380) lists commercial agencies and distribution agreements and sets commencement 180 days after publication.
 
 Direct checks of the BOE law pages timed out. The linked PMC article presented a CAPTCHA. The gazetted enforcement text, decree and implementing regulation were readable.
+
+[MoJ launch notice](https://www.moj.gov.sa/ar/MediaCenter/news/Pages/NewsDetails.aspx?itemId=1061) and [Nafith service description](https://nafith.sa/app/execution-sanads), checked 14 Dec 2026, identify the platform and supported promissory-note workflow. The [Enforcement Law](https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4000869) describes national electronic platforms generically. Confirm the instrument and timing separately.
+
+[Umm al-Qura, 13 Nov 2026](https://www.uqn.gov.sa/decisions-and-regulations/4002380), Arts. 218–219 and 269–271. [Approval decision](https://www.uqn.gov.sa/decisions-and-regulations/4002378), paras. 2–3. Reviewed 14 Dec 2026. The calculated date is for planning (**inferred**).

@@ -14,3 +14,5 @@ Table URLs as listed in the guide. Access notes:
 - WhatsApp platform and BSP directory: https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform ; https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/overview
 - Google Maps Platform coverage and geocoding: https://developers.google.com/maps/coverage ; https://developers.google.com/maps/documentation/geocoding/guides-v3/requests-geocoding
 - ZATCA [technical guideline](https://www.zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-invoicing-Detailed-Technical-Guideline.pdf) distinguishes local SDK validation from production onboarding.
+
+The per-operation test record is an **inferred** method for applying the [integration claim rule](../../core/sources.md#defaults).

@@ -44,7 +44,7 @@ Ask when: shareholder nationality is unknown; government is a buyer; sector is r
 - Local partner: agency/distribution rules (Saudi agent, MoC registration, exclusivity/termination) in `references/business/b2b-b2g-sales.md`; get Saudi counsel first.
 - Tax and registers: zakat/income-tax split (`references/compliance/tax-einvoicing.md`); keep shareholders' and UBO registers in KSA (`references/business/company-ownership.md`).
 - RHQ: affects government contracts; assess per entity, tender and date (`references/business/b2b-b2g-sales.md`).
-- Acquisitions: notify GAC ≥90 days before concentration (Competition Law Arts. 7, 11, **verify**; thresholds in `references/compliance/compliance-laws-map.md`, **unverified**).
+- Acquisitions: notify GAC ≥90 days before concentration (Competition Law Arts. 7, 11, **verify**; thresholds in `references/compliance/compliance-laws-map.md`, **verify**).
 - Offshore platforms: check CST authorisation (تصريح) scope/penalties (`references/compliance/compliance-laws-map.md`, **unverified** scope).
 - Presence and Arabic: staff Arabic sales, support and GRO (معقّب) or provider (`references/business/operations.md`); bilingual letterhead/proposals/invoices.
 - Saudization: model Nitaqat band, reserved roles, wage floors, HRDF and training before hiring (`references/business/hr-and-workforce.md`).
@@ -62,7 +62,7 @@ Ask when: shareholder nationality is unknown; government is a buyer; sector is r
 - Contract drafting (Civil Transactions Law): no interest/late-payment penalty on money, agreed damages for non-money obligations only, no fraud/gross-error cap, no hardship waiver, no limitation-period changes (`references/compliance/contracts-and-arbitration.md`). Protect cash flow with milestones, advances, suspension rights, guarantees or promissory notes.
 - Disputes: pick courts or SCCA arbitration on purpose and name seat (`references/compliance/contracts-and-arbitration.md`).
 - Payment terms: B2B terms, slow payers, Etimad claims (`references/business/operations.md`, `references/business/b2b-b2g-sales.md`); take advances/milestones.
-- Promissory notes: register on national e-platforms; unregistered notes lose enforceability after the new Enforcement Law's 1-year transition (`references/compliance/contracts-and-arbitration.md`).
+- Promissory notes: check registration on national platforms and distinguish existing instruments from new ones before relying on the one-year transition (`references/compliance/contracts-and-arbitration.md`).
 - E-invoicing: confirm ZATCA Phase 2 wave before quoting delivery; B2B invoices clear before reaching buyer (`references/compliance/tax-einvoicing.md`).
 
 ### Operations and people

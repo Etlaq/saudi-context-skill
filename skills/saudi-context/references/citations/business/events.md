@@ -4,17 +4,18 @@ Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate offi
 
 Citations for `references/business/events.md`. Open only to verify or cite a claim. Research notes with confidence per item: [events-weather-2026-11-13](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/events-weather-2026-11-13.md) (reader returned no page).
 
-All links read 13 Nov 2026. gea.gov.sa returned HTTP 403, scega.gov.sa had no readable content, so GEA and SCEGA details rest on secondary sources.
+Initial review on 13 Nov 2026. Targeted checks on 14 Dec 2026 are marked below. gea.gov.sa returned HTTP 403, scega.gov.sa had no readable content, so GEA and SCEGA details rest on secondary sources.
 
 ## Official
 
 - Entertainment Activities and Supporting Activities Law, Umm al-Qura, 3 Jul 2026 (issue 5169, Arts. 3, 4(2), 5, 12 and 16, including the 180-day commencement clause): https://www.uqn.gov.sa/decisions-and-regulations/4001278 (reader timed out)
 - Balady, event venue permit service: https://balady.gov.sa/ar/node/11883 (reader timed out)
-- MOMAH requirements for event sites and temporary seasonal markets (decision 4500097950/1, 1445H): https://momah.gov.sa/sites/default/files/2024-04/ashtratat-mwaq-alfalyat-walaswaq-almwsmyt-almwqtt-.pdf (reader timed out)
+- MOMAH requirements for event sites and temporary seasonal markets (decision 4500097950/1, 1445H): https://momah.gov.sa/sites/default/files/2024-04/ashtratat-mwaq-alfalyat-walaswaq-almwsmyt-almwqtt-.pdf
+  - Arabic PDF checked 14 Dec 2026. Page 9 items 8–9 give the crowd contract threshold and exception. Page 25 item 19 independently covers the injury-treatment team. Page 18 item 4 covers toilets and mentions sites with existing facilities. **Verify** the exception's scope with the municipality. The open public market layout is **inferred**. No general seating requirement was established.
 - Civil Defence, Salamah safety licence: https://998.gov.sa/ar/Page/Services/1/ (reader timed out)
 - Civil Defence, list of regulations: https://998.gov.sa/Ar/Page/civil_defense_lists_data/web/CivilDefenseLists/ (reader timed out)
 - HRSD, 2026 midday work ban: https://www.hrsd.gov.sa/media-center/news/تطبيق-قرار-حظر-العمل-تحت-أشعة-الشمس
-- MOH policy 032, health rules for events and gatherings (2019; notice periods): https://www.moh.gov.sa/en/Ministry/About/Health%20Policies/032.pdf
+- MOH policy 032, health rules for events and gatherings (2019; notice periods): https://www.moh.gov.sa/en/Ministry/About/Health%20Policies/032.pdf (notice table checked 14 Dec 2026). See the [medical cover sources](events-weather-and-safety.md) for private provider licensing.
 - ZATCA, advance notice of an event or exhibition (seen in search, not opened): https://zatca.gov.sa/ar/eServices/Pages/eServices-273.aspx
 
 ## Secondary

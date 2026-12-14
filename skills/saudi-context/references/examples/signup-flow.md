@@ -18,7 +18,7 @@ Home-services sign-up: phone first, address when a visit is booked, ID when a pr
 |---|---|---|---|
 | 1 Mobile | Always | Mobile (E.164) | Agreement (terms) |
 | 2 OTP | Always | One-time code; this login OTP is the phone verification | Agreement |
-| 3 Name | First sign-in | Display name `{text, script}` + optional marketing opt-in | Agreement; marketing: consent |
+| 3 Name | First sign-in | Display name `{text, script}` + optional offers and analytics | Agreement and separate opt-ins |
 | 4 National Address | First booking that needs a visit | SPL components or short address | Agreement |
 | 5 National ID / Iqama | Only when the user registers as a service provider, before the first payout | ID number (no photo) | Agreement + provider verification duty (**verify** with counsel) |
 
@@ -71,7 +71,7 @@ Buttons: «متابعة» / Continue, «إعادة إرسال الرمز» / Res
 | `id.issuer_mismatch` | لم تتطابق البيانات مع سجلات الجهة المصدرة. تأكد من الرقم وأعد المحاولة. | The details didn't match the issuer's records. Check the number and try again. |
 | `network` | تعذّر الاتصال. تحقّق من الإنترنت وأعد المحاولة. | Couldn't connect. Check your internet and try again. |
 
-- `phone.*` and the shape-level `id.*` keys (`id.required`, `id.format`, `id.kind`, `id.checksum`) implement the field-validation rules in [../localization/forms-and-fields.md](../localization/forms-and-fields.md) (Dynamic inputs, Wiring), [../localization/fields/contact-and-address.md](../localization/fields/contact-and-address.md) and [../localization/fields/identity.md](../localization/fields/identity.md) (`phone.incomplete` is held until blur; `id.citizen_only` is unused, since residents can be providers). `otp.*`, `name.*`, `address.*`, `network` and `id.issuer_mismatch` are app or server keys.
+- `phone.*` and the shape-level `id.*` keys (`id.required`, `id.format`, `id.kind`, `id.checksum`) implement the field-validation rules in [../localization/forms-validation-and-ux.md](../localization/forms-validation-and-ux.md) (Dynamic inputs, Wiring), [../localization/fields/contact-and-address.md](../localization/fields/contact-and-address.md) and [../localization/fields/identity.md](../localization/fields/identity.md) (`phone.incomplete` is held until blur; `id.citizen_only` is unused, since residents can be providers). `otp.*`, `name.*`, `address.*`, `network` and `id.issuer_mismatch` are app or server keys.
 - `id.checksum` is the **de facto** Luhn check: calm wording; the user confirms and continues, and the record is flagged for issuer verification, never a hard block.
 - Remaining-attempt counts use CLDR plural keys, one full sentence per form («تبقّت محاولتان»، «تبقّت 3 محاولات»), not `${n}` in one string.
 - `{time}` is formatted in Asia/Riyadh with Western digits (`ar-SA-u-nu-latn`).
@@ -89,21 +89,24 @@ Under the step 1 button (terms acceptance; privacy notice acknowledged, not "con
 > بالمتابعة توافق على [الشروط والأحكام]، وتقرّ بأنك اطّلعت على [إشعار الخصوصية]. [verify]
 > By continuing, you agree to the [Terms] and confirm you've read the [Privacy notice].
 
-Step 3, separate checkbox, unticked by default:
+Step 3, independent optional choices, both off by default:
 > ☐ أوافق على استلام عروض دبّرها عبر الرسائل النصية والإشعارات، ويمكنني إلغاء الموافقة في أي وقت من «الإعدادات».
 > ☐ I agree to receive Dabbirha offers by SMS and notifications, and can withdraw at any time in Settings.
+
+> ☐ أوافق على تحليل استخدامي للتطبيق لتحسين الخدمة. يمكنني سحب موافقتي من الإعدادات في أي وقت.
+> ☐ I agree to app usage analytics to improve the service. I can withdraw in Settings at any time.
 
 Step 5, above the ID field:
 > نطلب رقم الهوية أو الإقامة للتحقق من هويتك قبل أول تحويل لمستحقاتك. لا نطلب صورة الهوية، ونعرض الرقم مخفيًا إلا لك.
 > We ask for your ID or Iqama number to verify you before your first payout. We never ask for a photo of it, and we show it masked to everyone but you.
 
-Keep a versioned record of terms acceptance and privacy-notice acknowledgement. Record marketing and analytics consent separately: user ID, text version, language, timestamp, channel. Fire consent-based analytics and ad pixels only after the matching choice.
+Keep a versioned record of terms acceptance and privacy-notice acknowledgement. Record marketing and analytics consent separately: user ID, text version, language, timestamp, channel. Allow signup if declined. Start analytics only on opt-in and stop on withdrawal. Neither choice enables ad pixels.
 
 ## Privacy-notice summary (Arabic, MSA)
 
 > **ملخص إشعار الخصوصية في تطبيق دبّرها**
 > **جهة التحكم (المسؤول عن بياناتك):** شركة دبّرها للخدمات المنزلية، الرقم الموحد 7000000000 (مثال)، للتواصل: privacy@dabbirha.example
-> **الأغراض:** إنشاء حسابك وتسجيل دخولك، وتنفيذ طلبات الخدمة في عنوانك، والتحقق من هوية مقدّمي الخدمة قبل تحويل مستحقاتهم، وإرسال العروض لمن وافق عليها.
+> **الأغراض:** إنشاء حسابك وتسجيل دخولك، وتنفيذ طلبات الخدمة في عنوانك، والتحقق من هوية مقدّمي الخدمة قبل تحويل مستحقاتهم، وإرسال العروض لمن وافق عليها، وتحليل استخدام التطبيق لتحسين الخدمة لمن وافق على التحليلات.
 > **الأساس النظامي:** تنفيذ الاتفاقية بيننا (الشروط والأحكام) للحساب والطلبات والتحقق، وموافقتك للعروض التسويقية والتحليلات.
 > **مدة الاحتفاظ:** نحتفظ ببيانات الحساب ما دام حسابك قائمًا، ونحذفها خلال [fill] يومًا من إغلاقه، ونحتفظ بالفواتير 6 سنوات على الأقل وفق متطلبات هيئة الزكاة والضريبة والجمارك.
 > **النقل خارج المملكة:** تُحفظ بيانات الحساب في [موقع الاستضافة]. وبعد موافقتك على التحليلات، تُنقل [فئات البيانات المحددة] إلى [اسم المزوّد، الدولة] لغرض [الغرض المحدد]. يستند النقل إلى [المسار النظامي الذي تحققت منه الجهة، مع بيان الضمانات الواجبة].

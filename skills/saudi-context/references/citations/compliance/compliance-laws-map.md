@@ -11,6 +11,14 @@ Citations for `references/compliance/compliance-laws-map.md`. Open only to verif
 - Secondary: Baker McKenzie https://www.bakermckenzie.com/en/insight/publications/2026/07/saudi-arabia-new-copyright-law-modernises-ksa-ip-framework ; Trowers https://www.trowers.com/insights/2026/july/saudi-arabias-new-copyright-law ; Gowling https://gowlingwlg.com/en/insights-resources/articles/2026/saudi-arabia-copyright-law-2026
 - **Unverified** gaps: DNFBP commencement, sector supervisors and reporting channel; CST authorisation rules.
 
-Consumer Protection Law approval on 10 Nov 2026 and conditional commencement supersede the earlier consultation. See the [Cabinet decision announcement](https://www.uqn.gov.sa/news/4002369) and [Ministry of Commerce transition notice](https://mc.gov.sa/ar/mediacenter/News/Pages/10-11-26-02.aspx). Confirm gazette publication of the full law before giving a calendar date. GAC’s official v5 PDF above, pp. 38–39, gives the acquisition, merger and JV thresholds. Recheck live thresholds for every proposed transaction.
+Consumer Protection Law approval on 10 Nov 2026 and conditional commencement supersede the earlier consultation. See the [Cabinet decision announcement](https://www.uqn.gov.sa/news/4002369) and [Ministry of Commerce transition notice](https://mc.gov.sa/ar/mediacenter/News/Pages/10-11-26-02.aspx). GAC’s official v5 PDF above, pp. 38–39, gives the acquisition, merger and JV thresholds. Recheck live thresholds for every proposed transaction.
 
 Direct checks of the listed BOE law records timed out. The GAC PDF was available through indexed official text, while direct retrieval was intermittent. The older MoC consultation and update were intermittently inaccessible, and the Istitlaa draft PDF was blocked. The gazette and Cabinet announcement above establish the consumer-law change.
+
+## Review on 14 December 2026
+
+[Umm al-Qura, Consumer Protection Law](https://www.uqn.gov.sa/decisions-and-regulations/4002491), final provisions on implementing regulations, repeal and commencement, published 27 Nov 2026. [Royal Decree M/143, clause 2](https://www.uqn.gov.sa/decisions-and-regulations/4002485) specifies adjustment and designation of obligations. The calculated date is **inferred**.
+
+[Copyright Law, Arts. 47–48](https://www.uqn.gov.sa/details?p=28845), checked 14 Dec 2026. Recurrence concerns the statutory maximum. See [Nafith sources](contracts-and-arbitration.md) for electronic notes.
+
+[Umm al-Qura, 13 Nov 2026](https://www.uqn.gov.sa/decisions-and-regulations/4002380), Arts. 218–219 and 269–271. [Approval decision](https://www.uqn.gov.sa/decisions-and-regulations/4002378), paras. 2–3. Reviewed 14 Dec 2026. The calculated date is for planning (**inferred**).

@@ -13,3 +13,5 @@ Check whether MoI, Moroor or SASO/GSO now publish a letter table or strip colour
 - Secondary sources only for the letter table; no authoritative public alphabet table or strip-colour key was located. Full table of 26 sources, evidence and disagreements: [sources-and-research](https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md) (reader returned no page).
 
 [MOI Traffic Law, Article 7](https://www.moi.gov.sa/wps/wcm/connect/a526b31d-e74c-4ac5-ad4c-401877906e67/Traffic%2Bregulations.pdf?MOD=AJPERES) (reader timed out) lists plate categories. [Absher plate services](https://www.absher.sa/wps/portal/individuals/static/servicespage/vprs/%21ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zizYx8nA09LIy8LZwtzA3MLH3NAsw9vA0MvM30gxOL9AuyHRUBregVHg%21%21/) gives current online transfer eligibility. Check the service before promising a transfer (**verify**).
+
+Using opaque record IDs in URLs is an **inferred** privacy default shared with [forms and fields](../../localization/forms-and-fields.md#defaults).

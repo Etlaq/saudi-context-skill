@@ -7,6 +7,13 @@ disputes to a licensed Saudi lawyer (`SKILL.md` default 8).
 
 ## Defaults
 
+**Check the date of the dispute.** The domestic-worker articles below refer to Decision 40676.
+On 9 December 2026 HRSD announced amendments effective 90 days after Official Gazette
+publication. The exact commencement date remains **unverified** here. Check the Gazette
+and any transition rules before applying either version. In the amended text, see Arts. 20(2)
+(passports), 23 (monthly payment) and 41 (disputes). For a claim spanning the change,
+record each unpaid month and ask counsel which text governs each issue.
+
 - **Separate the two regimes.** Private-sector staff are governed by the Labor Law (Royal
   Decree M/51 as amended through M/44). Domestic workers—housekeepers, private drivers,
   guards, gardeners and similar—are excluded from the Labor Law (Art. 7) and governed by the
@@ -17,7 +24,7 @@ disputes to a licensed Saudi lawyer (`SKILL.md` default 8).
   contract is binding and the worker can prove it by any evidence (Labor Law Art. 51;
   Domestic Workers Reg. Art. 7).
 - **Never hold a worker's passport or ID.** Holding a domestic worker's passport, iqama or
-  personal documents is explicitly prohibited (Domestic Workers Reg., Art. 15(2)).
+  personal documents is explicitly prohibited for the domestic employer (Domestic Workers Reg., Art. 15(2)).
 - **File claims within 12 months.** Labor courts reject claims filed more than 12 months
   after the employment relationship ends unless the court accepts an excuse or the employer
   admits the right (Labor Law Art. 234 and Domestic Workers Reg. Art. 5).
@@ -116,6 +123,10 @@ M/44 amendments are included in HRSD's Nov 2025 consolidated text and took effec
   and/or a work ban (**verify** Art. 30).
 
 ## Disputes and complaint channels
+
+If an agency holds the passport, request its return and record who has it. Route agency conduct
+to Musaned. For unpaid wages, retain the contract and payment records and contact HRSD
+about the domestic-worker process. Identify the contractual employer separately.
 
 | Issue | Channel | Notes |
 |---|---|---|

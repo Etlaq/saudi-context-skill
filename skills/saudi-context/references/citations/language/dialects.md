@@ -14,3 +14,5 @@ Dialect usage is practice-based, not codified. Confirm official titles against t
 - Ministry of Finance leadership page (title usage example): https://mof.gov.sa/en/about/Ministryleaders/Pages/default.aspx
 - «تبي» / «تبغى» by city (vendor blog, HalaAI): https://halaai.sa/blog/ai-arabic-nlp-saudi ; NCVC camping guide in dialect: https://ncvc.gov.sa/ar/Documents/camping2025/CampingCaravanGuide2025.pdf (reader size limit)
 - Census 2022 by region and nationality (GLMM reproducing GASTAT): https://gulfmigration.grc.net/?p=9681 ; https://gulfmigration.grc.net/?p=9655 (reader returned no page)
+
+The single closing honorific is an editorial convention. Defer to the receiving entity’s template.

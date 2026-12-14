@@ -1,6 +1,6 @@
 # Emergencies and safety
 
-Who to call, first actions, heat and flood safety, and road accidents. Written for agents helping someone in trouble and products showing help numbers. Status as of 26 Nov 2026. Claim register: `research/notes/emergencies-and-safety/claims.md`; sources and labels in [the companion](../citations/core/emergencies-and-safety.md).
+Who to call, first actions, heat and flood safety, and road accidents. Written for agents helping someone in trouble and products showing help numbers. Status as of 26 Nov 2026. Sources and labels in [the companion](../citations/core/emergencies-and-safety.md).
 
 Most authority sites (moi.gov.sa, my.gov.sa, srca.org.sa, najm.sa) returned 403, no connection or script-only pages. Numbers below carry the label of the best source reached; re-check before shipping.
 
@@ -51,7 +51,7 @@ Most authority sites (moi.gov.sa, my.gov.sa, srca.org.sa, najm.sa) returned 403,
 | 998 | Civil Defence: fire, rescue, hazmat | Same; 998.gov.sa loads and is the safety portal |
 | 999 | Police | Same |
 | 993 | Traffic accidents | Same |
-| 994 | Border Guard (coastal/marine emergencies) | **secondary-only** (where 911 is not active) |
+| 994 | Border Guard, marine emergencies | Call 911 in Makkah, Madinah and the Eastern Region, 994 elsewhere (Border Guard via SPA, 13 Dec 2026) |
 | 937 | Ministry of Health advice and complaints | Repo: `references/core/social-support-and-residency.md`; never for emergencies |
 | 920033360 | National mental-health line | Hours 08:00–20:00 and Sat 13:00–20:00, not 24h (repo, **secondary-only**) |
 | 1919 | HRSD domestic-violence report line | HRSD confirms a free, nationwide 24-hour line |

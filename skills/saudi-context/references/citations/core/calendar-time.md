@@ -24,3 +24,5 @@ Holiday dates and lengths, Ramadan hours and work-hour rules are set yearly: con
 - Trading closures: [Saudi Exchange holiday calendar](https://www.saudiexchange.sa/wps/portal/saudiexchange/about-saudi-exchange/exchange-media-centre/saudi-exchange-holiday-calendar?locale=en) (direct reader received HTTP 403).
 
 Guide links checked directly: https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/source-access-log-D.md (reader returned no page).
+
+On Node 22.23.1 / ICU 78.2 at noon UTC, 1924-08-01 returned 1342-12-29 and 1924-08-02 returned 1343-01-01. Checked 14 Dec 2026. Recompute endpoints on version changes. Earlier comparison is in the repository research archive, source-access-log-D.

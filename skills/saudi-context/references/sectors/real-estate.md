@@ -46,7 +46,7 @@ Ask for advertiser type (broker, developer or owner), location (Riyadh rent free
 - Ejar is REGA's leasing platform; the unified lease contract has mandatory clauses (Cabinet Resolution 405, 1437 AH). Contracts are documented through a licensed broker.
 - Either party may register an unregistered lease; the other has 60 days to object, after which the data stands (**verify**).
 - Since 15 Jan 2024, rent on new residential contracts is paid only via Ejar's digital channels (mada, SADAD biller 153); payments outside them don't count as proof. Commercial leases are excluded (**verify**).
-- All cities: leases renew automatically unless either party gives at least 60 days' notice before expiry (**verify**).
+- For automatic renewal, check the [ordinary notice period and residential personal-use exception](tenant-and-housing-rights.md#rent-increases-renewals-and-eviction). The registration objection period runs separately.
 - Riyadh rent freeze: no increase in total rent on existing or new residential and commercial leases inside Riyadh's urban boundary for five years from 25 Sep 2025. Vacant previously-leased units keep the last Ejar rent. Landlords may refuse renewal only for non-payment, certified structural danger, own or first-degree-relative use, or REGA-board cases. The fine is up to 12 months' rent. REGA's board may extend it to other cities with CEDA approval (**verify** current scope).
 
 ### Wafi (off-plan)

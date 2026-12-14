@@ -12,7 +12,8 @@ For delivered-meal safety, container duties, meal temperature, motorcycle multi-
 - Check driver rules for the target city and launch date; announcements may precede phased rollout.
 - A January 2024 TGA announcement reportedly moved non-Saudi drivers to light-transport companies (شركات النقل الخفيف) in phases (**secondary-only**). Saudis have a separate freelance route (**unverified** details below).
 - Promise delivery windows by region and season from measured times (`references/business/sales-ecommerce.md`); do not promise same-hour delivery at summer midday, and plan outdoor work around the ban in `references/business/hr-and-workforce.md`.
-- Integrate the National Address (SPL) only through its documented API; otherwise collect components or a map pin (`references/localization/fields/contact-and-address.md`). Claim a TGA, SPL or carrier integration only when live (`references/core/sources.md`).
+- **Parcel dispatch:** TGA requires a National Address on covered postal shipments from 1 Jan 2026 (SPA, **verify** current carrier scope). A map pin or gate note gives extra directions only. Check which address representation the carrier accepts. Do not extend this parcel rule to pickup or restaurant orders by analogy.
+- If SPL lookup is down, save a draft, collect [address components](../localization/fields/contact-and-address.md#national-address-spl) manually and confirm acceptance before dispatch. Offer pickup where available (**inferred**). Claim SPL or carrier integration only after live verification.
 
 ## Decision guide
 

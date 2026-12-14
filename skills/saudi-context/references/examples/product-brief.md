@@ -47,8 +47,22 @@ Skip what changes nothing structural: branding, the exact service list, launch d
 | Acquisition and trust | Open: follows the audience decision |
 | Language and UI | Default resolved: Arabic-first RTL, tested states (`references/localization/arabic-ui.md`; `references/localization/digital-product-launch.md`, Accessibility) |
 | Data and integrations | Partial: address needs SPL components or a map pin; payment and identity stay conditional |
-| Sector compliance | Routed by activity: consumer services baseline; e-invoicing only if the app is seller of record; no payment-service or Nafath requirement |
+| Sector compliance | Routed by activity: consumer services baseline; check invoicing separately for the repair and any platform fee; no payment-service or Nafath requirement |
 | Loyalty, B2B, tenders | Not relevant: consumer MVP has no points scheme, business accounts or tenders; revisit if the model changes |
+
+## Worked marketplace branch
+
+Suppose a provider performs the repair and the platform charges the provider a commission.
+Use the [payment roles](../business/sales-ecommerce.md#payment-states) to check the contracts
+and [invoicing rules](../compliance/tax-einvoicing.md) before choosing a checkout flow.
+
+| Item | Decision to confirm |
+|---|---|
+| Repair | Identify the customer and supplier, including whether the platform is a deemed supplier. Verify who must issue the invoice. |
+| Commission | Confirm who supplies the platform service, who pays the fee and who invoices it. |
+| Cancellation | Check which charges reverse, who refunds each amount, and which original invoices need credit notes. |
+
+Keep unresolved roles open even when one PSP collects the entire payment.
 
 ## Evidence-to-decision trace
 

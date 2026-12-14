@@ -22,3 +22,7 @@ Verify on MISA (misa.gov.sa), the Ministry of Commerce and Saudi Business Center
 - Other figures and rules: the Sources section of each owner file named above.
 
 - The [MoC beneficial ownership guide](https://mc.gov.sa/ar/guides/Documents/BOG.pdf) (reader timed out), §§2.3–2.4, confirms the annual filing window and the separate change-notification deadline under the current rules. **Verify** both at filing.
+
+See [enforcement sources](../compliance/contracts-and-arbitration.md) for the transition and Nafith service scope.
+
+See [GAC threshold sources](../compliance/compliance-laws-map.md) before filing.

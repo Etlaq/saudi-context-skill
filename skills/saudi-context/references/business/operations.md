@@ -56,7 +56,7 @@ Also relevant: Nafath (login), MISA (foreign investment, RHQ), Najiz (labour cas
 ### Admin norms
 - **Hours:** private offices roughly Sun–Thu 08:00/09:00–17:00/18:00; government closes early afternoon; retail stays open late. Replies slow Thu afternoon and stop Fri. Ramadan private offices ~09:00–15:00 with morning meetings (**secondary-only**; statutory limits in `references/core/calendar-time.md`); don't chase late-night replies (**inferred**).
 - **Payroll timing:** end of Gregorian month; paying before late-month Eid is appreciated.
-- **Prayer:** short breaks during working hours, prayer room (مصلى), keep Dhuhr clear of meetings (`references/core/calendar-time.md`).
+- **Prayer:** short breaks during working hours, prayer room (مصلى), keep Dhuhr clear of meetings (`references/core/prayer-and-ramadan.md`).
 - **Workplace arrangements:** joint, separate or by-function seating for men/women is the employer's decision (no instrument reaching this guide requires/bars either, **not publicly documented**; check Labor Law/HRSD). Provide separate restrooms and prayer areas, anti-harassment policy and complaint channel; ask the client.
 - **WhatsApp / GRO / signage:** WhatsApp for quick coordination, official decisions in email/HRMS, no personal data in group chats (`references/language/communication-defaults.md`). Most firms use a GRO (معقّب) or provider. Shop signs need Arabic with any foreign name secondary (Balady city guide).
 

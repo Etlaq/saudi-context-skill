@@ -27,3 +27,12 @@ E-commerce, consumer and franchise rules: MoC. Imports: ZATCA, SASO/SABER, SFDA.
 
 Guide links checked directly: https://x.com/MukhtalifCareer/status/2114001786206114284 (HTTP 403).
 - Council of Ministers Decision 662 merged the Saudi Business Center and National Competitiveness Center. [SCBC mandate](https://scbc.gov.sa/en/aboutus). [Merchant authentication](https://scbc.gov.sa/en/eservices/details/4d6e9d30-e989-4940-08ce-08dbf015747a) and [consumer store lookup](https://scbc.gov.sa/ar/eservices/details/3fd371e5-11de-4078-08cf-08dbf015747a).
+
+## Review on 14 December 2026
+
+See [the legislative sources](../compliance/compliance-laws-map.md) for the published statute and Royal Decree M/143. Check applicable transition rules before changing store terms.
+
+## 14 December 2026 review
+
+- [ZATCA digital economy VAT guide, §§7.1–7.2](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-For-the-Digital-Economy-Sector-under-VAT-Provisions.pdf#page=32) addresses agency and electronic marketplaces. [VAT amendments guide, p. 38](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Amendments-to-the-Implementing-Regulation-of-%28VAT%29.PDF#page=38) discusses Art. 47(3). Check current scope, exclusions and supplier facts (**verify**). The example role matrix is **inferred**.
+- Grocery substitution approval is **inferred** product guidance. All sample prices and quantities are illustrative.

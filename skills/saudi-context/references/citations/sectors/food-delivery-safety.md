@@ -2,7 +2,7 @@
 
 Citations for `references/sectors/food-delivery-safety.md`. Open only to verify or cite a claim.
 
-Verify municipal requirements on MOMAH/Balady, SFDA requirements and consumer guidance on SFDA, medical advice on MOH and transport licensing on TGA. These are source IDs, not confidence labels. The [claim register](../../../evidence/food-delivery-claims.md) gives direct URLs, document dates, clause locations, legal status and verification for every significant claim. The [research report](../../../../../research/reports/food-delivery-safety-2026-11-11.md) records access failures and validation boundaries.
+Verify municipal requirements on MOMAH/Balady, SFDA requirements and consumer guidance on SFDA, medical advice on MOH and transport licensing on TGA. These are source IDs, not confidence labels. The [claim register](../../../evidence/food-delivery-claims.md) gives direct URLs, document dates, clause locations, legal status and verification for every significant claim. The research report (repository only, `research/reports/food-delivery-safety-2026-11-11.md`) records access failures and validation boundaries.
 
 - S01: MOMAH, [الاشتراطات البلدية لخدمة التوصيل المنزلي](https://momah.gov.sa/sites/default/files/2025-02/alashtratat%20albldyt%20lkhdmt%20altwsyl%20almnzly.pdf), 1446H/2025.
 - S02: SFDA, [المأكولات البحرية](https://sfda.gov.sa/en/node/7528), Arabic content, 11 November 2019, updated 21 July 2024.
@@ -36,10 +36,12 @@ Verify municipal requirements on MOMAH/Balady, SFDA requirements and consumer gu
 - S32: Alruwaili and Alharbi, [Saudi delivery-app choices and safety perceptions](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1887881/full), 27 August 2026. Self-reported survey, not microbiological or transport-temperature evidence.
 - S33: SFDA, [جدول عقوبات حوادث التسمم الغذائي](https://sfda.gov.sa/ar/regulations/19392), official posting 30 March 2026; [adopted Arabic schedule](https://www.sfda.gov.sa/sites/default/files/2026-09/F48-4SA102.pdf), decision 48/4 dated 2/7/1447H.
 - S34: MOMAH, [food-establishment violations table](https://momah.gov.sa/ar/node/15198), marked ساري, issued 26 November 2025; [Arabic table](https://momah.gov.sa/sites/default/files/2025-08/jdwl%20almkhalfat%201447h%20alnhay%27y-2.pdf), §4/2. Clock start and decision number unresolved.
-- S35: TGA, [اللائحة التنفيذية لنشاط توصيل الطلبات](https://www.tga.gov.sa/WebSiteFile/f1711830-fb1b-4569-a6c1-7f4778f9e02c), board decision 6/6/ت ر/4/2025, 24 August 2025. Effective on publication, 2 September 2025, under paragraph 3 of the adoption decision. Check transition provisions for the operator (**verify**).
+- S35: [TGA decision, Gazette and transition table](food-delivery-operations.md), checked 14 Dec 2026. **Verify** operator scope and amendments.
 - S36: Umm Al Qura/TGA, [اللائحة التنفيذية لنشاط نقل البضائع عبر الدراجة الآلية لأغراض تجارية](https://www.uqn.gov.sa/decisions-and-regulations/4001550), published 7 August 2026 (24/2/1448H). [Adoption decision](https://www.uqn.gov.sa/decisions-and-regulations/4001548) takes effect on Gazette publication, 7 August 2026; particular SASO specification **verify**.
 - S37: MOMAH, [national 940 reporting channels](https://momah.gov.sa/ar/node/2857), updated 29 June 2024.
 
-[Umm Al-Qura issue 5104, page 34](https://www.uqn.gov.sa/cdn/?url=wp-content%2Fuploads%2F2025%2F9%2F%D8%A7%D9%84%D8%B9%D8%AF%D8%AF+5104.pdf%D8%A7%D9%84%D8%B9%D8%AF%D8%AF+5104.pdf) records the order-delivery decision and its effective date of 2 September 2025. Check the current TGA regulation and operator-specific transition rules before launch.
-
 On 27 Nov 2026 the reader timed out on the linked S26, S33–S35 PDFs. S33 and S34 regulator landing pages were readable, and the Gazette provides the S35 text. Confirm penalties, current technical specifications and operator-specific transitions with the regulator. The S18 toolkit timed out and S16 PubMed returned no article text.
+
+The repeated filename in the Gazette issue 5104 URL is intentional. On 14 Dec 2026 the published URL returned the PDF and the shortened URL returned HTTP 404.
+
+See [public allegation sources](../business/imagery-and-taboos.md).

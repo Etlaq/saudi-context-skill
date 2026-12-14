@@ -19,7 +19,7 @@ rental, insurance and fleet products.
 
 - **Registration/vehicle form:** type select, letters (one script), digits (1–4), per-field errors.
   Default `private` only in private-car-only products.
-- **Search/lookup & URLs:** one parsed search field; URLs use canonical Latin (`JBA-3690`). Dedup
+- **Search/lookup:** parse one search field. Use the type plus canonical plate internally and an opaque record ID in URLs, as in [forms and fields](forms-and-fields.md#defaults). Dedup
   across plate types only if your domain guarantees uniqueness (no source confirms it).
 - **Make, model, colour, Istimara serial, owner ID:** collect only with a lawful basis
   (`references/compliance/data-protection.md`).

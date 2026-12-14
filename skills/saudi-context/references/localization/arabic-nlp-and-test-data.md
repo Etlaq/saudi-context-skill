@@ -52,7 +52,7 @@ Open-source font families, licences and loading rules: [Arabic typography](arabi
 |---|---|---|---|
 | ICU / JS `Intl` (`islamic-umalqura`) | `github.com/unicode-org/icu` | ICU | Default for JS; bounds/fallback in `references/core/calendar-time.md` |
 | hijridate (Python) | `github.com/dralshehri/hijridate` | MIT | 1343–1500 AH; disagrees with ICU on some dates |
-| adhan-js | `github.com/batoulapps/adhan-js` | MIT | Umm al-Qura needs Ramadan Isha adjustment (`references/core/calendar-time.md`) |
+| adhan-js | `github.com/batoulapps/adhan-js` | MIT | Umm al-Qura needs Ramadan Isha adjustment (`references/core/prayer-and-ramadan.md`) |
 | adhanpy (Python) | `github.com/alphahm/adhanpy` | MIT | Community port listed by batoulapps; last push Apr 2024 |
 
 There is no `adhan-python` from batoulapps (`pip install adhan` installs an unrelated LGPL library,

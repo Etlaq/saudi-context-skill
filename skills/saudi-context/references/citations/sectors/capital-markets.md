@@ -2,7 +2,7 @@
 
 Citations for `references/sectors/capital-markets.md`. Open only to verify or cite a claim.
 
-Verify on cma.gov.sa (news, rules, licensed-entities register; consultations on Istitlaa), saudiexchange.sa (market notices, Foreign Ownership report), ZATCA and the IRS. Research record: [Saudi stocks and company ownership](../../../../../research/reports/Saudi%20stocks%20and%20company%20ownership.md).
+Verify on cma.gov.sa (news, rules, licensed-entities register; consultations on Istitlaa), saudiexchange.sa (market notices, Foreign Ownership report), ZATCA and the IRS. Research record: Saudi stocks and company ownership (repository only, `research/reports/Saudi stocks and company ownership.md`).
 
 - CMA Rules for Foreign Investment in Securities (Arabic, checked 25 Oct 2026): https://cma.gov.sa/RulesRegulations/Regulations/Documents/Rules_for_Foreign_Investment_in_Securities_ar.pdf ; English translation: https://cma.gov.sa/en/RulesRegulations/Regulations/Documents/Rules_for_Foreign_Investment_in_Securities_en.pdf
 - CMA foreign investment and investor categories: https://cma.gov.sa/en/Market/QFI/Pages/default.aspx ; CMA FAQs (T+2, capital gains): https://cma.gov.sa/en/RulesRegulations/FAQ/Pages/FAQs.aspx ; licensed institutions register: https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx ; IPO proposals: https://cma.gov.sa/MediaCenter/NEWS/Pages/CMA_N_4123.aspx
@@ -23,3 +23,7 @@ Verify on cma.gov.sa (news, rules, licensed-entities register; consultations on 
 The final [CMA IPO decision](https://cma.gov.sa/MediaCenter/NEWS/Pages/CMA_N_4147.aspx) supersedes the September consultation and applies from publication on 2 November 2026. Check the current rules, live foreign ownership report and trading notices before quoting a cap, fee or session time.
 
 Access on 27 Nov 2026: the linked Saudi Exchange market notices, members directory, trading, foreign-ownership and tick-size pages returned 403 in the reader. Argaam required a JavaScript challenge. Confirm issuer caps, live sessions, records and tariffs directly with the Exchange before use.
+
+## Review on 14 December 2026
+
+[CMA register](https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx) results were incomplete here. [eToro's disclosures](https://www.etoro.com/customer-service/regulation-license/) did not establish Saudi authorisation. Name-only searches and the partial October lookup cannot establish current status for an unspecified contracting entity (**unverified**).

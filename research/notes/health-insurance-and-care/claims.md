@@ -5,7 +5,7 @@ Guide: `skills/saudi-context/references/sectors/health-insurance-and-care.md`. C
 
 | # | Claim | Source (URL) | Doc date | Status | Label |
 |---|---|---|---|---|---|
-| 1 | Insurance Authority took over CHI mandate in Mar 2024; `chi.gov.sa` legacy | repo `core/government-directory.md`, `core/sources.md` | Mar 2024 | Carried (`chi.gov.sa` HTTP 000 on 27 Nov 2026) | verify |
+| 1 | IA regulates health insurance. CHI lists the employer complaint for failure to insure. | [CHI service](https://www.chi.gov.sa/ServicesDirectory/Pages/ComplaintAgaistEmployerFHCP.aspx) | 14 Dec 2026 | service description checked | official, verify live filing route |
 | 2 | Private-sector employers must insure employees and covered family | repo `core/government-services.md`, `business/operations.md` | – | Carried | secondary-only |
 | 3 | Visitor insurance emergency cover SAR 100k, delivery 5k, dental 500 | IA FAQ via repo `core/government-services.md` | – | Carried (`ia.gov.sa` script-only) | verify |
 | 4 | Visitor insurance excludes routine/elective/pre-existing unless added | search summary (CHI/IA) | – | Not read on primary page | secondary-only |

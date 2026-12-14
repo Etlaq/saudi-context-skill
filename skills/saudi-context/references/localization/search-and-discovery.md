@@ -5,7 +5,7 @@ Arabic search behaviour, local SEO, app-store discovery, in-site search and doma
 ## Defaults
 
 1. **Research keywords in both scripts and both registers.** Saudis search in MSA-ish Arabic, Saudi spoken Arabic, English and Arabizi, often using English product and brand names. Cover all four where they occur.
-2. **Fold spelling variants at search time only.** Store and show the original text; normalise just the index and the query (below).
+2. **Fold spelling variants at search time only.** Store and show the original text. Normalize only the index and query. If names collide, return both, rank exact spelling first and require a unique record selection before acting (**inferred**).
 3. Give Arabic pages their own URL, title, description and structured data, with `hreflang` links to the English page.
 4. Choose discovery channels from audience research and current traffic data. Check Google search, app stores, Snapchat, TikTok and Google Maps where relevant.
 5. **Local signals:** write the Arabic natively, show SAR prices with VAT, list a Saudi address and phone, and add a Google Business Profile for any physical location.
@@ -39,7 +39,7 @@ Arabic search behaviour, local SEO, app-store discovery, in-site search and doma
 Coerce `null`, `undefined` and `None` to `""`. Apply these steps in order to a copy of the text
 used for matching:
 
-1. Unicode NFKC. Map Arabic-Indic and Persian digits to ASCII `0-9`
+1. Unicode NFKC first (so decomposed ا + U+0654 composes before folding). Keep Urdu ھ distinct in general search. The plate-specific fold belongs to [license plates](license-plates.md). Map Arabic-Indic and Persian digits to ASCII `0-9`
    (`references/localization/forms-validation-and-ux.md`).
 2. Remove tashkeel (`U+064B–U+0652`, `U+0670`) and tatweel (`U+0640`).
 3. Fold `أ إ آ ٱ → ا`; `ى` and Persian `ی → ي`; Persian `ک → ك`; `ة → ه`. By default

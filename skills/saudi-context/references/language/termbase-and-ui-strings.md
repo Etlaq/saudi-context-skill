@@ -48,6 +48,10 @@ Saudi product termbase and ICU/CLDR catalog patterns for Arabic UI strings. Tran
 | Address / Customer support | العنوان، العنوان الوطني / خدمة العملاء، الدعم | السبورت | |
 | Terms / privacy | الشروط والأحكام / سياسة الخصوصية | | |
 
+### When the customer switches language
+
+Carry over the same case ID, requested action, amount, deadline and consent. If the user switches from Arabic to English during a refund, continue in English, preserve the original reference and distinguish a refund request from an initiated refund and a bank posting. Ask for context when «مراجعة الطلب» could mean checking the request or following up. Avoid asking again for sensitive details (**inferred**).
+
 ### UI string localisation
 
 Plurals: one key, all six branches, plain MSA for UI (JSON values sit on one line or use `\n`):

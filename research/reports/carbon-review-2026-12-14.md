@@ -1,0 +1,23 @@
+# AGY Carbon review and decisions · 14 December 2026
+
+This is the maintainer’s synthesis of two completed read-only AGY runs against the original checkout at `df20aa2`. Gemini 4 Carbon High reviewed the skill independently, then compared findings with the [initial audit](audit-2026-12-14.md). Gemini 4 Carbon Medium provided a second opinion on the audit, router, scenarios, tax, address and calendar guides. The shorter run used no live sources. Neither run edited the skill. See the [applied changes and scenario checks](upgrade-2026-12-14.md).
+
+## Findings adopted
+
+- **Installation and routing.** Ten relative links escaped the standalone package. Moved essential directions to local guides and kept maintainer paths clearly separate. Updated stale routes for prayer, plural forms, health, seasonal writing, public allegations, B2G and forms. Expanded shorthand routes in the scenario catalogue. Retained the original seven-area structure.
+- **Time-sensitive claims.** Separate publication, effective date, transition and scope. Updated consumer law, domestic work, insurance, address requirements, emergency coverage and S35. Replaced expired airline dates with a booking-specific check. Checked [Azure's preview legend](https://learn.microsoft.com/en-us/azure/reliability/regions-list) and [AWS region list](https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html). Keep service-level availability conditional.
+- **Arabic and evidence.** Corrected agreement with محصول, the transliteration of منقل, Ramadan caption timing text and mixed numerals. Added evidence vocabulary and removed code formatting from outdoor labels. [Copyright Art. 48](https://www.uqn.gov.sa/details?p=28845) doubles the statutory maximum under defined conditions. Aligned the legal and poetry guides.
+- **Transactions and identity.** Corrected Wamd and Fawran, urpay attribution and VAT applicability. Separated Nafith, Nafath and Najiz. Distinguished voluntary use of [Zakaty](https://zatca.gov.sa/en/MediaCenter/News/Pages/ZAKATY2026.aspx) from the religious obligation. Added carrier fallback, failure handling, refund replay and address normalization. Checked the 1924 ICU endpoint.
+- **Testing.** Changed the expected answer for FD13 and S10. C5 now tests an honest answer when a lookup is inconclusive. The original licence question remains unresolved. The first audit score remains a baseline. There is no combined Carbon performance score.
+
+## Findings qualified or declined
+
+1. Carbon High identified a repeated filename in the [Gazette issue 5104 PDF](https://www.uqn.gov.sa/cdn/?url=wp-content%2Fuploads%2F2025%2F9%2F%D8%A7%D9%84%D8%B9%D8%AF%D8%AF+5104.pdf%D8%A7%D9%84%D8%B9%D8%AF%D8%AF+5104.pdf). The original returned HTTP 200, 2,945,153 bytes and application/pdf. Removing the repetition returned HTTP 404. Retained all three links.
+2. Carbon Medium proposed BR-KSA-64 for a four-digit buyer building number. The [ZATCA XML v1.2 final standard](https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf) uses BR-KSA-37 for seller length, BR-KSA-63 for required Saudi buyer fields and BR-KSA-67 for buyer postcode. Kept the SPL length distinct from XML validation. Recommended showing the VAT amount and retaining numeric VAT in QR and XML without inventing a universal printed-layout rule.
+3. For pasted phones, allow a bounded, delimited label in Arabic or Latin instead of discarding arbitrary leading text or restricting every paste to five fixed labels. For search retain language distinctions where a variant is specific to plates. Do not apply a plate fold globally.
+4. The provider example for WhatsApp stays scoped to the documented provider. Recheck each implementation before generalizing options. A new region announcement, search snippet or historic institutional domain cannot establish production eligibility.
+5. No changes to unrelated local skills, lockfiles or ignore rules. The package is the directory named by the installation instructions. Current native approval, live broker status and complete primary-source recertification remain open.
+
+## Next coverage priorities
+
+For an importer, ask for goods, importer role, destination and applicable product controls before routing to customs or conformity services. For a government buyer, separate documented service access, delegated authority and production onboarding. For a regulated cloud purchase, establish buyer class, service and data location before drawing a conclusion. Research the responsible authority and effective rules for each workflow before making it prescriptive.

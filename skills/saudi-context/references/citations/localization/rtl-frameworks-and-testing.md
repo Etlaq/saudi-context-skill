@@ -2,7 +2,7 @@
 
 Citations for `references/localization/rtl-frameworks-and-testing.md`. Open only to verify or
 cite a claim. Fetched 26 Nov 2026 unless noted. Research record:
-`research/notes/agent-developer-design-resources-2026-11-26.md`.
+(repository only, `research/notes/agent-developer-design-resources-2026-11-26.md`).
 
 ## Fetched pages (read from the page)
 
@@ -48,3 +48,5 @@ Hermes or mobile system ICU.
 - Radix keyboard and popper behaviour without the provider: **inferred** from the docs' purpose
   statement, not tested.
 - Ant Design Arabic locale existence: not checked (**unverified**).
+
+For Arabic plural forms see [UI string evidence](../language/termbase-and-ui-strings.md).

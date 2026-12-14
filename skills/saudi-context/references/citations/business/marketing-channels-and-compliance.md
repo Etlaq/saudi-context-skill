@@ -15,3 +15,5 @@ Re-check regulator names and licence rules with MoC and GAMR, and enacted PDPL m
 
 - The Ministry of Commerce announced [approval of the Consumer Protection Law](https://mc.gov.sa/ar/mediacenter/News/Pages/10-11-26-02.aspx) (reader timed out) on 10 Nov 2026. **Verify** commencement against the gazetted law and implementing regulations before updating terms.
 - Council of Ministers Decision 662 merged the Saudi Business Center and National Competitiveness Center. [SCBC mandate](https://scbc.gov.sa/en/aboutus). [Merchant authentication](https://scbc.gov.sa/en/eservices/details/4d6e9d30-e989-4940-08ce-08dbf015747a) and [consumer store lookup](https://scbc.gov.sa/ar/eservices/details/3fd371e5-11de-4078-08cf-08dbf015747a).
+
+For Sales/B2G see the [owner’s evidence](b2b-b2g-sales.md).

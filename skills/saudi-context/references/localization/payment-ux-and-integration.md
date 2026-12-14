@@ -1,9 +1,8 @@
 # Payment UX and integration
 
 Checkout UX, `mada` on Apple Pay, BIN routing, 3DS2 RTL webviews, digital wallets and BNPL
-payment states (as of 27 November 2026). Sources:
-[payment UX citations](../citations/localization/payment-ux-and-integration.md); claim status:
-[claim register](../../../../research/notes/payment-ux-and-integration/claims.md).
+payment states (November baseline, targeted checks 14 December 2026). Sources:
+[payment UX citations](../citations/localization/payment-ux-and-integration.md).
 
 Owned elsewhere: PSP doc URLs in [developer resources](developer-resources.md), payment state
 names and Arabic checkout labels in [sales and e-commerce](../business/sales-ecommerce.md), and
@@ -36,11 +35,9 @@ SAMA/BNPL licensing in [fintech](../sectors/fintech.md).
 
 ### mada on Apple Pay
 
-- Apple Pay JS (`ApplePayPaymentRequest`) and native `PKPaymentRequest` accept `'mada'` in
-  `supportedNetworks` (Apple Pay v5+, **secondary-only**).
+- Apple Pay on the Web supports `'mada'` in `supportedNetworks` from version 5 (Apple). For native code verify the SDK's network constants separately.
 - Most `mada` cards are co-badged with Visa or Mastercard. On iOS 15.4+, macOS 12.3+ and
-  watchOS 8.5+, array order in `supportedNetworks` controls network priority: list `'mada'` before
-  `'visa'` and `'masterCard'` so co-badged cards route locally (**secondary-only**).
+  watchOS 8.5+, Apple documents the first supported network as the preference for co-badged cards. List `'mada'` first for local preference (**inferred**). Confirm actual routing with the acquirer.
 - Your Apple Pay Merchant ID must be configured for `SA`/`SAR` and paired with an acquirer or PSP
   supporting `mada` over Apple Pay (`references/localization/developer-resources.md`).
 
@@ -72,9 +69,16 @@ const paymentRequest = {
   `references/business/sales-ecommerce.md`, and render SAR amounts with one component
   (`references/localization/arabic-ui.md`).
 
+### Payment retries and refunds
+
+- **Inferred implementation:** verify the provider event, deduplicate by provider, merchant account and event ID. Record each distinct capture once by its provider transaction ID. Atomically reserve fulfilment once per order (or planned fulfilment unit), independent of payment attempt. Reuse that key on dispatch retries. If two attempts both capture, retain both ledger entries and reconcile excess payment separately. On duplicate capture or a late authorization, reconcile with server state before changing the order. Never dispatch twice or regress a confirmed capture.
+- Track each refund ID and amount. Pending and failed refunds do not reduce captured funds. A successful SAR 30 refund against SAR 100 captured leaves SAR 70 net. Replaying the same refund leaves SAR 70. Reconcile the credit note with [tax and invoicing](../compliance/tax-einvoicing.md). Keep bank posting separate from refund initiation.
+
 ### Digital wallets (STC Bank and urpay)
 
-- **STC Bank** (formerly stc pay) is a SAMA-licensed digital bank; **urpay** (Neoleap / SNB) is a
+For provider identities see [consumer apps](../business/consumer-apps.md).
+
+- **STC Bank** (formerly stc pay) is a SAMA-licensed digital bank; **urpay** is a
   SAMA-regulated electronic-money wallet (**secondary-only**, `references/sectors/fintech.md`).
 - Both issue `mada` or co-badged physical/virtual cards and support Apple Pay, so standard `mada`
   and Apple Pay checkout accepts them without a separate wallet integration (**inferred**). Direct

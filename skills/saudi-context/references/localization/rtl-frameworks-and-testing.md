@@ -23,7 +23,7 @@ against vendor docs and Node 22; re-check versions before relying on a flag name
 | React + MUI or Ant Design | Web table below |
 | Flutter, Android, iOS, React Native | Native table below |
 | Any `Intl` formatting | "Locale defaults" below |
-| Plural strings | [transcreation](../language/transcreation.md) (all six categories) |
+| Plural strings | [UI strings](../language/termbase-and-ui-strings.md) (all six categories) |
 | Fixtures, personas, fake IDs | [arabic-nlp-and-test-data](arabic-nlp-and-test-data.md) (Synthetic test data) |
 | Screen readers | "Accessibility" below, then [digital-product-launch](digital-product-launch.md) |
 
@@ -74,7 +74,7 @@ Node v22.23.1 (ICU 78.2, CLDR 48.0, Unicode 17.0), 26 Nov 2026. Re-run on every 
 - **Currency strings** for SAR add bidi marks and `ر.س.`; riyal rule: [arabic-ui](arabic-ui.md).
 - **Plural categories:** `Intl.PluralRules('ar')` has six: `zero`, `one`, `two`, `few`, `many`,
   `other` (0 zero, 1 one, 2 two, 3 few, 11 many, 100/101 other). Supply all six
-  ([transcreation](../language/transcreation.md)).
+  ([UI strings](../language/termbase-and-ui-strings.md)).
 - **Lists & `Intl.Locale`:** `Intl.ListFormat('ar')` attaches و to the last item ("أ وب وج",
   Arabic grammar). `maximize()` gave `ar-Arab-SA`; `getCalendars`/`getNumberingSystems` were
   undefined on Node 22, so feature-detect them.

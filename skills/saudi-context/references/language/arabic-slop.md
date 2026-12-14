@@ -83,7 +83,7 @@ Detection research finds these overused in LLM Arabic vs human text [D]: «بش�
 | Costume without payload | Classical/ceremonial frame («أما بعد…»، «سمعت وأطعت») with no clear status or request | Put status/request first; pastiche only if invited (`references/language/writing-styles.md`) | [W] |
 | Rhetorical-question opener | «هل تساءلت يومًا…؟»، «هل تبحث عن…؟» | State the offer | [W] |
 | Triads | «الابتكار والتميز والاستدامة»؛ three cards per section | Match count to facts | [W] |
-| Epic marketing vocabulary | «انطلق في رحلة لاكتشاف عالم…»، «أطلق العنان لشغفك»، «بوابتك إلى…» | «جرّب ثلاث محاصيل إثيوبية هذا الشهر» | [W] |
+| Epic marketing vocabulary | «انطلق في رحلة لاكتشاف عالم…»، «أطلق العنان لشغفك»، «بوابتك إلى…» | «جرّب ثلاثة محاصيل إثيوبية هذا الشهر» | [W] |
 | Scene-setting openers | «في عالمنا المتسارع»، «في العصر الرقمي» | Start with the point | [W] |
 | Throat-clearing | «لا يخفى على أحد»، «مما لا شك فيه» | Delete | [W] |
 | Stock metaphors | «حجر الزاوية»، «نسيج»، «منارة» | Literal wording | [W] |

@@ -2,16 +2,12 @@
 
 Patient-facing guide to mandatory health insurance, Sehhaty, Wasfaty, NPHIES, pharmacies,
 vaccinations, and emergency versus non-emergency care. For facility, telehealth and medical-device
-licensing, see [healthcare](healthcare.md). Status as of 27 November 2026; claim register at
-`research/notes/health-insurance-and-care/claims.md` and sources in
+licensing, see [healthcare](healthcare.md). Status as of 27 November 2026. Sources in
 [the companion](../citations/sectors/health-insurance-and-care.md).
 
 ## Defaults
 
-- **Name the current insurance regulator.** The Insurance Authority (ia.gov.sa) took over the
-  Council of Health Insurance's (CHI) mandate in March 2024
-  ([government-directory](../core/government-directory.md)); `chi.gov.sa` is a legacy domain and
-  was unreachable on 27 Nov 2026.
+- **Distinguish the regulator from the filing channel.** The Insurance Authority supervises insurers. The Council of Health Insurance (CHI) lists a service for employer failure to insure ([government directory](../core/government-directory.md)).
 - **Emergency care comes before insurance approval.** Under CHI/Insurance Authority rules,
   hospitals must stabilise true emergencies without waiting for pre-authorisation
   (**secondary-only**). Call 997 or 911 for life-threatening emergencies, never 937
@@ -29,7 +25,7 @@ licensing, see [healthcare](healthcare.md). Status as of 27 November 2026; claim
 | Situation | Where to go / what applies | Notes |
 |---|---|---|
 | Life-threatening emergency | Nearest ER or call 997 / 911 | Insured emergencies require no pre-approval (**secondary-only**); see [emergencies-and-safety](../core/emergencies-and-safety.md) |
-| Non-urgent medical advice or complaint | Call MOH 937 or use Sehhaty | 937 is never for emergencies ([government-services](../core/government-services.md)) |
+| Non-urgent medical advice or complaint | Call MOH 937 or use Sehhaty | 937 is never for emergencies ([health services](../core/social-support-and-residency.md#health)) |
 | Citizen public primary care, vaccines, sick-leave view | Sehhaty (`sehhaty.sa`, Nafath login) | Primary health centres are the first public stop ([everyday-life](../core/everyday-life.md)) |
 | Private-sector employee or covered dependant | Employer-provided compulsory policy | Employers must insure staff and covered family ([hr-and-workforce](../business/hr-and-workforce.md)) |
 | Visitor on tourist, business or family visit visa | Mandatory visitor insurance bought with visa | Emergency cover up to SAR 100,000 per IA FAQ (**verify**); routine care usually excluded |
@@ -46,7 +42,7 @@ need is an emergency or routine care, before advising on cost or where to go.
 
 - **Private-sector employees and dependants:** employers must provide mandatory health insurance
   for Saudi and non-Saudi employees and their covered family members under a unified baseline
-  policy ([government-services](../core/government-services.md); **secondary-only** for policy
+  policy ([health services](../core/social-support-and-residency.md#health); **secondary-only** for policy
   terms). Patients present an insurance card or their National ID / Iqama number at private
   clinics (**unverified**).
 - **Visitors:** visitors entering on tourist, business or family visit visas must hold valid
@@ -57,13 +53,13 @@ need is an emergency or routine care, before advising on cost or where to go.
   unless added (**secondary-only**).
 - **Citizens in public care:** Saudi citizens are treated in government facilities; exact
   eligibility and access rules beyond that are **unverified**
-  ([government-services](../core/government-services.md)).
+  ([health services](../core/social-support-and-residency.md#health)).
 
 ### Sehhaty, Seha and NPHIES
 
 - **Sehhaty (`sehhaty.sa`):** MOH lists booking, changing and cancelling primary-care appointments, viewing sick leave and children's vaccination records, and tracking vital signs. Citizens, residents and dependants can use it.
 - **Seha (`seha.sa`):** issues electronic sick-leave certificates («إجازة مرضية») verified by
-  service code ([government-services](../core/government-services.md)).
+  service code ([health services](../core/social-support-and-residency.md#health)).
 - **NPHIES (`nphies.sa`):** the national platform for exchanging health and insurance data between
   providers and payers (verified live, 27 Nov 2026). Patient identifier fields and ValueSets:
   [sector-records](../localization/fields/sector-records.md) and
@@ -95,6 +91,8 @@ need is an emergency or routine care, before advising on cost or where to go.
 
 ### Complaints and disputes
 
+- **Missing or lapsed employer cover:** ask whether the employee or a covered dependant is missing and whether a policy ever appeared. Confirm coverage with the employer. If the employer failed to insure them, use CHI’s [complaint against an employer](https://www.chi.gov.sa/ServicesDirectory/Pages/ComplaintAgaistEmployerFHCP.aspx). **Verify** the live filing route and provide documents only through the official service.
+- **Active policy missing from Jawazat:** check CHI’s insurance-linkage complaint service (**verify** current eligibility).
 - **Insurance benefit or claim dispute:** contact the insurer, then the Insurance Authority on `8001240551` or its complaints portal.
 - **Clinic or pharmacy complaint:** contact MOH on `937`.
 

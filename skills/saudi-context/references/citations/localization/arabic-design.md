@@ -4,7 +4,7 @@ Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate offi
 
 Citations for `references/localization/arabic-design.md`. Open only to verify or cite a claim. Accessed 2026-11-26.
 
-Only the Apple page, the W3C ALReq page and the GitHub repositories were read as page text. Every other claim comes from a search summary and carries a weaker label. The research record is `research/notes/arabic-design-saudi-2026-11-26.md`.
+Only the Apple page, the W3C ALReq page and the GitHub repositories were read as page text. Every other claim comes from a search summary and carries a weaker label. The research record is (repository only, `research/notes/arabic-design-saudi-2026-11-26.md`).
 
 | Claim | Source | Label |
 |---|---|---|
@@ -27,3 +27,5 @@ Only the Apple page, the W3C ALReq page and the GitHub repositories were read as
 | Image models draw Arabic badly | Search summaries; practitioner experience | secondary-only |
 
 **Unverified**: DGA primary content, current flag-law penalties, Material, Fluent and Atlassian RTL pages, National Day 2025 kit, studio identities (Diriyah, NEOM, Ithra), and whether Apple states that media controls stay unmirrored. Re-check the National Day portal every September. Cross-source notes: [sources-and-research](https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md) (reader returned no page).
+
+[SPA, 2026 National Day identity](https://www.spa.gov.sa/N2642350) applies to that year. For commercial use restrictions see [adaptation evidence](../business/adaptation-and-norms.md).

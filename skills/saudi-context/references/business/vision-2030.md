@@ -6,7 +6,7 @@ VRP list, pillars and KPIs come from the Vision 2030 Annual Report 2025 (fetched
 
 ## Defaults
 
-1. When claiming alignment, name the programme and KPI from `vision2030.gov.sa`. That site could not be fetched on 26 Nov 2026 (HTTP 403), so programme pages are unchecked (**secondary-only**). If unconfirmed, state your own measurable contribution. Many items below (events, clubs, company projects) belong to other owners, not Vision programmes.
+1. When claiming alignment, name the programme and KPI from `vision2030.gov.sa`. The KPI dashboard and 2025 executive summary were located on 14 Dec 2026. Check each programme page separately. Unconfirmed programme descriptions remain **secondary-only**. If unconfirmed, state your own measurable contribution. Many items below (events, clubs, company projects) belong to other owners, not Vision programmes.
 2. Never invent or recall KPI numbers. Quote targets only from official pages/documents, with year and check date, labelled **verify**.
 3. Describe giga-projects by current published status (open, under construction, phase one, rescoped), never as finished or at original scope unless the developer says so.
 4. Vision 2030 targets are policy context, never market demand (`references/business/b2b-b2g-sales.md`).
@@ -83,7 +83,9 @@ PIF (صندوق الاستثمارات العامة) invests in giga-projects an
 
 ### Example
 Weak: «يتماشى مشروعنا مع رؤية 2030 ويدعم التحول الوطني.» («التحول الوطني» is one programme's name.)
-Better ([verify] from live page): «يسهم المشروع في مؤشر [اسم المؤشر] ضمن [اسم البرنامج]، عبر تدريب 120 مواطنًا وتوطين ٣٥٪ من الإنفاق التشغيلي خلال سنتين.»
+Draft [verify] with illustrative commitments. Confirm the programme and KPI on the official page and the figures with the bidder before use.
+
+«يسهم المشروع في مؤشر [اسم المؤشر] ضمن [اسم البرنامج] عبر تدريب 120 مواطنًا وتوطين 35% من الإنفاق التشغيلي خلال سنتين.»
 
 ## Sources
 

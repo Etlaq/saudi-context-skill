@@ -1,7 +1,7 @@
 # Sources: Visitor legal risk
 
 Citations for `references/compliance/visitor-legal-risk.md`. Open only to verify or cite a claim.
-Full claim register: `research/notes/visitor-legal-risk/claims.md`. Accessed 2026-11-27.
+Full claim register: (repository only, `research/notes/visitor-legal-risk/claims.md`). Accessed 2026-11-27.
 
 ## Fetched primary sources (verified)
 

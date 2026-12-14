@@ -13,26 +13,25 @@ portal before citing a figure as binding.
 
 - **Verify land jurisdiction before recommending a camp spot.** Wild rangelands/parks use NCVC
   Nabati (`nabati.ncvc.gov.sa`), Royal Reserves use their own authorities, and urban/commercial
-  tents use Balady (`**secondary-only**`).
+  tents use Balady (**secondary-only**).
 - **Bring imported firewood, charcoal or gas.** Cutting, transporting, storing or selling local
-  wood/charcoal is banned (`**secondary-only**`).
+  wood/charcoal is banned (**secondary-only**).
 - **Never camp in a dry *wadi* or *rawdah* bed, and never burn charcoal inside closed tents or
-  cars** (`**general knowledge**` / `**secondary-only**`).
+  cars** (**general knowledge** / **secondary-only**).
 - **Distinguish public corniches/beaches from private resorts.** Public Decency Regulation rules
   govern public shores; private resorts and beach clubs have their own rules inside their grounds
-  (`**secondary-only**`).
-- **Marine emergencies:** call `911` in Makkah, Madinah, Riyadh and the Eastern Region; `994`
-  (Border Guard, `**secondary-only**`) elsewhere.
+  (**secondary-only**).
+- **Marine emergencies:** use the [Border Guard 994 / 911 regional instructions](emergencies-and-safety.md) for the coast you are visiting.
 
 ## Decision guide
 
 | Activity | Check first | Key rule |
 |---|---|---|
-| Desert camping (*kashta*) | NCVC Nabati or Royal Reserve portal | Imported wood/gas only; no off-road driving on *rawdahs* (`**secondary-only**`) |
-| Caravan / motorhome | Target reserve's rules | ITBA allows with permit; King Abdulaziz Reserve bans in standard zones (`**secondary-only**`) |
-| Drone flight | GACA registration (`gaca.gov.sa`) | Register ≥ 250 g or camera drones; never fly near airports, military/energy sites, Makkah/Madinah or family camps (`**secondary-only**`) |
-| Public beach / corniche | Designated swimming zones & flags | Full-coverage swimwear/rash guards; no ground BBQs, overnight tents or unconsented photos (`**secondary-only**`) |
-| Private resort / boat charter | SRSA licence (`redsea.gov.sa`, `930`) | Standard swimwear inside resort grounds; no anchoring on coral/seagrass (`**secondary-only**`) |
+| Desert camping (*kashta*) | NCVC Nabati or Royal Reserve portal | Imported wood/gas only; no off-road driving on *rawdahs* (**secondary-only**) |
+| Caravan / motorhome | Target reserve's rules | ITBA allows with permit; King Abdulaziz Reserve bans in standard zones (**secondary-only**) |
+| Drone flight | GACA registration (`gaca.gov.sa`) | Register ≥ 250 g or camera drones; never fly near airports, military/energy sites, Makkah/Madinah or family camps (**secondary-only**) |
+| Public beach / corniche | Designated swimming zones & flags | Full-coverage swimwear/rash guards; no ground BBQs, overnight tents or unconsented photos (**secondary-only**) |
+| Private resort / boat charter | SRSA licence (`redsea.gov.sa`, `930`) | Standard swimwear inside resort grounds; no anchoring on coral/seagrass (**secondary-only**) |
 
 **Ask the user when:** which region/city, family vs *shabab* group, 2WD vs 4WD, and public beach vs
 private resort.
@@ -47,7 +46,7 @@ NCEC (`ncec.gov.sa`), NCW (`ncw.gov.sa`), ITBA (`itba.gov.sa`) and GACA (`gaca.g
 
 - **Local firewood/charcoal:** cutting, transporting, storing or selling local wood/charcoal is
   banned (reported fines: SAR 5,000/m³; SAR 10,000/m³ commercial; SAR 2,000 for unlicensed
-  imported wood). Use elevated braziers (*mizqal*/منقل) or pads, never fires directly on sand.
+  imported wood). Use elevated braziers (*manqal*/منقل) or pads, never fires directly on sand.
 - **Vegetation & *rawdahs* (روضات):** driving off-track onto vegetation or rainwater depressions,
   uprooting plants, or littering violates Environmental Law (reported fines: littering up to SAR
   2,000; unlicensed park camping SAR 500–3,000; unauthorised fires/damage up to SAR 3,000; repeat

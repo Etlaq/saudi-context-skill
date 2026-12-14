@@ -11,3 +11,7 @@ Verify Quran text against the Mushaf (King Fahd Complex, qurancomplex.gov.sa) an
 - Dorar (hadith encyclopedia and grades): https://dorar.net/hadith
 - King Fahd Complex for the Printing of the Holy Quran: https://qurancomplex.gov.sa
 - General Presidency of Scholarly Research and Ifta: https://www.alifta.gov.sa
+
+For seasonal greeting see the [owner’s evidence](copywriting-formulas.md).
+
+For prayer calculations and scheduling see [prayer sources](../core/prayer-and-ramadan.md).

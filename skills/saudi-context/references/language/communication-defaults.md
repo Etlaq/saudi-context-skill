@@ -67,13 +67,14 @@ Use MSA for notices and obligations (active or passive as the sentence needs); c
 - Every promotional sender name carries the suffix `-AD`. Sender names are registered through the SMS provider and operator, not a public CST self-service page; allow lead time.
 - Promotional and awareness messages (and calls) are barred 22:00–09:00 Saudi time; in Ramadan 01:00–12:00 (the text says «الثانية عشر مساءً»; provider guides read it as noon). Some providers stop earlier (Unifonic's guide: 21:45). The hours do not apply to service, warning or OTP messages.
 - A registered sender ID does not replace consent: promotional SMS needs explicit opt-in; consent buried in a privacy policy or service contract does not count, and the sender bears the burden of proof. Opt-out works at any time, through traditional and electronic channels.
-- An OTP message carries the purpose, the validity period and a do-not-share warning:
+- An editable SMS OTP carries the purpose, the validity period and a do-not-share warning:
 ```
 رمز دخول [الخدمة]: 482913
 صالح 5 دقائق. لا تشاركه مع أحد.
 ```
 Keep the Arabic message within one UCS-2 segment (70 characters; `references/language/copywriting.md`); send the English version separately to English-language users rather than both in one message.
-- Payment OTPs name the amount and merchant. Emails: Arabic block first (`dir="rtl"`), subject in the user's language. Apply SMS-style quiet hours to marketing pushes too.
+- For **WhatsApp authentication**, check the provider before drafting. Twilio documents a preset body, optional safety warning and expiry, and approved button text. Match the server expiry, select the approved locale template and preserve the raw code. Keep custom copy out of the template.
+- Show the amount and merchant for payment approval in a supported channel, such as the payment provider's confirmation screen. Emails: Arabic block first (`dir="rtl"`), subject in the user's language. Apply SMS-style quiet hours to marketing pushes too.
 - OTP (**product default** from a Saudi app's specification or UX review): 6 digits, stored hashed, 5-minute expiry, 5 attempts, 3 sends per 15 minutes, through a Saudi SMS provider with the sender name registered before launch.
 - Backend errors carry a code; the app renders the message in the user's language.
 

@@ -13,3 +13,5 @@ claim.
 - RFC 2606 (reserved example domains): https://www.rfc-editor.org/rfc/rfc2606 ; RFC 6761: https://www.rfc-editor.org/rfc/rfc6761
 - Live model catalogues (27 Nov 2026). Check availability and retirement notices for the exact API surface: [OpenAI](https://developers.openai.com/api/docs/models), [Anthropic](https://platform.claude.com/docs/en/models/overview), [Google](https://aistudio.google.com/docs/models), [xAI](https://docs.x.ai/developers/models).
 - Confirm package releases and licence metadata in the registry: [CAMeL Tools](https://pypi.org/project/camel-tools/), [PyArabic](https://pypi.org/project/PyArabic/), [hijridate](https://pypi.org/project/hijridate/), [adhanpy](https://pypi.org/project/adhanpy/), [adhan](https://pypi.org/project/adhan/).
+
+For prayer calculations and scheduling see [prayer sources](../core/prayer-and-ramadan.md).

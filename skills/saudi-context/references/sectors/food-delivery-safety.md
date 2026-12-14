@@ -65,7 +65,7 @@ Never calculate bacterial counts or illness odds from air temp and minutes (**in
 ### Hypothetical Saudi scenarios
 
 - **Riyadh 45°C, chicken/rice wait + 35-min trip:** Air temp ≠ food temp. Ask cook/pickup times, holding temp, bag and arrival probe. If safe holding credible, eat/chill; if uncontrolled in heat >1h, discard. [S01, S02, S06, S11]
-- **Multi-stop batching:** Ask vehicle, concurrent orders, separation, logs (moto batching may engage S35 Art. 12(22), **verify**). Reject if control failed; don't invent °C/stop. [S01, S13, S16, S35]
+- **Multi-stop batching:** Ask about the vehicle, concurrent orders, separation and logs. Check [motorcycle assignments under S35 Art. 12(22)](food-delivery-operations.md#violations-tga-delivery-rules-and-sfda-penalties) (**verify**). Stops alone cannot show safety or a temperature change. Reject if control failed. [S01, S13, S16, S35]
 - **Dairy dessert/salad in summer:** Needs cold chain from restaurant wait onward; don't reheat warm cold items. [S01, S08, S10]
 - **Meal left on table +1h:** Add to prior uncontrolled time (indoor ≠ 45°C, count hot segments conservatively); discard if limit exceeded. [S02, S07, S08]
 
@@ -80,11 +80,11 @@ Stop eating, rehydrate; don't self-diagnose organism. Vulnerable groups (pregnan
 | Food poisoning report | SFDA [portal](https://www.sfda.gov.sa/ar/node/19532) / 19999 [S24] | Order, branch, times, food, symptoms, others ill |
 | Hygiene violation | Balady / 940 (e.g. Riyadh 940) [S25, S28, S37] | Branch, trip/courier details, photos |
 
-Keep receipts, app screenshots, labels, photos and leftovers (isolate from meals, ask investigators before discarding) (**inferred**). [S20] Platform support doesn't replace care or official reports; S35 covers transport compensation (**verify**). Public allegations: [business culture](../business/business-culture.md); injury claims: [legal system](../compliance/legal-system.md). [S14, S35]
+Keep receipts, app screenshots, labels, photos and leftovers (isolate from meals, ask investigators before discarding) (**inferred**). [S20] Platform support doesn't replace care or official reports; S35 covers transport compensation (**verify**). Public allegations: [public allegations](../business/imagery-and-taboos.md); injury claims: [legal system](../compliance/legal-system.md). [S14, S35]
 
 ### Saudi Arabic phrasing
 
-Understand "الأكل وصل بارد", "رز ودجاج", "حلى قشطة", "تأخر المندوب", "شنطة حرارية". Neutral Saudi speech for consumers, MSA for rules, Western digits. **[verify]** native review pending ([review sheet](../../../../research/native-review-sheet.md)):
+Understand "الأكل وصل بارد", "رز ودجاج", "حلى قشطة", "تأخر المندوب", "شنطة حرارية". Neutral Saudi speech for consumers, MSA for rules, Western digits. **[verify]** native review pending:
 
 > حرارة الجو 45 وحدها ما تكفي عشان نحكم على سلامة الأكل. يفرق كم جلس بعد الطبخ وكيف انحفظ في المطعم وأثناء التوصيل. إذا انحفظ بحرارة مناسبة، كله مباشرة أو حطه في الثلاجة إذا كان مناسب للحفظ وبتأكله بعدين. وإذا تجاوز الوقت بدون تبريد أو حفظ ساخن ساعة في حر فوق 32، لا تأكله. وصوله دافي أو ريحته طبيعية ما يثبت أنه آمن. كم له واصل؟ وهل تعرف كم جلس قبل ما يستلمه المندوب؟
 

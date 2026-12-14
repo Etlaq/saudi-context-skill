@@ -15,3 +15,8 @@ Before shipping, check advertising, discount, influencer, SMS, e-commerce and go
 - E-Commerce Law summary: https://www.globalcompliancenews.com/2020/03/16/saudi-arabia-regulates-e-commerce/
 - WhatsApp mode choice (Alsakaker, JLTR 2025): https://doi.org/10.17507/jltr.1603.15 (reader returned no page)
 - CST *Saudi Internet 2025*: https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-25 ; MoC complaints Q3 2026, via Sabq: https://sabq.org/article/7omswt4
+
+## 14 December 2026 review
+
+- [Twilio WhatsApp authentication](https://www.twilio.com/docs/content/whatsappauthentication) documents the preset body, code variable, `add_security_recommendation`, `code_expiration_minutes` and localized button. Provider documentation for this integration only. Confirm the selected provider's rules.
+- Showing payment details separately when the template cannot carry them is **inferred** UX guidance. Check the payment provider's requirements.

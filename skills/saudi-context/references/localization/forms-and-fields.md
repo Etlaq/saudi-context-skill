@@ -47,8 +47,8 @@ where document/issuer has both).
 
 | Field | Kind | Stored as | Validate offline | Detail |
 |---|---|---|---|---|
-| National ID / Iqama | Single | 10 digits, `1…` / `2…` | `^[12]\d{9}$` + Luhn (**de facto**) | `references/localization/fields/identity.md` |
-| Visitor / border number | Single | 10 digits | `^\d{10}$`; digit 1 hint only | `references/localization/fields/identity.md` |
+| National ID / Iqama | Single | 10 digits, `1…` / `2…` | `^[12][0-9]{9}$` + Luhn (**de facto**) | `references/localization/fields/identity.md` |
+| Visitor / border number | Single | 10 digits | `^[0-9]{10}$`; digit 1 hint only | `references/localization/fields/identity.md` |
 | Passport | Single | Preserve the issuer’s printed number | TD3 MRZ number field uses nine positions; apply ICAO check digits when parsing MRZ | `references/localization/fields/identity.md` |
 | Legal name | Bilingual if on doc, else single | Saudi ID: `{ar:{4}, en:{4}}`; others: own parts (mononym valid) | letters per script, <=50/part | `references/localization/fields/identity.md` |
 | Display name | Single | `{text, script}` | up to 100 | `references/localization/fields/identity.md` |
@@ -57,7 +57,7 @@ where document/issuer has both).
 | Landline, toll-free, unified | Single | E.164 or national | per range | `references/localization/fields/contact-and-address.md` |
 | National Address | Mixed | components; city/district IDs | per component | `references/localization/fields/contact-and-address.md` |
 | CR / UNN | Single | 10 digits (`7…` UNN, **inferred**) | shape only, no checksum | `references/localization/fields/business-and-money.md` |
-| VAT number | Single | 15 digits | `^3\d{13}3$` | `references/localization/fields/business-and-money.md` |
+| VAT number | Single | 15 digits | `^3[0-9]{13}3$` | `references/localization/fields/business-and-money.md` |
 | IBAN | Single (bank derived) | `SA` + 2 check + 2 bank + 18 acct | ISO 13616 mod-97 | `references/localization/fields/business-and-money.md` |
 | Amount, salary | Single | integer halalas | <=2 decimals | `references/localization/fields/business-and-money.md` |
 | Unit price, quantity | Single | decimal at own scale | >2 decimals allowed (ZATCA) | `references/localization/fields/business-and-money.md` |
@@ -92,7 +92,7 @@ score scales; official Saudi transliteration standard; official Arabic nationali
 |---|---|---|---|
 | ID, Iqama, CR, VAT, postal, building, additional | `ltr` | `numeric` | `type="text"` (`number` drops leading zeros/Arabic-Indic); no `maxLength`; `autoComplete="off"` for IDs |
 | Mobile | `ltr` | `tel` | `type="tel"`, `autoComplete="tel"`; example placeholder `05X XXX XXXX`, never `"must start with 05"` |
-| Email | `ltr` | `email` | `type="email"`, `autoComplete="email"` |
+| Email | `ltr` | `email` | `type="email"`, `autoComplete="email"` for common ASCII addresses. See [internationalized email](fields/contact-and-address.md#email) for exceptions. |
 | IBAN, VIN, passport, short address | `ltr` | `text` | `autoCapitalize="characters"`, `spellCheck={false}` |
 | Amount | `ltr` | `decimal` | `type="text"` |
 | OTP | `ltr` | `numeric` | `autoComplete="one-time-code"` |

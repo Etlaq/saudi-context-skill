@@ -55,7 +55,7 @@ All rows **secondary-only** unless marked.
 | Jul–Oct 2026 | Tamil Facebook comment: 5y, death on appeal, set aside 14 Oct | Sanction set aside |
 | Sep 2026 | Adidas Arabia casting backlash | Public complaint |
 
-Dress (published-content standard, unresolved men's shorts) and gesture myths (thumbs-up allowed; no generic owl/colour/OK taboos): `references/business/business-culture.md`.
+Dress (published-content standard, unresolved men's shorts) and gesture myths (thumbs-up allowed; no generic owl/colour/OK taboos): `references/business/imagery-and-taboos.md`.
 
 ### Stated versus measured behaviour
 

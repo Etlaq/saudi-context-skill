@@ -16,12 +16,12 @@ Guide to quoting the Quran, tafsir or hadith. Text and attribution are verified 
 
 | Task | Do |
 |---|---|
-| Ramadan, Eid or National Day ad asks for "a verse" | Decline the verse; offer a seasonal greeting (`references/language/copywriting.md`) |
+| Ramadan, Eid or National Day ad asks for "a verse" | Decline the verse; offer a seasonal greeting (`references/language/copywriting-formulas.md`) |
 | Formal speech, condolence, institutional report wants a verse | Fetch it via the quran.ai MCP; cite surah, ayah and edition; full tashkeel |
 | Explaining a verse's meaning | `fetch_tafsir` with a named tafsir: التفسير الميسر (`ar-muyassar`, King Fahd Complex) by default for short explanations, ابن كثير or السعدي for longer ones; attribute it and do not present a paraphrase as your own ruling |
 | A hadith for a speech, article or app | Fetch the text via the hadith MCP; check the grade on Dorar; cite collection, number and grade |
 | A quote "everyone knows" is a hadith | Check it; if it is not found or is ضعيف/موضوع, say so and drop it |
-| An Islamic app (Quran reader, adhkar, prayer) | Use a verified publisher corpus with a named edition and checked reuse terms; quran.ai and the Quran Foundation API are retrieval options. Prayer times: `references/core/calendar-time.md` |
+| An Islamic app (Quran reader, adhkar, prayer) | Use a verified publisher corpus with a named edition and checked reuse terms; quran.ai and the Quran Foundation API are retrieval options. Prayer times: `references/core/prayer-and-ramadan.md` |
 | A fatwa or ruling question | Don't issue one; point to the General Presidency of Scholarly Research and Ifta (alifta.gov.sa). Ruling vs custom vs law: `references/core/islam-in-practice.md` |
 
 ## Core knowledge

@@ -21,3 +21,5 @@ The [A] calques rest on published Arabic usage guidance and the Microsoft Saudi 
 - DGA 404 template: https://design.dga.gov.sa/guidelines/templates/page-not-found (reader timed out)
 
 - For current downloads use the [Microsoft localization guide directory](https://learn.microsoft.com/ar-sa/globalization/reference/microsoft-style-guides). Its Arabic download was served as binary content and could not be read in the web checker. Keep the Saudi-specific edition above for the examples attributed to it.
+
+The crop example uses the masculine singular محصول for number agreement. The example remains editorial [W], pending native review.

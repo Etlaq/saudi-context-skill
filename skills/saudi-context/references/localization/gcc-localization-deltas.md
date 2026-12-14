@@ -1,8 +1,7 @@
 # GCC localization deltas
 
 Cross-border differences when expanding a Saudi product to the UAE, Kuwait, Qatar, Bahrain and
-Oman: currencies, weekends, VAT, IBANs, payment rails, `Intl` digits and UI terms. Status as of
-27 Nov 2026; claim register at `research/notes/gcc-localization-deltas/claims.md` and sources in
+Oman: currencies, weekends, VAT, IBANs, payment rails, `Intl` digits and UI terms. Base review 27 Nov 2026. VAT and instant payment corrections 14 Dec 2026. Sources in
 [the companion](../citations/localization/gcc-localization-deltas.md).
 
 `Intl` defaults come from a Node 22 / ICU 78.2 / CLDR 48.0 runtime probe on 27 Nov 2026. VAT,
@@ -19,8 +18,7 @@ before shipping.
    `ar-SA`, `ar-KW`, `ar-QA`, `ar-BH` and `ar-OM` default to Arabic-Indic (`arab`).
 3. **Read weekend and workweek per country (and emirate).** UAE shifted to Sat–Sun (Sharjah
    Fri–Sun); the other five GCC states use Fri–Sat (**secondary-only**).
-4. **Do not hard-code Saudi IBAN length (`24`) or 15% VAT.** Lengths span 22–30 chars and VAT
-   rates span 0%–15% (**secondary-only**).
+4. **Do not hard-code Saudi IBAN length (`24`) or 15% VAT.** Configure length, VAT applicability and rate separately. Check each market before launch.
 5. **Adapt domestic payment rails and ID/phone labels per market.** `mada` alone misses most local
    debit traffic outside Saudi Arabia (**secondary-only**).
 
@@ -30,7 +28,7 @@ before shipping.
 |---|---|
 | Kuwait (`ar-KW`), Bahrain (`ar-BH`), Oman (`ar-OM`) | 3-decimal currency scale (`1000`), `الرقم المدني` / `الرقم الشخصي`, `رقم النقال`, local debit rail (`KNET`, `BENEFIT`/`BenefitPay`, `OmanNet`) |
 | UAE (`ar-AE`) | Sat–Sun weekend (Sharjah Fri–Sun), 5% VAT, 23-char IBAN, `Aani`/`Jaywan`, `رقم المتحرك`, P.O. Box fallback |
-| Qatar (`ar-QA`) | 0% VAT, 29-char IBAN, `NAPS`/`QPay`, `الرقم الشخصي` / QID, P.O. Box fallback |
+| Qatar (`ar-QA`) | VAT not applied (GTA), 29-char IBAN, `NAPS`/`QPay`, `الرقم الشخصي` / QID, P.O. Box fallback |
 | Multi-GCC checkout / forms | Store currency minor unit (`2` or `3`) and tax rate per country; vary ID, phone and address labels by country |
 
 **Ask the user when:** which GCC countries are in scope at launch, whether pricing is settled in
@@ -44,8 +42,8 @@ local currency or SAR/AED, and whether the PSP aggregates local GCC rails.
 |---|---|---|---|---|---|
 | Saudi Arabia | `ar-SA` (`arab`) | `SAR` (2) | Fri–Sat | 15% | 24 (`SA`) |
 | UAE | `ar-AE` (`latn`) | `AED` (2) | Sat–Sun (Sharjah Fri–Sun) | 5% | 23 (`AE`) |
-| Kuwait | `ar-KW` (`arab`) | `KWD` (3) | Fri–Sat | 0% | 30 (`KW`) |
-| Qatar | `ar-QA` (`arab`) | `QAR` (2) | Fri–Sat | 0% | 29 (`QA`) |
+| Kuwait | `ar-KW` (`arab`) | `KWD` (3) | Fri–Sat | Not implemented (**secondary-only**, verify) | 30 (`KW`) |
+| Qatar | `ar-QA` (`arab`) | `QAR` (2) | Fri–Sat | Not applied (GTA) | 29 (`QA`) |
 | Bahrain | `ar-BH` (`arab`) | `BHD` (3) | Fri–Sat | 10% | 22 (`BH`) |
 | Oman | `ar-OM` (`arab`) | `OMR` (3) | Fri–Sat | 5% | 23 (`OM`) |
 
@@ -58,20 +56,19 @@ local currency or SAR/AED, and whether the PSP aggregates local GCC rails.
 - **Digits & calendar:** all six locales resolved `calendar: gregory` in Node 22. Only `ar-AE`
   resolved `numberingSystem: latn`; the other five resolved `arab`. Pin `-u-nu-latn` or
   `-u-nu-arab` explicitly (`references/localization/rtl-frameworks-and-testing.md`).
-- **VAT:** Saudi 15%, Bahrain 10%, UAE 5%, Oman 5%, Kuwait 0%, Qatar 0% (**secondary-only**). Keep
-  tax rate and invoice-format rules configurable per country.
+- **VAT:** Recheck the country table at launch. Qatar's GTA reports no VAT applied. Kuwait's status is **secondary-only** (PwC, July 2026). A zero-rated supply belongs to an active VAT regime. Keep applicability, rate, invoice rules and effective date separate (**inferred**).
 
 ### IBANs and payment rails
 
 - **IBAN lengths (ISO 13616, **secondary-only**):** `BH` 22, `AE` 23, `OM` 23, `SA` 24, `QA` 29,
   `KW` 30 (recalculate mod-97 per `references/localization/fields/business-and-money.md`;
   country-specific bank-code offsets differ).
-- **Local payment rails (**secondary-only**):**
+- **Local payment rails** (**secondary-only** unless a central bank is named, provider availability **verify**):
   - Saudi Arabia: `mada` (debit), `sarie` (instant).
   - UAE: `Jaywan` (domestic card scheme), `Aani` (instant/QR).
-  - Kuwait: `KNET` (debit, 3-decimal KWD), `Fawran` (instant).
+  - Kuwait: `KNET` (debit, 3-decimal KWD), `Wamd` (instant, Central Bank of Kuwait).
   - Bahrain: `BENEFIT` (debit), `BenefitPay` / `Fawri+` (wallet/instant).
-  - Qatar: `NAPS` / `QPay` (debit/online), `WAMD` (instant).
+  - Qatar: `NAPS` / `QPay` (debit/online), `Fawran` (instant, Qatar Central Bank).
   - Oman: `OmanNet` (debit), Oman Mobile Payment Switch.
   - Cross-border wholesale clearing: `AFAQ` (Gulf Payments Company).
 

@@ -4,7 +4,7 @@ Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate offi
 
 Citations for `references/core/agent-operations.md`. Open only to verify or cite a claim.
 
-No Saudi authority publishes rules for AI agents acting for individuals. Searches of SDAIA,
+Searches for general Saudi rules on personal AI agents of SDAIA,
 DGA, SAMA and the National Cybersecurity Authority sites found none (26 Nov 2026). The
 guide's operating rules are **product decision** or **inferred** from the sources below.
 
@@ -28,3 +28,5 @@ bypassed); sama.gov.sa (no response). Not found: any rule on delegated or automa
 approval of Nafath, Absher or bank authentication by an agent. Treat the ban on relaying
 codes as the provider's own security instruction, not a statute, and confirm the wording in
 the provider's terms before quoting it (**unverified**).
+
+The shared-device booking example and limits on standing instructions are **inferred** privacy defaults. Verify actual delegation with the provider.

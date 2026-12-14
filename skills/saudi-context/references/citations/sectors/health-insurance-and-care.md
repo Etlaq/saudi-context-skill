@@ -2,7 +2,7 @@
 
 Citations for `references/sectors/health-insurance-and-care.md`. Open only to verify or cite a
 claim. Access attempts on 27 Nov 2026. Claim register:
-`research/notes/health-insurance-and-care/claims.md`.
+(repository only, `research/notes/health-insurance-and-care/claims.md`).
 
 ## Official sources
 
@@ -13,3 +13,9 @@ claim. Access attempts on 27 Nov 2026. Claim register:
 - [MOH pilgrim health requirements](https://www.moh.gov.sa/en/healthawareness/pilgrims-health/pages/default.aspx) change by season and origin. The next Hajj season's requirements were not established. Older MOH [childhood schedule](https://www.moh.gov.sa/en/HealthAwareness/EducationalContent/HealthTips/Documents/Immunization-Schedule.pdf) and [TB guidance](https://www.moh.gov.sa/awarenessplateform/VariousTopics/Documents/Tuberculosis-1.pdf) differ on BCG timing. Check the current individual schedule.
 
 **Secondary-only** pending the applicable policy text: emergency stabilisation without pre-approval, 24-hour insurer notification, blank guarantees, and the stated routine-care exclusions. CHI pages timed out on 27 November 2026.
+
+## Review on 14 December 2026
+
+[CHI employer complaint](https://www.chi.gov.sa/ServicesDirectory/Pages/ComplaintAgaistEmployerFHCP.aspx), [service charter](https://www.chi.gov.sa/en/aboutchi/Pages/SLA.aspx) and [insurance linkage](https://www.chi.gov.sa/servicesdirectory/pages/uploadcomplaintresvisfic.aspx) describe distinct services. Public instructions were available. Filing was not tested. See the [IA FAQ](https://www.ia.gov.sa/en/help-and-supports/faqs) for insurer supervision and employer coverage obligations.
+
+See [health service evidence](../core/social-support-and-residency.md) for 937, Sehhaty and Seha.

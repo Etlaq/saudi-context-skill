@@ -3,7 +3,7 @@
 Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
 
 Citations for `references/localization/arabic-typography.md`. Open only to verify or cite a claim.
-Full working notes: `research/notes/arabic-typography-fonts-2026-11-26.md`. Accessed 2026-11-26.
+Full working notes: (repository only, `research/notes/arabic-typography-fonts-2026-11-26.md`). Accessed 2026-11-26.
 
 ## Fetched primary sources (verified)
 

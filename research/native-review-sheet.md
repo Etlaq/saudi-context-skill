@@ -6,6 +6,21 @@ For a native Saudi copywriter or editor. Generated 26 Oct 2026 (line numbers as 
 
 Reviewer: ______  Region / city: ______  Date: ______
 
+## 14 December 2026 additions awaiting review
+
+Record city, register, keep/change and suggested wording. These lines are drafts. Review the current text when it differs from the October excerpt.
+
+- [ ] Check «أكّدنا طلبك» in the [order confirmation](../skills/saudi-context/references/examples/transactional-messaging-and-states.md) against the older wording below. Review the optional analytics checkbox and purpose in the [signup flow](../skills/saudi-context/references/examples/signup-flow.md) for clarity and consistency with withdrawal in Settings.
+- [ ] [Language audit L1–L3](reports/audit-2026-12-14-language-business.md) — Ramadan grocery push «مبارك عليكم الشهر! اطلب مقاضيك قبل الإفطار.» Food tagline «وش ودّك تجرّب بعد؟» National Day greeting «كل عام ووطننا بخير».
+- [ ] [Dialect examples](../skills/saudi-context/references/language/dialects.md) — «حيّاك الله! سجّل برقم جوالك وبنرسل لك رمز التحقق.» «طلبك انقبل. بنبلغك إذا طلع للتوصيل.» «يعطيك العافية على صبرك. انحلّت المشكلة. إذا احتجت شي ثاني، تواصل معنا.» Check the change from sign-up to support.
+- [ ] [Product brief](../skills/saudi-context/references/examples/product-brief.md) — «تعذّر إرسال الطلب. تحقّق من الاتصال وأعد المحاولة.» Check clarity for an interrupted submission.
+- [ ] [Store policies](../skills/saudi-context/references/examples/store-policies.md) — Compare «ما لا يشمله حق الفسخ» with «الحالات المستثناة من حق فسخ العقد». The older sheet uses العدول. Refer statutory terminology to counsel.
+- [ ] [Food and events answers](reports/audit-2026-12-14-food-events.md) — Review the Arabic FD answers for natural wording and clear urgency. Leave medical thresholds and regulatory scope to the subject reviewer.
+
+- [ ] [Arabic style examples](../skills/saudi-context/references/language/arabic-slop.md) — «جرّب ثلاثة محاصيل إثيوبية هذا الشهر». Review the register and product term.
+- [ ] [Outdoors](../skills/saudi-context/references/core/outdoors-desert-and-beaches.md) — Check the regional rendering of منقل as “manqal”.
+- [ ] [Bilingual offer](../skills/saudi-context/references/language/transcreation.md) — Check the inclusive cutoff in «حتى نهاية يوم 30 يونيو».
+
 ## Questions for each item
 
 1. **Natural?** Would a Saudi say or write this, in this channel?
@@ -30,7 +45,7 @@ Reviewer: ______  Region / city: ______  Date: ______
 
 ### 2. Example (line 116)
 
-> Better: «يسهم المشروع في مؤشر [اسم المؤشر] ضمن [اسم البرنامج]، عبر تدريب 120 مواطنًا وتوطين 35٪ من الإنفاق التشغيلي خلال سنتين.»
+> Illustrative targets only [verify] «يسهم المشروع في مؤشر [اسم المؤشر] ضمن [اسم البرنامج] عبر تدريب 120 مواطنًا وتوطين 35% من الإنفاق التشغيلي خلال سنتين.»
 
 - Natural: ☐ yes ☐ no ☐ depends on region
 - Register right: ☐ yes ☐ no
@@ -90,7 +105,7 @@ Reviewer: ______  Region / city: ______  Date: ______
 
 ### 8. 20 s script (Snap / TikTok, 9:16, sound-on (line 28))
 
-> Problem → turn · 2–6 s · Host (man, thobe) in a parked car in evening traffic, sighs, picks up phone · VO: «الزحمة طويلة، والعزيمة عندك الليلة.» · "Traffic's long, and you're hosting tonight."
+> Problem → turn · 2–6 s · Host (man, thobe) in a parked car in evening traffic, sighs, picks up phone · VO: «الطريق زحمة، والعزيمة عندك الليلة.» · "The roads are jammed, and you're hosting tonight."
 
 - Natural: ☐ yes ☐ no ☐ depends on region
 - Register right: ☐ yes ☐ no
@@ -434,8 +449,8 @@ Source: `references/core/emergencies-and-safety.md` ("What to say on the call"),
 
 Source: `references/examples/transactional-messaging-and-states.md`, all Arabic lines marked **[verify]**. Native review pending. Same three questions for each.
 
-1. Auth OTP: «رمز التحقق لتسجيل الدخول إلى مرساة: {code}. صالح لمدة 5 دقائق. لا تشاركه مع أحد.»
-2. Payment OTP: «رمز تأكيد الدفع بمبلغ {amount} ر.س لدى مرساة: {code}. صالح لمدة 5 دقائق. لا تشاركه مع أحد.»
+1. Review the provider’s actual Arabic WhatsApp authentication preview for the selected locale, expiry, warning and button. Request the approved preview without any real code.
+2. Check that the payment confirmation screen names the merchant and shows the amount. Keep this separate from the WhatsApp preset.
 3. Order confirmed: «تأكّد طلبك رقم {order_id} بمبلغ {amount} ر.س. يمكنك متابعة حالة الطلب من التطبيق.»
 4. Out for delivery: «طلبك {order_id} في الطريق إليك. سيصلك إشعار عند الوصول.»
 5. Email receipt table (Subject «إيصال الدفع — الطلب {order_id}», Heading «تم استلام الدفع», Body «شكرًا لاستخدامك مرساة…», Payment line «وسيلة الدفع: البطاقة المنتهية بـ {last4}», Tax note «هذا الإيصال لإثبات الدفع وليس فاتورة ضريبية.», Support «للمساعدة، تواصل مع خدمة العملاء: {support_url}»).

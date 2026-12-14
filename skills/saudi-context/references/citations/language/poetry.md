@@ -21,3 +21,5 @@ Nabati meter names and mappings vary by source and region; confirm with the poet
 - The [developer page](https://qafiyah.com/developers) and API index document the MCP endpoint and free keys. **Verify** tools, corpus counts and limits against the live API. The poem-types endpoint could not be read directly in this audit. The API index identifies the code licence only.
 
 Guide links checked directly: https://api.qafiyah.com/v1/docs (reader returned no page).
+
+[Copyright Law, Art. 48](https://www.uqn.gov.sa/details?p=28845) specifies the repeat window and maximum, checked 14 Dec 2026.

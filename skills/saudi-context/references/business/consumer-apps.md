@@ -101,7 +101,7 @@ Owners: `references/core/government-directory.md`, `references/core/government-s
 
 ### Travel
 - Saudia (الخطوط السعودية), flynas (طيران ناس), flyadeal (طيران أديل): **general knowledge**.
-- Riyadh Air (طيران الرياض): PIF-owned; SPA announced public sales and 10 Jun 2026 London inaugural (**verify**; Oct 2025 readiness flights separate, **secondary-only**). On 27 Nov 2026 the airline listed suspensions on selected Riyadh routes through 30 Nov and all connecting flights cancelled until further notice. **Verify** the itinerary on its live travel advisory.
+- Riyadh Air (طيران الرياض): PIF-owned; SPA announced public sales and 10 Jun 2026 London inaugural (**verify**; Oct 2025 readiness flights separate, **secondary-only**). The 14 Dec 2026 advisory lists route-specific changes through March 2027. Check the individual booking and current advisory before quoting a departure or resumption date (**verify**).
 - Almosafer (المسافر, Seera Group ex-Al Tayyar), Wego (ويقو): **secondary-only**; Booking.com: **unverified**.
 Hotels, holiday homes, Hajj/Umrah: `references/sectors/tourism-hospitality.md`.
 

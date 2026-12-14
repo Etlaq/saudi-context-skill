@@ -16,3 +16,5 @@ Influencer licensing and ad labelling: General Authority of Media Regulation (GA
 - Saudi Architecture Characters Map: https://saudipedia.com/en/saudi-architecture-characters-map ; Year of AI (SDAIA): https://sdaia.gov.sa/en/MediaCenter/Pages/ai-year.aspx ; brand guidelines: https://sdaia.gov.sa/en/MediaCenter/News/Pages/NewsDetails.aspx?NewsID=365
 - Podcasts: https://www.arabnews.com/media/saudi-podcast-episode-becomes-most-watched-on-youtube-globally-2569904 ; SCOP eGaming 2025: https://scop.sa/wp-content/uploads/2026/01/eGaming-english-1-1.pdf
 - Speech vendors: Azure language support https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support ; Voho Saudi STT Small https://voho.ai/models/voho-saudi-stt-small ; Voho speech API https://docs.voho.ai/ ; ElevenLabs voices https://elevenlabs.io/docs/product/voices/overview ; benchmarks: Open Universal Arabic ASR Leaderboard (Interspeech 2025) https://www.isca-archive.org/interspeech_2025/wang25_interspeech.pdf , CARDAMOM (Sept 2026) https://arxiv.org/abs/2609.34481
+
+For seasonal copy see the [owner’s evidence](../language/copywriting-formulas.md).

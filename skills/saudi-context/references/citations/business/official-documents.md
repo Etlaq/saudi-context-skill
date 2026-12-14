@@ -19,3 +19,5 @@ Check status with the issuer and fees on MOFA and HCCH before relying on them. M
 - **Unverified** gaps: translation-office licence details; chamber attestation; private-notary fees; digital-ID equivalence; POA and deed number formats; Ejar as an executive instrument. Full record: [Saudi legal system and business law](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/Saudi%20legal%20system%20and%20business%20law.md) (reader returned no page).
 
 - MoJ «فسخ وكالة» e-service, checked 13 Nov 2026: https://www.moj.gov.sa/ar/eServices/pages/98936b42-6b58-47e4-932c-c98840010095.aspx
+
+See [housing evidence](../sectors/tenant-and-housing-rights.md) for enforcement scope (**secondary-only**).

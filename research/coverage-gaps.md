@@ -2,6 +2,16 @@
 
 Maintainers only. What the skill does not yet cover well, what was written without live confirmation, and where to verify it. Updated 26 Oct 2026: the time-sensitive dates and every backlog area below were checked or attempted. Verification remains partial. See `reports/verification-2026-10-26.md` for changes, current items and source-access failures; earlier evidence remains in `reports/verification-2026-10-24.md`, `reports/currency-review-2026-10-25.md` and `reports/Arabic LLM landscape October 2026.md`.
 
+## 14 December 2026 follow-up
+
+See the [upgrade record](reports/upgrade-2026-12-14.md) for changes after the [initial audit](reports/audit-2026-12-14.md). The [URL inventory](reports/audit-2026-12-14-sources.csv) predates these changes. Retry blocked sources and verify the underlying clauses before updating the monthly review date.
+
+- Before the calculated 12 May 2027 commercial transition, confirm the decree, treatment of prior instruments and accounting-record regulations. Verify GACA’s exact 14-day cancellation boundary and current complaint procedure before quoting a deadline. Test IDN mail delivery and payment retries against the actual providers.
+- Confirm domestic-worker amendment publication and effective date, consumer-law implementation and designated transitional obligations. Recheck event, utility, CMA, Estrdad and procurement deadlines at the year boundary. Keep calculated dates conditional.
+- Check which MOH planning provisions apply to the provider and event. Resolve the S35 complaints article numbering difference with TGA. Check form availability for CHI and whether a live CMA result matches the broker’s actual contracting entity.
+- Confirm current Kuwait VAT implementation with its tax authority, merchant routing with each PSP, and carrier address acceptance during SPL outages. Verify selected WhatsApp authentication templates with the provider.
+- [Carbon review](reports/carbon-review-2026-12-14.md) identifies import clearance, regulated integrations and procurement as further topics. Confirm mandates and document sources before adding step-by-step guidance.
+
 ## Why some content is unconfirmed
 
 The October 2026 expansion ran after the session's web-search budget was spent. Writers used direct fetches of known official URLs only. Many Saudi government sites block or challenge foreign traffic (my.gov.sa, vision2030.gov.sa, pif.gov.sa, alifta.gov.sa, absher.sa services, saher.gov.sa, sakani.sa, visa portals, laws.boe.gov.sa intermittently). Claims behind those failures are labelled **unverified** in the references. A pass from a Saudi IP with search available would confirm most of them quickly.

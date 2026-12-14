@@ -4,8 +4,8 @@ Consumer banking, Iqama-expiry account freezes, SIMAH credit disputes, Najiz deb
 
 ## Quick answer
 
-1. **Iqama expired and bank account frozen?** Renew Iqama in Absher first (`references/core/government-services.md`), then update ID details in your bank app or branch. Outgoing transfers and remittances are blocked while expired; incoming salary deposits typically still post (**secondary-only**).
-2. **Credit report error?** File an electronic dispute on SIMAH (`simah.com`) or the MOLIM app with clearance/settlement proof; SIMAH and the lender have up to 30 business days to review (**secondary-only**).
+1. **Bank account frozen?** Ask the bank why. If the Iqama has expired, arrange renewal through the employer or family sponsor as applicable ([government services](../core/government-services.md)). Then update bank records.
+2. **Credit report error?** Dispute it with SIMAH and keep the filing date, supporting documents and reference number.
 3. **Unpaid debt or Najiz enforcement notice?** Check active execution files in Najiz (`najiz.sa`) and travel restrictions in Absher. Settle, agree an instalment plan via Najiz, or file an enforcement grievance with a licensed Saudi lawyer (`SKILL.md` default 8).
 4. **Sending money abroad?** Use a SAMA-licensed bank or licensed remittance/exchange channel (e.g., Enjaz, Tahweel, STC Bank, urpay, barq). Never use informal hawala brokers.
 5. **Donating or collecting charity?** Donate only through state-backed or NCNP-licensed channels (e.g., Ehsan, `ehsan.sa`). Never run or share personal WhatsApp or social-media fundraising drives.
@@ -20,13 +20,13 @@ Consumer banking, Iqama-expiry account freezes, SIMAH credit disputes, Najiz deb
 
 ### Bank accounts and Iqama-expiry freezes
 - Residents open bank accounts with a valid Iqama and National Address (`references/localization/fields/contact-and-address.md`); Digital banks (STC Bank, D360, Vision Bank) and wallets (urpay, barq) operate under SAMA rules (`references/business/consumer-apps.md`).
-- **Iqama expiry:** under SAMA account rules, banks must keep valid ID records (**secondary-only**). When an Iqama expires, banks restrict outgoing transfers, remittances, new beneficiaries, ATM withdrawals and new cards, with full restrictions reported around 90 days post-expiry and closure procedures after 180 days of inactivity (**secondary-only**). Incoming salary deposits usually still post (**secondary-only**).
+- **Iqama expiry:** SAMA Rules for Bank Accounts §3.1.2 covers non-Saudi individuals. Count from document expiry. After 90 days the bank freezes accounts and transactions. After 180 days it transfers balances to a unified account for these cases. Inactivity is a separate issue. If access stops sooner or salary is due, ask the bank which restriction applies and how deposits are handled.
 - **New arrivals:** temporary remittance using a passport is reported for a short initial window (e.g., first 3 months before Iqama issuance) under strict limits; after that, a valid Iqama-linked account is required (**secondary-only**).
-- **Unfreezing:** renew the Iqama in Absher, then trigger an ID update in the bank's app or visit a branch with the renewed Iqama.
+- **Unfreezing:** update the renewed ID in the bank app or branch and confirm access with the bank (**secondary-only**).
 
 ### SIMAH credit reports and disputes
 - **SIMAH (Saudi Credit Bureau)** records loans, credit cards, BNPL reporting (`references/sectors/fintech.md`) and defaults.
-- **Disputes:** consumers can dispute inaccurate, outdated or fraudulent entries via SIMAH's portal or the **MOLIM** app with supporting documents (bank clearance letter, settlement receipt, court dismissal), with a reported review window of up to 30 business days (**secondary-only**; `simah.com` returned HTTP 403 on 27 Nov 2026).
+- **Disputes:** submit evidence such as a settlement receipt via SIMAH or MOLIM (**secondary-only** channel details). Under Art. 46 of the Credit Information Law Implementing Regulations, the credit information company must investigate disputed records free of charge within 30 working days of filing. This does not guarantee correction by that date.
 - Accurate defaults cannot be erased by request; settling updates the status to settled (**secondary-only**).
 
 ### Personal debt enforcement and travel bans (Najiz)

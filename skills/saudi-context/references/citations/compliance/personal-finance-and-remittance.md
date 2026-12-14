@@ -1,6 +1,6 @@
 # Sources: Personal finance, debt enforcement and remittances
 
-Citations for `references/compliance/personal-finance-and-remittance.md`. Open only to verify or cite a claim. Claim register: `research/notes/personal-finance-and-remittance/claims.md` (repo root).
+Citations for `references/compliance/personal-finance-and-remittance.md`. Open only to verify or cite a claim. Claim register: (repository only, `research/notes/personal-finance-and-remittance/claims.md`).
 
 ## Official (fetched 27 Nov 2026)
 
@@ -16,7 +16,12 @@ Citations for `references/compliance/personal-finance-and-remittance.md`. Open o
 
 ## Secondary-only
 
-- SAMA bank-account Iqama-expiry freeze timelines (90-day full restriction, 180-day closure) and 3-month new-arrival passport remittance window: secondary banking/AML summaries.
-- SIMAH / MOLIM 30-business-day dispute processing window and settlement-status rules: secondary consumer guides.
+- Three-month passport remittance window and bank ID update channels remain **secondary-only**.
+- SIMAH / MOLIM channel details and settlement-status rules remain **secondary-only**.
 - Najiz 5-working-day grace period, enforcement travel-ban caps (3-year initial cap) and lifting procedures: Saudi law-firm and Najiz user guides.
 - Fundraising Law penalties (up to SAR 500,000, 2 years' imprisonment, confiscation, deportation for non-Saudis): Gulf News / Arab News / Saudi Gazette reporting on NCNP enforcement.
+
+## Review on 14 December 2026
+
+- SAMA Rules for Bank Accounts [Arabic §3.1.2](https://rulebook.sama.gov.sa/ar/٣-١-٢-الأشخاص-الطبيعيون-غير-السعوديين) and [English §3.1.2](https://rulebook.sama.gov.sa/en/312-non-saudi-natural-persons) cover the Iqama expiry clock and balance transfer.
+- [SAMA credit information regulations, Art. 46](https://rulebook.sama.gov.sa/ar/المادة-السادسة-والأربعون-0) covers the investigation duty and time limit.

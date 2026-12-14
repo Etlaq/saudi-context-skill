@@ -11,7 +11,7 @@ Check status on BOE (laws.boe.gov.sa) and text on Umm al-Qura (uqn.gov.sa) befor
 - Najiz: https://www.najiz.sa/applications/landing ; developers: https://developers.najiz.sa/ ; MoJ e-services: https://www.moj.gov.sa/en/eServices/Pages/default.aspx ; MoJ translation note: https://www.moj.gov.sa/Documents/Regulations/pdf/En/Implementing%20Regulation%20for%20Regulating%20the%20Licensing%20of%20Foreign%20Law%20Firms.pdf
 - Istitlaa: https://istitlaa.scbc.gov.sa/en/Pages/default.aspx ; CRSD: https://crsd.gov.sa/en/Pages/default.aspx ; GSTC: https://gstc.gov.sa/en
 - Secondary: Lexis Middle East (SBA executive regs) https://www.lexis.ae/2025/01/21/ksa-new-executive-regulations-for-law-practice-come-into-force/ ; Al-Rasheed blog (ta'zir code, low weight) https://aaaa.com.sa/%D9%83%D9%8A%D9%81-%D9%8A%D8%BA%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF/
-- **Unverified** gaps: Taradhi's scope and current implementation of the November foreign-firm amendment. Full record: [Saudi legal system and business law](../../../../../research/reports/Saudi%20legal%20system%20and%20business%20law.md).
+- **Unverified** gaps: Taradhi's scope and current implementation of the November foreign-firm amendment. Full record: Saudi legal system and business law (repository only, `research/reports/Saudi legal system and business law.md`).
 
 The [Banking Disputes Committee](https://bfc.gov.sa/ar-sa/Aboutus/BankingDisputesCommittees/Pages/default.aspx) sets out its remit. Consult the live Najiz developer portal above for API availability.
 

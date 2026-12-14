@@ -30,7 +30,7 @@ Model nationality (Saudi, GCC, other) and residency (KSA, GCC, non-resident). Ch
 | Tadawul-listed feeder ETF | Licensed | Albilad CSOP MSCI Hong Kong China ETF (9410), Albilad Gold ETF (9405) (**secondary-only**) |
 | Foreign fund via CMA-licensed distributor | Licensed | Check the distributor, not only the fund |
 | Robo-advisor | Managing Investments licence | Framework of 5 Mar 2026: `references/sectors/fintech.md` |
-| Foreign app (eToro, Interactive Brokers, Baraka, Saxo) | Licensed elsewhere; no CMA licence found | User loses CMA protection (**inferred**). IBKR reaches Saudi stocks via SNB Capital, not its own CMA licence |
+| Foreign app (eToro, Interactive Brokers, Baraka, Saxo) | **Unverified** until checked | Identify the entity in the customer agreement and any Saudi intermediary |
 
 Ask nationality, residency, whether the product trades/advises/educates, and whether content is paid/sponsored.
 
@@ -73,7 +73,7 @@ All figures below: **verify** (Saudi Exchange notice, 9 Feb 2026).
 ### Investing abroad
 - Securities business "in or for a person in" KSA requires a CMA licence; contracts with unlicensed firms are void (CMA warning, **verify**). Online communications reaching KSA count (**secondary-only**).
 - Reverse inquiry needs client-initiated contact, no KSA marketing, SAR 10m (institution) or SAR 50m (individual) net assets, and non-KSA securities (**secondary-only**), excluding ordinary retail.
-- No CMA licence found for eToro, IBKR, Baraka, Saxo or Wahed (243-entry register checked 24 Oct 2026 by page 1 and name; subsidiaries unchecked). Baraka cites DFSA F006586 (DIFC); eToro lists foreign regulators — not CMA authorisation. No investor penalty found; exposure sits on firm/promoters (**inferred**).
+- Check the contracting entity's Arabic and English names, licence number, current status and permitted activity in the [CMA register](https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx). Date the result. Check each intermediary separately. Foreign authorisation alone cannot establish a CMA licence. If a name, activity or register result is incomplete, say **unverified** and direct the user to CMA.
 - Foreign-market dealing rules (Board decision 28 Oct 2026; circular 2613524 of 29 Oct 2026, from CMA_N_4127), in force 29 Oct 2026, existing-client compliance due **31 Dec 2026** without affecting open positions (**verify**): suitability before dealing (not per trade unless material change); margin ≥50% initial, daily monitoring, ≥25% maintenance; no margin on leveraged ETFs or commodity/metals/volatility-linked securities. Draft >50%-loss-company ban dropped.
 - Robo-advisors: SAR 6.41bn across 534,571 portfolios end-2025 (**secondary-only**; `references/sectors/fintech.md`).
 - SAR pegged at 3.75/USD since 1986 (**verify**). Distinguish trading currency from exposure; state spreads, conversion costs, peg risk (**inferred**). No SAMA outward-transfer rule found.

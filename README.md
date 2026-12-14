@@ -16,7 +16,7 @@ For a manual install, copy [skills/saudi-context](skills/saudi-context) into you
 
 ## What's inside
 
-93 guides across seven areas, plus 87 companion citation files under `skills/saudi-context/references/citations/`:
+The seven areas below include worked examples. Companion sources live in `skills/saudi-context/references/citations/`.
 
 | Area | Covers | Start here |
 |---|---|---|
@@ -26,7 +26,7 @@ For a manual install, copy [skills/saudi-context](skills/saudi-context) into you
 | **Law & compliance** | Legal system, ZATCA VAT & e-invoicing, PDPL data protection, consumer/passenger rights, scams & phishing, visitor customs/medicine rules | [legal system](skills/saudi-context/references/compliance/legal-system.md), [data protection](skills/saudi-context/references/compliance/data-protection.md), [consumer rights](skills/saudi-context/references/compliance/consumer-rights.md) |
 | **Business & operations** | Market entry, HR/Saudization/domestic workers, B2B/B2G tenders, e-commerce, events & heat safety, company ownership, imagery & taboos | [operations](skills/saudi-context/references/business/operations.md), [employment & domestic workers](skills/saudi-context/references/business/employment-rights-and-domestic-workers.md), [sales ecommerce](skills/saudi-context/references/business/sales-ecommerce.md) |
 | **Sectors** | Food & beverage, food-delivery safety & operator duties, real estate & Ejar renting, fintech, capital markets, healthcare & CHI insurance, education, logistics, media | [food delivery safety](skills/saudi-context/references/sectors/food-delivery-safety.md), [tenant and housing rights](skills/saudi-context/references/sectors/tenant-and-housing-rights.md), [fintech](skills/saudi-context/references/sectors/fintech.md) |
-| **Worked examples** | Ramadan campaign, B2G ministry letter, sign-up flow, landing page, store policies, product brief | [Ramadan campaign](skills/saudi-context/references/examples/ramadan-campaign.md), [sign-up flow](skills/saudi-context/references/examples/signup-flow.md), [ministry letter](skills/saudi-context/references/examples/b2g-letter.md) |
+| **Worked examples** | Ramadan campaign, B2G ministry letter, sign-up flow, landing page, store policies, product brief | [Ramadan campaign](skills/saudi-context/references/examples/ramadan-campaign.md), [sign-up flow](skills/saudi-context/references/examples/signup-flow.md), [ministry letter](skills/saudi-context/references/examples/b2g-letter.md), [transactional messages](skills/saudi-context/references/examples/transactional-messaging-and-states.md) |
 
 ## How it works for agents
 

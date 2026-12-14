@@ -14,10 +14,7 @@ brokerage licensing, ad licences, Wafi off-plan sales, non-Saudi ownership and S
 - **Pay residential rent only through Ejar channels.** Since 15 Jan 2024, new residential
   rent is paid via mada or SADAD (biller **153**) inside Ejar. Payments outside Ejar do not
   count as valid proof of payment. Commercial leases are excluded.
-- **Give 60 days' notice before expiry.** Across all cities, leases renew automatically
-  unless either party gives at least 60 days' notice before the term ends (excluding fixed-
-  term contracts with <=90 days left when the Sep 2025 rules took effect, or mutual
-  termination).
+- **Check who is declining renewal, why and under which contract.** The ordinary notice period is at least 60 days before expiry. Check the personal-use exception below before calculating a deadline. Exclude mutual termination and fixed-term leases with 90 days or less left when the September 2025 rules took effect.
 - **Check Riyadh's 5-year rent freeze.** Inside Riyadh's urban boundaries, total rent on
   existing and new residential and commercial leases cannot increase for five years from
   25 Sep 2025.
@@ -31,7 +28,7 @@ brokerage licensing, ad licences, Wafi off-plan sales, non-Saudi ownership and S
 |---|---|---|
 | Mandatory contract | Unified Ejar contract; 60-day objection window if tenant registers | Nationwide |
 | Residential rent payment | mada or SADAD biller **153**; reaches landlord in 5 business days | Nationwide (new residential) |
-| Automatic renewal notice | >=60 days before contract expiry | Nationwide |
+| Non-renewal | Ordinary 60-day notice or personal-use exception below | Separate from registration objections |
 | Rent increase cap | Frozen for 5 yrs from 25 Sep 2025; vacant units capped at last Ejar rent | Riyadh urban boundary (extendable) |
 | Landlord non-renewal | Non-payment, certified structural defect, own/1st-degree relative use, or REGA case | Riyadh urban boundary |
 | Security deposit | Held by REGA or its delegate; Ejar supports handover documentation | Check the contract and current settlement procedure (**verify**) |
@@ -61,9 +58,8 @@ clauses of the specific Ejar contract):
 
 ## Rent increases, renewals and eviction
 
-- **Outside Riyadh:** rent stays fixed during the contract term; increases on renewal
-  require mutual agreement. Either party may cancel automatic renewal with >=60 days'
-  notice before expiry.
+- **Personal use:** for a standard residential lease, a landlord seeking non-renewal for their own use or a first-degree relative's use must give at least 365 days' notice before expiry (REGA Decision 470000480). REGA also covers residential leases in force when the statutory provisions took effect. If notice falls short, the lease renews for the time needed to complete 365 days from notice. **Verify** the contract, grounds and notice date with Ejar before advising on a specific case.
+- **Outside Riyadh:** rent stays fixed during the contract term. Increases on renewal require mutual agreement.
 - **Inside Riyadh's urban boundaries (from 25 Sep 2025):**
   - **Rent freeze:** no total-rent increase on existing or new leases for five years.
     Previously leased vacant units are capped at the last Ejar contract's total rent;

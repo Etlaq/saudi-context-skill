@@ -2,8 +2,7 @@
 
 Customs declarations, personal medicine import, controlled substances, alcohol, public decency
 and photography rules for visitors and residents travelling in or out (as of 27 November 2026).
-Sources are in [the citation file](../citations/compliance/visitor-legal-risk.md); claim status is
-in the [claim register](../../../../research/notes/visitor-legal-risk/claims.md).
+Sources are in [the citation file](../citations/compliance/visitor-legal-risk.md).
 
 Rules that belong to sibling guides stay there: emergency numbers in
 [emergencies and safety](../core/emergencies-and-safety.md), religious vs legal boundaries in

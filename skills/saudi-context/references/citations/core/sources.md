@@ -16,3 +16,5 @@ For health insurance roles see [the IA transfer notice](https://www.ia.gov.sa/en
 
 Guide links checked directly: https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md (reader returned no page).
 - Council of Ministers Decision 662 merged the Saudi Business Center and National Competitiveness Center. [SCBC mandate](https://scbc.gov.sa/en/aboutus).
+
+The evidence vocabulary is editorial. A dated verification is limited to the source and scope recorded in each companion.

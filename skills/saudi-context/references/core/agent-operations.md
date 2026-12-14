@@ -3,14 +3,13 @@
 Rules for an always-on agent that acts for a person or household in Saudi Arabia: what it may
 do alone, what needs the person's approval, and what it must never do (as of 26 November 2026).
 
-Most rules here are **product default** or **inferred**. No Saudi authority publishes rules
-for AI agents acting for individuals, and none were found. The Saudi facts they rest on come
-from sibling guides, which carry their own labels and dates. Claim register:
-`research/notes/agent-operations/claims.md` (repo root).
+Most rules here are **product default** or **inferred**. The November review found no general Saudi rule
+for AI agents acting for individuals. The Saudi facts they rest on come
+from sibling guides, which carry their own labels and dates.
 
 ## Defaults
 
-- Treat identity, money and messages as three gates. Reading is open. Changing records, spending money or speaking for the person needs approval unless a standing rule covers that exact task.
+- Read only authorized data needed for the task. Follow the table for portal access, record changes, spending and messages. Standing instructions cannot override Ask or Never.
 - Never ask for, receive, store or relay an OTP, a Nafath approval number, an Absher or bank
   password, a card PIN or CVV. Never approve a login on the person's behalf. The person types
   their own codes in the provider's own app or site.
@@ -44,7 +43,7 @@ each time), **Never** (no standing permission can unlock it).
 | Check a bill, fine or balance inside a portal | Ask | Needs the person's login. The person signs in and the agent reads only that screen |
 | Pay a bill through the bank app or SADAD | Ask | Show payee, account or subscription number, amount, then wait. Name mismatch stops the payment |
 | Pay a traffic fine | Ask | Pay via the bank's SADAD or Absher, never a message link (government services, Traffic) |
-| Book or move a doctor or school appointment | Ask | Show clinic, time and who attends. Medical details to the least needed |
+| Book or move a doctor or school appointment | Ask | Confirm authority for the person represented. Privately show the attendee, clinic and old/new times before changing the booking. Omit patient details from shared-device alerts |
 | Renew a vehicle registration, Iqama or visa | Ask | Absher or Muqeem decides conditions. Employer-held tasks stay with the employer |
 | Sign or accept a lease, contract, power of attorney or consent form | Never | The person reads and signs. The agent may summarise and flag clauses |
 | File a court case, complaint or objection | Ask | Draft only. The person submits in Najiz, Absher or the authority's platform |

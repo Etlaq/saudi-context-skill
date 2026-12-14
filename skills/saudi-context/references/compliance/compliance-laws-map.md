@@ -4,7 +4,7 @@ Headline duties, penalties, DNFBP/merger/AI-copyright notes and unconfirmed draf
 
 ## Compliance map
 
-All rows: BOE text, **verify**. Copyright row is from Umm al-Qura (**verify**); safe-harbour, click-wrap, employee-works and repeat doubling are **secondary-only** (`references/language/poetry.md` owns copyright term). Most laws allow public naming (التشهير) at violator's cost; Anti-Bribery requires it. Nazaha Law: M/25 of 23/1/1446H.
+All rows: BOE text, **verify**. Copyright row is from Umm al-Qura (**verify**); safe-harbour, click-wrap, and employee-works are **secondary-only** (`references/language/poetry.md` owns copyright term). Most laws allow public naming (التشهير) at violator's cost; Anti-Bribery requires it. Nazaha Law: M/25 of 23/1/1446H.
 
 | Law (instrument, Hijri date) | Who it binds | Headline duty or offence | Ceiling | Naming |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ All rows: BOE text, **verify**. Copyright row is from Umm al-Qura (**verify**); 
 | Telecom and IT Act, M/106 of 2/11/1443H (1 Jun 2022) | Providers, incl. offshore digital content platforms (need تصريح) | Licence, registration or authorisation | SAR 25m; service suspension; platform blocking | Not seen |
 | Competition Law, M/75 of 29/6/1440H | All undertakings | Anti-competitive agreements (Art. 5), dominance abuse (Art. 6), notify GAC >=90d pre-concentration (Arts. 7, 11) | 10% annual sales, SAR 10m, or 3× gains (Art. 19) | Not seen |
 | Whistleblower, Witness, Expert and Victim Protection Law, M/148 of 8/8/1445H | Authorities, courts, employers | Identity protection; no adverse employment action | Not read | Not seen |
-| Copyright Law, M/169 of 14/8/1447H (2 Feb 2026), CoM 560, UQN 13 Feb 2026; in force +180d (Art. 61, 12 Aug 2026 calc.) | Everyone; platforms; employers | AI-development exception (Art. 26(4)); notice-and-takedown safe harbour; click-wrap enforceable; employee works to employer | Up to 1 yr and/or SAR 1m (Art. 47); repeat doubling **secondary-only** | Not reported |
+| Copyright Law, M/169 of 14/8/1447H (2 Feb 2026), CoM 560, UQN 13 Feb 2026; in force +180d (Art. 61, 12 Aug 2026 calc.) | Everyone; platforms; employers | AI-development exception (Art. 26(4)); notice-and-takedown safe harbour; click-wrap enforceable; employee works to employer | Up to 1 yr and/or SAR 1m (Art. 47); Art. 48 doubles the Art. 47 maximum for qualifying repeat offences | Not reported |
 
 ## Sector notes
 
@@ -28,7 +28,9 @@ All rows: BOE text, **verify**. Copyright row is from Umm al-Qura (**verify**); 
 
 ## Legislative status
 
-The Council of Ministers approved the Consumer Protection Law on 10 Nov 2026. It replaces the E-Commerce, Anti-Commercial Fraud and Commercial Data laws 180 days after gazette publication. Confirm the publication of the statute itself and its commencement before applying the new rules (**verify**).
+The Consumer Protection Law was approved on 10 Nov 2026 and published on 27 Nov 2026. It replaces the E-Commerce, Anti-Commercial Fraud and Commercial Data laws after 180 days. Adding 180 days gives 26 May 2027 (**inferred** planning date). **Verify** the operative date and implementing regulations before changing terms or remedies.
+
+Royal Decree M/143, clause 2, gives operators up to one year from commencement to adjust. The competent authority must specify before commencement which provisions apply during that period. Check those provisions for the transaction date. Never assume a blanket grace period.
 
 Absent from BOE on 24 Oct 2026; treat as drafts or "status unknown" until gazetted (**inferred**):
 - Global AI Hub Law (CST draft for sovereign data centres, consultation closed 14 May 2025; not a general AI act);
@@ -40,7 +42,8 @@ Government Tenders and Procurement Law (~Jan 2027; **inferred**): `references/bu
 
 | Item | Date / status | Open check |
 |---|---|---|
-| Unregistered pre-commencement bills/notes lose enforcement status | 29 Oct 2027 (calc.) | Confirm national e-platform name |
+| Commercial Transactions Law (نظام المعاملات التجارية), gazetted 13 Nov 2026 | +180 days, 12 May 2027 (**inferred**) | [Check commencement, note formalities and accounting rules](contracts-and-arbitration.md#commercial-transactions-law) |
+| Unregistered pre-commencement bills/notes lose enforcement status | 29 Oct 2027 (calc.) | Check [Nafith and registration scope](contracts-and-arbitration.md) |
 | AML regulations updated 26 Jun 2026 | Activity list read 26 Oct 2026 | Confirm commencement, non-MoJ DNFBP supervisors, GDFI channel |
 | GAC merger thresholds | GAC v5, pp. 38–39 | Check current guidance for each filing |
 | SCCA Small Claims Appendix IV; Commercial Courts Art. 16 & Law Practice Art. 37 | 1 Aug 2026 / open | Re-check SAR 200k cap yearly; apply the commercial-court threshold in [legal system](legal-system.md) and confirm Art. 37 wording in the gazette |

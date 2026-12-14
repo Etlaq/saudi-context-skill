@@ -2,8 +2,8 @@
 
 Citations for `references/core/outdoors-desert-and-beaches.md`. Open only to verify or cite a
 claim. Access attempts on 27 Nov 2026. Research notes:
-`research/notes/desert-camping-outdoor-2026-11-27.md` and
-`research/notes/beaches-corniches-coastal-2026-11-27.md`.
+(repository only, `research/notes/desert-camping-outdoor-2026-11-27.md`) and
+(repository only, `research/notes/beaches-corniches-coastal-2026-11-27.md`).
 
 ## Reached portals (existence and mandate only, 27 Nov 2026)
 
@@ -28,10 +28,14 @@ claim. Access attempts on 27 Nov 2026. Research notes:
   details, GACA drone weight/altitude/radius rules, regional camping spots/seasons, and camp
   etiquette: **secondary-only** (summaries citing NCVC, MEWA, Ajel, Arab News, Saudipedia,
   EasyCarvan, VisitSaudi).
-- Border Guard `994` and designated-beach rules, SRSA `930` licensing, municipal corniche fines,
+- Designated-beach rules, SRSA `930` licensing, municipal corniche fines,
   Public Decency public-vs-private beach dress norms, Farasan/marine reserve fines, and Red Sea vs
   Gulf seasonal water/air figures: **secondary-only** (summaries citing Arab News, VisitSaudi,
   Saudipedia, Gulf News, ArabiaWeather, Accor).
 - Shisha in municipal parks/corniches: **unverified** (municipal bylaw not seen).
 - Wadi flash-flood avoidance, CO danger from indoor charcoal/gas, desert 2-vehicle/water prep:
   **general knowledge** + **secondary-only**.
+
+## Review on 14 December 2026
+
+See the [Border Guard marine emergency source](emergencies-and-safety.md) for the official regional 994 / 911 instructions. The separate beach rules above retain their existing labels.

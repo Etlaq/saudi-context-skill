@@ -56,7 +56,7 @@ wiring. Field formats: [forms-and-fields](forms-and-fields.md).
 - **Ask late:** ID/Iqama only at the step needing it (e.g. first payout), verified via issuer;
   phone OTP at login is already phone verification
   (`references/localization/digital-product-launch.md`).
-- **Dedupe & mixed names:** store E.164 phones (dedupe legacy mixes on last 9 digits). Store
+- **Dedupe & mixed names:** parse legacy phones with known country context and compare full E.164 values. Saudi `+966501234567` and UAE `+971501234567` share a suffix. Resolve unknown country codes before matching and require independent identity evidence before merging. Never merge accounts from phone matches alone, since numbers can be shared or reassigned. Store
   official Arabic/English place names separately («… · Irqah» breaks bidi). User-created items
   require one language, other optional.
 

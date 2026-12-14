@@ -57,6 +57,7 @@ Confirm each permit's current conditions with its issuer (**verify**).
 - Allergens: the 14 specified allergens and their protein derivatives, under SFDA.FD GSO 2605 for food served outside the home; packaged food follows GSO 9 and SFDA.FD 5028. Unlabelled prepared food shows allergens on the menu, packaging, display board or ticket, or staff trained to answer (MOMAH requirements, 5.5).
 - Show meal and drink calories; retain accredited-lab analysis or in-house analysis following SFDA instructions. SFDA announced calorie display in 2018 with enforcement reported from 2019 (**secondary-only**).
 - From 1 July 2025, SFDA requires a high-salt marker, caffeine disclosure for drinks and the activity time needed to burn a meal's calories on food-establishment menus, including paper, electronic and online-ordering menus (SFDA announcement, 18 Jun 2025; **verify**). Sugar and fat indicators were not confirmed by that announcement (**unverified**). Include confirmed fields in menu data; get calculation and display rules from SFDA's Mwasfah store.
+- When a side dish changes, check the actual recipe and serving size, then update the counter menu, kiosk and ordering app together. If ingredients are missing, ask the restaurant before describing suitability for an allergy (**inferred**).
 - Data model: per item and per preparation method, `{ kcal, allergens[14], caffeine_mg?, high_sodium?, activity_minutes? }`, with Arabic labels as the source of truth (**inferred**).
 
 ### Saudization

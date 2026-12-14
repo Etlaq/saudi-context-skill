@@ -20,7 +20,7 @@ Planning and permitting events in Saudi Arabia: concerts, festivals, brand activ
 | Conference or exhibition | National Events Center approval (government) or licence (non-government). Confirm organiser, hall and separate exhibition licence requirements with the Center (**verify**). Imported exhibits: ZATCA event notice e-service |
 | Private, invitation-only event (wedding, company party) | New entertainment law excludes private events not open to the public (Art. 4(2); applies once in force, late Dec 2026, **verify**). Venue licences, Civil Defence and municipal rules still apply |
 | Event inside a mall, hotel or hall | Venue's licence and Civil Defence approval cover the building, not your event; still file the event on Balady |
-| Expected attendance above 5,000 | Crowd-management company contract and injury-treatment medical team required (MOMAH); size cover per [weather and safety](events-weather-and-safety.md) |
+| Expected attendance above 5,000 | Check the [crowd contract exception and medical duty](#permits-and-approvals). Confirm [medical cover](events-weather-and-safety.md#medical-cover-water-and-crowd) with the provider. |
 | Choosing month, hour, city or weather trigger | See [Events: weather and safety](events-weather-and-safety.md) |
 
 ## Core knowledge
@@ -36,11 +36,12 @@ Confirm current portal steps and fees on each authority's page.
 - Cabinet Decision 438, published 13 Nov 2026, transfers exhibition and conference licensing and oversight from SCEGA to the National Events Center. **Verify** the submission portal and lead time with the Center.
 - **Municipality (Balady «تصريح موقع إقامة فعالية»)** under MOMAH 2024 requirements for event sites and temporary seasonal markets:
   - Applicant: Saudi national or licensed foreign investor with a CR allowing event organising.
-  - Needs: site plan from accredited engineering office, **Civil Defence approval**, **Traffic approval**, supervising body's approval, title/lease, plus crowd-management contract and injury-treatment medical team above 5,000 attendees (medical team also whenever amusement rides exist).
+  - Needs: site plan from accredited engineering office, **Civil Defence approval**, **Traffic approval**, supervising body's approval, and title or lease.
+  - Above 5,000 expected attendees, contract a crowd-management company unless the supervising body manages the crowds itself. Independently, provide an injury-treatment medical team above 5,000 or whenever there are amusement rides (MOMAH, pp. 9 and 25, **verify**).
   - Limits: temporary event licence max 180 days; temporary stages max 30 days (neither renewable).
-  - Site rules: fire safety per Saudi Building Code SBC 801 (checked by Civil Defence-accredited engineering office); ≥25% area for circulation/seating; separate men's/women's toilets, 1 per 200 men and 1 per 150 women (portable allowed); first-aid box; CCTV to MOI spec; e-payment at outlets; licence QR code on display; waste removed afterwards.
+  - Site rules: fire safety per Saudi Building Code SBC 801 (checked by Civil Defence-accredited engineering office); ≥25% area for circulation/seating; toilets per [site requirements](#conduct-and-audience); first-aid box; CCTV to MOI spec; e-payment at outlets; licence QR code on display; waste removed afterwards.
 - **Civil Defence (998.gov.sa).** Salamah portal issues establishment safety licences, not event permits. No specific Civil Defence regulation for tents or outdoor temporary events found (**unverified**); event route is MOMAH approval above. Mandatory third-party insurance for crowded/high-risk activities (incl. entertainment) is phasing in as a Civil Defence licence condition (**secondary-only**; check Insurance Authority).
-- **MOH (regional Directorate of Health Affairs).** File MOH event form and SALEM risk score. Minimum notice by peak attendance: ≤1,000 → 1 week; 1,001–7,000 → 2 weeks; 7,001–20,000 → 3 weeks; >20,000 → 1 month. Source: MOH policy 032 (2019); 2024 SALEM guideline may supersede it (**verify**).
+- **MOH (regional Directorate of Health Affairs).** File MOH event form and SALEM risk score. Minimum notice by peak attendance: ≤1,000 → 1 week; 1,001–7,000 → 2 weeks; 7,001–20,000 → 3 weeks; >20,000 → 1 month. These are MOH policy 032 (2019) planning intervals. **Verify** current notice periods with the Directorate and check the [provider’s licensing and staffing duties](events-weather-and-safety.md#medical-cover-water-and-crowd).
 
 ### Calendar clashes
 
@@ -51,10 +52,10 @@ Confirm current portal steps and fees on each authority's page.
 ### Conduct and audience
 
 - Public Decency Regulation (2019) covers exhibitions, stadiums, theatres, beaches and similar places: no indecent clothing or offensive slogans, no unlicensed graffiti, no conduct harming or frightening others; fines up to SAR 5,000 (**secondary-only**; check BOE text).
-- ⚠️ Seating and sections (**not publicly documented**; permit conditions and organiser decide): ask whether the event has family, women's, men's or open sections, plan the confirmed version, and plan both until then.
-  - Classrooms, training, workshops and closed sessions (**product default**): offer separate sessions or a divider down the middle of seating, as client chooses.
-  - Public outdoor events, forums, markets: organiser sets sections; public-place conduct rules apply.
-  - Toilets: separate men's and women's facilities in every setting (MOMAH, official).
+- **Seating and sections** (**not publicly documented**). Confirm permit conditions and ask the organiser which sections, if any, the event needs. Use these defaults while awaiting confirmation.
+  - Classrooms, training, workshops and closed sessions (**product default**): offer separate sessions or a divider down the middle of seating, as client chooses. Plan separate toilets and confirm venue requirements.
+  - Public outdoor markets (**inferred**). Start with one open layout for all attendees. Add family or singles sections only if confirmed. For other public events and forums, ask the organiser. Public-place conduct rules apply.
+- **Toilets at covered event sites and temporary seasonal markets** (MOMAH, p. 18). Follow SBC 201 and separate men's and women's facilities. Plan one toilet per 200 men and one per 150 women. Portable units are allowed. For sites with existing facilities, **verify** the scope of the exception with the municipality before reducing provision.
 - Alcohol (see Defaults): exclude from sponsor branding and attendee notices too. Offer an alcohol-free toast: gahwa, dates or juice (`references/business/cultural-differences.md`).
 - Prayer areas for men and women, and timing around prayers: `references/core/islam-in-practice.md`.
 

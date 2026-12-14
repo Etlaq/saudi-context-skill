@@ -34,3 +34,11 @@ MoC publishes the [E-Commerce Law and Implementing Regulations](https://mc.gov.s
 
 See [ICAO’s revised Montreal Convention limits](https://www.icao.int/sites/default/files/secretariat/legal/Administrative%20Packages/mtl99_en.pdf) for covered international carriage. The [IMF publishes current currency units per SDR](https://www.imf.org/external/np/fin/data/rms_five.aspx), including SAR.
 - Council of Ministers Decision 662 merged the Saudi Business Center and National Competitiveness Center. [SCBC mandate](https://scbc.gov.sa/en/aboutus). [Merchant authentication](https://scbc.gov.sa/en/eservices/details/4d6e9d30-e989-4940-08ce-08dbf015747a) and [consumer store lookup](https://scbc.gov.sa/ar/eservices/details/3fd371e5-11de-4078-08cf-08dbf015747a).
+
+## Review on 14 December 2026
+
+[MoC FAQ](https://mc.gov.sa/ar/faq/pages/default.aspx) describes repair for a covered manufacturing fault and escalation through بلاغ تجاري. It does not establish an immediate refund for every defect. For the transaction date see [consumer-law transition sources](compliance-laws-map.md).
+
+[Montreal Convention](https://www.icao.int/sustainability/economic-policy/Documents/Montreal-Convention-1999.pdf), Arts. 17(3) and 31(2–4) (14 Dec 2026). Distinguish the loss threshold from written notice to the carrier for damage or delay. Check coverage and any exception before advising on a disputed deadline.
+
+GACA English regulation linked above, Arts. 3, 12, 15, 20 and 28, inspected 14 Dec 2026. Article 12(6) uses 14 days in both adjacent bands. Confirm the precise boundary with GACA.

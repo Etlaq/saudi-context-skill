@@ -2,6 +2,12 @@
 
 One entry per change set, newest first. Several agents (Claude, Codex, GPT) work on this repo: run one editing session at a time, read this file and `git log` before starting, and add an entry when you finish.
 
+## 2026-12-14
+
+- Applied the [Codex CLI Astra 6.3 audit](research/reports/astra-audit-2026-12-14.md). Corrected flight remedies, tracked the commercial-law transition, prevented unsafe phone matching and duplicate fulfilment, clarified Arabic email and phone input, and separated signup choices. Added [eight scenarios and verification results](research/reports/astra-review-2026-12-14.md).
+
+- [Audited](research/reports/audit-2026-12-14.md) and [upgraded Saudi Context](research/reports/upgrade-2026-12-14.md) after [AGY Carbon review](research/reports/carbon-review-2026-12-14.md). Corrected regulatory dates, payments, parcel addresses, safety, Arabic and validation guidance. Repaired standalone links, refreshed citations and review queues, and expanded the scenario catalogue from 88 to 108. The full monthly source review remains open.
+
 ## 2026-11-27
 
 - **README overhaul:** Rewrote `README.md` with an overview of all 7 guide areas, agent routing/evidence/spec design, repository layout, and links to key entry points.

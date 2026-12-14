@@ -25,3 +25,7 @@ Rulings: the General Presidency of Scholarly Research and Ifta. Laws: Bureau of 
 The [SFDA circular record](https://sfda.gov.sa/ar/circulars/19735) displays **inactive** as of 27 Nov 2026. Its attachment names local manufacturers and importers and specifies 1 Jan 2027. A voluntary halal word or mark requires the certificate specified in the attachment. Some categories require independent certification even without a mark. Confirm the current circular and recognised certifier with SFDA for the product’s launch date (**verify**).
 
 Check [MoHU’s 1448 Umrah calendar](https://spa.gov.sa/N2587497) (no readable page text) and [official Hajj authorisation guidance](https://spa.gov.sa/en/N2579415) (no readable page text). [MOI’s 1447 Makkah-access notice](https://spa.gov.sa/N2558289) (no readable page text) applied to that season. Recheck MOI for the travel season. [HRSD’s worker holiday rules](https://www.hrsd.gov.sa/en/knowledge-centre/articles/322) place Arafah within Eid al-Adha leave. [REGA’s foreign ownership matrix](https://rega.gov.sa/media/ubqbl5g3/overview-of-updated-law-of-real-estate-ownership-by-non-saudis.pdf) (reader timed out) distinguishes individual, corporate and geographic eligibility.
+
+For prayer calculations and scheduling see [prayer sources](../core/prayer-and-ramadan.md).
+
+See [Zakaty sources](../compliance/tax-einvoicing.md) for the payment channel.

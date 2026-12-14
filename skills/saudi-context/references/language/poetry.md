@@ -95,7 +95,7 @@ Copyright Law (نظام حقوق المؤلف, published in Umm Al-Qura 25/8/144
 - Economic rights last the author's life plus 50 years (Art. 22).
 - Moral rights include attribution (article number **unverified**).
 - Quotation (Art. 27): short passages from a lawfully published work may be quoted into another work without permission, for a lawful purpose, only as far as needed, per custom, with source and author named. Advertising is not addressed; keep getting permission for modern verse in ads (cautious default).
-- Penalties (Art. 47): up to one year's prison and/or a fine up to SAR 1 million for the listed violations; doubled for a repeat within three years (Art. 48).
+- Penalties (Art. 47): up to one year's prison and/or a fine up to SAR 1 million for the listed violations; Art. 48 doubles the maximum for a repeat during execution of the penalty or within three years after execution or pardon.
 
 ## Check before delivering
 

@@ -2,8 +2,7 @@
 
 Victim-side guidance on bank, SMS, Nafath, OTP, delivery and investment scams, reporting
 channels and agent limits (as of 26 November 2026). Sources and access failures are in
-[the citation file](../citations/compliance/scams-and-fraud.md); claim status is in the
-[claim register](../../../../research/notes/scams-and-fraud/claims.md).
+[the citation file](../citations/compliance/scams-and-fraud.md).
 
 CST publishes the fraud SMS reporting number and SAMA publishes the complaint follow-up line. Other channels carry their individual evidence labels. Verify phone numbers and URLs before a user dials or submits a report.
 
@@ -82,9 +81,7 @@ CST publishes the fraud SMS reporting number and SAMA publishes the complaint fo
 - **Cybercrime and extortion:** file via the **Kollona Amn** (كلنا أمن) app under Cyber Crimes
   (الجرائم المعلوماتية), or the national cybercrime reporting service. Banks often
   require a police or cybercrime report number (**unverified**).
-- **Physical danger:** `911` in Makkah, Madinah, Riyadh and the Eastern Region (SPA Jun 2026);
-  `999` police elsewhere (`my.gov.sa` 10 Dec 2024, via
-  [contact and address](../localization/fields/contact-and-address.md)).
+- **Physical danger:** `911` where covered, `999` for police elsewhere. See [regional coverage](../core/emergencies-and-safety.md).
 
 ### Legal and liability context
 

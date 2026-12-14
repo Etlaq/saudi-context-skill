@@ -26,6 +26,8 @@ BSP/partner claims, Google Maps coverage and repo activity on the live source be
 5. **Claim integrations honestly** (`SKILL.md` default 7). ZATCA publishes a validation SDK. Production invoicing requires onboarding. Absher and Nafath access depends on the issuer’s integration arrangements. Third-party
    Nafath packages on npm/GitHub are not official issuer SDKs.
 
+Record the provider, operation, environment, last successful test date, production approval and fallback (**inferred**). For example, if address lookup worked only in the sandbox, describe it as tested there, keep manual entry available and leave production verification pending. Do not put credentials or customer records in the evidence.
+
 ## Decision guide
 
 | Need | Go to |

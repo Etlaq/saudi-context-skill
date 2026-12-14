@@ -1,7 +1,7 @@
 # Sources: Scams and fraud (victim response)
 
 Citations for `references/compliance/scams-and-fraud.md`. Open only to verify or cite a claim.
-Full claim register: `research/notes/scams-and-fraud/claims.md`. Accessed 2026-11-26.
+Full claim register: (repository only, `research/notes/scams-and-fraud/claims.md`). Accessed 2026-11-26.
 
 ## Access log (primary pages unreachable)
 
@@ -50,3 +50,5 @@ Official pages were probed on 2026-11-26 and could not be read:
 Current official routes supersede the earlier failed lookups for these contacts. Check [CST’s 330330 fraud-reporting service](https://www.cst.gov.sa/en/services/330330-Service) and [SAMA’s complaint contacts](https://www.sama.gov.sa/en-US/PortalServices/Pages/contactus.aspx?displaycomplaints=true) before publishing a reporting number.
 
 The current [national cybercrime reporting service](https://my.gov.sa/ar/services/398352) covers extortion, impersonation and online financial fraud. BOE publishes the [Anti-Cyber Crime Law, Arts. 3 and 4](https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/25df73d6-0f49-4dc5-b010-a9a700f2ec1d/2). The English BOE page was available through the official search index.
+
+See [regional emergency sources](../core/emergencies-and-safety.md) for the coverage notice.

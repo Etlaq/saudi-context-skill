@@ -12,9 +12,9 @@ Start with the deliverable. Use the brief's audience, language and format; if op
 
 ## How to read this skill
 
-- **Stay lean:** read `SKILL.md` first; if Defaults answer, stop.
+- For simple writing tasks start with Defaults. For regulated, safety or live claims open the relevant guide and check the current primary source before answering.
 - **Open 1–2 guides:** start with 1–2 guides; follow named owner or `references/citations/` links when scope or conflicting evidence requires it; open `examples/` only when drafting.
-- **Do not scan `references/`:** never glob all files; open `evidence/` only for food-delivery safety.
+- Follow the routes below. Open the food evidence register only for delivery safety or operator rules.
 
 ## Defaults
 
@@ -23,23 +23,25 @@ Start with the deliverable. Use the brief's audience, language and format; if op
 3. Match titles to published rank. Check Arabic copy with [Arabic style guide](references/language/arabic-slop.md).
 4. Religion, the flag and royal titles are sensitive: check the references first.
 5. Schedule in Asia/Riyadh; allow for Friday prayer, prayer times, Ramadan and both Eids.
-6. Prices in SAR, VAT-inclusive for consumers where applicable. Follow user preference first; default to `0–9` in digital UI/transactions and `٠–٩` in Islamic, classical or Arabic-only formal print (one system per surface). Accept local phones and all digits on input; store mobiles as `+966` and numbers as ASCII `0–9`; lay Arabic RTL; label dates Hijri or Gregorian.
+6. Prices in SAR, VAT-inclusive for consumers where applicable. Follow user preference first; default to `0–9` in digital UI/transactions and `٠–٩` in Islamic, classical or Arabic-only formal print (one system per surface). Accept local phones and ASCII, Arabic-Indic and Persian digits; store mobiles as `+966` and numbers as ASCII `0–9`; lay Arabic RTL; label dates Hijri or Gregorian.
 7. Claim integrations only with live evidence. Label tests, mocks and prototypes as unshipped.
 8. On legal, tax or financial questions, explain the framework and refer decisions to a licensed professional.
-9. Date regulated claims, name the authority, and keep the source's scope and evidence label.
+9. Date regulated claims, name the authority, preserve scope and evidence labels, and distinguish announcement, publication, effective date and transition. For deadlines identify the event that starts the clock. If verification fails, state what remains unknown.
 
 ## References
 
 | Task | Start here |
 |---|---|
-| UI, RTL, fonts, design | [Arabic UI](references/localization/arabic-ui.md), [typography](references/localization/arabic-typography.md), [design](references/localization/arabic-design.md), [RTL & testing](references/localization/rtl-frameworks-and-testing.md) |
-| Forms, IDs, IBAN, dates | [forms & fields](references/localization/forms-and-fields.md), [calendar](references/core/calendar-time.md) |
-| Launch, cloud/AI, SEO | [launch](references/localization/digital-product-launch.md), [cloud & AI](references/localization/cloud-and-ai-providers.md), [search & SEO](references/localization/search-and-discovery.md) |
-| Agents, safety, scams, visitors | [agent ops](references/core/agent-operations.md), [emergencies](references/core/emergencies-and-safety.md), [scams](references/compliance/scams-and-fraud.md), [visitor risk](references/compliance/visitor-legal-risk.md) |
-| Consumer, Ejar, health, work | [consumer](references/compliance/consumer-rights.md), [housing](references/sectors/tenant-and-housing-rights.md), [health](references/sectors/health-insurance-and-care.md), [employment](references/business/employment-rights-and-domestic-workers.md), [family](references/core/family-law-and-life-events.md) |
-| Arabic copy, unslop, quotes | [transcreation](references/language/transcreation.md), [Arabic style](references/language/arabic-slop.md), [writing styles](references/language/writing-styles.md), [religious text](references/language/religious-text.md) |
-| Campaign, sign-up, B2G | [Ramadan](references/examples/ramadan-campaign.md), [sign-up](references/examples/signup-flow.md), [B2G letter](references/examples/b2g-letter.md) |
-| Founder, store, events, food | [operations](references/business/operations.md), [ecommerce](references/business/sales-ecommerce.md), [events](references/business/events.md), [food delivery](references/sectors/food-delivery-safety.md) |
+| UI, RTL, fonts | [Arabic UI](references/localization/arabic-ui.md), [typography](references/localization/arabic-typography.md) |
+| Forms, IDs, IBAN, dates | [fields](references/localization/forms-and-fields.md), [calendar](references/core/calendar-time.md) |
+| Checkout, refunds, failed invoices | [payments](references/localization/payment-ux-and-integration.md), [ZATCA](references/compliance/tax-einvoicing.md) |
+| Shipping, address lookup | [logistics](references/sectors/logistics.md), [addresses](references/localization/fields/contact-and-address.md) |
+| Banking, scams | [remittances](references/compliance/personal-finance-and-remittance.md), [fraud](references/compliance/scams-and-fraud.md) |
+| Agents, safety | [agent tasks](references/core/agent-operations.md), [emergencies](references/core/emergencies-and-safety.md) |
+| Consumer or rental disputes | [consumer](references/compliance/consumer-rights.md), [housing](references/sectors/tenant-and-housing-rights.md) |
+| Arabic copy, unslop | [transcreation](references/language/transcreation.md), [style](references/language/arabic-slop.md) |
+| Worked examples | [Ramadan](references/examples/ramadan-campaign.md), [sign-up](references/examples/signup-flow.md), [B2G](references/examples/b2g-letter.md) |
+| Public events, delivered meals | [events](references/business/events.md), [food safety](references/sectors/food-delivery-safety.md) |
 
 **Country and daily life**
 

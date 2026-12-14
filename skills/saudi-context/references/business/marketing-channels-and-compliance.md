@@ -30,7 +30,7 @@ Production (scripts, briefs, captions, replies): `references/business/content-pr
 
 ### B2B and LinkedIn
 - Target account lists (corporates, ministries, PIF portfolio companies) with AR/EN lead-gen forms (PDPL notice/lawful basis apply).
-- Named executives posting in AR/EN outperform company pages (**unverified**; test). Pair with LEAP/FII events, email follow-up, then WhatsApp once a relationship exists. Sales/B2G rules: `references/business/sales-ecommerce.md`.
+- Named executives posting in AR/EN outperform company pages (**unverified**; test). Pair with LEAP/FII events, email follow-up, then WhatsApp once a relationship exists. Sales/B2G rules: `references/business/b2b-b2g-sales.md`.
 
 ### Landing pages
 Arabic default URL, English one tap away (`references/localization/arabic-ui.md`, `references/language/copywriting.md`):

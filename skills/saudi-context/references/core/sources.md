@@ -7,6 +7,8 @@ Source precedence, evidence labels and the authority for each area. Every refere
 - Look up regulated or current claims: law, regulation, government services, taxes, fees, licences, identity, telecom, payments, addresses, market size, prices, providers and consequential cultural claims.
 - Classify consequential statements: verified fact (current authoritative source, within scope); domain requirement (sector, entity or workflow); product decision; default (reversible assumption); unknown (missing, stale or conflicting evidence). Mark unknowns as unknown. Don't fill them with stereotypes.
 - Keep each claim's label wherever the claim is repeated:
+  - **verified** or **verified fact**: the linked source supports the specific claim on the stated date. Recheck before relying on it.
+  - **unknown** or **unresolved**: evidence is missing or conflicting. **Custom** describes social practice without implying a legal duty.
   - **verify**: a regulated figure to re-check at the official source before use.
   - **unverified**: the official source could not be reached or does not confirm the claim.
   - **secondary-only**: supported only by news, vendors, libraries, law-firm summaries or other secondary sources.

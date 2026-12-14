@@ -44,7 +44,7 @@ Classify the activity and data flow before adding requirements, then route:
 - Data-transfer and residency analysis is conditional on the actual flow (`references/compliance/data-protection.md`); there is no blanket residency rule.
 - Sector obligations: the matching file under `references/sectors/`.
 
-An official service page or a provider's marketing does not establish that an API is public, that the product is eligible, or that a feature works or converts. A government portal is discovery, not API rights (`references/business/sales-ecommerce.md`, Buying centre and claims).
+An official service page or a provider's marketing does not establish that an API is public, that the product is eligible, or that a feature works or converts. A government portal is discovery, not API rights (`references/business/b2b-b2g-sales.md`, Buying centre and claims).
 
 ### Evidence types
 

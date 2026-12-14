@@ -59,7 +59,7 @@ controls staying unmirrored is common practice (**general knowledge**; not in Ap
 The flag carries the Shahada in Thuluth with a sword, is never lowered to half-mast, and is
 printed identically on both faces (**secondary-only**, Wikipedia/press). Flag law is Royal Decree
 M/3 of 1973 (Art. 15 prohibits use as a trademark or in commercial advertising; MoC product ban marked
-**verify** in [cultural differences](../business/cultural-differences.md)). Religious basis:
+**verify** in [adaptation and norms](../business/adaptation-and-norms.md)). Religious basis:
 [Islam in practice](../core/islam-in-practice.md), [religious text](../language/religious-text.md).
 
 Product consequences (**inferred**): no flag emoji/icon as language switcher (use «العربية» and
@@ -87,8 +87,7 @@ text and small UI (one element at a time in headers, dividers, empty states, pac
 Script roles (**general knowledge**): Thuluth (monumental/flag), Naskh (body/Quran), Kufic
 (geometric display), Diwani (ornate display), Ruq'ah (handwriting). Never use Thuluth/Diwani in
 UI, or typeset Shahada/Quran/divine names as styling ([religious text](../language/religious-text.md)).
-National Day identity changes yearly (95th slogan reported as «عزّنا بطبعنا», **unverified**): use
-only the current year's official kit.
+Use the current official National Day kit. See [seasonal copy](../language/copywriting-formulas.md#seasonal-copy) for past slogans.
 
 ### Charts, tables and motion
 

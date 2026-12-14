@@ -44,12 +44,17 @@ Invoice types, invoice fields, Phase 2 planning. VAT-number format: `references/
 - Block issued-invoice deletion or editing, counter resets, system-time changes, uncontrolled access and stamping-key exports.
 - Check XML and QR output with ZATCA's SDK and validator before going live.
 
+### Payment succeeded but the invoice response is missing
+
+- Separate payment from clearance or reporting. On timeout check the provider record and submission ID before retrying. Preserve the original transaction and audit trail. Never charge again to regenerate an invoice (**inferred**).
+- For a failure preventing generation or integration, notify ZATCA via its prescribed channel (**verify** current incident procedure). After recovery reconcile affected transactions and clear standard or report simplified invoices in compliant XML as applicable. A rejected submission needs diagnosis and correction. Never mark a timeout as clearance.
+
 ### Invoice content
 
 VAT Implementing Regulations, Art. 53:
 
 - Standard: issue date and sequential number; supplier VAT number, name and address; buyer name, address and VAT number where applicable; supply date if different; description and quantity; unit price excluding VAT; discounts; taxable amount, rate and VAT in SAR; the reason when the standard rate doesn't apply; the total including VAT.
-- Simplified: issue date; supplier name, address and VAT number; description; total; VAT amount, or a statement that the total includes it. No buyer VAT number.
+- Simplified: issue date; supplier name, address and VAT number; description; total; show VAT amount. A VAT-inclusive label cannot replace the required numeric VAT data in the QR or XML. No buyer VAT number.
 - Display: subtotal before VAT (`المجموع قبل الضريبة`), VAT at the rate (`ضريبة القيمة المضافة 15%`), total including VAT (`الإجمالي شامل الضريبة`); the QR scannable at print size. The titles فاتورة ضريبية / فاتورة ضريبية مبسطة are required.
 
 ### Fields to collect
@@ -62,7 +67,7 @@ XML Implementation Standard v1.2:
 | Buyer name | BR-KSA-42 | required on standard invoices |
 | Other buyer ID when no VAT number | BR-KSA-14, BR-KSA-81 | scheme `TIN CRN MOM MLS 700 SAG NAT GCC IQA PAS OTH` |
 | Seller ID scheme | BR-KSA-08 | `CRN MOM MLS 700 SAG OTH` |
-| Buyer address (country SA) | BR-KSA-63, BR-KSA-67 | street, building number, postal code (5 digits), city, district, country |
+| Buyer address (country SA) | BR-KSA-63, BR-KSA-67 | street, building number (4 digits under SPL format), postal code (5 digits), city, district, country |
 | Seller building number / postal code | BR-KSA-37 / BR-KSA-66 | 4 digits / 5 digits |
 | Dates | BR-KSA-F-01 | Gregorian `YYYY-MM-DD`, never Hijri |
 | Amounts | BT-110, BT-112 | Western digits |
@@ -72,12 +77,12 @@ The 2023 standard lists `CRN` and `700` separately; it predates the 2025 Commerc
 ### Other taxes
 
 - Saudi/GCC-owned businesses pay zakat at 2.5% of the zakat base per Hijri year. Pro-rate other year lengths by days (2.5% ÷ Hijri-year days × actual days; about 2.5777% for a 365-day Gregorian year). Use the current Zakat Implementing Regulation's period rule (**verify** article and wording).
-  - Individuals' zakat is voluntary; ZATCA's Zakaty app covers stocks and funds (ZATCA, Mar 2024, **verify**). Companies' foreign investments follow Zakat Bylaws Arts. 44–47 (2024, **secondary-only**). Trading vs investment methods for shares: `references/sectors/capital-markets.md`.
+  - Individuals may use Zakaty to pay zakat on stocks and funds. The payment channel is optional (ZATCA, Mar 2024, **verify**). Companies' foreign investments follow Zakat Bylaws Arts. 44–47 (2024, **secondary-only**). Trading vs investment methods for shares: `references/sectors/capital-markets.md`.
 - Corporate income tax (20%, **verify**) on the non-Saudi ownership share.
 - Withholding tax on payments to non-residents: 5% on dividends, reducible by treaty with a DTT form and residence certificate (PwC, reviewed Jul 2026; **secondary-only**).
 - Capital gains (non-residents): 20% on gains from Saudi shares, notified and paid within 60 days (**secondary-only**). For exchange-traded shares, CMA's FAQ says non-resident foreign investors' gains "are not subject to tax" (**verify**). ZATCA administers tax; its sources are narrower. Its capital-gains guide reportedly limits the exemption to securities traded on the Saudi Exchange that were not held from before 30 Jul 2004, and an archived ZATCA FAQ reportedly taxes a non-resident legal entity's gains (Implementing Regulations Art. 1(2)(b)) (**unverified**). Keep the conflict open and confirm with ZATCA. Never extend the exemption to private-company stakes. Investor-facing detail: `references/sectors/capital-markets.md`.
 - Excise tax applies to tobacco, sweetened drinks and energy drinks. From the beginning of 2026, ZATCA's sweetened-drink tiers are SAR 0/L for artificial-sweetener-only drinks or sugar below 5 g/100 ml, SAR 0.79/L for 5–7.99 g/100 ml and SAR 1.09/L for 8 g/100 ml or more (**verify**). Use Arts. 2–3 of the current Excise Tax Implementing Regulations. The FAQ retains a historical ad-valorem entry. Confirm classification with ZATCA before calculating.
-- RETT (Real Estate Transaction Tax), 5% (**verify**), on property disposals (not VAT).
+- RETT (Real Estate Transaction Tax), 5% (**verify**), on covered property disposals. Check statutory exceptions before calculating tax.
 
 ## Check before delivering
 

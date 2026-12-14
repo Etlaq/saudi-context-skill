@@ -73,7 +73,7 @@ In announced real-estate areas, the Real Estate Registry (rer.sa, السجل ا�
 
 ### Contracts on government platforms
 
-Employment contracts are documented on Qiwa, with the Arabic text prevailing (`references/business/hr-and-workforce.md`). Leases use Ejar's unified contract (`references/sectors/real-estate.md`). Whether an Ejar lease is an executive instrument (سند تنفيذي) is widely repeated but **unverified**.
+Employment contracts are documented on Qiwa, with the Arabic text prevailing (`references/business/hr-and-workforce.md`). Leases use Ejar's unified contract (`references/sectors/real-estate.md`). For executive instrument status (سند تنفيذي, **secondary-only**) check [tenant rights](../sectors/tenant-and-housing-rights.md) and the actual contract.
 
 ### Electronic records
 

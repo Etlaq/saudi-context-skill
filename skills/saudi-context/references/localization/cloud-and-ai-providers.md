@@ -79,8 +79,8 @@ feature sends personal or classified data to a model API.
 | Oracle OCI | Jeddah `me-jeddah-1`; Riyadh `me-riyadh-1` | Jeddah 1 Feb 2020 (Oracle release); Riyadh 31 Jul 2024 (Oracle RN) | Live | Oracle announced Class C; **verify** current certificate | Hosted in center3 DCs (**secondary-only**) |
 | Huawei Cloud | Riyadh | 4 Sep 2023 (Huawei launch) | Live (3 AZs) | C (Huawei FAQ) | Hosted in center3 (**secondary-only**) |
 | Alibaba Cloud (SCCC) | Riyadh `me-central-1` (2 zones) | Jun 2022 (**secondary-only**) | Listed partner region | Registered (Nov 2023); class **unverified** | Buy through stc-led SCCC |
-| Microsoft Azure | Dammam `saudiarabiaeast` (3 AZs) | Checked 27 Nov 2026 | Preview (**verify** access/service) | **unverified** | Aug PR targeted Nov |
-| AWS | Saudi Arabia region | Mar 2024; "on track Dec 2026" (31 Aug 2026) | Announced | **unverified** | Region code unpublished |
+| Microsoft Azure | Dammam `saudiarabiaeast` (3 AZs) | Checked 14 Dec 2026 | Preview (**verify** access/service) | **unverified** | Aug PR targeted Nov |
+| AWS | Saudi Arabia region | 14 Dec 2026 directory check | Announced | **unverified** | Confirm region code and service availability before deployment |
 | stc cloud / stc Alloy | In-Kingdom (**unverified**) | stc Alloy announced 23 Apr 2024 (**secondary-only**) | **unverified** | **unverified** | Class not found |
 | center3 (stc) | 25+ DCs: Riyadh, Jeddah, Dammam (**secondary-only**) | – | Live (colocation) | DC operator; class **unverified** | Hosts Oracle/Huawei; not a public cloud |
 | HUMAIN | Riyadh & Dammam AI DCs, <=100 MW (**secondary-only**) | Target H1 2026 (Bloomberg, **secondary-only**); unconfirmed 13 Nov 2026 | **unverified** | **unverified** | AWS <=50 MW "AI Zone" by 2028; HUMAIN–stc JV Feb 2026 (**secondary-only**) |

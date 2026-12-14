@@ -14,3 +14,7 @@ Re-check the CLDR plural chart after runtime or CLDR upgrades and your i18n libr
 - Microsoft Arabic (Saudi Arabia) Style Guide (terminology conventions): https://download.microsoft.com/download/5/6/d/56d1774f-ac3f-4ad9-80af-a6dfd5df419d/ara-sau-StyleGuide.pdf (unsupported document type)
 
 - For current downloads use the [Microsoft localization guide directory](https://learn.microsoft.com/ar-sa/globalization/reference/microsoft-style-guides). Its Arabic download was served as binary content and could not be read in the web checker. Keep the Saudi-specific edition above for the examples attributed to it.
+
+## 14 December 2026 review
+
+- The bilingual comparison checklist and June cutoff example are **inferred** editorial checks. The approved offer terms and governing language control. ISO 17100 does not establish this specific test.

@@ -13,3 +13,9 @@ Citations for `references/business/employment-rights-and-domestic-workers.md`. O
 - [HRSD Domestic Workers Regulation](https://www.hrsd.gov.sa/sites/default/files/2023-10/Domestic%20Workers%20List%20and%20Those%20in%20Their%20Jurisdiction.pdf), Arts. 5–6, 9–15 and 22–23. HRSD also publishes the [amendment commencement date](https://www.hrsd.gov.sa/en/media-center/news/وزارة-الموارد-البشرية-والتنمية-الاجتماعية-تعلن-عن-بدء-سريان-تعديلات-نظام-العمل) and the [Friendly Settlement service terms](https://www.hrsd.gov.sa/en/ministry-services/services/269970).
 
 - HRSD [domestic-worker dispute procedure, Decision 147622](https://prod.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/القواعد-والإجراءات-المنظمة-لتسوية-خلافات-العمالة) (HTTP 502), issued 2 May 2026.
+
+## 14 December 2026 review
+
+- [Gazette text under Decision 40676](https://www.uqn.gov.sa/details?p=23820) and [adoption decision](https://www.uqn.gov.sa/details?p=23821) establish the earlier article numbering.
+- [HRSD announcement of 9 December 2026](https://www.hrsd.gov.sa/media-center/news/تعديلات-على-لائحة-العمالة-المنزلية-ومن-في-حكمهم) specifies 90 days from Official Gazette publication. The amended instrument's Gazette publication date and resulting commencement remain **unverified** here.
+- [HRSD amended Arabic regulation](https://www.hrsd.gov.sa/sites/default/files/2026-12/layht-al-malt-almnzlyt-wmn-fy-hkmhm.pdf), Arts. 20(2), 23 and 41. Recheck all article references, including hours, deductions and penalties, when the amendments take effect. Recordkeeping suggestions are **inferred**.

@@ -137,6 +137,8 @@ The same message in three registers ("Your request has been approved"):
 - [ ] Where the channel calls for a greeting, use an idiomatic one such as «أهلًا يا أحمد» or «حيّاك الله يا أحمد». [verify]
 - [ ] Honorifics: one title and one suffix per recipient; royal and ministerial titles confirmed. Gender: one per message, neutral nouns where they work.
 
+For ministerial salutations use the [B2G example](../examples/b2g-letter.md). Follow the entity template and use one closing honorific.
+
 ## Sources
 
 [Sources for this guide](../citations/language/dialects.md)

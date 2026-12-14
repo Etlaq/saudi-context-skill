@@ -12,3 +12,5 @@ Re-check the Ministry of Commerce (MoC) and SAMA for UNN details and any publish
 - SAMA Arabic licensed-banks register: https://www.sama.gov.sa/ar-sa/Supervision/LicenseEntities/Pages/LicensedBanks.aspx
 - [SAMA IBAN checker](https://www.sama.gov.sa/en-US/Services/Pages/IbanChecker.aspx) returned a support/error page. [SWIFT registry](https://www.swift.com/standards/data-standards/iban-international-bank-account-number) and [Saudi record, release 101](https://www.swift.com/sites/default/files/files/iban-registry-v101.pdf) give the 24-character format.
 - **Inferred**: the 10-digit UNN length. **Secondary-only**: the bank-code mapping. Full record: [sources-and-research](https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md) (reader returned no page).
+
+ASCII digit classes spell out the [shared input contract](../../../localization/forms-validation-and-ux.md). This is an implementation choice (**inferred**).

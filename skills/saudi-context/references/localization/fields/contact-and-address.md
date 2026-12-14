@@ -39,10 +39,10 @@ Phone, email, National Address. Rendering LTR values in Arabic:
 
 | Range | National shape | Pattern after normalizing | Notes |
 |---|---|---|---|
-| Mobile | `05X XXX XXXX` | `^5\d{8}$` | 052 is a contingency range; 06 is the future mobile range. Operator prefixes aren't published by CST. |
-| Geographic | `01Z NXX XXXX` | `^1[1-467][2-8]\d{6}$` | 11 Riyadh, 12 Makkah/Jeddah/Taif, 13 Eastern, 14 Madinah/Tabuk/North, 16 Qassim/Hail, 17 South. 015 doesn't exist. |
-| Toll-free | `800 XXX XXXX` | `^800\d{7}$` | No trunk `0`; display it without a +966 prefix. |
-| Unified | `9200 XXXXX` | `^92(?:00\|11\|22)\d{5}$` | Shared-cost business numbers. |
+| Mobile | `05X XXX XXXX` | `^5[0-9]{8}$` | 052 is a contingency range; 06 is the future mobile range. Operator prefixes aren't published by CST. |
+| Geographic | `01Z NXX XXXX` | `^1[1-467][2-8][0-9]{6}$` | 11 Riyadh, 12 Makkah/Jeddah/Taif, 13 Eastern, 14 Madinah/Tabuk/North, 16 Qassim/Hail, 17 South. 015 doesn't exist. |
+| Toll-free | `800 XXX XXXX` | `^800[0-9]{7}$` | No trunk `0`; display it without a +966 prefix. |
+| Unified | `9200 XXXXX` | `^92(?:00\|11\|22)[0-9]{5}$` | Shared-cost business numbers. |
 | Emergency and short codes | 911, 112, 999, 998, 997, 937, 993 | not a form value | Reject as a contact number. |
 
 - A well-formed number is still **unverified**. Only an OTP proves the user controls it, and only at
@@ -70,17 +70,17 @@ The steps run in this order:
    `invalid`, `phone.format`.
 2. Normalize digits and strip presentation bidi marks
    (`references/localization/forms-validation-and-ux.md`), trim outer shared
-   whitespace, and strip a leading non-digit, non-`+` label (`^[^0-9+]*`, such as `"جوال: "` or
-   `"Mobile -"`). Then strip phone separators: shared whitespace, permitted dashes, `(`, `)` and
-   `.`.
+   whitespace. Accept one pasted label of 1–40 code points starting with an Arabic or Latin letter, then letters, spaces or slash, ending in a colon or spaced hyphen before the number (e.g. `هاتف العميل:`, `Mobile -`, `Mob/Tel:`, **inferred**).
+   Allow Arabic vowel marks U+064B–U+0652 after Arabic letters within the 40-code-point total. After the delimiter and optional spaces, require a digit or `+`, optionally preceded by one `(`. Exclude controls and unsupported digits from the label. Never discard an arbitrary prefix.
+   Strip shared whitespace, permitted dashes, `(`, `)` and `.`. Leading U+200B, U+001C and
+   unsupported digits such as U+1D7CF must survive cleanup and fail step 4.
 3. Empty (`""`, `null` or `undefined`): `partial`, `phone.required`.
 4. Not a full-string match of `^\+?[0-9]*$` (for example `"05o1234567"` or an extra `+`):
    `invalid`, `phone.format`.
 5. Route the prefix into `intl` or `national`:
    - Starts with `+`: `intl = s[1:]`.
    - Else starts with `00`: `intl = s[2:]`.
-   - Else starts with `920` (no `+` or `00`): `invalid`, `phone.not_mobile`. It reads as a Saudi
-     unified `9200xxxxx` number, not Pakistan `+92`. `+92…` and `0092…` route through `+` or `00`
+   - Else for bare `920…`, `9211…`, `9222…` or exact domestic short codes (e.g. `911`, `937`, `940`, `993`, `994`, `997`, `998`, `999`), return `invalid`, `phone.not_mobile`. `+92…` and `0092…` route through `+` or `00`
      and end in `phone.country`.
    - Else starts with `9`: `intl = s`.
    - Else: `national = s`, with no country prefix.
@@ -99,32 +99,35 @@ The steps run in this order:
 
 | Outcome | Inputs |
 |---|---|
-| Complete, `e164: "+966501234567"` | `"0501234567"`, `"501234567"`, `"966501234567"`, `"+966501234567"`, `"00966501234567"`, `"+966 0501234567"`, `"+966 50 123 4567"`, `"050-123-4567"`, `"(050) 123 4567"`, `"٠٥٠١٢٣٤٥٦٧"`, `"۰۵۰۱۲۳۴۵۶۷"`, `"\u200e+966 50 123 4567\u200f"`, `"جوال: 0501234567"`, `"0501234567\u0085"`, `"\ufeff0501234567"`, `"\u00a0050\u2007123\u202f4567"` |
+| Complete, `e164: "+966501234567"` | `"0501234567"`, `"501234567"`, `"966501234567"`, `"+966501234567"`, `"00966501234567"`, `"+966 0501234567"`, `"+966 50 123 4567"`, `"050-123-4567"`, `"(050) 123 4567"`, `"٠٥٠١٢٣٤٥٦٧"`, `"۰۵۰۱۲۳۴۵۶۷"`, `"\u200e+966 50 123 4567\u200f"`, `"جوال: 0501234567"`, `"Mobile: (050) 123 4567"`, `"جوال: (٠٥٠) ١٢٣ ٤٥٦٧"`, `"جوّال: 0501234567"`, `"0501234567\u0085"`, `"\ufeff0501234567"`, `"\u00a0050\u2007123\u202f4567"` |
 | Partial, `phone.required` | `""`, `null` |
 | Partial, `phone.incomplete` | `"+"`, `"0"`, `"00"`, `"9"`, `"96"`, `"05"`, `"+966"`, `"00966"`, `"+9665"`, `"050123"` |
 | Invalid, `phone.country` | `"95"`, `"92"`, `"+44 7700 900123"`, `"+9675"`, `"+92 300 1234567"`, `"0092 300 1234567"` |
-| Invalid, `phone.not_mobile` | `"0112345678"`, `"+966 11 234 5678"`, `"00966112345678"`, `"8001244444"`, `"800 124 4444"`, `"920033360"`, `"9200 33360"`, `"966920033360"`, `"+966 9200 33360"` |
+| Invalid, `phone.not_mobile` | `"0112345678"`, `"+966 11 234 5678"`, `"00966112345678"`, `"8001244444"`, `"800 124 4444"`, `"921112345"`, `"922212345"`, `"997"`, `"920033360"`, `"9200 33360"`, `"966920033360"`, `"+966 9200 33360"` |
 | Invalid, `phone.too_long` | `"05012345678"` |
-| Invalid, `phone.format` | `"05o1234567"`, `"\u202e0501234567"`, `"\u202d0501234567"`, `"\u202eجوال: 0501234567"`, `"0501234567\u202c"` |
+| Invalid, `phone.format` | `"N/A"`, `"abc"`, `"05o1234567"`, `"\u202e0501234567"`, `"\u202d0501234567"`, `"\u202eجوال: 0501234567"`, `"0501234567\u202c"` |
 
 ### Email
 
-Trim; lower-case the domain; keep the local part as typed; validate with `z.email()`. The Arabic TLD
-`.السعودية` exists next to `.sa`; accept IDN domains only if your sender can deliver to them.
+Trim surrounding spaces and preserve the local part exactly. Use `z.email()` only for a common ASCII policy.
+For internationalized domains, validate the domain with an IDNA library and lowercase its ASCII form. Test `User@مثال.السعودية` and `User@xn--mgbh0fb.xn--mgberp4a5d4ar` as equivalent through UI, server, storage and sender. Default Zod validation can reject both. Confirm delivery to the actual address before marking it verified.
+Use a tested internationalized mailbox parser and an LTR text input with `inputmode="email"` if native validation blocks supported addresses. A non-ASCII local part separately requires SMTPUTF8 support. Explain unsupported cases without rewriting the mailbox.
 
 ### National Address (SPL)
 
+A map pin alone cannot satisfy the parcel requirement. For scope and unavailable lookups, follow [logistics](../../sectors/logistics.md#defaults).
+
 | # | Arabic label | English label | Stored | Pattern |
 |---|---|---|---|---|
-| 1 | العنوان المختصر | Short address | upper case, no space | `^[A-Z]{4}\d{4}$`, e.g. `RRRD2929` |
-| 2 | رقم المبنى | Building number | 4 digits | `^\d{4}$` |
+| 1 | العنوان المختصر | Short address | upper case, no space | `^[A-Z]{4}[0-9]{4}$`, e.g. `RRRD2929` |
+| 2 | رقم المبنى | Building number | 4 digits | `^[0-9]{4}$` |
 | 3 | اسم الشارع | Street | text as typed, with its script | up to 100 chars |
-| 4 | الرقم الإضافي | Additional number | 4 digits | `^\d{4}$` |
+| 4 | الرقم الإضافي | Additional number | 4 digits | `^[0-9]{4}$` |
 | 5 | الحي | District | SPL id, or text as typed | |
 | 6 | المدينة | City | city id | from a list |
-| 7 | الرمز البريدي | Postal code | 5 digits | `^\d{5}$` |
+| 7 | الرمز البريدي | Postal code | 5 digits | `^[0-9]{5}$` |
 
-- Short address: 4 letters (region, branch, division, a distinguishing letter) and the 4-digit
+- Short address: reject raw bidi overrides, normalize supported digits and remove shared whitespace before ASCII uppercasing (`RRRD ٢٩٢٩` → `RRRD2929`). Ask SPL to resolve an unfamiliar representation, never invent a transliteration (**inferred**). Standard form: 4 letters (region, branch, division, a distinguishing letter) and the 4-digit
   building number. The letter-to-region table is **not published**: store it normalized, without
   decoding it or cross-checking it against the city.
 - Postal code first digit → region (1 Riyadh … 8 Jazan) comes from Wikipedia citing older SPL pages,

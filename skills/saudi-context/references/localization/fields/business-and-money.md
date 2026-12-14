@@ -32,11 +32,11 @@ fields: `references/compliance/tax-einvoicing.md`.
 
 | Identifier | Shape | Check | Status |
 |---|---|---|---|
-| UNN | `^7\d{9}$` | none | Length 10 **inferred**; one MoC guide shows 9 digits: keep a relax option. |
-| Legacy CR | `^\d{10}$` | none | Prefix folklore (1010 Riyadh, 4030 Jeddah) unsourced: opaque digits only. Legacy validity **not publicly documented**. |
-| VAT | `^3\d{13}3$` | shape only | ZATCA BR-KSA-40 (seller), BR-KSA-44 (buyer). 11th digit `1` = VAT group. |
-| TIN | `^\d{10}$` | none | Separate from VAT number. |
-| Saudi IBAN | `SA` + 2 check + 2 bank + 18 account = 24 (`^SA\d{4}[A-Z0-9]{18}$`) | Recalculate ISO 13616 check digits (`02–98`) | SAMA examples `SA0380000000608010167519` and `SA3915000999103143430001` pass. `mod97=1` alone admits `00`/`01`/`99` aliases. |
+| UNN | `^7[0-9]{9}$` | none | Length 10 **inferred**; one MoC guide shows 9 digits: keep a relax option. |
+| Legacy CR | `^[0-9]{10}$` | none | Prefix folklore (1010 Riyadh, 4030 Jeddah) unsourced: opaque digits only. Legacy validity **not publicly documented**. |
+| VAT | `^3[0-9]{13}3$` | shape only | ZATCA BR-KSA-40 (seller), BR-KSA-44 (buyer). 11th digit `1` = VAT group. |
+| TIN | `^[0-9]{10}$` | none | Separate from VAT number. |
+| Saudi IBAN | `SA` + 2 check + 2 bank + 18 account = 24 (`^SA[0-9]{4}[A-Z0-9]{18}$`) | Recalculate ISO 13616 check digits (`02–98`) | SAMA examples `SA0380000000608010167519` and `SA3915000999103143430001` pass. `mod97=1` alone admits `00`/`01`/`99` aliases. |
 
 - **Commercial Register Law (3 Apr 2025):** one register per establishment, no branch registers,
   annual confirmation instead of renewal. SAMA Circular 106900951 adopts `7…` UNN as sole ID.

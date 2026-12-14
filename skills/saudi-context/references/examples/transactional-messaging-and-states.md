@@ -21,22 +21,24 @@ receipt, and core UI states (empty, offline, 404, Nafath-pending).
 
 ## WhatsApp templates (separate AR / EN sends)
 
-Send Arabic or English according to the user's locale rather than both in one message. Isolate
-dynamic LTR values (`{order_id}`, `{code}`, `{amount}`) at render time.
+Select one approved language variant per recipient. Isolate LTR values in rendered utility
+messages where supported. Keep the values passed to the provider unchanged.
 
 ### Authentication (OTP)
 
-- **Arabic [verify]:**
-  `رمز التحقق لتسجيل الدخول إلى مرساة: {code}. صالح لمدة 5 دقائق. لا تشاركه مع أحد.`
-- **English:**
-  `Your Marsa sign-in code is {code}. Valid for 5 minutes. Do not share it with anyone.`
-- **Payment OTP addition [verify]:**
-  `رمز تأكيد الدفع بمبلغ {amount} ر.س لدى مرساة: {code}. صالح لمدة 5 دقائق. لا تشاركه مع أحد.`
+For the [Twilio example](../language/communication-defaults.md#transactional-messaging), request
+one Arabic and one English authentication template. Enable the safety warning, set the expiry
+notice to match the server (e.g. 5 minutes), and choose the copy-code button with approved text.
+Check both previews and approval status. Send only the user's locale variant with the code
+as its variable. A pending template cannot be treated as live.
+
+For payment approval, put the merchant and amount on the provider's confirmation screen.
+For editable SMS copy, use the [SMS example](../language/communication-defaults.md#transactional-messaging).
 
 ### Utility (order confirmed + out for delivery)
 
 - **Order confirmed (AR) [verify]:**
-  `تأكّد طلبك رقم {order_id} بمبلغ {amount} ر.س. يمكنك متابعة حالة الطلب من التطبيق.`
+  `أكّدنا طلبك رقم {order_id} بمبلغ {amount} ر.س. يمكنك متابعة حالة الطلب من التطبيق.`
 - **Order confirmed (EN):**
   `Your order {order_id} for SAR {amount} is confirmed. Track status in the Marsa app.`
 - **Out for delivery (AR) [verify]:**
@@ -58,6 +60,8 @@ the English `dir="ltr"` block, and set the email subject in the user's primary l
 | Payment line | `وسيلة الدفع: البطاقة المنتهية بـ {last4}` | `Payment method: Card ending in {last4}` |
 | Tax note | `هذا الإيصال لإثبات الدفع وليس فاتورة ضريبية.` | `This receipt confirms payment and is not a tax invoice.` |
 | Support | `للمساعدة، تواصل مع خدمة العملاء: {support_url}` | `Need help? Contact support: {support_url}` |
+
+In HTML receipts use `<bdi dir="ltr">{order_id}</bdi>`, `<bdi dir="ltr">{last4}</bdi>` and `<bdi dir="ltr">{support_url}</bdi>` for Latin identifiers and URLs. Test copied text in both directions using the [email guide](../localization/arabic-documents-and-email.md).
 
 ## UI states (plain MSA)
 

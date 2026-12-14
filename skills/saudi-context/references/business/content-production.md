@@ -18,7 +18,7 @@ Social posts, short video, creator content and visual assets: scripts, briefs, s
 |---|---|
 | Brand launch / campaign video | Script template below; hero cut + 6–15 s cut-downs; captions; sound-off version |
 | Creator / influencer campaign | Creator brief below; check Mawthooq licence and audience geography; agree usage rights and approval rounds |
-| Ramadan, Eid, National/Founding Day | Calendar lead times below; seasonal copy (`references/language/copywriting.md`); official identity for national days |
+| Ramadan, Eid, National/Founding Day | Calendar lead times below; seasonal copy (`references/language/copywriting-formulas.md`); official identity for national days |
 | Store/marketplace product photos | White-background packshots + Saudi in-context shots; Arabic overlays RTL (`references/localization/arabic-ui.md`) |
 | Public comments and complaints | Community playbook below; move details to DM/WhatsApp |
 | AI images, voice or video | AI rules below; human review for dialect, faces/hands, text in images |

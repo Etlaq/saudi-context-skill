@@ -28,3 +28,7 @@ Verification record: [verification-2026-10-24](https://github.com/Etlaq/saudi-co
 - Historical electricity target, SPA (checked 26 Oct 2026): https://www.spa.gov.sa/2181891 (no readable page text)
 
 - Future Minerals Forum dates and venue, [organiser’s 2027 event brochure](https://www.futuremineralsforum.com/media/bvojkjae/fmf27_official_event_brochure.pdf). **Verify** with the organiser before booking.
+
+## 14 December 2026 review
+
+- [Vision 2030 KPI dashboard](https://www.vision2030.gov.sa/en/explore/key-performance-indicator) and [2025 executive summary, p. 16](https://www.vision2030.gov.sa/media/vcjnuhsn/vision2030_annual_report_2025-executive_summary_en.pdf#page=16). Check the precise reporting year and KPI owner. The bidder figures in the example are invented and carry no official weight.

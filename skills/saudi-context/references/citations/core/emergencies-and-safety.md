@@ -3,7 +3,7 @@
 Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
 
 Citations for `references/core/emergencies-and-safety.md`. Open only to verify or cite a claim.
-Access attempts on 26 Nov 2026. Claim register: `research/notes/emergencies-and-safety/claims.md`.
+Access attempts on 26 Nov 2026. Claim register: (repository only, `research/notes/emergencies-and-safety/claims.md`).
 
 ## Reached and read
 
@@ -44,3 +44,7 @@ Heat illness signs and first aid, flood and dust-storm behaviour, child and pet 
 call-script structure. Not tied to a fetched Saudi source.
 - SPA reported four operating 911 regions on 22 Nov 2026. **Verify** regional coverage before release: https://www.spa.gov.sa/en/N2733787 (no readable page text)
 - MOH first aid: [heat exhaustion](https://www.moh.gov.sa/en/healthawareness/educationalcontent/firstaid/pages/012.aspx) and [heat stroke](https://www.moh.gov.sa/en/healthawareness/educationalcontent/firstaid/pages/022.aspx). HRSD confirms [1919 domestic violence reports](https://www.hrsd.gov.sa/ministry/about-ministry/about-us/ministry-sectors/767581).
+
+## Review on 14 December 2026
+
+[Border Guard marine safety notice via SPA, 13 Dec 2026](https://www.spa.gov.sa/N2750223) specifies 911 in Makkah, Madinah and the Eastern Region and 994 elsewhere for marine emergencies. General 911 coverage is a separate question.

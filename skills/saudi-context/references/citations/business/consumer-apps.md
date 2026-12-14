@@ -18,3 +18,5 @@ Check each app's own website and its Saudi App Store or Google Play listing; for
 - Jadarat, HRDF: https://www.hrdf.org.sa/products-and-services/programs/individuals/other/jadarat/ (HTTP 403)
 - Freelance platform, HRSD: https://www.freelance.sa/
 - SAMA licensed entities: https://www.sama.gov.sa/en-US/Supervision/LicenseEntities/Pages/default.aspx; sandbox fintechs: https://www.sama.gov.sa/en-US/Supervision/SandBox/Pages/Permitted-Fintechs.aspx
+
+[Riyadh Air travel advisories](https://www.riyadhair.com/en/travel-update), checked 14 Dec 2026. The airline lists different schedules by destination and marks dates subject to change.
