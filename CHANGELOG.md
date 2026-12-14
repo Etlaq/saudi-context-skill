@@ -4,6 +4,8 @@ One entry per change set, newest first. Several agents (Claude, Codex, GPT) work
 
 ## 2026-12-14
 
+- Simplified the [README](README.md) with installation steps, prompts in Arabic and English, and a compact guide directory.
+
 - [Rechecked public links and legal updates](research/reports/link-check-2026-12-14.md) with five OpenCode GLM-5.4 reviewers. Updated procurement, legal practice, commercial records, complaint deadlines, reserve permits and service routes. Repaired citations, recorded access gaps and added five scenarios.
 
 - Applied the [Codex CLI Astra 6.3 audit](research/reports/astra-audit-2026-12-14.md). Corrected flight remedies, tracked the commercial-law transition, prevented unsafe phone matching and duplicate fulfilment, clarified Arabic email and phone input, and separated signup choices. Added [eight scenarios and verification results](research/reports/astra-review-2026-12-14.md).
