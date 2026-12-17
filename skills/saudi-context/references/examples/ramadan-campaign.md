@@ -1,8 +1,8 @@
 # Example: Ramadan campaign for a food-delivery app
 
-Ramadan 1448 (2027) food-delivery campaign: brief, 20-second video script, captions, creator brief, posting calendar, push and SMS.
+This Ramadan 1448 (2027) campaign pairs a 20-second video and captions with a creator brief, posting calendar, push notifications and SMS.
 
-> **Pattern: adapt, don't copy.** The brand «زادنا» (Zadna) is invented; check any real name for trademarks. Lines show register and structure, not finished copy. Every number marked `[fill]` comes from the brand's own data or is deleted; dates are **provisional** until the official announcement.
+> «زادنا» (Zadna) is fictional. Check any real name for trademarks. Adapt the sample lines to your brand's voice. Replace every `[fill]` with the brand's own data or delete the number. Dates are **provisional** until the official announcement.
 
 **Rules applied**
 - Register, CTAs, seasonal lines, SMS length: [../language/copywriting.md](../language/copywriting.md), [../language/copywriting-formulas.md](../language/copywriting-formulas.md)
@@ -16,7 +16,11 @@ Ramadan 1448 (2027) food-delivery campaign: brief, 20-second video script, capti
 
 ## Brief
 
-Zadna delivers restaurant food in Riyadh, Jeddah and Dammam. For Ramadan 1448 (≈ Mon 8 Feb – Mon 8 Mar 2027, Eid al-Fitr ≈ Tue 9 Mar; Umm al-Qura estimate, **provisional**) it wants more iftar and suhoor orders from families aged 25–45, nationally, in neutral Saudi spoken Arabic. The idea: *the host's table is ready before the adhan, without the drive.* The offer is free delivery on iftar and suhoor orders over 60 ر.س (VAT-inclusive) from 1 to 7 Ramadan; it needs an MoC promotion licence before any announcement, with the licence code on the offer page (**verify**). Creators hold a Mawthooq licence and label posts «إعلان». Creative never shows anyone eating or drinking during fasting hours; the table is set, nobody eats. CSR element: a meal-donation button routed to a licensed platform such as Ehsan (`references/business/marketing.md`).
+Zadna delivers restaurant food in Riyadh, Jeddah and Dammam. Its national campaign aims to increase iftar and suhoor orders from families in the 25–45 age group. Use neutral Saudi spoken Arabic to show how the host can have the table ready before the adhan without driving to pick up dinner.
+
+Umm al-Qura dates for Ramadan 1448 are **provisional** (≈ Mon 8 Feb – Mon 8 Mar 2027, Eid al-Fitr ≈ Tue 9 Mar). From 1 to 7 Ramadan, offer free delivery on iftar and suhoor orders over 60 ر.س (VAT-inclusive). Get an MoC promotion licence before any announcement and show the licence code on the offer page (**verify**).
+
+Creators hold a Mawthooq licence and label posts «إعلان». Show the set table, but never show anyone eating or drinking during fasting hours. Link the meal-donation button to a licensed platform such as Ehsan (`references/business/marketing.md`).
 
 ## 20 s script (Snap / TikTok, 9:16, sound-on)
 
@@ -95,8 +99,8 @@ Pushes 1–2 avoid the 15 minutes either side of iftar and the morning quiet hou
 ```
 69 characters, one UCS-2 segment. Brand first; price VAT-inclusive; opt-out wording and keyword come from the SMS provider (**verify**); send outside promotional quiet hours (Ramadan hours differ, **verify** with CST/provider).
 
-## Slop and register pass
+## Wording and native review
 
 - Searched for «يتم»، «بشكل»، «قم بـ»، «الخاص بك»: none. No triads by template; benefits are the facts.
 - Dialect check: «نص»، «وش»، «لين»، «الحين»، «علينا» are neutral Saudi spoken; no «عايز»، «بدّي»، «حضرتك».
-- Still needs a native Saudi copywriter: every [verify] line, and the captions as burned in.
+- Ask a native Saudi copywriter to review every [verify] line and the captions as they appear on screen.

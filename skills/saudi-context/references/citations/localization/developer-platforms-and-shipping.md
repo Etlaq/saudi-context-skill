@@ -1,9 +1,8 @@
 # Sources: Developer platforms, shipping and SaaS
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/developer-platforms-and-shipping.md`. Open only to verify
-or cite a claim. Checked 13 Nov 2026 unless noted.
+Open these sources only to verify or cite a claim in `references/localization/developer-platforms-and-shipping.md`. Checked 13 Nov 2026 unless noted.
 
 - ZATCA SDK download page (details in `references/compliance/tax-einvoicing.md`): https://zatca.gov.sa/en/E-Invoicing/SystemsDevelopers/ComplianceEnablementToolbox/Pages/DownloadSDK.aspx
 - SPL e-commerce services: https://splonline.com.sa/en/e-commerce-services ; partner guide (SPL issues credentials): https://wiki.partners.splonline.com.sa/lo/getting-started-with-lis-apis

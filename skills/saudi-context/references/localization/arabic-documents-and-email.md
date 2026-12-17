@@ -1,6 +1,6 @@
 # Arabic documents, PDFs, email and OG cards
 
-Rendering Arabic and bilingual PDFs, Word/PowerPoint files, HTML emails and Open Graph (OG) social cards without detached letters, reversed numbers or broken tables. UI typography: `references/localization/arabic-typography.md`; web RTL: `references/localization/arabic-ui.md`.
+Check Arabic and bilingual documents, emails and Open Graph (OG) cards for detached letters, reversed numbers and broken tables. For the web see [typography](arabic-typography.md) and [Arabic UI](arabic-ui.md).
 
 ## Defaults
 
@@ -27,7 +27,7 @@ Rendering Arabic and bilingual PDFs, Word/PowerPoint files, HTML emails and Open
 
 - **Chromium / Playwright:** uses HarfBuzz and full CSS Grid/Flexbox/logical properties; reliable for mixed Arabic-English tables, `<bdi dir="ltr">` and `@page` print CSS (**inferred**).
 - **WeasyPrint:** depends on Pango (`>= 1.44.0`), HarfBuzz (`libharfbuzz.so.0`), Fontconfig and `fontTools` (**verified fact**, v70.0 docs). In minimal containers (e.g. Alpine), missing Pango/HarfBuzz or Arabic fonts causes detached letters. Avoid `text-align: justify` with inline `<span>` tags in RTL, which can collapse text or strip ligatures (**secondary-only**).
-- **ReportLab 4.4.0** introduced experimental shaping and RTL (provider documentation). Check installed version, shaping options and fonts. Use logical text when shaping is enabled. In legacy unshaped pipelines, wrap each line before visual reordering (**secondary-only**).
+- **ReportLab 4.4.0** introduced experimental shaping and RTL (provider documentation). Check the installed version, shaping options and fonts. Pass logical text when the engine handles shaping. In legacy unshaped pipelines, wrap each line before visual reordering (**secondary-only**).
 - **Inferred QA:** compare copied account numbers and extracted invoice totals with the source, check screen-reader order and inspect joins in a rendered preview. PDF/A validation alone cannot show that a copied number is correct.
 - **Word (`.docx`) and PowerPoint (`.pptx`):** have full bidi/shaping engines and expect **raw logical-order Unicode** (**secondary-only**). `python-docx` and `python-pptx` omit OOXML RTL flags by default; without `w:bidi`, `w:rtl`, `w:bidiVisual`, complex-script font/size slots (`w:cs`, `w:bCs`, `w:szCs`), or PowerPoint `rtl="1"` and per-run `lang`, Arabic renders left-aligned, unbolded or mis-ordered with Latin tokens.
 

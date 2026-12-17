@@ -1,11 +1,11 @@
 # Tax and e-invoicing (ZATCA)
 
-Invoice types, invoice fields, Phase 2 planning. VAT-number format: `references/localization/fields/business-and-money.md`.
+Choose the invoice type, collect the required fields and plan for Phase 2. For the VAT-number format, see `references/localization/fields/business-and-money.md`.
 
 ## Defaults
 
 - ZATCA is the Zakat, Tax and Customs Authority (هيئة الزكاة والضريبة والجمارك). The e-invoicing program is Fatoora (الفوترة الإلكترونية).
-- The standard VAT rate is 15% since 1 July 2020 (5% from 1 January 2018 to 30 June 2020). Configure the rate with an effective date; never hard-code `0.15` in components.
+- The standard VAT rate has been 15% since 1 July 2020 (5% from 1 January 2018 to 30 June 2020). Configure the rate with an effective date; never hard-code `0.15` in components.
 - **Prices shown to consumers include VAT.** Invoices break out the VAT amount.
 - E-invoicing binds resident taxable persons and customers or third parties issuing tax invoices for them. Non-resident taxable persons need not issue e-invoices or e-notes (E-Invoicing Detailed Guideline, 3.1). Below-threshold, unregistered sellers issue no tax invoice. The rules below assume a resident, VAT-registered seller.
 - Generate invoices in a compliant electronic system (Phase 1). Word, Excel, editable PDF and handwritten invoices don't qualify.
@@ -47,7 +47,7 @@ Invoice types, invoice fields, Phase 2 planning. VAT-number format: `references/
 ### Payment succeeded but the invoice response is missing
 
 - Separate payment from clearance or reporting. On timeout check the provider record and submission ID before retrying. Preserve the original transaction and audit trail. Never charge again to regenerate an invoice (**inferred**).
-- For a failure preventing generation or integration, notify ZATCA via its prescribed channel (**verify** current incident procedure). After recovery reconcile affected transactions and clear standard or report simplified invoices in compliant XML as applicable. A rejected submission needs diagnosis and correction. Never mark a timeout as clearance.
+- For a failure preventing generation or integration, notify ZATCA via its prescribed channel (**verify** current incident procedure). After recovery, reconcile the affected transactions. Use compliant XML to clear standard invoices or report simplified ones, as applicable. A rejected submission needs diagnosis and correction. Never mark a timeout as clearance.
 
 ### Invoice content
 

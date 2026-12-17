@@ -1,8 +1,8 @@
 # Sources: Islam in practice
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/islam-in-practice.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/islam-in-practice.md`.
 
 Rulings: the General Presidency of Scholarly Research and Ifta. Laws: Bureau of Experts and the Umm al-Qura gazette (`references/core/sources.md`). Finance terms: AAOIFI and SAMA.
 

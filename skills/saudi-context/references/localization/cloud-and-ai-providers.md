@@ -24,7 +24,7 @@ class structure and SAMA cloud rules stay **verify** against current text.
    MOH/NHIC hosting rule was not confirmed (**unverified**). Ask client compliance.
 5. **Unregulated B2C/B2B: foreign regions allowed with a PDPL transfer route**
    (`references/compliance/data-protection.md`).
-6. **Region exists ≠ service available ≠ model processed in-region.** Verify live region, model
+6. **Check the region, service and processing location separately.** Verify live region, model
    availability, and contractual commitment on processing, logs and support access.
 7. **Never promise "in-Kingdom AI" from a provider name or announcement.** Get model, region,
    abuse-monitoring, logs and support access in writing.
@@ -59,7 +59,7 @@ feature sends personal or classified data to a model API.
   private sector (excl. finance). CST's page lists 3 classes + Qualifying guide.
 - **Count:** CST 15 Nov 2023 release listed 30 providers, 17 in Class C (incl. Google Cloud, SAP,
   Oracle, Alibaba, Cloud4C, Huawei; classes of the other 5 not stated). Provider list failed to
-  render 13 Nov 2026: request the provider's CST certificate (class, entity, DCs, expiry).
+  render on 13 Nov 2026. Request the provider’s CST certificate and check its class, entity, data centres and expiry.
 
 ### Sector rules that drive hosting
 

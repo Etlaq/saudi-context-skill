@@ -1,8 +1,8 @@
 # Sources: Government directory
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/government-directory.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/government-directory.md`.
 
 Re-check against each body's own site, SPA and Umm al-Qura.
 

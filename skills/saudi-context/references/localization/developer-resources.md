@@ -2,7 +2,7 @@
 
 Vendor docs, APIs, libraries, datasets and test-data rules. Tools and MCP servers:
 `references/core/tools.md`; launch checklist: `references/localization/digital-product-launch.md`;
-field rules: `references/localization/forms-and-fields.md` (`fields/`); RTL:
+field rules: `references/localization/forms-and-fields.md`; RTL:
 `references/localization/arabic-ui.md`.
 
 Sub-guides: [platforms, shipping and SaaS](developer-platforms-and-shipping.md) (carriers,
@@ -81,8 +81,9 @@ opt-in rules are in `references/localization/digital-product-launch.md`.
 - Google Maps Platform coverage for Saudi Arabia (`developers.google.com/maps/coverage`, checked 13
   Nov 2026, **verify**): tiles, geocoding, traffic, driving and walking listed; JS 3D, biking and
   speed limits are not.
-- Geocoding (`requests-geocoding`): `language=ar` sets result language, `region=sa` only biases,
-  `components=country:SA` restricts. Test Arabic address quality in both scripts before relying.
+- Geocoding (`requests-geocoding`): `language=ar` sets the result language. To favour Saudi
+  results use `region=sa`. To restrict results to Saudi Arabia use `components=country:SA`.
+  Test addresses in both scripts.
 - Geocode free text as a suggestion only; confirm with a map pin. Store pin, structured National
   Address and typed text separately (**inferred**). Search folding:
   `references/localization/search-and-discovery.md`.
@@ -94,7 +95,7 @@ opt-in rules are in `references/localization/digital-product-launch.md`.
 
 Do not rely on `libphonenumber` metadata alone over the CST plan. Its SA mobile pattern (v9.0.44,
 checked 27 Nov 2026) is `579[0-8]\d{5}|5(?:[013-689]\d|7[0-8])\d{6}`, rejecting `052` and
-`05799…`. The owner rule is `5` + 8 digits (`references/localization/fields/contact-and-address.md`). Pin the library
+`05799…`. Use `5` + 8 digits for a Saudi mobile after removing the prefix (`references/localization/fields/contact-and-address.md`). Pin the library
 version and update on allocation changes.
 
 ## Sources

@@ -7,7 +7,7 @@ The General Authority for Media Regulation (GAMR, الهيئة العامة لت
 ## Defaults
 
 - Match the activity to GAMR's activity-specific media licences (الرخص الإعلامية), audiovisual production services, and film and game clearance. Neither a CR nor a social-media account replaces the media activity licence (**verify**).
-- GAMR registers audio and video podcast channels and programmes (تسجيل قنوات وبرامج البودكاست الصوتية والمرئية); podcasts are regulated and are not exempt from registration. Registration differs from the Mawthooq advertising licence.
+- Audio and video podcast channels and programmes require registration with GAMR (تسجيل قنوات وبرامج البودكاست الصوتية والمرئية). Registration does not replace the Mawthooq advertising licence.
 - Check separate permissions for cinematic shoots, public-place commercial or media shoots, government sites, private property and aerial filming.
 - Saudi film and game releases need GAMR clearance and Saudi age classification.
 - Start from the specific service on gmedia.gov.sa. On 14 Dec 2026 the podcast listing linked to a portal that did not resolve. Check with GAMR if the application link fails. A service listing does not establish successful registration. See [advertising licences](../business/marketing-channels-and-compliance.md) separately.
@@ -26,7 +26,7 @@ The General Authority for Media Regulation (GAMR, الهيئة العامة لت
 | Film release or distribution | GAMR film content clearance and age classification (**verify**) | Is there evidence of distribution rights? |
 | Video game release | GAMR age classification for games (**verify**) | Has the game been submitted for Saudi classification? |
 
-Ask whether the content mixes editorial and paid promotion, or whether filming covers several locations. Permits differ in each case.
+To identify the permits needed in each case, ask whether the content combines editorial work and paid promotion and whether the crew will film at several locations.
 
 ## Core knowledge
 
@@ -34,7 +34,7 @@ Ask whether the content mixes editorial and paid promotion, or whether filming c
 - E'lam registers audio and video podcast channels and programmes by natural or legal persons, released as unscheduled episodes on specialist or social platforms (service title confirmed; scope and route **verify**). Fees and documents remain **unverified**.
 
 ### Filming permits
-- Abdea's cinematic-shooting no-objection certificate (شهادة عدم ممانعة للتصوير السينمائي) asks for the screenplay, the crew and their nationalities, the shooting schedule and a valid CR (**verify**).
+- To apply for Abdea’s no-objection certificate for a cinematic shoot (شهادة عدم ممانعة للتصوير السينمائي), provide the screenplay, crew list with nationalities, shooting schedule and a valid CR (**verify**).
 - GAMR separately lists a no-objection certificate for filming permits (شهادة عدم ممانعة لتصريح تصوير) for media and commercial shoots in public places by licensed audiovisual producers (service title confirmed; scope **verify**).
 - Film Saudi (film.sa) publishes a filming FAQ; read it alongside the two certificates above (**verify** current scope).
 

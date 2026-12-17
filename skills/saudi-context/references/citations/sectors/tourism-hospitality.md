@@ -1,8 +1,8 @@
 # Sources: Sector playbook: Tourism and hospitality
 
-Citations for `references/sectors/tourism-hospitality.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/sectors/tourism-hospitality.md`.
 
-Verify licensing and fees on the Ministry of Tourism (mt.gov.sa, TLG portal; the regulations are CDN PDFs), Umrah and Hajj rules on haj.gov.sa and nusuk.sa, visas on visa.visitsaudi.com, quotas on HRSD.
+Check licences and fees with the Ministry of Tourism (mt.gov.sa, TLG portal). The regulations are PDFs hosted on a CDN. Check Umrah and Hajj rules on haj.gov.sa and nusuk.sa, visas on visa.visitsaudi.com and quotas with HRSD.
 
 - MT, Regulations for Private Tourist Accommodation Facility (EN V012): https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Private-Hospitality-Facility-Regulations-En-V012.pdf
 - MT, Tourism Accommodation Facility Regulations services guide (EN V015): https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/services-directory/Hospitality-Facilities-Regulations-service-directory-En-V015.pdf

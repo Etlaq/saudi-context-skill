@@ -1,11 +1,11 @@
 # Sources: Scams and fraud (victim response)
 
-Citations for `references/compliance/scams-and-fraud.md`. Open only to verify or cite a claim.
-Full claim register: (repository only, `research/notes/scams-and-fraud/claims.md`). Accessed 2026-11-26.
+Open these sources only to verify or cite a claim in `references/compliance/scams-and-fraud.md`.
+Full claim register available only in the repository at `research/notes/scams-and-fraud/claims.md`. Accessed 2026-11-26.
 
 ## Access log (primary pages unreachable)
 
-Official pages were probed on 2026-11-26 and could not be read:
+The following official pages were unreadable on 2026-11-26.
 - `my.gov.sa` cybercrime service (`s5106`): HTTP 403.
 - `absher.sa`: HTTP 403.
 - `laws.boe.gov.sa` (Anti-Cyber Crime Law): HTTP 000 / timeout.

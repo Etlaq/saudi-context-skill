@@ -1,7 +1,6 @@
 # Sources: Outdoors: desert camping and beaches
 
-Citations for `references/core/outdoors-desert-and-beaches.md`. Open only to verify or cite a
-claim. Access attempts on 27 Nov 2026. Research notes:
+Open these sources only to verify or cite a claim in `references/core/outdoors-desert-and-beaches.md`. Access attempts on 27 Nov 2026. Research notes:
 (repository only, `research/notes/desert-camping-outdoor-2026-11-27.md`) and
 (repository only, `research/notes/beaches-corniches-coastal-2026-11-27.md`).
 
@@ -38,3 +37,5 @@ claim. Access attempts on 27 Nov 2026. Research notes:
 ## Review on 14 December 2026
 
 See the [Border Guard marine emergency source](emergencies-and-safety.md) for the official regional 994 / 911 instructions. The separate beach rules above retain their existing labels.
+
+17 Dec 2026. The [NCVC camping guide, p. 13](https://ncvc.gov.sa/ar/Documents/camping2025/CampingCaravanGuide2025.pdf#page=13) documents the permit channel. **Verify** the current season and site separately.

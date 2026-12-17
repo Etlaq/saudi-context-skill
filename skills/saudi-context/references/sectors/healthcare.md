@@ -4,7 +4,7 @@ Regulators, providers and licences for clinics, hospitals, telehealth and health
 
 ## Defaults
 
-- MOH licenses health facilities and telecare. SFDA regulates medical devices, including software that is a medical device (SaMD). The Insurance Authority regulates health insurance. One product can touch all three.
+- MOH licenses health facilities and telecare. SFDA regulates medical devices, including software that is a medical device (SaMD). The Insurance Authority regulates health insurance. All three regulators may cover the same product.
 - No private health institution opens without an MOH licence («لا يجوز افتتاح مؤسسة صحية خاصة»). A CR, software registration, app-store listing or cloud contract does not replace it. Institution licences run five years and are renewable (**verify** on the current law and annexes, with a check date).
 - Check practitioner registration and classification by the Saudi Commission for Health Specialties (SCFHS, الهيئة السعودية للتخصصات الصحية) separately from the facility licence.
 - Telehealth needs a licensed Saudi health institution with licensed practitioners (MOH telecare annex 30).
@@ -24,13 +24,13 @@ Regulators, providers and licences for clinics, hospitals, telehealth and health
 | Health insurance product | Insurance Authority (`references/core/sources.md`) | Is the product insurance, or a discount or membership scheme? |
 | Selling to public hospitals | The buyer may be a Health Holding cluster rather than MOH (**inferred**); tender route in `references/business/b2b-b2g-sales.md` | Has the target hospital moved into a cluster? |
 
-Ask which licensed institution and practitioners provide care, and what the app is for. The answers decide licensing, copy and launch.
+Before choosing a licence, drafting copy or planning a launch, ask what the app does and which licensed institution and practitioners provide care.
 
 ## Core knowledge
 
 ### MOH and Health Holding
 - State-owned Health Holding (الصحة القابضة) runs 20 geographic health clusters (تجمعات صحية) that deliver integrated prevention and treatment.
-- Check each hospital's legal transfer separately; the 20-cluster map does not confirm completion (**unverified** per hospital).
+- Check each hospital’s legal transfer separately. The 20-cluster map does not confirm whether a particular hospital has transferred (**unverified** per hospital).
 
 ### Facility and practitioner licensing
 - MOH's consolidated private health institutions law and regulations PDF dates to 2019. This is its publication date, not the law's commencement.

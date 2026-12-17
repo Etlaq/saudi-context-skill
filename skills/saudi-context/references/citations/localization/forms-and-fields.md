@@ -1,8 +1,8 @@
 # Sources: Forms and fields
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/forms-and-fields.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/forms-and-fields.md`.
 
 Confirm any newly published format with the issuer; until then the "**not publicly documented**" list stands.
 

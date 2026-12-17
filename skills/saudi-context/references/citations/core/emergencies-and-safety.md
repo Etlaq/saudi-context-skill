@@ -1,8 +1,8 @@
 # Sources: Emergencies and safety
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/emergencies-and-safety.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/emergencies-and-safety.md`.
 Access attempts on 26 Nov 2026. Claim register: (repository only, `research/notes/emergencies-and-safety/claims.md`).
 
 ## Reached and read

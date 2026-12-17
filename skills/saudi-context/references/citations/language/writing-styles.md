@@ -1,10 +1,10 @@
 # Sources: Writing styles
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/writing-styles.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/writing-styles.md`.
 
-Evidence status, retrieved 2026-11-26: the style claims come from search-tool summaries, not from pages fetched and read. Every historical and genre claim is **secondary-only** until checked against the primary work below. Arabic sample lines are **[verify]**. Research record: [writing-styles-taxonomy](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/writing-styles-taxonomy-2026-11-26.md) (HTTP 404).
+The style claims come from search summaries retrieved on 2026-11-26. The underlying pages were not read. Every historical and genre claim remains **secondary-only** until checked against the primary work below. Arabic sample lines are **[verify]**. The [writing-styles-taxonomy research record](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/writing-styles-taxonomy-2026-11-26.md) returned HTTP 404.
 
 ## Primary works to check against (not yet read)
 
@@ -13,6 +13,8 @@ Evidence status, retrieved 2026-11-26: the style claims come from search-tool su
 - Ikhwāniyyāt as a peer-to-peer letter and verse genre (Mashriq origin, prominent in al-Andalus): confirm in a scholarly survey. **secondary-only**
 - Aref Hijjawi, *al-Lugha al-ʿĀliya*, and Al Jazeera Media Institute style guides: broadcast and news Arabic. Claim: concise, grammatical, speakable text. **secondary-only**. Fetched evidence on «تم» chains is in [arabic-unslop](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/arabic-unslop-2026-11-26.md) (reader returned no page).
 - *ammā baʿd* as the hinge between opening formulas and the matter of a letter: confirm in a chancery or rhetoric reference. **secondary-only**
+
+The advice on explaining a formal error is **inferred** from the [UI wording guide](../../localization/arabic-ui.md#labels-and-messages).
 
 ## Borrowed styles
 
@@ -39,3 +41,7 @@ Evidence status, retrieved 2026-11-26: the style claims come from search-tool su
 - Bidi behaviour of «الـ» plus a Latin noun and of the final stop next to Latin text: seen in one screenshot only; test per client. **inferred**
 - Subject-line truncation length (30 to 40 characters): **inferred**.
 - LLM failure modes outside the tells in `references/language/arabic-slop.md`: **inferred** from general practice.
+
+For product button wording use the [interface guide](../../localization/arabic-ui.md#labels-and-messages). Its convention is a **product default**. The historical evidence above does not prescribe button grammar.
+
+17 Dec 2026. For the distinction between a known failure and missing confirmation, see [pending results](../../localization/arabic-ui.md#pending-results-and-language-changes). The editing advice is **inferred**.

@@ -12,7 +12,7 @@ Phone, email, National Address. Rendering LTR values in Arabic:
 - **Validate a mobile as `5` + 8 digits** after stripping the country code and trunk `0`. Leave
   operator prefixes out of validation: numbers are portable and allocations change.
 - **Display LTR**: `050 123 4567` locally, `+966 50 123 4567` internationally.
-- **Accept only mobiles for anything that receives SMS or OTP**; landlines only where fit.
+- **Require a mobile number for SMS or OTP.** For other uses, accept landlines where appropriate.
 - **Collect the National Address as SPL components**, with the additional number as its own «الرقم
   الإضافي» field, separate from "address line 2" or "apartment". Store city (and district, when
   picked from SPL's list) as ids.
@@ -24,8 +24,8 @@ Phone, email, National Address. Rendering LTR values in Arabic:
 
 ## Decision guide
 
-- The app can call SPL from a backend (API key on the server): let the user enter the short address
-  and fill the rest in both languages. Otherwise collect the components.
+- If the backend can call SPL, keep the API key on the server. Ask for the short address and
+  fill the other fields in both languages. Otherwise collect the components.
 - Full city and district coverage needed: the city list in `references/localization/fields/lists.md`
   is a curated starter; fetch SPL's city and district lookups in both languages at build time with
   your own key and freeze them.

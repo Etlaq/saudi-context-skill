@@ -1,10 +1,12 @@
 # Sources: Transcreation, brand voice and terminology
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/transcreation.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/transcreation.md`.
 
-Re-check the CLDR plural chart after runtime or CLDR upgrades and your i18n library's ICU support (formatjs, ICU4J, ICU4C differ on `#` formatting and `=0`). Termbase rows are **de facto** Saudi product usage (except invoice and VAT rows, which follow `references/compliance/tax-einvoicing.md`), not an official glossary; confirm against the client's live product and a native reviewer.
+After upgrading your runtime or CLDR, re-check the CLDR plural chart and your library's ICU support. formatjs, ICU4J and ICU4C differ in how they handle `#` and `=0`.
+
+The termbase reflects **de facto** Saudi product usage. It has no official status. Invoice and VAT terms follow `references/compliance/tax-einvoicing.md`. Check the terms against the client's live product and ask a native speaker to review them.
 
 - CLDR language plural rules (Arabic): https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html
 - ICU User Guide, Formatting Messages: https://unicode-org.github.io/icu/userguide/format_parse/messages/
@@ -18,3 +20,11 @@ Re-check the CLDR plural chart after runtime or CLDR upgrades and your i18n libr
 ## 14 December 2026 review
 
 - The bilingual comparison checklist and June cutoff example are **inferred** editorial checks. The approved offer terms and governing language control. ISO 17100 does not establish this specific test.
+
+The short back-gloss and native review marker for a tagline are **inferred** editorial checks. They distinguish the proposed meaning from the source wording.
+
+17 Dec 2026. The distinction between a sales offer and other writing purposes is **inferred**. See [copywriting](../../language/copywriting.md).
+
+17 Dec 2026. The invented subscription example is **inferred** and awaits native review **[verify]**. For unresolved payments use [payment wording](../../language/copywriting-formulas.md#errors-payment-status-and-prompts).
+
+17 Dec 2026. Splitting the retry button from the schedule message is an **inferred** interaction choice. Arabic drafts await review **[verify]**.

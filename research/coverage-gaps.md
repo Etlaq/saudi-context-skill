@@ -2,6 +2,38 @@
 
 Maintainers only. What the skill does not yet cover well, what was written without live confirmation, and where to verify it. Updated 26 Oct 2026: the time-sensitive dates and every backlog area below were checked or attempted. Verification remains partial. See `reports/verification-2026-10-26.md` for changes, current items and source-access failures; earlier evidence remains in `reports/verification-2026-10-24.md`, `reports/currency-review-2026-10-25.md` and `reports/Arabic LLM landscape October 2026.md`.
 
+## 17 December 2026 source review
+
+See the [monthly record](reports/source-review-2026-12-17.md) and [guide-by-guide checks](reports/source-review-2026-12-17.csv).
+Check the unresolved items against the responsible publisher before relying on them.
+Prioritize documents that need a current authoritative text, including personal status deadlines,
+outdoor permit rules, commerce disclosures, campaign permissions and platform requirements.
+A successful download can still contain a shell, outdated version or incomplete table.
+The official letter examples do not establish one closing for every rank. Verify titles for the recipient. Locate the full SERA District Cooling Supply Code. The prior file returned HTTP 404 and the compliance guidelines have a narrower scope. The Etlaq product-research specification remains private. The public example can be tested
+for internal consistency, but we could not compare it to that private document.
+
+## 17 December 2026 design follow-up
+
+The font inspector returned unusual internal names for Yaqoot and Newart. Keep the raw
+strings in the [measurements](reports/arabic-web-design-2026-12-17.csv). Check the
+foundry’s naming and the exact font version before using a label to identify a file.
+The browser tests did not establish how a Saudi Arabic screen reader announces the
+riyal sign, a signed percentage or a mixed Arabic and Latin price. Listen on real devices.
+
+The [follow-up trials](reports/design-follow-up-2026-12-17.md) kept the buyer open. A creative draft still invented a material origin and a speaker’s topic. Compare the final Arabic lines separately with the brief and actual recording.
+
+The [design skill comparison](reports/design-skill-comparison-2026-12-17.md) evaluates written
+proposals. A useful follow-up would build the same briefs, review the rendered alternatives
+blind with Saudi readers and compare whether they can finish the task and recall the work.
+The external skills are pinned to reviewed revisions. Recheck substantive changes before
+describing them as recent in a future review.
+
+The [Arabic website study](reports/arabic-web-design-2026-12-17.md) measured selected pages in Chromium.
+The [desktop zoom and accessibility tests](reports/arabic-accessibility-2026-12-17.md) include WebKitGTK. Check Arabic speech, text scaling, native player insets, mobile Safari and slow networks on physical devices.
+Compare task success and visual preferences with users before adopting a pattern as a market default.
+The [Thmanyah licence](https://font.thmanyah.com/licenses) was readable. Specific packaging methods
+need confirmation. Mnzil’s website studio and the terms of its font agreement remain unknown.
+
 ## 14 December 2026 follow-up
 
 See the [upgrade record](reports/upgrade-2026-12-14.md) for changes after the [initial audit](reports/audit-2026-12-14.md). The [URL inventory](reports/audit-2026-12-14-sources.csv) predates these changes. Retry blocked sources and verify the underlying clauses before updating the monthly review date.

@@ -21,7 +21,7 @@ SPL, Aramex and SMSA publish shipping API documentation. Confirm the carrier’s
 | Torod «طرود» | Shipping aggregator | Torod’s API Integration help article covers store integration and tracking notifications | Obtain test and live credentials through Torod. **Verify** current carriers, quotas and contract rates. |
 
 - Pick an aggregator when the merchant needs several carriers or COD reconciliation; integrate
-  directly when one carrier carries most volume with better terms (**inferred**).
+  directly when a single carrier handles most shipments on better terms (**inferred**).
 - Store the carrier's AWB/tracking number and raw status alongside your normalised status; carriers
   name statuses differently (**inferred**). Delivery promises and COD fee display:
   `references/business/sales-ecommerce.md`.
@@ -57,7 +57,7 @@ Listing is not required for compliance; the configuration must meet the rules
 
 ## E-invoicing packages
 
-The ZATCA SDK, validator and sandbox are owned by `references/compliance/tax-einvoicing.md`.
+For the ZATCA SDK, validator and sandbox, see [tax and e-invoicing](../compliance/tax-einvoicing.md).
 Open-source packages: `SallaApp/ZATCA` (PHP, MIT, "unofficial", QR generation) and
 `wes4m/zatca-xml-js` (TypeScript, MIT, last push Mar 2024), neither verified against the current
 ZATCA spec (**unverified**). Run their output through the official SDK validator before use.

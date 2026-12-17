@@ -1,10 +1,10 @@
 # Sources: Communication by channel
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/communication-defaults.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/communication-defaults.md`.
 
-Before shipping, check advertising, discount, influencer, SMS, e-commerce and government-web rules with the regulator (MoC, GAMR, CST, DGA, SAMA, SFDA, REGA) or a licensed SMS provider's current compliance guide. Confirm leader titles and entity names against official media.
+Before publication, check advertising, discount, influencer, SMS, e-commerce and government website rules with the relevant regulator (MoC, GAMR, CST, DGA, SAMA, SFDA, REGA). For SMS, you can also consult a licensed provider's current compliance guide. Confirm leaders' titles and entity names against official media.
 
 - DGA (Digital Government Authority): https://dga.gov.sa (HTTP 403)
 - Ministry of Commerce: https://mc.gov.sa (reader timed out)

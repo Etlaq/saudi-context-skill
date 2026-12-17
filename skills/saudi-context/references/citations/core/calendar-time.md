@@ -1,10 +1,10 @@
 # Sources: Calendar and time
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/calendar-time.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/calendar-time.md`.
 
-Holiday dates and lengths, Ramadan hours and work-hour rules are set yearly: confirm against Ministry of Human Resources and Social Development (HRSD) and Saudi Press Agency announcements and the Umm al-Qura calendar before hard-coding.
+Authorities set holiday dates and lengths, Ramadan hours and work-hour rules each year. Before hard-coding them, check Ministry of Human Resources and Social Development (HRSD) and Saudi Press Agency announcements and the Umm al-Qura calendar.
 
 - HRSD, Labor Law Art. 98 and Ramadan hours: https://hrsd.gov.sa/en/knowledge-centre/articles/312 (reader returned no page)
 - Royal Order on the government working week, 23 June 2013, effective 29 June 2013 (SPA): https://www.spa.gov.sa/7e453de27d (no readable page text) ; private-sector scope clarification: https://www.spa.gov.sa/1123097 (no readable page text)

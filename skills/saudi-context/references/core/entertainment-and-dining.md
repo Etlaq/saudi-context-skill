@@ -1,10 +1,10 @@
 # Entertainment, dining and local discovery
 
-Ticketing, cinema ratings, seasonal venues, dining rhythms, reservations, shisha rules and local venue discovery. For F&B licensing, Balady health certificates, Arabic calorie/allergen menus and halal rules, see `references/sectors/food-and-beverage.md`. For desert camping and beaches, see `references/core/outdoors-desert-and-beaches.md`.
+For F&B licensing, Balady health certificates, Arabic calorie/allergen menus and halal rules, see `references/sectors/food-and-beverage.md`. For desert camping and beaches, see `references/core/outdoors-desert-and-beaches.md`.
 
 ## Defaults
 
-1. **Qualify before recommending.** Ask for city and district, budget or minimum-spend tolerance, group type (family with kids, friends), seating (indoor AC vs outdoor) and timing (weekday vs Thu–Sat, daytime vs post-Maghrib, Ramadan).
+1. Before recommending a venue, ask which city and district, who’s going (family with kids, friends) and what budget or minimum spend works. Check seating preferences (indoor AC or outdoor) and timing (weekday or Thu–Sat, daytime or post-Maghrib, Ramadan).
 2. **Never rank venues by Google Maps stars alone.** Google Maps bans incentivised reviews (**verified**), yet "5 stars for a free coffee/dessert" is widely reported (**secondary-only**; prevalence **unverified**), and defamation concerns suppress low ratings (**secondary-only**). Cross-check live status on Instagram, Webook or delivery apps.
 3. **Shift daytime plans indoors from May to September.** Outdoor seasons (~Oct–Mar) pause in summer heat; daytime activity moves to malls, indoor boulevards, indoor padel and family complexes (`references/business/events.md`; **secondary-only**).
 4. **Confirm season dates and bookings with the organiser.** Use `webook.com` for season/sport tickets and the venue's Instagram or booking app for current hours (`references/sectors/tourism-hospitality.md`).
@@ -24,7 +24,7 @@ Ticketing, cinema ratings, seasonal venues, dining rhythms, reservations, shisha
 
 ### Entertainment, ticketing and cinema ratings
 
-- **Seasons and ticketing:** Major entertainment seasons (Riyadh, Jeddah, Diriyah, AlUla) and sports/concerts ticket mainly through **Webook** (`webook.com`, **secondary-only**). Outdoor mega-zones cluster in cooler months (~Oct–Mar); indoor anchors (Boulevard City indoor zones, malls, museums such as teamLab Borderless in Historic Jeddah) run year-round (**secondary-only**).
+- **Seasons and ticketing:** Most tickets for major entertainment seasons (Riyadh, Jeddah, Diriyah, AlUla), sports and concerts sell through **Webook** (`webook.com`, **secondary-only**). Large outdoor venues usually open in cooler months (~Oct–Mar). Indoor venues (Boulevard City indoor zones, malls, museums such as teamLab Borderless in Historic Jeddah) run year-round (**secondary-only**).
 - **Summer indoor options (**secondary-only**):** Malls anchor family dining, arcades (e.g. Sala Hub), trampoline/adventure parks (BOUNCE, SuperPark) and bowling/simulators; padel has widespread indoor AC courts alongside winter outdoor courts, and electric/AR karting (e.g. BattleKart) runs indoors.
 - **GAMR cinema age ratings (**verified**, `gmedia.gov.sa/en/age-classification`, 27 Nov 2026):**
   - **G:** suitable for all ages.
@@ -37,7 +37,7 @@ Ticketing, cinema ratings, seasonal venues, dining rhythms, reservations, shisha
 
 ### Dining, cafes and reservations
 
-- **Evening and drive-thru rhythm (**secondary-only**):** Specialty coffee drive-thrus and flagship cafes double as social hubs. Heavy dine-in and cafe traffic peaks **21:00–01:00+** (later on weekends and in summer); 24-hour operation requires a Balady permit (`references/sectors/food-and-beverage.md`).
+- **Evening and drive-thru rhythm (**secondary-only**):** Specialty coffee drive-thrus and flagship cafes double as social hubs. Restaurants and cafes are busiest **21:00–01:00+** (later on weekends and in summer). Venues need a Balady permit to open 24 hours a day (`references/sectors/food-and-beverage.md`).
 - **Ramadan dining (**secondary-only**):** Service shifts to **Iftar** (~sunset) and **Suhoor** (late night to ~03:00). Upscale venues and hotel tents often replace à la carte Iftar with fixed-price menus/buffets (~SAR 200–450+ indicative) and enforce per-person minimum spends for Suhoor or private majlis seating. Book early for the first/last ten nights and Thu–Fri.
 - **Booking channels & policies (**secondary-only**):** Upscale spots (e.g. Via Riyadh, Bujairi, Jeddah waterfront/Tahliya) use **SevenRooms** or **TableCheck**; **TheChefz** handles luxury delivery and seasonal bookings (`thechefz.co` **verified**); **WhatsApp/phone** handles large groups and hotel tents. Card guarantees, strict no-show fees and smart-casual dress codes (no beachwear or athletic activewear) are common.
 - **Shisha and smoking (**secondary-only**):** Cafes serving shisha require a Balady tobacco permit (`references/sectors/food-and-beverage.md`) and must meet MOMAH distance rules from housing, mosques and schools (distances **unverified**). Under the Anti-Smoking Law (M/56), indoor smoking is banned in enclosed public places unless isolated mechanical ventilation is fitted. Serving or admitting under-**18s** is banned (fines up to SAR 5,000 and closure), and tobacco/*mu'assel* carries a **100% excise tax** (`references/compliance/tax-einvoicing.md`).

@@ -7,7 +7,7 @@ Licensing for private schools, e-learning, edtech, testing, university admission
 - MOE licenses private schools, runs unified university admission, manages student records via **Noor** (`noor.moe.gov.sa`), and handles foreign degree equivalency (`معادلة الشهادات`).
 - The National eLearning Center (NeLC, المركز الوطني للتعليم الإلكتروني) licenses online courses and programmes; the Education and Training Evaluation Commission (ETEC, هيئة تقويم التعليم والتدريب) runs national tests.
 - A private school's operating licence needs initial approval, a Civil Defense safety licence and, for a new school, an educational-building licence. A CR does not replace an MOE school licence or NeLC licence.
-- Not every education app needs a programme licence. NeLC's licence covers online courses/programmes; homework trackers, LMSs or tutoring marketplaces need case-by-case scope checks (**unverified**).
+- Not every education app needs a programme licence. NeLC licenses online courses and programmes. Check each homework tracker, LMS or tutoring marketplace separately to see whether the licence applies (**unverified**).
 - Keep admission cutoffs, weights and test fees configurable by university, programme and cycle, labelled with source and date.
 
 ## Decision guide
@@ -23,13 +23,13 @@ Licensing for private schools, e-learning, edtech, testing, university admission
 | Parent enrolling or transferring a child | MOE **Noor** system (`noor.moe.gov.sa`); check citizen/exempted vs general expat quota | Citizen, exempted category, or general Iqama holder? |
 | Foreign degree recognition | MOE Certificate Equivalency portal (or Safeer for scholarship alumni) | Was study full-time on-campus (*Intizam*)? Attested? |
 
-If a product mixes courses and software, or serves both public and private schools, licensing and buyers differ. Ask which case applies.
+If a product combines courses and software or serves both public and private schools, check who buys it and which licensing rules apply in each case.
 
 ## Core knowledge
 
 ### Private schools (MOE)
 - Apply for the MOE operating licence for private general-education facilities (الترخيص التشغيلي لمنشآت التعليم العام الأهلي) on `business.sa`. Prerequisites: initial licence, Civil Defense safety licence, and educational-building licence for new schools.
-- Fee rules and international-school curriculum approvals were not verified from primary text (**unverified**).
+- The review could not confirm fee rules or international-school curriculum approvals from primary sources (**unverified**).
 
 ### Parent & student workflows (Noor, expats, fee disputes, equivalency)
 - **Noor (`noor.moe.gov.sa`, HTTP 200 verified 27 Nov 2026):** MOE's central portal for student registration, school transfers, attendance and report cards across public, private and international schools.

@@ -7,7 +7,7 @@ Saudi Exchange access, investing abroad, investment content and apps (general re
 - Say "Saudi Exchange" for the market and "Saudi Tadawul Group" for the listed holding company (symbol 1111); "Tadawul" is the everyday name for both (**inferred**).
 - Since 1 Feb 2026 any foreigner (resident or not) may buy listed securities directly via a CMA-licensed broker (CMA Resolution 1-2-2026, **verify**). Don't ask for QFI status or cite swaps as the only route.
 - Non-resident foreigners: <10% per issuer; all foreigners: ≤49%. FSIs are outside both caps (**verify**). Both remained in Art. 6 of CMA's Arabic Rules PDF on 25 Oct 2026; the reported 2026 review isn't adopted.
-- Call routes "through a CMA-licensed capital market institution" (**inferred**); call a firm CMA-licensed only when on the CMA register that day.
+- Describe access as "through a CMA-licensed capital market institution" (**inferred**). Call a firm CMA-licensed only if it appears on the CMA register that day.
 - Without a CMA licence, keep content general education: no paid/security-specific buy/sell calls, model portfolios, affiliate links to unlicensed brokers, or forex/CFD/crypto promotion (CMA_N_4001, **verify**; scope **inferred**).
 - A Sharia label names the screen and run date. Zakat tools offer trading and investment methods (**inferred**). Never present IPO oversubscription as quality (**inferred**).
 
@@ -32,7 +32,7 @@ Model nationality (Saudi, GCC, other) and residency (KSA, GCC, non-resident). Ch
 | Robo-advisor | Managing Investments licence | Framework of 5 Mar 2026: `references/sectors/fintech.md` |
 | Foreign app (eToro, Interactive Brokers, Baraka, Saxo) | **Unverified** until checked | Identify the entity in the customer agreement and any Saudi intermediary |
 
-Ask nationality, residency, whether the product trades/advises/educates, and whether content is paid/sponsored.
+Ask about nationality and residency. Does the product execute trades, offer advice or provide education? Is the content paid or sponsored?
 
 ## Core knowledge
 
@@ -67,7 +67,7 @@ All figures below: **verify** (Saudi Exchange notice, 9 Feb 2026).
 ### Foreign access and ownership caps
 - Resolution 1-2-2026 (16/07/1447H, 5 Jan 2026, effective 1 Feb 2026) Art. 5 lets foreign natural/legal persons, resident or not, buy listed securities, debt and funds (**verify**), ending swaps (CMA_N_3974, **verify**) and superseding Jul 2025 (CMA_N_3837). Pre-2026 "QFI/swaps only" copy is stale (**inferred**).
 - Apply the lowest of CMA cap, bylaws and sector rules (**inferred**; check Exchange Foreign Ownership report — Bahri appeared at 0%, **secondary-only**). Listed firms/funds holding Makkah/Madinah property outside HQ: no FSI, ≤49% non-Saudi (Jan 2026, **secondary-only**).
-- 5% holding notifies Exchange by end of 3rd trading day (**secondary-only**). Listed shares need no MISA registration; unlisted stakes do (`references/business/operations.md`).
+- An investor with a 5% holding notifies the Exchange by the end of the 3rd trading day (**secondary-only**). Listed shares need no MISA registration; unlisted stakes do (`references/business/operations.md`).
 - Show non-resident dividends net of 5% withholding; flag off-market/pre-IPO holdings for tax advice (**inferred**; `references/compliance/tax-einvoicing.md` — CMA FAQ exempts Exchange capital gains for non-residents; ZATCA sources are narrower).
 
 ### Investing abroad
@@ -79,7 +79,7 @@ All figures below: **verify** (Saudi Exchange notice, 9 Feb 2026).
 - SAR pegged at 3.75/USD since 1986 (**verify**). Distinguish trading currency from exposure; state spreads, conversion costs, peg risk (**inferred**). No SAMA outward-transfer rule found.
 - US tax: no US–Saudi income tax treaty (IRS, reviewed 3 Jan 2026, **verify**), so W-8BEN leaves 30% US dividend withholding (**inferred**); Form 706-NA if US assets >$60,000 at death (**verify**); 14 Apr 2026 TIEA is info-only (**secondary-only**).
 - Crypto: 12 Aug 2018 interagency warning (rechecked 25 Oct 2026) says virtual currencies are "not regulated" and no parties are licensed (**verify**). Say "not regulated or licensed in KSA", never "illegal" or "approved". No 2026 licensing regime found.
-- Flows via licensed local firms (**secondary-only**): US equities SAR 216bn (Q3 2025), ~254bn (Q4 2025), 241.9bn (Q1 2026; ~28% of Saudi trading); foreign-security client assets SAR 36.5bn. Direct foreign accounts uncounted (**de facto**).
+- Flows via licensed local firms (**secondary-only**): US equities SAR 216bn (Q3 2025), ~254bn (Q4 2025), 241.9bn (Q1 2026; ~28% of Saudi trading); foreign-security client assets SAR 36.5bn. The figures exclude direct foreign accounts (**de facto**).
 
 ### Sharia, zakat, finfluencers and open items
 - **Sharia screening** (**secondary-only**): no official KSA screen. AAOIFI caps debt at 30% of market cap and impermissible income at 5% of revenue; index providers (DJ, S&P, MSCI, FTSE) use ~33%, often vs total assets. Purification = impermissible-income share × dividends (one method, not a ruling, **inferred**).

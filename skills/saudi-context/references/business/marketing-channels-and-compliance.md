@@ -1,12 +1,12 @@
 # Marketing channels, compliance and checklists
 
-Channel tactics, performance tracking, B2B, landing pages, the Saudi regulatory map and campaign checklists. Audience data, consumer patterns and calendar: [marketing](marketing.md). Copywriting: `references/language/copywriting.md`.
+Choose channels, plan conversion tracking and check Saudi advertising rules before launching a consumer or B2B campaign or landing page. For audience data, consumer patterns and the calendar, see [marketing](marketing.md). Copywriting: `references/language/copywriting.md`.
 
 ## Defaults
 
 - Keep one Saudi regulatory checklist from brief to launch: MoC discount/e-commerce rules, GAMR Mawthooq creator licensing, ZATCA VAT-inclusive pricing, CST messaging rules, SDAIA PDPL consent and sector pre-approvals.
-- Send server-side conversion events with deduplication and treat hashed identifiers sent to ad platforms abroad as cross-border personal data under PDPL.
-- Localise landing pages with Arabic as the default URL, VAT-inclusive prices, Saudi payment logos and Business Platform (scbc.gov.sa) e-store verification.
+- If tracking is authorized and the browser and server report the same conversion, deduplicate the two events. Under PDPL, treat hashed identifiers sent to ad platforms abroad as cross-border transfers of personal data.
+- Match a campaign page to the ad’s language and offer. For stores, check prices, payment methods and the current Business Platform (scbc.gov.sa) verification record.
 
 ## Core knowledge
 
@@ -33,12 +33,18 @@ Production (scripts, briefs, captions, replies): `references/business/content-pr
 - Named executives posting in AR/EN outperform company pages (**unverified**; test). Pair with LEAP/FII events, email follow-up, then WhatsApp once a relationship exists. Sales/B2G rules: `references/business/b2b-b2g-sales.md`.
 
 ### Landing pages
-Arabic default URL, English one tap away (`references/localization/arabic-ui.md`, `references/language/copywriting.md`):
-1. **Hero:** neutral Saudi spoken Arabic benefit headline, VAT-inclusive price if priced, one CTA.
-2. **Benefits:** concrete benefits with proof.
-3. **Trust strip:** legal name, CR/Unified Number, VAT number, Business Platform e-store verification (check the current SCBC verification record and badge), mada/Apple Pay/BNPL logos, Saudi reviews (first name + city), store disclosures (`references/business/sales-ecommerce.md`).
-4. **Delivery & returns:** regional times, statutory return window, WhatsApp hours (Riyadh time).
-5. **FAQ (MSA)** and **closing CTA** (+ click-to-WhatsApp if sales close there).
+Start where the visitor arrived. A product ad might lead straight to a size choice. A
+workshop invitation might open with the date and a sample of what people will make. A
+gallery can open on the work itself. Choose the sequence and [visual treatment](../localization/interface-design.md)
+to suit that purpose. Serve Arabic at the default URL for Saudi audiences without a saved preference. Respect explicit language links and [remember the visitor’s choice](../localization/arabic-ui.md). Keep the language switch easy to find.
+
+For a store, keep consumer prices VAT-inclusive where applicable. Follow [store disclosures](sales-ecommerce.md)
+for the legal name, CR/Unified Number, VAT number, verification, delivery and returns.
+Check current Business Platform verification and badge rules. Show payment marks such as mada or Apple Pay only for
+methods the store accepts. Publish genuine reviews with permission. State regional delivery times, the applicable
+return window and support hours in Riyadh time where relevant. Put conditions near the
+decision they change. Explain recurring questions in MSA where people encounter them.
+Offer WhatsApp only if staff can respond there.
 
 ### Regulatory map
 Verify every licence, claim rule and effective date with the named regulator.

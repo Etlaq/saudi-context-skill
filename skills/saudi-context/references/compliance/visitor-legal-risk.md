@@ -4,9 +4,9 @@ Customs declarations, personal medicine import, controlled substances, alcohol, 
 and photography rules for visitors and residents travelling in or out (as of 27 November 2026).
 Sources are in [the citation file](../citations/compliance/visitor-legal-risk.md).
 
-Rules that belong to sibling guides stay there: emergency numbers in
-[emergencies and safety](../core/emergencies-and-safety.md), religious vs legal boundaries in
-[Islam in practice](../core/islam-in-practice.md), and everyday dress and gifting norms in
+For emergency numbers, see
+[emergencies and safety](../core/emergencies-and-safety.md). For the distinction between religious practice and law, see
+[Islam in practice](../core/islam-in-practice.md). For everyday dress and gifting customs, see
 [business culture](../business/business-culture.md).
 
 ## Quick answer (before packing or arriving)
@@ -19,7 +19,7 @@ Rules that belong to sibling guides stay there: emergency numbers in
    be declared to ZATCA on entry and departure (**verified**).
 3. **Pack zero alcohol, pork or cannabis products.** This includes duty-free alcohol and
    CBD/cannabis products legal elsewhere (**secondary-only**).
-4. **Do not photograph people, accidents or security sites without consent.** Public decency
+4. **Do not photograph people without consent. Keep accidents and security sites out of photos.** Public decency
    fines start around SAR 1,000, and posting online can trigger cybercrime charges
    (**secondary-only**).
 
@@ -92,8 +92,8 @@ Rules that belong to sibling guides stay there: emergency numbers in
   [Islam in practice](../core/islam-in-practice.md) and
   [business culture](../business/business-culture.md).
 - Photographing or filming people, traffic accidents or crimes without consent violates the
-  regulation (item 19 of the published schedule lists SAR 1,000 initially and SAR 2,000 for a repeat). Publishing unauthorised footage online can escalate under the
-  Anti-Cyber Crime Law to up to 1 year in prison and/or SAR 500,000 (**secondary-only**).
+  regulation (item 19 of the published schedule lists SAR 1,000 initially and SAR 2,000 for a repeat). Publishing unauthorised footage online can carry penalties under the
+  Anti-Cyber Crime Law of up to 1 year in prison and/or SAR 500,000 (**secondary-only**).
 - Do not photograph government, military or security installations
   ([imagery and taboos](../business/imagery-and-taboos.md)).
 

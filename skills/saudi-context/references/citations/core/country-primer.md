@@ -1,8 +1,8 @@
 # Sources: Country primer
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/country-primer.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/country-primer.md`.
 
 Check officeholders and royal orders on SPA (spa.gov.sa) and Umm al-Qura (uqn.gov.sa); laws on the Bureau of Experts; population on GASTAT; weather on NCM. Access notes: [source-access-log-D](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/source-access-log-D.md) (reader returned no page).
 
@@ -15,5 +15,5 @@ Check officeholders and royal orders on SPA (spa.gov.sa) and Umm al-Qura (uqn.go
 - Vision 2030: https://www.vision2030.gov.sa (no readable page text)
 - To check general-knowledge history (first and second states, 1902, 1932, Dammam No. 7, reign dates): Darah, King Abdulaziz Foundation, https://www.darah.gov.sa/ ; Saudi Aramco history, https://www.aramco.com/ ; Saudipedia, https://saudipedia.com/
 - Royal Order A/61 (27 Sept 2022): https://www.uqn.gov.sa/details?p=20247 ; SPA English: https://www.spa.gov.sa/2387811 (no readable page text) ; Vision 2030 launch, per the booklet's Introduction: https://www.vision2030.gov.sa/media/irsiefvh/achievements-booklet_en.pdf (reader size limit) ; 911 regions (18 Jun 2026): https://www.spa.gov.sa/fa/N2615201 (no readable page text) ; SAMA exchange rates: https://sama.gov.sa/en-US/Currency/FinExc/pages/currency.aspx (checked 25 Oct 2026).
-- Madinah access: `references/core/islam-in-practice.md` owns the rule and unresolved mapped boundary. Saudi eVisa terms §12.2, read 26 Oct 2026: https://visa.visitsaudi.com/Home/TermsConditions
+- Madinah access: `references/core/islam-in-practice.md` explains the rule and why the mapped boundary remains unresolved. Saudi eVisa terms §12.2, read 26 Oct 2026: https://visa.visitsaudi.com/Home/TermsConditions
 - SPA reported four operating 911 regions on 22 Nov 2026. **Verify** regional coverage before release: https://www.spa.gov.sa/en/N2733787 (no readable page text)

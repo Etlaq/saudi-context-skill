@@ -1,10 +1,10 @@
 # Business culture and content
 
-Individuals and regions differ, but Saudis are a distinct audience, not "Arabs" or "the Gulf" in general. For imagery rules, national/religious symbols, taboos and cybercrime law, see [Imagery, symbols and taboos](imagery-and-taboos.md).
+Write for the Saudi audience you expect to reach. Preferences vary by person and region, and broad labels such as "Arabs" or "the Gulf" tell you little about either. For imagery rules, national/religious symbols, taboos and cybercrime law, see [Imagery, symbols and taboos](imagery-and-taboos.md).
 
 ## Defaults
 
-1. Women drive and work. Whether a workplace, venue or event has joint or separate arrangements for men and women is set by the employer, venue or organiser and varies: ask the client (**not publicly documented**). Alcohol, public conduct and political speech are governed by law.
+1. Women drive and work. Ask the client whether men and women share spaces or have separate arrangements. The employer, venue or organiser decides (**not publicly documented**). Alcohol, public conduct and political speech are governed by law.
 2. Use a formal, warm, respectful tone, especially with seniors and government. Use titles (Dr., Eng., أستاذ).
 3. Disagree and refuse indirectly. Praise in public, criticise in private. Frame the point around the work, offer an alternative ("suggesting alternatives" is the documented indirect route, **secondary-only**) and leave a graceful exit.
 4. Keep content modest and family-friendly: Saudis in real Saudi settings. **No alcohol, pork, gambling, romantic contact or nightlife cues**, no generic "Middle East" stock, no landmark clichés from elsewhere.
@@ -18,7 +18,7 @@ Individuals and regions differ, but Saudis are a distinct audience, not "Arabs" 
 - Who is the audience? Citizens, residents, workers, visitors, pilgrims, government staff and minors have different workflows, languages and documents.
   - Government or senior executives: formal Arabic (فصحى), honorifics and patience (`references/language/dialects.md`).
   - Young consumers: warmer tone, sometimes light Saudi dialect (`references/language/communication-defaults.md`).
-  - Expats: mixed register. Size by language and household, never nationality as personality (`references/business/cultural-differences.md`).
+  - Expats: mixed register. Estimate audience size by language and household. Never infer personality from nationality (`references/business/cultural-differences.md`).
   - Register unclear, or regional/conservative audience: ask, or take the more conservative choice.
 - Public-facing creative, symbols, dress, taboos → [Imagery, symbols and taboos](imagery-and-taboos.md).
 - Business plan or pitch → `Business practice` below and `references/business/vision-2030.md`.
@@ -51,7 +51,7 @@ Individuals and regions differ, but Saudis are a distinct audience, not "Arabs" 
 ### Business practice
 - Hierarchy: find who can approve. A senior sponsor may decide after a working team evaluates; approval times vary. Employees are often told of decisions already made (case studies, **secondary-only**), so route approvals to a named senior owner. A working-level "yes" is not final (**inferred**).
 - Meetings: allow time for introductions; in-person visits build trust. Confirm the day before (WhatsApp is common, **de facto**), expect interruptions/extra attendees, bring Arabic and English materials. Follow up in writing as a courteous summary («ملخص ما اتفقنا عليه»، «للتوثيق»), not a check on someone's word (Meyer, HBR 2015, one anecdote; framing **inferred**).
-- Negotiation: courteous, patient, leave room to concede; ultimatums backfire. Keep a final concession for the senior decision-maker.
+- Negotiate patiently and courteously, leaving room for concessions. Ultimatums backfire. Keep a final concession for the senior decision-maker.
 - Contracts: state prevailing language in bilingual contracts and get Saudi-licensed counsel review. Courts may require Arabic translation; that alone does not settle governing text. Drafting, courts, arbitration: `references/compliance/contracts-and-arbitration.md`. Evidence Law (2022), all **verify**:
   - digital evidence (emails, messages) has the effect of writing (Arts. 54–55);
   - obligations >SAR 100,000 or of undetermined value must be proved in writing, not by witnesses (Art. 66), and digital writing counts;

@@ -1,8 +1,8 @@
 # Sources: Developer resources
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/developer-resources.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/developer-resources.md`.
 Split companions: `references/citations/localization/developer-platforms-and-shipping.md` and
 `references/citations/localization/arabic-nlp-and-test-data.md`.
 

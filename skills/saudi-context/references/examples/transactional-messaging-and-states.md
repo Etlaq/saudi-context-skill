@@ -1,10 +1,10 @@
 # Example: transactional messaging and UI states
 
-Worked bilingual templates for WhatsApp utility/authentication messages, a transactional email
-receipt, and core UI states (empty, offline, 404, Nafath-pending).
+Choose one language per WhatsApp message. For a bilingual email receipt, show Arabic first.
+The UI examples cover empty orders, lost connections, a 404 and pending Nafath verification.
 
-> **Pattern: adapt, don't copy.** «مرساة» (Marsa), `marsa.example` and all identifiers are
-> invented. Check every Arabic line marked **[verify]** with a native reviewer before shipping.
+> Replace the fictional brand «مرساة» (Marsa), `marsa.example` and all identifiers
+> with your own details. Check every Arabic line marked **[verify]** with a native reviewer before shipping.
 
 **Rules applied**
 - Transactional messaging, OTP content, separate language sends, email `dir="rtl"` order:
@@ -29,8 +29,8 @@ messages where supported. Keep the values passed to the provider unchanged.
 For the [Twilio example](../language/communication-defaults.md#transactional-messaging), request
 one Arabic and one English authentication template. Enable the safety warning, set the expiry
 notice to match the server (e.g. 5 minutes), and choose the copy-code button with approved text.
-Check both previews and approval status. Send only the user's locale variant with the code
-as its variable. A pending template cannot be treated as live.
+Preview both versions and check their approval status. A pending template cannot go live.
+Send only the approved version in the user's language, with the code as its variable.
 
 For payment approval, put the merchant and amount on the provider's confirmation screen.
 For editable SMS copy, use the [SMS example](../language/communication-defaults.md#transactional-messaging).

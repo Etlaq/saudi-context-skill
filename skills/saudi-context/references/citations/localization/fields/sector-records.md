@@ -1,8 +1,8 @@
 # Sources: Fields: sector records
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/fields/sector-records.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/fields/sector-records.md`.
 
 Re-check the issuing platform (Absher, Najm, NPHIES, Seha, Najiz, REGA, GOSI, Qiwa) before adding stricter validation.
 

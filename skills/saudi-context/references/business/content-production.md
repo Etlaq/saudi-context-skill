@@ -1,12 +1,12 @@
 # Content production
 
-Social posts, short video, creator content and visual assets: scripts, briefs, shot lists, captions, calendars and community replies. Strategy/regulatory map: `references/business/marketing-channels-and-compliance.md`; copy: `references/language/copywriting.md`; imagery/taboos: `references/business/imagery-and-taboos.md`.
+Use these templates and checklists to plan social posts, brief creators, shoot short videos, write captions and reply to comments. Strategy/regulatory map: `references/business/marketing-channels-and-compliance.md`; copy: `references/language/copywriting.md`; imagery/taboos: `references/business/imagery-and-taboos.md`.
 
 ## Defaults
 
-1. Start with a vertical 9:16 cut for consumer social (Snapchat and TikTok lead: `references/business/marketing.md`), real people, handheld, Saudi spoken Arabic. Test creator vs polished cuts against objective (no performance source here). Long-form YouTube podcasts also have mass audience (**secondary-only**): short for reach, long for depth/trust (**inferred**).
+1. For consumer social posts, start with a vertical 9:16 cut (Snapchat and TikTok lead: `references/business/marketing.md`). Try a handheld scene with real people speaking Saudi Arabic. Test creator and polished cuts against the campaign goal (no performance data cited here). Long-form YouTube podcasts also reach a mass audience (**secondary-only**). Use short clips for reach and longer cuts for depth and trust (**inferred**).
 2. Hook in 1–2 seconds, spoken and on screen, in neutral Saudi spoken Arabic (`references/language/dialects.md`). Benefit first, brand later.
-3. Burn Arabic captions into every video and make a sound-off cut; native review captions, never ship raw auto-captions.
+3. Burn Arabic captions into every video and make a sound-off cut. Have a native speaker review the captions and never publish raw auto-captions.
 4. **Licensed creators only.** Paid KSA creators need a Mawthooq licence and ad disclosure (`references/business/marketing-channels-and-compliance.md`, **verify**); put both in brief and contract.
 5. Real Saudi people and settings (`references/business/business-culture.md`, `references/business/imagery-and-taboos.md`); cast to audience with wardrobe/location notes in shot list.
 6. Pre-publish check: dialect/register, imagery (`references/business/imagery-and-taboos.md`), prices/offers (`references/business/marketing-channels-and-compliance.md` discount licence, VAT-inclusive), Arabic slop (`references/language/arabic-slop.md`).
@@ -83,7 +83,7 @@ Annual calendar: `references/business/marketing.md`; dates: `references/core/cal
 ### AI-generated content
 - Deepfakes: **never generate/edit a real person's face or voice without written consent**, and never royals, officials or religious figures. SDAIA index dates Deepfakes Guidelines to 15 May 2025 (**verify** current edition); consent/watermarking/provenance details are **secondary-only** (`references/localization/cloud-and-ai-providers.md`).
 - Disclosure: label realistic synthetic media in ads (**product default**; no general labelling law confirmed Oct 2026, **verify**); keep provenance record.
-- Eye-check Arabic text, thobe/shemagh, abaya, hands, streetscapes; run copy through `references/language/arabic-slop.md`. Customer photos/voices/logs sent abroad are PDPL transfers (`references/compliance/data-protection.md`). 2026 Year of AI: `references/business/marketing.md`.
+- Visually check Arabic text, thobe/shemagh, abaya, hands, streetscapes; run copy through `references/language/arabic-slop.md`. Customer photos/voices/logs sent abroad are PDPL transfers (`references/compliance/data-protection.md`). 2026 Year of AI: `references/business/marketing.md`.
 
 ## Sources
 

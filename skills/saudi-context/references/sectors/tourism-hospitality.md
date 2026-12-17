@@ -25,7 +25,7 @@ Licensing, visas and operations for stays, travel, tours, Umrah and Hajj, season
 | AlUla business | Royal Commission for AlUla (RCU) issues commercial licences there, including a tourism company licence (rcu.gov.sa e-services) |
 | Event-led campaign (Riyadh Season etc.) | Season dates from the organiser's announcement; event venues and permits: General Entertainment Authority (GEA) |
 
-Ask who owns or leases the unit and their nationality (holiday-home applicants must be Saudi), whether it serves Makkah or Madinah, and whether users are inbound visitors, residents or pilgrims.
+Ask who owns or leases the unit and confirm their nationality (holiday-home applicants must be Saudi). Check whether the unit serves Makkah or Madinah and whether guests are inbound visitors, residents or pilgrims.
 
 ## Core knowledge
 
@@ -33,12 +33,12 @@ Ask who owns or leases the unit and their nationality (holiday-home applicants m
 Source: MT services guide, Tourism Accommodation Facility Regulations.
 - Types: hotels (1–5 stars), boutique, recovery, 6-star, heritage hotels, resorts, hotel villas, hotel apartments (51%+ apartment units), serviced apartments, camps, motels, chalets, temporary accommodation. The licence includes the star rating.
 - Required: CR with the activity; MOMAH (Balady; formerly MoMRAH) or competent-authority licence (e.g. RCJY); Civil Defense permit; MEWA approval for agricultural plots; SAIP brand-use proof if any; Shomoos connection (guest reporting) and direct integration with NTMP (ntmp.gov.sa) for guest registration software. MT forwards the municipal and Civil Defense parts if missing.
-- Site visit within 3 working days; 20 working days to fix findings. Fees run by rooms and term, e.g. 1–100 rooms SAR 2,500 for 1 year up to 500+ rooms SAR 22,500 for 3 years (both **verify**).
+- The site visit takes place within 3 working days. Applicants have 20 working days to address any findings. Fees depend on room count and licence duration, e.g. 1–100 rooms SAR 2,500 for 1 year up to 500+ rooms SAR 22,500 for 3 years (both **verify**).
 
 ### Private holiday homes
 Source: Private Tourist Accommodation Facility Regulations.
 - Applicant: Saudi national; electronic title deed or lease (Ejar, `references/localization/fields/sector-records.md`); no objection from co-owners; residential property only.
-- Max 3 permits on the same property; more than 8 permits requires a contract with a licensed facility manager; permit valid up to 1 year; issuance fee SAR 1,100 (**verify**).
+- The limit is 3 permits on the same property. Anyone with more than 8 permits needs a contract with a licensed facility manager. Each permit lasts up to 1 year and costs SAR 1,100 to issue (**verify**).
 - Hosts show permit data inside the unit. Listings must match the permit, use real photos and state capacity; remove them during suspension. Take payment only through the licensed provider. Verify the guest's original ID at check-in without copying it (Art. 14.9); guest data private without consent (`references/compliance/data-protection.md`).
 
 ### Travel and tourism services

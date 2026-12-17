@@ -11,10 +11,10 @@ Nationalities list: [nationalities](nationalities.md).
 
 ### Regions and cities
 
-13 administrative regions by ISO 3166-2:SA (no `SA-13`). Descriptions:
-`references/core/country-primer.md`. Postal first digit is an **unofficial** soft hint. Cities
+Saudi Arabia has 13 administrative regions under ISO 3166-2:SA (no `SA-13`).
+See [region descriptions](../../core/country-primer.md). Treat the first postal digit as an **unofficial** hint. Cities
 below are a curated starter list (SPL/GASTAT spellings; fetch SPL's full list with an API
-key). Al-Ahsa is a governorate: keep ID for legacy records, pick the actual city for delivery.
+key). Al-Ahsa is a governorate. Keep its ID for older records and use the actual city for delivery.
 
 | ID | Arabic | English | Capital | Postal | Starter cities (`id`: Arabic / English) |
 |---|---|---|---|---|---|

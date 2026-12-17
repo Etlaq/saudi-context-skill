@@ -1,11 +1,11 @@
 # Sources: Agent operations
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/agent-operations.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/agent-operations.md`.
 
-Searches for general Saudi rules on personal AI agents of SDAIA,
-DGA, SAMA and the National Cybersecurity Authority sites found none (26 Nov 2026). The
+Reviewers searched the SDAIA, DGA, SAMA and National Cybersecurity Authority sites on 26 Nov 2026
+for general Saudi rules on personal AI agents and found none. The
 guide's operating rules are **product decision** or **inferred** from the sources below.
 
 - Nafath site, fetched 26 Nov 2026 (HTTP 200): https://www.iam.gov.sa/ (reader timed out). Page text names it

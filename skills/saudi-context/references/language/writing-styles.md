@@ -1,15 +1,15 @@
 # Writing styles
 
-For choosing, mixing or imitating a writing style in Arabic or English: letters, announcements, UI text, jokes and pastiche.
+Choose a style for an Arabic or English letter, announcement, interface, joke or pastiche.
 
 ## Defaults
 
 1. Pick the style from the reader and task, not the topic. Record **sincere or performative** and **medium** (email, push, UI, broadcast) first.
 2. Default to plain, direct style: answer first, short sentences, active verbs. Use a marked style only when requested or clearly welcome.
 3. Keep register in `references/language/dialects.md`, channel tone in `references/language/communication-defaults.md`, ad lines in `references/language/copywriting.md`, verse in `references/language/poetry.md`, scripture in `references/language/religious-text.md`. This guide does not restate them.
-4. Use at most one source style per text; mixing chancery, sermon and maqāma reads as noise.
+4. Use at most one source style per text. Mixing chancery, sermon and maqāma can obscure the message.
 5. Never use pastiche in official letters, customer-facing text, errors, payments, health/safety text, or religious content.
-6. Put facts (status, link, version, number, deadline) in plain words, even inside a costume.
+6. State the status, link, version, number and deadline plainly, even in pastiche.
 7. Before sending, verify plain facts appear near the start, a reader checked classical grammar inside any archaic frame, and Latin terms/punctuation render in the target client. Never invent a quotation, verse, hadith or chain.
 8. Mark every Arabic sample line **[verify]**. Historical genre claims are **secondary-only** until checked against primary works.
 
@@ -17,7 +17,7 @@ For choosing, mixing or imitating a writing style in Arabic or English: letters,
 
 | Task | Style | Notes |
 |---|---|---|
-| Error message, button, empty state | UX microcopy | Bare imperative, one verb per action (`references/localization/arabic-ui.md`) |
+| Error message, button, empty state | UX microcopy | Follow [labels and messages](../localization/arabic-ui.md#labels-and-messages). Keep each action consistent. |
 | Announcement, press note | Newspaper MSA, inverted pyramid | Verb-first lead, one attribution |
 | Script, voice-over, voice assistant | Broadcast MSA | Short, speakable; plan digits and Latin names |
 | Ministry or B2G letter, regulation text | Official drafting | Skeleton and honorifics in `references/language/dialects.md` |
@@ -29,11 +29,11 @@ For choosing, mixing or imitating a writing style in Arabic or English: letters,
 | Quote from Qur'an, hadith, tafsir | Citation only | Never imitate or invent |
 | Heritage verse | A poet or a published diwan | `references/language/poetry.md` |
 
-## Core knowledge
+## How to recognise a style
 
-### Nine axes
+### Nine choices that shape the text
 
-Describe a style as a point on these axes (sincerity is highest-risk: misread performance looks like mockery, servility or fraud):
+Start by asking whether the reader expects sincerity or performance. This is the riskiest choice. A reader who misses the joke may see mockery, servility or fraud.
 
 | Axis | Values |
 |---|---|
@@ -63,7 +63,7 @@ Pan-Arabic style families, not Saudi-specific. Historical claims here are **seco
 | Broadcast MSA (لغة البث) | Spoken MSA; media guides stress short, grammatical, speakable text (**secondary-only**) | Short sentences, concrete verbs, dialect in quotes only | Scripts, voice-over | Local-dialect brand voice | Dense noun chains unsuited to speech |
 | Legal and ministry drafting | Statute, regulation, circular, official letter | Numbered articles, «يجب», «يجوز», «لا يجوز», defined terms | Sincere official text | Playful content | Archaic chancery inside modern letters; invented articles |
 | Academic Arabic | Thesis and journal prose | «تهدف هذه الدراسة إلى», hedging, citations | Papers | Marketing | Inflated abstracts; calques («يلعب دورًا مهمًا») |
-| UX microcopy | Buttons, errors, empty states | Bare imperative, one verb per action | Interfaces | Jokes in errors | «قم بالنقر على…»; mixed gender |
+| UX microcopy | Buttons, errors, empty states | Use the [UI wording guide](../localization/arabic-ui.md#labels-and-messages) | Interfaces | Jokes in errors | «قم بالنقر على…»; mixed gender |
 | Ad copy | Short persuasive lines | Parallel clauses, one offer, one CTA | Campaigns | Long/technical text | Hype superlatives; forced rhyme |
 | White dialect (اللهجة البيضاء) | Neutral conversational Arabic in chat/posts | Short clauses, light code-switching | Chat, social | Formal/legal text | Slides into MSA or stereotype; slang overload |
 | Nabati and oral verse | Oral poetry registers | Meter and rhyme rules | Commissioned poet or published diwan | Machine "poem" | Broken meter, misattribution (`references/language/poetry.md`) |
@@ -97,16 +97,16 @@ English style rules do not transfer to Arabic one to one; check against `referen
 
 A playful archaic notice (e.g. an agent status email written as a servant-to-master chancery report) works when: (1) the reader invited or enjoys the joke, (2) stakes are low (task done, tests passed), (3) the persona is stable and signed.
 
-1. **Meaning first:** subject line and first clause state the result.
-2. **One archaic layer:** one source style only, with **light saj‘** (pairs/triples, ≤1 rhyme/line; stop once the joke lands).
-3. **Correct grammar inside the costume:** «قد» + perfect, «فـ» chains, «إن… فـ… وإن… فـ…» symmetry, agreement.
-4. **Modern payload in modern words** (GitHub, Bug, PR); **exact facts** (links, versions, counts, dates) stay plain.
-5. **Exit:** drop to plain style on any sign of confusion.
+1. Give the result in both the subject line and the first clause.
+2. Use one archaic style with **light saj‘** in pairs or triples (≤1 rhyme/line). Stop once the joke lands.
+3. Check classical grammar, especially «قد» + perfect, «فـ» chains, «إن… فـ… وإن… فـ…» symmetry and agreement.
+4. Keep modern terms (GitHub, Bug, PR) and exact facts (links, versions, counts, dates) in plain language.
+5. Return to plain language at any sign of confusion.
 
 | Context | Rule |
 |---|---|
 | Official letters, B2G, legal | No pastiche. Use `references/language/dialects.md` |
-| Customer-facing, errors, payments, health, safety | Plain and sincere |
+| Customer-facing, errors, payments, health, safety | Plain and sincere. For formal errors, state the outcome and next step. If explaining your edit, say why clarity matters here. |
 | Religious content | Never imitate Qur'an/hadith/sermon for jokes or ads; never invent quotes |
 | Self-abasement («يا مولاي») | Only where the person set that tone; else reads as servility or mockery |
 | Non-opt-in audience | Plain style |

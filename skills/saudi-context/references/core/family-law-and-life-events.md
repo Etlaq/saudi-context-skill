@@ -1,6 +1,6 @@
 # Family law and life events
 
-Procedure and platform routing for marriage, divorce, custody, births, deaths, burial and
+Find the service or court that handles marriage, divorce, custody, births, deaths, burial and
 inheritance. For court structure and the legal profession, see
 [legal system](../compliance/legal-system.md). For document verification and MOFA attestation, see
 [official documents](../business/official-documents.md). For agent boundaries on family matters,
@@ -8,12 +8,12 @@ see [agent operations](agent-operations.md).
 
 ## Defaults
 
-1. **Give procedure and platform routing, not legal advice.** Name the platform (Najiz, Absher) and
+1. **Explain the steps without giving legal advice.** Name the platform (Najiz, Absher) and
    the Personal Status Court, and stop before predicting a judgment or calculating binding shares.
 2. **Ask status first.** Outcomes and paths differ for citizens, foreign residents, and Muslim vs
    non-Muslim parties; where foreign law or embassy rules apply, confirm with a licensed lawyer or
    the relevant embassy (**unverified**).
-3. **Send contested, minor-involved or cross-border cases to a licensed lawyer.** Do not draft
+3. **Refer disputes, cross-border cases and cases involving minors to a licensed lawyer.** Do not draft
    pleadings, custody claims or waivers on one party's behalf; MoJ's practising directory is on
    Najiz ([legal system](../compliance/legal-system.md)).
 4. **Never automate filings, consents or Nafath approvals.** An agent may list steps and documents,
@@ -46,9 +46,8 @@ see [agent operations](agent-operations.md).
   published 18 Mar 2022, in force 90 days after publication under Art. 252, **verify**;
   [legal system](../compliance/legal-system.md)) governs marriage, separation, lineage, custody,
   maintenance, wills and inheritance.
-- Where a family dispute goes to court, it is heard by the **Personal Status Court** (محكمة الأحوال
-  الشخصية); court judgments on maintenance and visitation are enforced through Najiz enforcement
-  channels (**secondary-only**).
+- The **Personal Status Court** (محكمة الأحوال
+  الشخصية) hears family disputes. Use Najiz to enforce judgments on maintenance and visitation (**secondary-only**).
 
 ### Marriage
 

@@ -1,8 +1,8 @@
 # Sources: Fields: contact and address
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/fields/contact-and-address.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/fields/contact-and-address.md`.
 
 CST may merge the geographic ranges into a single `01`: re-check the numbering plan before tightening landline rules, and SPL's current component labels before relabelling fields.
 

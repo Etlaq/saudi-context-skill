@@ -1,10 +1,10 @@
 # Sources: Speech technology: Arabic speech-to-text and text-to-speech
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/speech-technology.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/speech-technology.md`.
 
-All links read 26 Oct 2026.
+All links were read on 26 Oct 2026.
 
 - HUMAIN Voice product and docs: https://voice.humain.com/ , https://docs.voice.humain.com/en/models
 - SawtArabi TTS benchmark paper (HUMAIN, SDAIA, KTH, QCRI): https://www.isca-archive.org/interspeech_2025/lodagala25_interspeech.pdf

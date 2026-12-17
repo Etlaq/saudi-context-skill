@@ -1,13 +1,13 @@
 # Consumer apps and platforms (KSA)
 
-Consumer apps Saudis use, by category, and what each shows about daily behaviour. Marketing reach: `references/business/marketing.md`. Checkout/PSPs: `references/business/sales-ecommerce.md`. Payment licensing: `references/sectors/fintech.md`. Stocks: `references/sectors/capital-markets.md`. Government platforms: `references/core/government-directory.md`.
+Compare Saudi apps for everyday tasks, from ordering a meal to finding a home or using a public service. Marketing reach: `references/business/marketing.md`. Checkout/PSPs: `references/business/sales-ecommerce.md`. Payment licensing: `references/sectors/fintech.md`. Stocks: `references/sectors/capital-markets.md`. Government platforms: `references/core/government-directory.md`.
 
 App status and ownership notes date to Oct 2026; confirm live availability and licence status before recommending an app or claiming an integration.
 
 ## Defaults
 
 1. Describe the category, not the brand, unless the user names one: «تطبيقات التوصيل», "a classifieds app", "a BNPL provider".
-2. **Check that an app is live in KSA before recommending it or designing an integration.** Brands exit, merge and rename often.
+2. **Check that an app is live in KSA before recommending it or designing an integration.** Brands often leave the market, merge or change names.
 3. Name only Saudi-available options (not Venmo, Zelle, Cash App, DoorDash, Grubhub, Lyft, Craigslist, Zillow; **inferred**).
 4. Never claim an integration with a named app, bank or wallet without proof (`SKILL.md` default 7, `references/core/sources.md`; **inferred**).
 5. Give no market shares, downloads or user numbers without a cited source. Sourced figures live in `references/business/marketing.md` and `references/business/sales-ecommerce.md`.
@@ -59,7 +59,7 @@ Haraj culture (**general knowledge**; Arabic [verify]):
 | Nana | نعناع | Grocery delivery | Supermarket basket orders | **secondary-only** |
 | Careem | كريم | Food and other services | Check which services run in KSA today | **unverified** |
 
-Mrsool habit (**inferred**): couriers quote a delivery price on requests, so users expect to see and accept a courier's offer. Confirm current flow. Restaurant pricing/volumes: `references/business/sales-ecommerce.md`. TGA licensing: `references/sectors/food-and-beverage.md`.
+**Inferred** from Mrsool’s quote model, customers may expect to see and accept a courier’s price. Check the current flow before designing around it. Restaurant pricing/volumes: `references/business/sales-ecommerce.md`. TGA licensing: `references/sectors/food-and-beverage.md`.
 
 ### Ride-hailing, mobility and car rental
 
@@ -89,7 +89,7 @@ Checkout stack (`references/business/sales-ecommerce.md`); licensing (`reference
 
 SAMA distinguishes three bank statuses: licensed, licensed not yet operating (e.g. EZ Bank on the register, 27 Nov 2026), and operating. Confirm on SAMA's register before calling a digital bank operating.
 
-Bank apps (**general knowledge**): Al Rajhi (مصرف الراجحي), SNB AlAhli (البنك الأهلي السعودي), Riyad Bank (بنك الرياض), Alinma (مصرف الإنماء), SAB (البنك السعودي الأول), Banque Saudi Fransi (البنك السعودي الفرنسي), Arab National Bank (البنك العربي الوطني), Bank Albilad (بنك البلاد). P2P/bill splitting uses instant bank transfer to phone/IBAN or wallets (**inferred**). Check PayPal with PSP. Bank codes: `references/localization/fields/business-and-money.md`.
+Bank apps (**general knowledge**): Al Rajhi (مصرف الراجحي), SNB AlAhli (البنك الأهلي السعودي), Riyad Bank (بنك الرياض), Alinma (مصرف الإنماء), SAB (البنك السعودي الأول), Banque Saudi Fransi (البنك السعودي الفرنسي), Arab National Bank (البنك العربي الوطني), Bank Albilad (بنك البلاد). P2P/bill splitting uses instant bank transfer to phone/IBAN or wallets (**inferred**). Ask the PSP whether it supports PayPal. Bank codes: `references/localization/fields/business-and-money.md`.
 
 ### Government apps
 Owners: `references/core/government-directory.md`, `references/core/government-services.md`, `references/business/operations.md`. Everyday use (**general knowledge**):

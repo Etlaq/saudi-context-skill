@@ -1,8 +1,8 @@
 # Sources: Saudi copywriting
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/copywriting.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/copywriting.md`.
 
 Before launch, re-check the year's official slogans and identities, platform field limits in each ad console, and advertising rules (`references/business/marketing.md`). A native Saudi copywriter reviews every line marked **[verify]**.
 
@@ -20,3 +20,16 @@ Before launch, re-check the year's official slogans and identities, platform fie
 - HungerStation and Mobily taglines (secondary-only), checked 13 Nov 2026: https://apps.apple.com/us/app/hungerstation/id596011949?l=ar (reader returned no page) ; https://vml.com/work/blast-to-the-past (reader returned no page) ; https://communicateonline.me/news/mobily-marks-20-years-with-new-brand-platform-ever-closer/ ; https://www.aleqtsad.org/?p=283631 (reader returned no page)
 
 - Live creative and listing specifications change by placement. Check the [Google Ads headline and description limits](https://support.google.com/google-ads/answer/7684791), [Snap creative fields](https://developers.snap.com/marketing-api/Ads-API/creatives), [TikTok in-feed formats](https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads?lang=en-GB), [App Store Connect](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information), and [Play Console](https://support.google.com/googleplay/android-developer/answer/9859152).
+
+## Screen writing, 17 December 2026
+
+- **Verified observations** on [Mnzil](https://mnzil.com/) and [Thmanyah](https://thmanyah.com/). The service pairs conversational phrasing with an action. The publisher separates headline, summary and attribution.
+- **Inferred** editing tests and cross-screen examples. The district service, repair updates, market story and their Arabic lines are illustrative **[verify]**. No user preference, regional representativeness or effect on conversion was tested.
+
+17 Dec 2026. The voice and layout suggestions are **inferred**. See [design and editing comparisons](../localization/interface-design.md#design-skill-comparison).
+
+17 Dec 2026. Register guidance is **inferred** from [everyday usage](../../language/glossary-everyday.md). The feedback prompt is a draft **[verify]**.
+
+17 Dec 2026. The billing label is an **inferred** draft for review. A billing period can be longer or shorter than a month.
+
+17 Dec 2026. The revised market summary is an invented copy example **[verify]**. Checking the contents of a recording before describing it is **inferred**.

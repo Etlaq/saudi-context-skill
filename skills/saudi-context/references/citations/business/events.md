@@ -1,8 +1,8 @@
 # Sources: Events and outdoor activations
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/business/events.md`. Open only to verify or cite a claim. Research notes with confidence per item: [events-weather-2026-11-13](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/events-weather-2026-11-13.md) (reader returned no page).
+Open these sources only to verify or cite a claim in `references/business/events.md`. Confidence ratings for each claim appear in [events-weather-2026-11-13](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/events-weather-2026-11-13.md) (reader returned no page).
 
 Initial review on 13 Nov 2026. Targeted checks on 14 Dec 2026 are marked below. gea.gov.sa returned HTTP 403, scega.gov.sa had no readable content, so GEA and SCEGA details rest on secondary sources.
 
@@ -34,6 +34,6 @@ Initial review on 13 Nov 2026. Targeted checks on 14 Dec 2026 are marked below. 
 - Saudi Cup 2027: https://www.thoroughbreddailynews.com/saudi-derby-upgraded-as-2026-2027-riyadh-racing-season-revealed/ (HTTP 403)
 - Public Decency Regulation (Public Prosecution publication, reported): https://ajel.sa/t9WnPv (reader returned no page)
 
-- [Cabinet Decision 438, Umm al-Qura, 13 Nov 2026](https://www.uqn.gov.sa/decisions-and-regulations/4002386), paragraphs 1–2. The National Events Center takes over government approvals and non-government licences. Recheck the filing route and lead times with the [National Events Center](https://nec.gov.sa/ar) during the transfer. The older SCEGA procedures below the official sources describe the previous authority.
+- [Cabinet Decision 438, Umm al-Qura, 13 Nov 2026](https://www.uqn.gov.sa/decisions-and-regulations/4002386), paragraphs 1–2. The National Events Center takes over government approvals and non-government licences. Recheck the filing route and lead times with the [National Events Center](https://nec.gov.sa/ar) during the transfer. The older SCEGA procedures describe the previous authority.
 
 - **Verify** dates for the specific edition. Organiser sources include the [FII10 rescheduling announcement on its event page](https://fii-institute.org/conference/fII-10th-edition/), [Formula 1’s April race announcement](https://www.formula1.com/en/latest/article/bahrain-and-saudi-arabian-grands-prix-will-not-capture-place-in-april.1hnqllVG85RSt8pbFc5Ivx), and the [Saudi Cup 2026–27 race programme, week 16](https://www.jcsa.sa/globalassets/jcsa/publications/Race-Programs/20260813-riyadh-racing-programme-2026-2027-final_813t.pdf) (reader returned no page).

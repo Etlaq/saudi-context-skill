@@ -1,37 +1,45 @@
 # Saudi copywriting: formulas, CTAs and seasonal copy
 
-Reusable Arabic copy formulas, microcopy, CTA starter set and seasonal occasion rules. Principles, format limits, typography and loanwords: `references/language/copywriting.md`.
+Choose a line that fits the occasion and the action you want the reader to take. Check format limits, typography, loanwords and copy principles in `references/language/copywriting.md`.
 
 ## Defaults
 
-1. Keep one register per line (`references/language/dialects.md`): marketing CTAs use a 1–3-word imperative with no full stop; in-app UI buttons take the verbal noun (`references/localization/arabic-ui.md`).
+1. Keep the [register](dialects.md) steady within a line. For an invitation, try a short verb phrase. Keep enough words to name the consequence. See [UI labels](../localization/arabic-ui.md#labels-and-messages) for routine controls.
 2. Check discount licences (MoC code) and Mawthooq influencer rules (`references/business/marketing-channels-and-compliance.md`), plus calendar and Ramadan dates (`references/core/calendar-time.md`, `references/core/prayer-and-ramadan.md`), before launch.
 3. Keep Founding Day (22 Feb) and National Day (23 Sep) distinct; check GEA's current National Day guidelines (usually published in August) and the themed year (2026: Year of AI, SDAIA, **verify**).
 4. Mark every uncertain line **[verify]** for native Saudi review.
 
-## Core knowledge
+## Campaign lines and product messages
 
-### Reusable formulas
+### What can the reader actually do?
 
-| Formula | Saudi spoken | MSA | Gloss |
+These are possible lines for specific situations **[verify]**. Use a detail only when the brief
+supports it. A greeting, a question and a direct invitation can all work.
+
+| Situation | Saudi spoken | MSA | What to check |
 |---|---|---|---|
-| Benefit + time | مقاضيك عند بابك في 30 دقيقة | مشترياتك تصلك خلال 30 دقيقة | Groceries at your door in 30 min |
-| Question → answer | تبي تدفع على راحتك؟ قسّمها على 4 | هل تفضّل الدفع على مراحل؟ قسّط على 4 دفعات | Pay at your pace? Split it in 4 **[verify]** |
-| Problem → relief | زحمة؟ خلّها علينا | لا داعي لعناء الزحام | Traffic? Leave it to us |
-| Pride | شغل سعودي، بجودة عالمية | صناعة سعودية بمعايير عالمية | Saudi-made, world-class |
-| Family | لأن لمّتكم تستاهل | لأن اجتماع العائلة يستحق الأفضل | Your get-together deserves it |
+| A bakery takes advance orders | وش نجهّز لك بكرة؟ | اختر مخبوزات الغد | Tomorrow must still be open for orders. |
+| A recording by a craftsperson | اسمع صوت الحرفي | استمع إلى صوت الحرفي | Who speaks? Have you heard the recording or checked a transcript before adding a topic? |
+| A customer chooses a delivery time | متى يناسبك نوصّل؟ | اختر موعد التوصيل | The customer can choose a slot. |
+| A booking request awaits review | أرسل طلبك للمراجعة | أرسل طلب الحجز للمراجعة | Submission alone cannot reserve the slot. |
 
-Instalment copy describes payment timing; claim a saving only when a real discount or lower cost is substantiated.
+For instalments, state the amount and timing of each payment from the actual offer.
+Claim a saving only when the comparison supports it.
 
-Microcopy (what happened, then what to do, user blameless):
-- Error: «صار خطأ بسيط، جرّب مرة ثانية» / «حدث خطأ، يُرجى المحاولة مرة أخرى»
-- Payment failed (provider confirms no charge): «لم تكتمل عملية الدفع ولم يُخصم أي مبلغ»
-- Payment pending or unknown (timeout): «نتحقق من حالة الدفع، وسنُعلمك بالنتيجة. لا تُعِد المحاولة الآن» **[verify]**. State refund timing only when confirmed by provider and policy (`references/business/sales-ecommerce.md`).
-- Empty cart: «سلتك فاضية… يلا نعبّيها؟» / «سلة التسوق فارغة»
-- Push, abandoned cart: «سلتك تنتظرك 🛒 كمّل طلبك قبل لا يخلص»
-- Onboarding: «يا هلا فيك 👋 خلّنا نجهّز حسابك بخطوتين»
+### Errors, payment status and prompts
 
-### CTA starter set
+Give the reader a next step they can take **[verify]**.
+
+- If the appointment list fails to load, explain «تعذّر تحميل المواعيد» and offer «إعادة المحاولة».
+- Payment failed and the provider confirms no charge. «لم تكتمل عملية الدفع ولم يُخصم أي مبلغ».
+- Unknown payment outcome. «لم نتأكد من حالة الدفع بعد. لا تُعِد المحاولة الآن.» Offer a
+  status check if supported. Promise a notification only when one will be sent.
+  Confirm refund timing against provider and policy in [payment states](../business/sales-ecommerce.md).
+- Empty cart. «سلة التسوق فارغة» may be enough. If the cart still has items and reminders
+  are permitted, «باقي لك أغراض في السلة» can link back to it. Omit invented urgency.
+- First use. A welcome like «يا هلا» can lead straight into the first useful choice.
+
+### Calls to action in spoken Saudi Arabic and MSA
 
 | Saudi spoken | MSA | Gloss |
 |---|---|---|
@@ -48,8 +56,8 @@ Microcopy (what happened, then what to do, user blameless):
 
 | Occasion | Tone | Example lines (check current year's official identity) |
 |---|---|---|
-| Ramadan | Calm, generous, family; pushes before iftar & after taraweeh | «مبارك عليكم الشهر» · «سفرتك جاهزة قبل الأذان» · «عروض الخير في شهر الخير» |
-| Eid al-Fitr / al-Adha | Joyful, greetings first | «عيدكم مبارك، وعساكم من عوّاده» · «عيديتك علينا 🎁» · «تقبّل الله منا ومنكم». Show Adha without slaughter; keep Day of Arafah free of flash sales. عيدية goes mainly to children and is moving to bank/app transfers (**secondary-only**): «عيديتك توصل بتحويل» **[verify]**; never frame عيدية as credit (**inferred**). |
+| Ramadan | Calm, generous, family; pushes before iftar & after taraweeh | «مبارك عليكم الشهر» · «سفرتك جاهزة قبل الأذان» only with a confirmed deadline · «عروض الخير في شهر الخير» |
+| Eid al-Fitr / al-Adha | Joyful, greetings first | «عيدكم مبارك، وعساكم من عوّاده» · «عيديتك علينا 🎁» only if the brand pays for the gift · «تقبّل الله منا ومنكم». Show Adha without slaughter; keep Day of Arafah free of flash sales. عيدية goes mainly to children and is moving to bank/app transfers (**secondary-only**): «عيديتك توصل بتحويل» **[verify]**; never frame عيدية as credit (**inferred**). |
 | Mother's Day, 21 Mar | Warm, practical | Arab date, not US/UK (**secondary-only**). Show mothers working and deciding, not only in the kitchen. |
 | Founding Day, 22 Feb | Roots, heritage, Diriyah, 1727 | Identity line «يوم بدينا» (*the day we began*) · «جذورنا عميقة، وطموحنا أعلى» |
 | National Day, 23 Sep | Pride, achievement; 1932 unification; edition = year − 1930 (96th in 2026) | Official GEA slogan (2025–2026 used «عزّنا بطبعنا»; check current year) · «كل عام والوطن بعزّ» |
@@ -60,7 +68,11 @@ Microcopy (what happened, then what to do, user blameless):
 | Imported occasions | Reframe, don't import (**inferred**) | «عروض الشتاء» over Christmas; gifting "for someone you love" over Valentine's; «ليلة رعب» **[verify]** over «هالوين» in Arabic headlines (`references/business/cultural-differences.md`). |
 | Bereavement | No campaign copy | Employer to employee: short private message, «أعظم الله أجرك، وأحسن عزاءك، وغفر لميتك» (**secondary-only**), no emoji, no offer (**inferred**). |
 
-Ramadan product copy: describe the plan, schedule or offer, never the person's observance («هذه وجبات الخطة، وليست سجلًا لصيام المتدرب.»). For apps tracking fasting (**product default**): use إفطار for fast-breaking and فطور for breakfast (in general MSA, «وجبة الإفطار» is also breakfast). Label provisional dates plainly («من المتوقع أن يبدأ رمضان في [التاريخ]. قد تتغير التواريخ بعد الإعلان الرسمي.») and give after-midnight times with weekday and date («بعد منتصف الليل، في بداية يوم الثلاثاء.»).
+### Ramadan schedules in apps
+
+Describe the plan, schedule or offer, never the person's observance («هذه وجبات الخطة، وليست سجلًا لصيام المتدرب.»). In fasting trackers, use إفطار for fast-breaking and فطور for breakfast (**product default**). In general MSA, «وجبة الإفطار» can also mean breakfast.
+
+Label provisional dates plainly («من المتوقع أن يبدأ رمضان في [التاريخ]. قد تتغير التواريخ بعد الإعلان الرسمي.»). For times after midnight, include the weekday and date («بعد منتصف الليل، في بداية يوم الثلاثاء.»).
 
 ## Sources
 

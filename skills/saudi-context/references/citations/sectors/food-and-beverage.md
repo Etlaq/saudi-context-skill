@@ -1,6 +1,6 @@
 # Sources: Sector playbook: Food and beverage
 
-Citations for `references/sectors/food-and-beverage.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/sectors/food-and-beverage.md`.
 
 Verify on Balady (licences, health certificates, permits), MOMAH (restaurant requirements), SFDA (menu and labelling standards), HRSD (localisation guides), GEA (Tarfeeh permits), TGA (delivery) and ZATCA (excise).
 
@@ -20,4 +20,4 @@ Access on 27 Nov 2026: the MOMAH restaurant PDF, both Balady English pages and t
 
 SFDA marks its [06 Sep 2026 halal-mark circular](https://sfda.gov.sa/ar/circulars/19735) inactive. The attached text gives 1 Jan 2027 for optional halal wording or logos on products made locally or imported. Recheck status before applying that date.
 
-Synchronising a recipe change across channels is an **inferred** application of the menu disclosure rules above.
+The recommendation to update every menu when a recipe changes is **inferred** from the disclosure rules above.

@@ -1,10 +1,10 @@
 # Government services for individuals
 
-Individual service routes and eligibility. Entity names/domains: `references/core/government-directory.md`. Employer HR/Iqama: `references/business/hr-and-workforce.md`. Document checks, POAs and deeds: `references/business/official-documents.md`. Health, social support, Balady and Premium Residency: `references/core/social-support-and-residency.md`. Reviewed 27 Nov 2026.
+Entity names/domains: `references/core/government-directory.md`. Employer HR/Iqama: `references/business/hr-and-workforce.md`. Document checks, POAs and deeds: `references/business/official-documents.md`. Health, social support, Balady and Premium Residency: `references/core/social-support-and-residency.md`. Reviewed 27 Nov 2026.
 
 ## Defaults
 
-- Name the platform holding current fees, eligibility and steps; give only an outline, since the platform's screens decide.
+- Give only an outline. Name the platform where the person can check current fees, eligibility and steps. Follow the instructions on its screens.
 - Never quote fees, fines, discounts or processing times from memory: write "shown on [platform] before payment" (or label **verify** with date).
 - Ask the person's status: Saudi citizen, resident with Iqama («مقيم»), visitor, or GCC national.
 - Assume Nafath (النفاذ الوطني) or Absher digital identity and an Absher-registered mobile. Absher's exit/re-entry card requires an Absher digital identity without separate Nafath approval; do not claim every service legally requires Nafath. Residents also need a valid Iqama for most transactions.
@@ -13,7 +13,7 @@ Individual service routes and eligibility. Entity names/domains: `references/cor
 
 ## Decision guide
 
-Y = yes; Sponsor = head of family or employer acts; N = no. Cells **inferred** unless stated below; check platform eligibility.
+Y means yes and N means no. Sponsor means the head of family or employer acts. Eligibility is **inferred** unless stated below. Check it on the platform.
 
 | Service | Citizen | Resident | Visitor | GCC national |
 |---|---|---|---|---|
@@ -31,7 +31,15 @@ Y = yes; Sponsor = head of family or employer acts; N = no. Cells **inferred** u
 | my.gov.sa | Y | Y | Public service information | Public service information |
 | Tourist eVisa | N | N | Y; GCC-resident expat route (`references/sectors/tourism-hospitality.md`) | Not needed (**general knowledge**) |
 
-Common routes: "Renew wife's Iqama" / "exit re-entry for son" -> Absher Individuals (head of family); "Renew my own worker Iqama" -> employer via Muqeem/Absher Business (`references/business/hr-and-workforce.md`); "Bring parents on a visit" -> MOFA family visit visa; "Saher fine / car registration / small accident" -> Traffic below; "Sick-leave note" / "Citizen's Account" / "Premium Residency" -> `references/core/social-support-and-residency.md`; "Rent contract" -> Ejar (`references/sectors/real-estate.md`, `references/sectors/tenant-and-housing-rights.md`); "POA / court case" -> Najiz (`references/business/official-documents.md`, `references/compliance/legal-system.md`).
+Common requests and where to start
+
+- "Renew wife's Iqama" / "exit re-entry for son" -> Absher Individuals (head of family)
+- "Renew my own worker Iqama" -> employer via Muqeem/Absher Business (`references/business/hr-and-workforce.md`)
+- "Bring parents on a visit" -> MOFA family visit visa
+- "Saher fine / car registration / small accident" -> Traffic below
+- "Sick-leave note" / "Citizen's Account" / "Premium Residency" -> `references/core/social-support-and-residency.md`
+- "Rent contract" -> Ejar (`references/sectors/real-estate.md`, `references/sectors/tenant-and-housing-rights.md`)
+- "POA / court case" -> Najiz (`references/business/official-documents.md`, `references/compliance/legal-system.md`).
 
 ## Core knowledge
 

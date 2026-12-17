@@ -11,9 +11,9 @@ portal before citing a figure as binding.
 
 ## Defaults
 
-- **Verify land jurisdiction before recommending a camp spot.** Wild rangelands/parks use NCVC
-  Nabati (`nabati.ncvc.gov.sa`), Royal Reserves use their own authorities, and urban/commercial
-  tents use Balady (**secondary-only**).
+- **Check who manages the land before recommending a campsite.** For wild rangelands and parks, check NCVC
+  Nabati (`nabati.ncvc.gov.sa`). For Royal Reserves, check with the reserve authority. For urban or commercial
+  tents, use Balady (**secondary-only**).
 - **Bring imported firewood, charcoal or gas.** Cutting, transporting, storing or selling local
   wood/charcoal is banned (**secondary-only**).
 - **Never camp in a dry *wadi* or *rawdah* bed, and never burn charcoal inside closed tents or
@@ -33,8 +33,8 @@ portal before citing a figure as binding.
 | Public beach / corniche | Designated swimming zones & flags | Full-coverage swimwear/rash guards; no ground BBQs, overnight tents or unconsented photos (**secondary-only**) |
 | Private resort / boat charter | SRSA licence (`redsea.gov.sa`, `930`) | Standard swimwear inside resort grounds; no anchoring on coral/seagrass (**secondary-only**) |
 
-**Ask the user when:** which region/city, family vs *shabab* group, 2WD vs 4WD, and public beach vs
-private resort.
+Ask which region or city the group will visit, whether they’re a family or a *shabab* group and whether they’ll drive a 2WD or 4WD.
+For a coastal trip, ask whether they prefer a public beach or a private resort.
 
 ## Core knowledge
 

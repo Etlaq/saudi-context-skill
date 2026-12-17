@@ -4,9 +4,9 @@ Speech varies within cities, families and generations, so pick the register from
 
 ## Defaults
 
-- Official, legal and binding text takes Saudi administrative MSA; help, bank messages and verification codes take plain MSA.
+- Use Saudi administrative MSA for official, legal and binding text. Switch to plain MSA for help, bank messages and verification codes.
 - UI labels use verbal nouns such as «متابعة». Match conversational copy to the brand.
-- National conversational briefs take widely understood Saudi wording; regional speech needs someone familiar with that community to write or review it.
+- For a national audience, choose widely understood Saudi expressions. Have someone familiar with the community write or review regional speech.
 - Keep one register per sentence. A button can use a different register from a headline.
 - Keep labels gender-neutral. Where a noun or verb must agree, match the gender and number of the person or group addressed.
 - Write «نظام» in Saudi statute titles as issued, «جوال» for mobile, and «الهوية الوطنية» or «هوية مقيم» depending on the holder.
@@ -17,9 +17,9 @@ Speech varies within cities, families and generations, so pick the register from
 - Addressed to an official or institution → official letter format with the correct honorific (below).
 - Customer already writing in a register → mirror it (MSA in, MSA out).
 
-**Ask the user when:** the brand voice (formal vs playful) is unknown for customer-facing copy; a regional campaign has no local reviewer; the recipient's exact title or rank is unknown (royal, minister vs deputy minister); or a targeted campaign's audience gender is unclear.
+Ask the user if you lack the brand voice for customer copy, the recipient's exact title or rank, or the intended audience's gender for a targeted campaign. Also ask if a regional campaign has no local reviewer.
 
-## Core knowledge
+## Official letters and conversational Arabic
 
 ### Saudi official written style
 
@@ -81,7 +81,9 @@ Style: impersonal and formal; prefer direct passives («يُعتمد»، «يُ�
 Take the title from the recipient's current official listing. For a deputy or an ambassador, confirm the rank and the office's own form of address. «المحترم» or «المحترمة» and any prayer formula follow the recipient and the office template.
 
 #### Personal names in address
-Four-part name structure: `references/localization/fields/identity.md`; title plus name, no «حضرتك»: `references/language/communication-defaults.md`. All **inferred**: women professionals take the same titles (الأستاذة، الدكتورة، المهندسة); mirror a kunya («أبو فلان») only when the customer uses it, never assign or guess one; never infer tribe from «آل» or a family name.
+For four-part names, see `references/localization/fields/identity.md`. Use title plus name and avoid «حضرتك» (`references/language/communication-defaults.md`).
+
+All the following conventions are **inferred**. Use the same professional titles for women (الأستاذة، الدكتورة، المهندسة). Mirror a kunya («أبو فلان») only when the customer uses it and never assign or guess one. When reading «آل» or a family name, never infer tribe.
 
 ### Widely understood Saudi conversational Arabic
 
@@ -107,7 +109,7 @@ Bank alerts and government transactions stay in plain MSA.
 - Jazan, Asir, Al-Bahah and Najran have distinct local varieties. One community's sounds do not carry over to dialogue elsewhere. Keep local lines [verify].
 - Hail, Tabuk, Al-Jawf, Northern Borders and AlUla also need place-specific review. For a broad audience, plain MSA or familiar Saudi conversational wording works. Keep proposed regional forms [verify].
 
-#### High-value vocabulary
+#### Common words by region and register
 Common, well-attested usage; regional forms outside the table vary by speaker.
 
 | Meaning | MSA | Neutral Saudi spoken / Najdi | Hijazi | Egyptian/Levantine (non-Saudi; replace) |

@@ -1,6 +1,6 @@
 # Sources: Search and discovery
 
-Citations for `references/localization/search-and-discovery.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/search-and-discovery.md`.
 
 Domain rules: SaudiNIC (CST). Trademarks: SAIP. Search behaviour above is practitioner guidance, not a survey; check current platform documentation for analysers and store fields.
 

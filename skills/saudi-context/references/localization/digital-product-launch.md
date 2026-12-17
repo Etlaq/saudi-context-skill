@@ -6,7 +6,7 @@ Launch checks for websites and apps serving Saudi users. Detailed rules live in 
 
 1. Build Arabic RTL screens for the intended audience; for bilingual products, test both languages.
 2. Choose login for the service; use Nafath only where identity assurance and a live integration are established.
-3. Hold optional tracking until consent as a product default; check each purpose and transfer under the PDPL.
+3. As a product default, wait for consent before optional tracking. Check each purpose and transfer under the PDPL.
 4. Establish contractual and sector-specific residency requirements before choosing hosting.
 5. Separate marketing opt-outs from transactional and security messages.
 6. Show public prices in SAR including applicable VAT; check ZATCA e-invoicing scope for the seller.
@@ -33,7 +33,7 @@ Launch checks for websites and apps serving Saudi users. Detailed rules live in 
 ### Login and identity
 
 - **Phone OTP:** Saudi mobiles only for SMS (`references/localization/fields/contact-and-address.md`); CST-registered sender ID; code rules in `references/language/communication-defaults.md`.
-- **Social login:** for a primary account authenticated by third-party login, Apple guideline 4.8 requires an equivalent privacy-preserving option unless a listed exception applies. Sign in with Apple is one option (**verify**). Google for Android-heavy audiences.
+- **Social login:** for a primary account authenticated by third-party login, Apple guideline 4.8 requires an equivalent privacy-preserving option unless a listed exception applies. Sign in with Apple is one option (**verify**). Consider Google if most users have Android devices.
 - **Nafath (النفاذ الوطني):** national SSO for identity-grade flows (financial onboarding, contracts, government). Official site: `www.iam.gov.sa` (support `8001221111`); `nafath.sa` is not documented as official (no endorsement found; outside DNS failed 13 Nov 2026, **unverified**), so link `iam.gov.sa`. Elm sells Nafath among Yakeen products (**secondary-only**); no public onboarding spec, price list or licensed-provider register exists, so confirm with Elm or SDAIA. Never show an unwired Nafath button; label a redirect as a link until live checks work. Absher/Nafath adoption figures describe service use, not audience expectations.
 - **National ID or Iqama:** collect only at the step that needs it; verify through the issuer (`references/localization/forms-and-fields.md`, `references/localization/fields/identity.md`).
 
@@ -46,7 +46,7 @@ Launch checks for websites and apps serving Saudi users. Detailed rules live in 
 ### Tracking, cookies and consent
 
 - Document the purpose and lawful basis of necessary session, security and cart processing. As a product default, hold optional analytics, ad pixels, heatmaps and session replay until consent (**inferred**). Direct marketing requires consent under the published PDPL implementing regulation. Recheck any adopted amendments before launch (**verify**).
-- Bilingual consent banner with equal accept/reject and footer settings link; record consent version and time.
+- Give accept and reject equal prominence in both languages. Link to settings from the footer and record the consent version and time.
 - Ad pixels (Snap, TikTok, Meta, Google) and analytics usually process outside KSA: treat as cross-border transfers and disclose in privacy notice (`references/compliance/data-protection.md`). Prefer server-side conversion APIs with hashed, minimised fields.
 - Keep personal data out of URLs, event names and analytics properties (`references/compliance/data-protection.md`). Campaign measurement: `references/business/marketing.md`.
 

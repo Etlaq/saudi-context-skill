@@ -25,7 +25,7 @@ Listings, brokerage, leasing, off-plan sales and non-Saudi ownership are regulat
 | Saudi first-time buyer, subsidised housing | Sakani (MOMAH and REDF); eligibility is for Saudi citizens; send users to sakani.sa rather than restating criteria |
 | Holding vacant land or buildings | White Land and Vacant Real Estate Tax (MOMAH); flag it, don't compute it (**secondary-only** details) |
 
-Ask for advertiser type (broker, developer or owner), location (Riyadh rent freeze; Makkah/Madinah ownership limits) and buyer type (Saudi, resident expat, non-resident or company).
+Ask who is advertising (broker, developer or owner) and who is buying (Saudi, resident expat, non-resident or company). Check the property’s location for the Riyadh rent freeze and Makkah or Madinah ownership limits.
 
 ## Core knowledge
 
@@ -54,7 +54,7 @@ Ask for advertiser type (broker, developer or owner), location (Riyadh rent free
 - Reservations are capped at 5% of each unit's value and go into the project escrow account (**verify**).
 
 ### Non-Saudi ownership
-- The Law of Real Estate Ownership by Non-Saudis entered into force on 22 Jan 2026 (REGA). Non-Saudi individuals (resident or not), companies and entities may own within zones set by Council of Ministers decision. Applications run on REGA's Saudi Properties portal (عقارات السعودية): residents with their Iqama; non-residents after a digital identity from a Saudi mission; foreign entities after MISA registration and a 700 unified number.
+- The Law of Real Estate Ownership by Non-Saudis entered into force on 22 Jan 2026 (REGA). Non-Saudi individuals (resident or not), companies and entities may own within zones set by Council of Ministers decision. Apply through REGA’s Saudi Properties portal (عقارات السعودية). Residents use their Iqama. Non-residents first obtain a digital identity from a Saudi mission. Foreign entities need MISA registration and a 700 unified number.
 - In Makkah and Madinah the law limits individual non-Saudi ownership to Muslims within approved zones. Under implementing regulation Art. 8, an unlisted Saudi company with non-Saudi shareholders can acquire within an approved zone in either city without separate MISA approval. Check the plot and legal form (**verify**).
 - Listed companies and funds: CMA controls (Jan 2026) limit Makkah and Madinah property to headquarters use unless no foreign strategic investor holds shares and non-Saudi ownership stays at or below 49% (**secondary-only**; `references/sectors/capital-markets.md`).
 - Riyadh and Jeddah: only inside published zones (approved June 2026, **secondary-only**). Riyadh zones include Qiddiya, New Murabba, Sports Boulevard, Diriyah Gate, King Salman Park, Sedra, KAFD, King Salman International Airport and the transit-oriented development site; Jeddah covers Downtown Jeddah and development zones 1–55. Check the plot on REGA's map before quoting.

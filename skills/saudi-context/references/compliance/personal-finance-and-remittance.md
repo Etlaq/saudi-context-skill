@@ -1,6 +1,6 @@
 # Personal finance, debt enforcement and remittances
 
-Consumer banking, Iqama-expiry account freezes, SIMAH credit disputes, Najiz debt enforcement and travel bans, licensed remittances, and individual Zakat and charitable donations (as of 27 November 2026). For lender/PSP licensing, see `references/sectors/fintech.md`; for business Zakat and tax, see `references/compliance/tax-einvoicing.md`; for fraud/phishing, see `references/compliance/scams-and-fraud.md`.
+Use the steps below for bank accounts frozen after Iqama expiry, SIMAH disputes, Najiz debt enforcement and travel bans. They also cover licensed remittances, individual Zakat and charitable donations (as of 27 November 2026). For lender/PSP licensing, see `references/sectors/fintech.md`; for business Zakat and tax, see `references/compliance/tax-einvoicing.md`; for fraud/phishing, see `references/compliance/scams-and-fraud.md`.
 
 ## Quick answer
 
@@ -27,7 +27,7 @@ Consumer banking, Iqama-expiry account freezes, SIMAH credit disputes, Najiz deb
 ### SIMAH credit reports and disputes
 - **SIMAH (Saudi Credit Bureau)** records loans, credit cards, BNPL reporting (`references/sectors/fintech.md`) and defaults.
 - **Disputes:** submit evidence such as a settlement receipt via SIMAH or MOLIM (**secondary-only** channel details). Under Art. 46 of the Credit Information Law Implementing Regulations, the credit information company must investigate disputed records free of charge within 30 working days of filing. This does not guarantee correction by that date.
-- Accurate defaults cannot be erased by request; settling updates the status to settled (**secondary-only**).
+- A request cannot erase an accurate default. Paying the debt changes its status to settled (**secondary-only**).
 
 ### Personal debt enforcement and travel bans (Najiz)
 - Unpaid bank loans, credit cards or enforceable instruments (e.g., promissory notes / `سند لأمر`) go to the Enforcement Court via **Najiz** (`najiz.sa`; `references/compliance/contracts-and-arbitration.md`).

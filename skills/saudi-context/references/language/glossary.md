@@ -1,18 +1,18 @@
 # Saudi glossary: administrative, business and false friends
 
-Administrative, business and workplace terms, abbreviations and false friends that machine translation and LLM drafts misread. Everyday words, politeness formulas, cultural references and Arabizi: `references/language/glossary-everyday.md`.
+When translating a Saudi document, check the administrative meaning first. In a statute title, «نظام» means a law. In procurement, «منافسة» means a tender.
 
-Meanings, formulas and abbreviations are stable; programme names and authority mandates link to `references/core/government-directory.md`.
+The meanings, formulas and abbreviations here are stable. For programme names and authority mandates, consult `references/core/government-directory.md`. For everyday words, politeness formulas, cultural references and Arabizi, use `references/language/glossary-everyday.md`.
 
 ## Defaults
 
-- Read Saudi document terms in their administrative sense first («نظام» = statute, «لائحة» = regulation, «صك» = deed); fall back to everyday MSA.
+- Start with the administrative sense of terms such as «لائحة» (regulation) and «صك» (deed). Fall back to everyday MSA when that sense doesn't fit.
 - In English output, gloss the Arabic term on first use and keep the Arabic beside it: "commercial registration (السجل التجاري, CR)".
 - Transliteration here is a reading aid (` = ع, ' = ء, gh = غ, kh = خ, dh = ذ, doubled letter = shadda). For published English, copy the authority or brand's own spelling.
 - No demeaning slang for workers: write «عاملة منزلية» not «خدّامة», and «سائق» not «دريول».
 - Register tags: official (administrative MSA), professional (workplace speech), neutral spoken (understood across KSA).
 
-## Decision guide
+## Where to look up related terms
 
 | You need | Go to |
 |---|---|
@@ -22,7 +22,7 @@ Meanings, formulas and abbreviations are stable; programme names and authority m
 | Ministry and authority names, domains, platforms | `references/core/government-directory.md` |
 | A term's legal effect (POA, deed, attestation) | `references/business/official-documents.md`, `references/compliance/legal-system.md` |
 
-## Core knowledge
+## Terms and abbreviations in Saudi documents
 
 ### Government and administrative terms
 

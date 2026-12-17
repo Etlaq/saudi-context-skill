@@ -1,6 +1,6 @@
 # Tools and live data
 
-Get religious text, poetry, dates, statistics, company records and addresses from the tools below. The owner files say how to use each. Vendor SDKs, libraries, fonts and test data: `references/localization/developer-resources.md`, `references/localization/arabic-typography.md`, `references/localization/arabic-nlp-and-test-data.md`.
+The table pairs each lookup tool with the guide that explains how to use it. Vendor SDKs, libraries, fonts and test data: `references/localization/developer-resources.md`, `references/localization/arabic-typography.md`, `references/localization/arabic-nlp-and-test-data.md`.
 
 ## Defaults
 
@@ -11,9 +11,9 @@ Get religious text, poetry, dates, statistics, company records and addresses fro
 
 ## Decision guide
 
-| Need | Tool | Access | Owner file |
+| Need | Tool | Access | Guide |
 |---|---|---|---|
-| Quran text, translation of the meanings, tafsir, word morphology | quran.ai MCP `https://mcp.quran.ai` | MCP, public | `references/language/religious-text.md` |
+| Quran text, translation of the meanings, tafsir, word morphology | quran.ai MCP `https://quran.ai/mcp` | MCP, public | `references/language/religious-text.md` |
 | Hadith text by collection and number | hadith-mcp (`github.com/ovehbe/hadith-mcp`) | MCP, self-hosted (GPL-3.0); public search at `search.hadith-mcp.org` | `references/language/religious-text.md` |
 | Hadith grade | Dorar «الموسوعة الحديثية» `dorar.net/hadith` | Web (bot-protected) | `references/language/religious-text.md` |
 | Arabic poetry (فصيح and Nabati): text, poet, meter, rhyme | Qafiyah MCP `https://mcp.qafiyah.com/mcp`; API `api.qafiyah.com` | MCP, public; API with free key | `references/language/poetry.md` |
@@ -30,9 +30,12 @@ Get religious text, poetry, dates, statistics, company records and addresses fro
 
 ## Core knowledge
 
-### MCP servers checked live (23 Oct 2026)
+### MCP server notes
 
-- quran.ai (`https://mcp.quran.ai`): server "quran.ai" v0.1.9 from the Quran.com project; its tools, `fetch_grounding_rules` and edition choice: `references/language/religious-text.md` (Quran and tafsir).
+- The maintainer’s quick start listed `https://quran.ai/mcp` on 17 Dec 2026. We checked the documentation only. For tools and edition choice, see [Quran and tafsir](../language/religious-text.md).
+
+Notes from 23 Oct 2026 follow.
+
 - Qafiyah (`https://mcp.qafiyah.com/mcp`): read-only tools and quoting rules in `references/language/poetry.md` (Finding and checking verse); give each poem's URL. Its tool list comes from its documentation, not a successful live probe.
 - hadith-mcp: has no public MCP endpoint. Run the repository locally; build its SQLite database from hadith-json. REST API `api.hadith-mcp.org` backs public search.
 
@@ -41,11 +44,11 @@ Probe community endpoints before use; servers change or go offline (**verify**).
 ### Government data APIs: access terms
 
 - Wathq (vendor pricing, **verify** before purchase): API products for Commercial Registration, Company Contract, Notarial Agencies, Real Estate Deeds, National Address, Employee Data, Drug Information and MISA Investor. Trial: 100 inquiries over 30 days at 5 a second. Prepaid packages start at SAR 5,000. Check validity, VAT and credit terms for the chosen package. Per-inquiry prices vary by endpoint and change; quote them from the live page. Catalogue listing does not prove account access.
-- SPL National Address API (SPL API) signup is free. SPL pages disagree on quotas: a 100-calls-a-month development tier with approved business tiers, versus an older 100-a-week starter plan. Confirm capacity and price with SPL in writing (**unverified**). Shipping and tracking integrations are separate services.
+- SPL National Address API (SPL API) signup is free. SPL pages disagree on quotas. One lists a development tier of 100 calls a month and business tiers requiring approval. An older page lists a starter plan of 100 calls a week. Confirm capacity and price with SPL in writing (**unverified**). Shipping and tracking integrations are separate services.
 
 ### Adding a server to Claude Code
 
-`claude mcp add --transport http <name> <url>` (for example `claude mcp add --transport http quran https://mcp.quran.ai`). Other clients take the same URL as a remote MCP server.
+`claude mcp add --transport http <name> <url>` (for example `claude mcp add --transport http quran https://quran.ai/mcp`). Other clients take the same URL as a remote MCP server.
 
 ## Sources
 

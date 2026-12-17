@@ -17,8 +17,8 @@ licensing, see [healthcare](healthcare.md). Status as of 27 November 2026. Sourc
 - **Never confirm coverage, reimbursement or eligibility.** Policy tables of benefits, hospital
   networks and public-facility access rules vary; direct the user to their insurer, NPHIES status
   or provider.
-- **Confirm seasonal vaccine rules before travel.** Hajj and Umrah vaccine mandates change by
-  season and origin country; always check MOH or Nusuk before departure (**verify**).
+- **Hajj and Umrah vaccine requirements** vary by season and country of origin.
+  Always check MOH or Nusuk before departure (**verify**).
 
 ## Decision guide
 
@@ -33,8 +33,8 @@ licensing, see [healthcare](healthcare.md). Status as of 27 November 2026. Sourc
 | Insurance claim rejection or approval delay | Insurer first, then Insurance Authority | IA toll-free `8001240551` |
 | Provider refusal or benefit dispute | IA for insurance benefits, MOH for provider complaints | IA `8001240551`, MOH `937` |
 
-Ask the user whether they are a citizen, resident employee, dependant or visitor, and whether the
-need is an emergency or routine care, before advising on cost or where to go.
+Before advising on cost or where to go, ask whether the user needs emergency or routine care.
+Check whether they are a citizen, resident employee, dependant or visitor.
 
 ## Core knowledge
 
@@ -91,7 +91,7 @@ need is an emergency or routine care, before advising on cost or where to go.
 
 ### Complaints and disputes
 
-- **Missing or lapsed employer cover:** ask whether the employee or a covered dependant is missing and whether a policy ever appeared. Confirm coverage with the employer. If the employer failed to insure them, use CHI’s [complaint against an employer](https://www.chi.gov.sa/ServicesDirectory/Pages/ComplaintAgaistEmployerFHCP.aspx). **Verify** the live filing route and provide documents only through the official service.
+- **Missing or lapsed employer cover:** ask whose coverage is missing (the employee’s or a covered dependant’s) and whether a policy ever appeared. Confirm coverage with the employer. If the employer failed to insure them, use CHI’s [complaint against an employer](https://www.chi.gov.sa/ServicesDirectory/Pages/ComplaintAgaistEmployerFHCP.aspx). **Verify** the live filing route and provide documents only through the official service.
 - **Active policy missing from Jawazat:** check CHI’s insurance-linkage complaint service (**verify** current eligibility).
 - **Insurance benefit or claim dispute:** contact the insurer, then the Insurance Authority on `8001240551` or its complaints portal.
 - **Clinic or pharmacy complaint:** contact MOH on `937`.

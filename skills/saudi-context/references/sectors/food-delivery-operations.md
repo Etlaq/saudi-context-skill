@@ -5,9 +5,9 @@ Saudi municipal, SFDA and TGA duties for food-delivery operators, restaurants, c
 ## Defaults
 
 - All regulatory figures below are **verify**. Do not substitute consultation drafts, old news or foreign rules for adopted Arabic instruments.
-- Allocating restaurant prep/wait to the restaurant and transit control to the carrier is an **inferred operational split**, not a statutory liability ruling. Outsourcing and platform terms do not certify either stage. [S01, S05, S14]
+- For operations, assign preparation and waiting time to the restaurant and transit conditions to the carrier. This **inferred operational split** does not establish statutory liability. Outsourcing and platform terms do not certify either stage. [S01, S05, S14]
 - Keep cooking targets, restaurant display exceptions and transport limits separate; do not cite a display exception as permission for warm delivery.
-- An insulated bag is a temperature-preservation tool, not proof of compliance; an app timer over 60 minutes is grounds to report accurately, not automatic proof of contamination or breach. [S01, S34]
+- An insulated bag helps maintain temperature but does not prove compliance. If the app timer exceeds 60 minutes, report the time accurately. The timer alone does not prove contamination or a breach. [S01, S34]
 
 ## Saudi requirements and their scope
 
@@ -19,7 +19,13 @@ Saudi municipal, SFDA and TGA duties for food-delivery operators, restaurants, c
 | MOMAH اشتراطات المطاعم, Decision 4600653138/1 (15/10/1446H); covers restaurants, cafés, kiosks, cloud kitchens [S26 §1.3] | §5.5.11(4–5) display: chilled food eaten ≤2h after leaving refrigeration or discarded; hot >60°C, or ≤2h outside hot-holding then discard. §5.5.12: hot holding ≥60°C/6h, <60°C/4h or discard; no hot-holding unit = immediate consumption. §5.5.8: reheat to 75°C internally, eat/hold hot, no rechilling. |
 | SFDA packaging FAQ (standards pointer, not product certification) [S12] | Names SFDA.FD/GSO 839 and 1863 (general and plastic food packaging). Check adopted editions and food/temp/reheat suitability. |
 
-Unresolved conflicts to preserve: S05 Annex II ch. IX sets 63°C hot holding but its Arabic exception reads "فوق" where English says "below" for one 2-hour period; S05 §6(a)(2) allows brief uncontrolled periods only where no health risk results (relationship to S01 unresolved); S26 has internal 2/4/6-hour overlaps and a 60°C vs 63°C difference with S01, plus unclassified pickup-shelf display. Ask authorities before designing an operating process.
+Keep these conflicts open until the authorities clarify them.
+
+- S05 Annex II ch. IX sets 63°C hot holding but its Arabic exception reads "فوق" where English says "below" for one 2-hour period.
+- S05 §6(a)(2) allows brief uncontrolled periods only where no health risk results (relationship to S01 unresolved).
+- S26 has overlapping 2/4/6-hour limits and gives a different temperature (60°C vs 63°C) from S01. Pickup-shelf display remains unclassified.
+
+Ask authorities before designing an operating process.
 
 ## Operator duties
 

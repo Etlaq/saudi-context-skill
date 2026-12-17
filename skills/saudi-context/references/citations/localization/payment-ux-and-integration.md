@@ -1,7 +1,6 @@
 # Sources: Payment UX and integration
 
-Citations for `references/localization/payment-ux-and-integration.md`. Open only to verify or
-cite a claim. Claim register: (repository only, `research/notes/payment-ux-and-integration/claims.md`). Accessed
+Open these sources only to verify or cite a claim in `references/localization/payment-ux-and-integration.md`. Claim register: (repository only, `research/notes/payment-ux-and-integration/claims.md`). Accessed
 2026-11-27.
 
 ## Access log
@@ -31,5 +30,7 @@ cite a claim. Claim register: (repository only, `research/notes/payment-ux-and-i
 - [Apple's web network list](https://developer.apple.com/documentation/applepayontheweb/supported-networks) lists mada from version 5. [Apple's network ordering](https://developer.apple.com/documentation/applepayontheweb/applepayrequest/supportednetworks) establishes preference on supported systems. Settlement routing still needs PSP confirmation.
 - [urpay privacy policy](https://www.urpay.com.sa/en/privacy) names Global Digital Financial Solutions. [Al Rajhi's report](https://alrajhibank.com.sa/ir25/business_in_perspective/subsidiaries/neoleap.html) describes neoleap integration.
 - Event replay, reconciliation and refund examples are **inferred** engineering recommendations. Use the selected provider's event IDs, states and verification protocol.
+
+17 Dec 2026. The [Apple documentation data](https://developer.apple.com/tutorials/data/documentation/applepayontheweb/supported-networks.json) **verified** the mada entry at version 5. This table alone gives no ordering rule.
 
 14 Dec 2026 · [Stripe duplicate event handling](https://docs.stripe.com/webhooks#handle-duplicate-events) illustrates delivery semantics for one provider. Order-level fulfilment and ledger rules are **inferred** design guidance. Verify each PSP’s identifiers and refund lifecycle.

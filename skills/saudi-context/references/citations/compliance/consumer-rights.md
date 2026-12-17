@@ -1,6 +1,6 @@
 # Sources: Consumer rights
 
-Citations for `references/compliance/consumer-rights.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/compliance/consumer-rights.md`.
 
 ## Air-passenger rights (primary, fetched 27 Nov 2026)
 

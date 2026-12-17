@@ -1,8 +1,8 @@
 # Sources: Sector: Media and entertainment content (KSA)
 
-Citations for `references/sectors/media.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/sectors/media.md`.
 
-Verify on gmedia.gov.sa (services), the current service link for applications and abdea.moc.gov.sa (cultural licences). Pages render in JavaScript; open them in a browser.
+Open these JavaScript pages in a browser. Check services on gmedia.gov.sa, applications through the current service link and cultural licences on abdea.moc.gov.sa.
 
 - GAMR services: https://gmedia.gov.sa/ar/services ; podcast registration: https://gmedia.gov.sa/ar/services/registration-of-audio-and-video-podcast-channels-and-programs
 - GAMR filming NOC: https://gmedia.gov.sa/ar/services/no-objection-certificate-for-filming-permit ; film clearance and classification: https://gmedia.gov.sa/ar/services/film-content-classification-and-clearance ; games notice: https://gmedia.gov.sa/ar/news/news-0020

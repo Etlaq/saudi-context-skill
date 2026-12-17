@@ -15,9 +15,9 @@ Oct 2026 unless noted.
 For search, apply the 5-step normaliser in `references/localization/search-and-discovery.md` first;
 never write normalised or stemmed forms back to stored text.
 
-Arabic generation: default to a frontier closed model (Claude or ChatGPT). Most open models are
-weaker; only the largest open-weight frontier models come close (**inferred**, maintainer judgement,
-not a demonstrated Saudi-dialect ranking). Test the actual Saudi task with native raters.
+For Arabic generation, the maintainer starts with Claude or ChatGPT and compares the largest
+open-weight models (**inferred**). This preference gives no reliable ranking for Saudi dialect.
+Test your actual task with native raters.
 
 Saudi models and data (checked 24 Oct 2026, **verify** before use): HUMAIN's
 `humain-ai/ALLaM-7B-Instruct-preview` on Hugging Face declares Apache-2.0 in metadata, but the
@@ -73,8 +73,8 @@ There is no `adhan-python` from batoulapps (`pip install adhan` installs an unre
 
 - **Never use real IDs, IBANs, phone numbers or names from production**
   (`references/compliance/data-protection.md`).
-- No reserved/fictional range for mobiles, IDs or IBANs was found. Routing protects people:
-  staging sends SMS, WhatsApp, email and OTP to a sink or allow-list, never live (**inferred**).
+- No reserved/fictional range for mobiles, IDs or IBANs was found. In staging,
+  route SMS, WhatsApp, email and OTP to a sink or allow-list, never to live recipients (**inferred**).
 - Generate fixtures matching `references/localization/forms-and-fields.md`,
   `references/localization/forms-validation-and-ux.md` and `references/localization/fields/`
   (`1000000008` citizen, `2000000006` resident). ID Luhn is **de facto**; test `1000000000`

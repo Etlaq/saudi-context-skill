@@ -1,8 +1,8 @@
 # Sources: Government services for individuals
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/government-services.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/government-services.md`.
 
 Re-check fees and eligibility on the platform, from inside the Kingdom where possible. Access notes: [source-access-log-D](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/source-access-log-D.md) (reader returned no page).
 
@@ -16,6 +16,6 @@ Re-check fees and eligibility on the platform, from inside the Kingdom where pos
 - Domains not confirmed: saher.gov.sa, vsi.sa. ksavisa.sa is listed in `references/core/government-directory.md` (**verify**).
 - Still open: family-visit entry types and maximum stay; the licence-recognition country list; whether the dependants fee changed after 2020; the official text of Najm's attendance conditions. Wikipedia, vendor blogs and news do not settle these.
 
-For current visa eligibility and fees check the [national exit visa service](https://my.gov.sa/ar/services/269423) (HTTP 403) and the actual Absher/SADAD assessment. Jawazat specifies [minimum Iqama validity for final exit](https://www.spa.gov.sa/fr/N2240193) (no readable page text). See also [MOI’s land-border visitor service announcement](https://www.spa.gov.sa/N2710517) (no readable page text), the [national portal’s visitor FAQ](https://my.gov.sa/en/faqs) (HTTP 403), and [minor traffic accident reporting](https://my.gov.sa/en/services/538693) (HTTP 403).
+For current visa eligibility and fees, check the [national exit visa service](https://my.gov.sa/ar/services/269423) (HTTP 403) and the actual Absher/SADAD assessment. Jawazat specifies [minimum Iqama validity for final exit](https://www.spa.gov.sa/fr/N2240193) (no readable page text). See also [MOI’s land-border visitor service announcement](https://www.spa.gov.sa/N2710517) (no readable page text), the [national portal’s visitor FAQ](https://my.gov.sa/en/faqs) (HTTP 403), and [minor traffic accident reporting](https://my.gov.sa/en/services/538693) (HTTP 403).
 
 Use the [SASO inspection portal](https://pti.saso.gov.sa/apt/) for periodic inspection. Confirm current licensed centres, booking and status services there. The separate SASO listings returned 404 on 14 Dec 2026. The National Platform publishes the [family visit visa service](https://my.gov.sa/ar/services/18563) (HTTP 403).

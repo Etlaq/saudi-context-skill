@@ -1,6 +1,6 @@
 # Sources: Sector: Capital markets (KSA)
 
-Citations for `references/sectors/capital-markets.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/sectors/capital-markets.md`.
 
 Verify on cma.gov.sa (news, rules, licensed-entities register; consultations on Istitlaa), saudiexchange.sa (market notices, Foreign Ownership report), ZATCA and the IRS. Research record: Saudi stocks and company ownership (repository only, `research/reports/Saudi stocks and company ownership.md`).
 
@@ -22,7 +22,7 @@ Verify on cma.gov.sa (news, rules, licensed-entities register; consultations on 
 
 The final [CMA IPO decision](https://cma.gov.sa/MediaCenter/NEWS/Pages/CMA_N_4147.aspx) supersedes the September consultation and applies from publication on 2 November 2026. Check the current rules, live foreign ownership report and trading notices before quoting a cap, fee or session time.
 
-Access on 27 Nov 2026: the linked Saudi Exchange market notices, members directory, trading, foreign-ownership and tick-size pages returned 403 in the reader. Argaam required a JavaScript challenge. Confirm issuer caps, live sessions, records and tariffs directly with the Exchange before use.
+On 27 Nov 2026 the reader received 403 errors for the Saudi Exchange market notices, members directory, trading, foreign-ownership and tick-size pages. Argaam required a JavaScript challenge. Confirm issuer caps, live sessions, records and tariffs directly with the Exchange before use.
 
 ## Review on 14 December 2026
 

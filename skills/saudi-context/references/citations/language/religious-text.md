@@ -1,10 +1,10 @@
 # Sources: Religious text (القرآن، التفسير، الحديث)
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/religious-text.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/religious-text.md`.
 
-Verify Quran text against the Mushaf (King Fahd Complex, qurancomplex.gov.sa) and hadith grades on Dorar. Rulings belong to the Ifta presidency, not to this skill.
+Check Quran text against the Mushaf (King Fahd Complex, qurancomplex.gov.sa) and hadith grades on Dorar. Refer ruling questions to the Ifta presidency.
 
 - quran.ai MCP: https://mcp.quran.ai (HTTP 403) ; https://github.com/quran/quran-mcp
 - hadith-mcp: https://github.com/ovehbe/hadith-mcp ; https://search.hadith-mcp.org
@@ -15,3 +15,5 @@ Verify Quran text against the Mushaf (King Fahd Complex, qurancomplex.gov.sa) an
 For seasonal greeting see the [owner’s evidence](copywriting-formulas.md).
 
 For prayer calculations and scheduling see [prayer sources](../core/prayer-and-ramadan.md).
+
+17 Dec 2026. **Verified** the recommended remote URL `https://quran.ai/mcp` in the [maintainer’s quick start](https://github.com/quran/quran-mcp#as-a-remote-mcp-server-recommended). The earlier 403 concerns the previous address. No live tool invocation or check of all tool names.

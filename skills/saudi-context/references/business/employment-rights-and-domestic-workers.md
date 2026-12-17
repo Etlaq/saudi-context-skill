@@ -1,8 +1,8 @@
 # Employment rights and domestic workers
 
 Statutory rights, contract rules, wages, leave, end-of-service benefits (EOSB) and dispute
-channels for private-sector employees and household domestic workers. Platform setup,
-GOSI, Nitaqat and visa flows live in [HR and workforce](hr-and-workforce.md). Refer specific
+channels for private-sector employees and household domestic workers. For platform setup,
+GOSI, Nitaqat and visa procedures, see [HR and workforce](hr-and-workforce.md). Refer specific
 disputes to a licensed Saudi lawyer (`SKILL.md` default 8).
 
 ## Defaults
@@ -23,8 +23,8 @@ record each unpaid month and ask counsel which text governs each issue.
   ministry models (Qiwa for employees, Musaned for domestic workers). Even an unwritten
   contract is binding and the worker can prove it by any evidence (Labor Law Art. 51;
   Domestic Workers Reg. Art. 7).
-- **Never hold a worker's passport or ID.** Holding a domestic worker's passport, iqama or
-  personal documents is explicitly prohibited for the domestic employer (Domestic Workers Reg., Art. 15(2)).
+- **Never hold a worker's passport or ID.** Domestic employers are explicitly prohibited from holding a worker's passport, iqama or
+  personal documents (Domestic Workers Reg., Art. 15(2)).
 - **File claims within 12 months.** Labor courts reject claims filed more than 12 months
   after the employment relationship ends unless the court accepts an excuse or the employer
   admits the right (Labor Law Art. 234 and Domestic Workers Reg. Art. 5).
@@ -124,7 +124,7 @@ M/44 amendments are included in HRSD's Nov 2025 consolidated text and took effec
 
 ## Disputes and complaint channels
 
-If an agency holds the passport, request its return and record who has it. Route agency conduct
+If an agency holds the passport, request its return and record who has it. Report the agency's conduct
 to Musaned. For unpaid wages, retain the contract and payment records and contact HRSD
 about the domestic-worker process. Identify the contractual employer separately.
 

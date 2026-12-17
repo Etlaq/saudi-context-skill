@@ -18,7 +18,7 @@ brokerage licensing, ad licences, Wafi off-plan sales, non-Saudi ownership and S
 - **Check Riyadh's 5-year rent freeze.** Inside Riyadh's urban boundaries, total rent on
   existing and new residential and commercial leases cannot increase for five years from
   25 Sep 2025.
-- **Never self-evict.** A landlord cannot change locks or cut utilities to force a tenant
+- **Never force a tenant out yourself.** A landlord cannot change locks or cut utilities to force a tenant
   out (**secondary-only**). Enforcement runs through Najiz on an Ejar executive deed or
   through the General Court.
 
@@ -46,8 +46,8 @@ brokerage licensing, ad licences, Wafi off-plan sales, non-Saudi ownership and S
 
 ## Maintenance duties
 
-Under the unified contract's maintenance split (**secondary-only**; check the special-terms
-clauses of the specific Ejar contract):
+Check the special terms in the signed Ejar contract before relying on this division of
+maintenance duties under the unified contract (**secondary-only**).
 
 - **Landlord (basic/structural):** structural repairs (settlement, wall/slab cracks),
   concealed plumbing and main drainage leaks, shared building systems (lifts, main pumps,

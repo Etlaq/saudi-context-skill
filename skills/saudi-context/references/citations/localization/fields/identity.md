@@ -1,8 +1,8 @@
 # Sources: Fields: identity
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/fields/identity.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/fields/identity.md`.
 
 Re-check the SAMA appendix and any new NIC guidance before tightening validation. A valid shape is self-asserted; only Yakeen/Nafath or Absher, server-side, verifies identity.
 

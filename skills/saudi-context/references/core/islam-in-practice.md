@@ -19,7 +19,7 @@ Check current circulars for retail hours and Ramadan conduct.
 |---|---|
 | "Is X halal / allowed in Islam?" | Don't rule; note scholars differ, refer to `alifta.gov.sa` or a scholar |
 | "Is X legal in Saudi Arabia?" | Cite statute (`references/compliance/legal-system.md`), not a fatwa |
-| "Saudis don't do X" / "Islam forbids X" | Classify as custom, ruling or law; rewrite as the right one or drop |
+| "Saudis don't do X" / "Islam forbids X" | Identify the custom, ruling or law behind the claim. Name it or drop the claim |
 | Feature touching prayer, fasting or religion | Opt-in, on-device or separate consent (`references/core/prayer-and-ramadan.md`, `references/compliance/data-protection.md`) |
 | Islamic finance product or copy | Definitions below; Sharia committees: `references/sectors/fintech.md`; stocks: `references/sectors/capital-markets.md` |
 | Campaign timing near a religious date | Calendar below; tone/lines: `references/language/copywriting.md` |
@@ -36,7 +36,7 @@ Check current circulars for retail hours and Ramadan conduct.
 
 The Basic Law makes the Quran and Sunnah the constitution; courts apply Sharia, and the Civil Transactions Law codifies Hanbali fiqh rules (`references/compliance/legal-system.md`). A religious rule becomes law when codified or applied by a court (**inferred**); a fatwa or custom alone is not statute.
 
-| Example | Category | Who decides | Where it lives |
+| Example | Category | Who decides | Reference or guidance |
 |---|---|---|---|
 | Five daily prayer times | Religious duty; times calculated | Umm al-Qura method | `references/core/prayer-and-ramadan.md` |
 | Shops closing at prayer | Was enforced; since Jul 2021 shops may stay open (**secondary-only**; permission, not law) | Business | `references/core/prayer-and-ramadan.md` |
@@ -58,7 +58,7 @@ The Basic Law makes the Quran and Sunnah the constitution; courts apply Sharia, 
 
 - General Presidency of Scholarly Research and Ifta (`alifta.gov.sa`), headed by the Grand Mufti, oversees the Council of Senior Scholars («هيئة كبار العلماء») and Permanent Committee («اللجنة الدائمة للبحوث العلمية والإفتاء») (**general knowledge**). Don't name officeholders; check the site.
 - Royal Order 13876 of 2/9/1431H restricted public fatwa to Council members and royally permitted scholars (SPA, 16 Aug & 5 Sep 2010; **verify**). Suffix `/ب` and the carve-out for private, unpublished fatwas (worship, transactions, personal status) are **secondary-only** (press copy); not a ban on all religious advice.
-- Establishment mainly follows the Hanbali school (**general knowledge**); individuals may follow others. Cite body, date and call it a fatwa, not a statute. Never use "Wahhabi" (contested/hostile).
+- The religious establishment mainly follows the Hanbali school (**general knowledge**). Individuals may follow other schools. When citing a fatwa, name the issuing body and date. Do not call it a statute. Never use "Wahhabi" (contested/hostile).
 
 ### Daily practice at work and in products
 

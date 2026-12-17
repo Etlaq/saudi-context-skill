@@ -1,17 +1,17 @@
 # Saudi glossary: everyday words, formulas, culture and Arabizi
 
-Everyday words, politeness formulas, cultural references and Arabizi digit-letters that machine translation and LLM drafts misread. Administrative, business and workplace terms, abbreviations and false friends: `references/language/glossary.md`.
+Context can change a translation. A dinner invitation may be an «عزيمة», while in MSA the same word means resolve. For administrative, business and workplace terms, abbreviations and false friends, see `references/language/glossary.md`.
 
 Colloquial rows tagged **[verify]** need a native Saudi reviewer, ideally from the target region.
 
 ## Defaults
 
-- Use colloquial words in conversational copy only (`references/language/dialects.md`); official or legal text takes the MSA equivalent in the usage note.
+- Keep colloquial words for conversational copy only (`references/language/dialects.md`). In official or legal text, use the MSA equivalent in the usage note.
 - Transliteration key and worker-address rules (no demeaning slang): `references/language/glossary.md`.
 - Keep Arabizi out of UI, customer service and official text; use it only in usernames, hashtags, gaming, youth chat and search variants (`references/language/copywriting.md`, `references/localization/search-and-discovery.md`).
 - Register tags: neutral spoken (understood across KSA), casual (friends, social), official (administrative MSA).
 
-## Decision guide
+## Where to look up related terms
 
 | You need | Go to |
 |---|---|
@@ -19,9 +19,9 @@ Colloquial rows tagged **[verify]** need a native Saudi reviewer, ideally from t
 | Dialect vocabulary table (وش، وين، الحين), honorifics, letter formulae | `references/language/dialects.md` |
 | Religious and seasonal phrases, Arabizi usage rules | `references/language/copywriting.md`, `references/language/copywriting-formulas.md` |
 
-## Core knowledge
+## Words and phrases in context
 
-### Everyday words in life and business
+### Everyday conversation
 
 | Arabic | Translit. | Meaning | Usage note | Register |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ Colloquial rows tagged **[verify]** need a native Saudi reviewer, ideally from t
 
 ### Politeness and service formulas
 
-Already in `references/language/dialects.md`: أبشر، حيّاك الله، يعطيك العافية، ولا يهمك.
+For أبشر، حيّاك الله، يعطيك العافية and ولا يهمك, see `references/language/dialects.md`.
 
 | Arabic | Translit. | Meaning | When natural | Register |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Already in `references/language/dialects.md`: أبشر، حيّاك الله، �
 | تفضّل / تفضّلي | tafaddal | Please, go ahead, here you are, come in | Works in every register | all |
 | طال عمرك | tal `umrak | Respectful address to an elder or senior | Speech; letters use titles (`references/language/dialects.md`) | neutral spoken |
 
-### Cultural references agents miss
+### National occasions, places and customs
 
 | Reference | Meaning | Note |
 |---|---|---|

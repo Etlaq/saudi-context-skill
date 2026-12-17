@@ -1,9 +1,8 @@
 # Sources: Family law and life events
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/family-law-and-life-events.md`. Open only to verify or cite a
-claim.
+Open these sources only to verify or cite a claim in `references/core/family-law-and-life-events.md`.
 
 The [Arabic statute](https://misa.gov.sa/app/uploads/2025/08/نظام-الأحوال-الشخصية.pdf) (no readable page text) controls. MISA also hosts the [official English translation](https://misa.gov.sa/app/uploads/2025/07/Family-Law.pdf). See Arts. 8–13 and 38–41 for marriage, 85–100 and 118 for separation and registration deadlines, 124–139 for custody and travel, and 190–191 and 198 for estates.
 
@@ -33,9 +32,10 @@ MoJ describes [heirs deed issuance](https://www.moj.gov.sa/ar/eServices/Pages/17
 ## Secondary and unverified items
 
 - Reconciliation and contested vs agreed estate division are **secondary-only** where no controlling service conditions have been confirmed.
-- Foreign-resident death cancellation and repatriation outline: search summary citing
-  `spp.community`. **secondary-only**
+- A search summary citing `spp.community` describes how to cancel residency and arrange repatriation after a foreign resident dies (**secondary-only**).
 - Burial practice and funeral prayer:
   **general knowledge**; check against Personal Status Law text.
 - Municipality burial permits, body transport, non-Muslim / foreign-national estate rules,
   frozen bank accounts: **unverified** (no source located).
+
+17 Dec 2026. Article 90 of the [English translation](https://misa.gov.sa/app/uploads/2025/07/Family-Law.pdf#page=18) was readable and supports the registration trigger described in the guide. Check current Arabic before reliance (**verify**).

@@ -1,6 +1,6 @@
 # Sources
 
-Source precedence, evidence labels and the authority for each area. Every reference lists its own sources; the research record is [sources-and-research](https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md) (repo root).
+Each guide lists its sources. For the research record, see [sources-and-research](https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md) (repo root).
 
 ## Defaults
 
@@ -34,7 +34,7 @@ Source precedence, highest first:
 
 If official Arabic and English differ, disclose it. The current official Arabic controls unless the authority says otherwise.
 
-For every prescriptive claim, name its class: statute, regulation, circular, government-channel condition, provider contract, standard, common practice or product decision. State its entities, sectors, places and dates, and whether it is mandatory, recommended, transitional, inferred or unknown. Attribute channel-, sector- or provider-specific rules to that scope; avoid "Saudi requires".
+For every prescriptive claim, name its class: statute, regulation, circular, government-channel condition, provider contract, standard, common practice or product decision. Say who the rule covers, in which sectors and places, and on what dates. State whether it is mandatory, recommended, transitional, inferred or unknown. If it applies only to one channel, sector or provider, name that limit and avoid "Saudi requires".
 
 Government sites may block automated fetching through a WAF or have TLS problems. Record failed attempts and try another page from the same authority. If none is reachable, label the claim unverified. Memory, social posts and vendor blogs cannot replace the official source.
 
@@ -42,7 +42,7 @@ Government sites may block automated fetching through a WAF or have TLS problems
 
 ### Where to look first
 
-Starting points. Confirm each authority's current mandate and scope:
+Confirm each authority's current mandate and scope.
 
 | Area | Authority |
 |---|---|

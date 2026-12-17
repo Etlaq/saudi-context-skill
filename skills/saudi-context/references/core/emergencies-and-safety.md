@@ -1,6 +1,6 @@
 # Emergencies and safety
 
-Who to call, first actions, heat and flood safety, and road accidents. Written for agents helping someone in trouble and products showing help numbers. Status as of 26 Nov 2026. Sources and labels in [the companion](../citations/core/emergencies-and-safety.md).
+Use these numbers and first steps when helping someone in trouble or displaying emergency contacts in a product. Status as of 26 Nov 2026. Sources and labels in [the companion](../citations/core/emergencies-and-safety.md).
 
 Access to some authority sites was limited. The Saudi Red Crescent dispatch report confirmed 997 on 14 Dec 2026. Numbers below carry the label of the best source reached; re-check before shipping.
 
@@ -38,7 +38,7 @@ Access to some authority sites was limited. The Saudi Red Crescent dispatch repo
 | Non-urgent health advice | MOH 937 | Not for emergencies |
 | Non-urgent security report | Kollona Amn app (Nafath login; **secondary-only**) | Not for crimes in progress |
 
-**Ask the user when:** where they are (city and district), whether anyone is in danger now, and whether the person is a resident, citizen or visitor (language, insurance, and who to inform differ). Never ask for personal details before giving the number.
+**Never ask for personal details before giving the number.** Then ask where the user is (city and district), whether anyone is in danger now and whether the person is a resident, citizen or visitor. This affects language, insurance and who to inform.
 
 ## Core knowledge
 
@@ -60,7 +60,7 @@ Access to some authority sites was limited. The Saudi Red Crescent dispatch repo
 | 933 / 939 | Electricity / water emergency | **secondary-only**. Confirm on utility's site |
 | 920000560 | Najm | **secondary-only** |
 
-Not endorsed: 996 (road security) and any 800 poison-centre number; search summaries mention them, no official page reached (**unverified**).
+Do not recommend 996 (road security) or any 800 poison-centre number. They appeared in search summaries, but the review found no accessible official page to confirm them (**unverified**).
 
 ### Apps
 
@@ -84,7 +84,7 @@ Give location, what happened, how many people, breathing status and a callback n
 
 ### Heat
 
-- **Illness ladder** (**general knowledge**; WHO "Heat and health" fact sheet, 31 Jul 2026): heat exhaustion can cause heavy sweating, thirst, headache, dizziness, nausea. Heat stroke adds confusion, fainting, seizures or hot, dry or very sweaty skin (emergency). Call immediately on suspicion, without waiting for a temperature reading.
+- **Symptoms** (**general knowledge**; WHO "Heat and health" fact sheet, 31 Jul 2026): heat exhaustion can cause heavy sweating, thirst, headache, dizziness, nausea. Heat stroke adds confusion, fainting, seizures or hot, dry or very sweaty skin (emergency). Call immediately on suspicion, without waiting for a temperature reading.
 - **First aid:** shade or AC, remove outer clothing, use cold water and compresses. For heat exhaustion, offer cool water if the person can drink safely. For suspected heat stroke, call 997 or 911 immediately, cool continuously and give nothing by mouth (MOH).
 - **Higher risk:** infants, older people, outdoor workers, people on some medicines, pilgrims. Never leave a child or pet in a parked car; a closed car heats far above outside air within minutes—do not rely on a cracked window (**general knowledge**).
 - **Workers:** midday work ban (12:00–15:00, 15 Jun–15 Sep, private sector) is an HRSD rule (`references/business/hr-and-workforce.md`, 19911 line); covers direct sun, not indoor/non-private work. Humid heat is worse than dry heat at the same reading (`references/business/events-weather-and-safety.md`).

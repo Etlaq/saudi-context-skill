@@ -4,9 +4,9 @@ Checkout UX, `mada` on Apple Pay, BIN routing, 3DS2 RTL webviews, digital wallet
 payment states (November baseline, targeted checks 14 December 2026). Sources:
 [payment UX citations](../citations/localization/payment-ux-and-integration.md).
 
-Owned elsewhere: PSP doc URLs in [developer resources](developer-resources.md), payment state
-names and Arabic checkout labels in [sales and e-commerce](../business/sales-ecommerce.md), and
-SAMA/BNPL licensing in [fintech](../sectors/fintech.md).
+Find provider documentation in [developer resources](developer-resources.md). Use
+[sales and e-commerce](../business/sales-ecommerce.md) for payment states and Arabic checkout
+labels. For SAMA and BNPL licensing, see [fintech](../sectors/fintech.md).
 
 ## Defaults
 

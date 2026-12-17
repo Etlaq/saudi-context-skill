@@ -1,6 +1,6 @@
 # Sources: Arabic documents, PDFs, email and OG cards
 
-Citations for `references/localization/arabic-documents-and-email.md`. Open only to verify or cite a claim. Accessed 2026-11-27.
+Open these sources only to verify or cite a claim in `references/localization/arabic-documents-and-email.md`. Accessed 2026-11-27.
 
 Claim register: (repository only, `research/notes/arabic-documents-and-email/claims.md`).
 

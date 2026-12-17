@@ -1,10 +1,10 @@
 # Compliance laws map and pending drafts
 
-Headline duties, penalties, DNFBP/merger/AI-copyright notes and unconfirmed drafts. General legal system, courts and Najiz: `references/compliance/legal-system.md`. Contracts and arbitration: `references/compliance/contracts-and-arbitration.md`.
+Check who each law covers, which duties and penalties apply and which changes remain drafts. The sector notes cover DNFBPs, mergers and copyright in AI development. For the legal system, courts and Najiz, see `references/compliance/legal-system.md`. Contracts and arbitration: `references/compliance/contracts-and-arbitration.md`.
 
 ## Compliance map
 
-All rows: BOE text, **verify**. Copyright row is from Umm al-Qura (**verify**); safe-harbour, click-wrap, and employee-works are **secondary-only** (`references/language/poetry.md` owns copyright term). Most laws allow public naming (التشهير) at violator's cost; Anti-Bribery requires it. Nazaha Law: M/25 of 23/1/1446H.
+All rows use BOE text (**verify**) except the copyright row, which uses Umm al-Qura (**verify**). The notes on safe harbour, click-wrap and employee works are **secondary-only** (`references/language/poetry.md` owns copyright term). Most laws allow public naming (التشهير) at violator's cost; Anti-Bribery requires it. Nazaha Law: M/25 of 23/1/1446H.
 
 | Law (instrument, Hijri date) | Who it binds | Headline duty or offence | Ceiling | Naming |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ The Consumer Protection Law was approved on 10 Nov 2026 and published on 27 Nov 
 
 Royal Decree M/143, clause 2, gives operators up to one year from commencement to adjust. The competent authority must specify before commencement which provisions apply during that period. Check those provisions for the transaction date. Never assume a blanket grace period.
 
-Absent from BOE on 24 Oct 2026; treat as drafts or "status unknown" until gazetted (**inferred**):
+The following items were absent from BOE on 24 Oct 2026. Treat them as drafts or "status unknown" until gazetted (**inferred**).
 - Global AI Hub Law (CST draft for sovereign data centres, consultation closed 14 May 2025; not a general AI act);
 - Ta'zir Penal Code (النظام الجزائي للعقوبات التعزيرية, announced 2021);
 - Commercial Agencies amendments.

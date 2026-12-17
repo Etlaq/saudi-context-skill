@@ -4,11 +4,11 @@ Saudi ministries, authorities and platforms reviewed 27 Nov 2026. Regulatory man
 
 ## Defaults
 
-- First mention: use the body's official Arabic name, English name and acronym: «وزارة التجارة» (Ministry of Commerce, MoC). Then use the acronym. Arabic controls where names differ.
+- On first mention, give the body's official Arabic name, English name and acronym, as in «وزارة التجارة» (Ministry of Commerce, MoC). Then use the acronym. Arabic controls where names differ.
 - "MoC" means the Ministry of Commerce (mc.gov.sa). Write the Ministry of Culture in full (moc.gov.sa); check the domain.
 - Don't put officeholders' names in fixed text. Write the post and "**verify** on SPA".
 - Use the Insurance Authority for insurer supervision. CHI remains responsible for compulsory coverage, provider accreditation and oversight of NPHIES.
-- When a fetch fails, follow `references/core/sources.md`: record the attempt and try another official page. Geo-blocks and WAFs can block access from abroad.
+- If a site fails to load, record the attempt and try another official page (`references/core/sources.md`). Geo-blocks and WAFs can block access from abroad.
 - The national portal lists **199099** for its Amer beneficiary support centre. Use the responsible agency’s published contact for a specific service.
 
 ## Decision guide
@@ -19,7 +19,7 @@ Saudi ministries, authorities and platforms reviewed 27 Nov 2026. Regulatory man
 
 ## Core knowledge
 
-Arabic names use site titles unless marked (gk), meaning **general knowledge**. Fetch results from abroad, which don't show availability inside KSA: [source-access-log-D](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/source-access-log-D.md).
+Arabic names use site titles unless marked (gk), meaning **general knowledge**. The checks in [source-access-log-D](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/source-access-log-D.md) ran abroad and do not show availability inside KSA.
 
 ### Ministries
 
@@ -90,7 +90,7 @@ Check the National Platform’s ministry directory for current portfolios and En
 | APD | هيئة رعاية الأشخاص ذوي الإعاقة | apd.gov.sa | Authority for the Care of People with Disabilities; disability rights law (`references/localization/digital-product-launch.md`) |
 | Premium Residency Center | بوابة الإقامة المميزة | pr.gov.sa | Premium Residency; not sapr.gov.sa (`references/core/social-support-and-residency.md`) |
 
-The Supreme Court (general) and the High Administrative Court (administrative) sit as separate apex courts.
+The Supreme Court heads the general judiciary. The High Administrative Court heads the administrative judiciary.
 
 ### Platforms
 

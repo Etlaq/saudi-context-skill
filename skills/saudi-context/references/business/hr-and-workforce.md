@@ -1,10 +1,10 @@
 # HR, Saudization and workforce
 
-Employment contracts, EOSB, GOSI, Nitaqat, expat mobility, Musaned domestic workers, heat safety and HR letter templates. Company setup, SME programmes, platforms, finance and admin norms: [business operations](operations.md).
+Check employment contracts, EOSB, GOSI and Nitaqat by worker category. Separate sections cover expat mobility, domestic workers on Musaned, heat safety and HR letters. For company setup, SME programmes, platforms, finance and administration, see [business operations](operations.md).
 
 ## Defaults
 
-- **Document employment contracts on Qiwa; Arabic text prevails.** Bilingual HR letters/policies keep Arabic as legal text.
+- **Document employment contracts on Qiwa; Arabic text prevails.** In bilingual HR letters and policies, keep Arabic as the legal text.
 - Handle Saudi and expat workers separately (contract types, GOSI, EOSB and residency differ).
 - Reconcile Qiwa contracts, Mudad payroll files and GOSI records monthly before diagnosing payroll or visa blocks.
 - Quote current quotas, wage floors, leave entitlements and fines from HRSD, Qiwa or GOSI; recommend counsel for terminations.
@@ -12,8 +12,8 @@ Employment contracts, EOSB, GOSI, Nitaqat, expat mobility, Musaned domestic work
 ## Core knowledge
 
 ### HR and labour
-- **Contracts:** written on Qiwa. Expat contracts are fixed-term (if unstated: 1 year from actual start, renewing for like periods; Labor Law Art. 37 as amended, HRSD, **verify**). Saudi contracts: fixed-term or indefinite. State probation in contract.
-- **Hours:** 8h/day or 48h/week standard; Ramadan limits for Muslims (`references/core/calendar-time.md`). Overtime paid at premium; official-holiday work = overtime. Riyadh flexible-hours pilot (HRSD/RCRC from 2 Jun 2026, 50+ entities): civil-service 05:30–09:30, Labour-Law 07:00–11:00, excluding health/public education (**secondary-only**, **verify**).
+- **Contracts:** written on Qiwa. Expat contracts are fixed-term (if unstated: 1 year from actual start, renewing for like periods; Labor Law Art. 37 as amended, HRSD, **verify**). Saudi contracts: fixed-term or indefinite. State the probation period in the contract.
+- **Hours:** 8h/day or 48h/week standard; Ramadan limits for Muslims (`references/core/calendar-time.md`). Pay a premium for overtime. Work on official holidays counts as overtime. Riyadh flexible-hours pilot (HRSD/RCRC from 2 Jun 2026, 50+ entities): civil-service 05:30–09:30, Labour-Law 07:00–11:00, excluding health/public education (**secondary-only**, **verify**).
 - **Leave:** statutory annual, sick, maternity, paternity, marriage, bereavement, Hajj (changed 2025; quote from HRSD). **Public-holiday overlap** (Implementing Reg. Art. 24, **verify**): overlap with weekly rest is compensated before/after; overlap with annual leave extends it; National Day/Founding Day inside Eid leave is not compensated (`references/core/calendar-time.md`).
 - **Notice & termination:** written notice with lawful reason; serious causes permit dismissal without notice after hearing the employee. Unlawful termination adds compensation on top of EOSB.
 - **End-of-service benefit (EOSB, مكافأة نهاية الخدمة):** ½ month wage/yr for first 5 years, 1 month/yr after, on last wage (Art. 84). Full EOSB for force majeure, or woman ending contract within 6 months of marriage contract or 3 months of giving birth (Art. 87, **verify**). On resignation: 0 (<2y), ⅓ (2 through 5y), ⅔ (>5 and <10y), full (≥10y) (Art. 85). Full on termination/expiry except Art. 80 dismissals (**verify** on HRSD). Wage basis is statutory; parties may only exclude variable commissions/sales % (Art. 86; basic pay alone isn't allowed). Accrue monthly for non-GCC expats.

@@ -1,11 +1,13 @@
 # Transcreation, brand voice and terminology
 
-When to transcreate, translate faithfully or skip English; 10-step workflow, brand voice template and machine drafts. Product termbase and ICU/CLDR UI string localisation: `references/language/termbase-and-ui-strings.md`. Register: `references/language/dialects.md`; channel tone: `references/language/communication-defaults.md`; lines: `references/language/copywriting.md`; tells: `references/language/arabic-slop.md`; RTL/bidi: `references/localization/arabic-ui.md`.
+Decide what the translator may change before drafting. A campaign may need new wording. Preserve the meaning of binding terms and approved claims.
+
+For product terms and ICU/CLDR messages, see `references/language/termbase-and-ui-strings.md`. Choose the register with `references/language/dialects.md` and the tone with `references/language/communication-defaults.md`. For copy, editing and RTL checks, use `references/language/copywriting.md`, `references/language/arabic-slop.md` and `references/localization/arabic-ui.md`.
 
 ## Defaults
 
-- Choose a mode for each asset. Preserve approved claims and binding conditions.
-- Write campaign copy from a Saudi audience brief; supply a back-gloss when approvals need one.
+- Decide separately for each asset whether to draft in Arabic, transcreate or translate closely.
+- Who is speaking, to whom and for what purpose? For an ad, preserve the actual offer. For a transcreated tagline, give a short back-gloss in the source language and mark the draft **[verify]**. Explain what each option means if the original has two readings.
 - Reuse the approved brand voice and terminology. Keep **[verify]** flags until resolved.
 - Use complete UI messages with documented placeholders and locale-aware plurals (`references/language/termbase-and-ui-strings.md`).
 - Machine output is a draft. Route regulated wording (legal, finance, health, tax) to the qualified owner for approval.
@@ -24,12 +26,12 @@ When to transcreate, translate faithfully or skip English; 10-step workflow, bra
 
 For a first draft without a voice guide, use the brief's audience and channel and flag for Saudi review. Ask the owner when a voice choice changes meaning, governing language is unclear, or termbase conflicts with the live product.
 
-## Core knowledge
+## From source brief to approved files
 
-### Translation workflow
+### Translation workflow in 10 steps
 
-1. **Intake and source freeze.** Record owner, audience, region, channel, formats, limits, version and deadline; freeze source or brief.
-2. **Prepare files and brief.** Extract complete messages with keys, placeholder types, screen context and screenshots. Pick mode per part; mark regulated wording, governing legal version, termbase, voice, numerals and calendars; separate exact vs fuzzy TM matches.
+1. **Agree on the source.** Record the owner, audience, region, channel, formats, limits, version and deadline. Freeze the source or brief.
+2. **Prepare files and brief.** Extract complete messages with keys, placeholder types, screen context and screenshots. Choose a translation mode for each part. Mark regulated wording and the governing legal version. Specify the termbase, voice, numerals and calendars. Separate exact from fuzzy matches in the translation memory (TM).
 3. **Draft and check.** Translate operative terms faithfully; for creative work write for the action. Verify names, dates, offers and amounts against source; label machine drafts.
 4. **Independent bilingual revision.** Second linguist compares both versions for omissions, additions, obligations, numbers and scope. For each action, compare who acts, eligibility, negation, amount and currency, cancellation and refund rights, and the last valid instant in the named zone. “Before 30 June” excludes the 30th while «حتى نهاية يوم 30 يونيو» includes it. Flag the affected line, ask for the approved cutoff and check both languages against it before release. Raw MT + post-editing falls outside ISO 17100:2015 ([ISO scope](https://www.iso.org/standard/59149.html)).
 5. **Saudi language edit.** Read Arabic alone; check register, terms, gender and spoken rhythm; run `references/language/arabic-slop.md`; keep **[verify]** on unresolved lines.
@@ -37,7 +39,7 @@ For a first draft without a voice guide, use the brief's audience and channel an
 7. **Layout and formats.** Render actual digits, SAR amounts, dates and dynamic values; isolate mixed-direction runs; preserve leading zeros; follow template calendar order, Umm al-Qura where specified, and label Hijri/Gregorian years.
 8. **In-context review.** Capture RTL screenshots at minimum supported width and enlarged text across empty/error/success states, long values, punctuation beside Latin codes, plurals and gender variants.
 9. **Sign-off.** Client approves Arabic version and screenshots; Saudi-qualified counsel signs binding legal text and governing-language clause; compliance/clinical owner approves regulated claims. Record approver, version, date and open issues.
-10. **Delivery and reuse.** Deliver approved files, screenshots and release notes; store approved pairs in TM and termbase; keep drafts and open **[verify]** items separate.
+10. **Deliver the approved files** with screenshots and release notes. Save approved pairs in the TM and termbase. Keep drafts and open **[verify]** items separate.
 
 ### Brand voice guide template
 
@@ -64,7 +66,7 @@ Fill once per brand; store beside the termbase (`references/language/termbase-an
 أمثلة لكل قناة (Sample lines):   ad / push / error / service reply / SMS
 ```
 
-Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, coffee subscription; sample lines **[verify]**):
+Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, coffee subscription). Assume a verified roast date, an actual dispatch event and an editable delivery schedule. The error concerns loading dates. All lines are drafts **[verify]**.
 
 ```
 الجمهور:            مستهلكون في المدن الكبرى، من 22 إلى 40 سنة، رجال ونساء
@@ -72,14 +74,15 @@ Filled mini-example (invented brand «بُنّ رمل», Bunn Raml, coffee subsc
 الواجهة:            فصحى واضحة، مثل «حُفظت التغييرات»
 صيغة المخاطبة:      أنتَ في الإعلانات؛ أسماء محايدة في الواجهة («التجديد تلقائي»)
 ممنوع:              «حضرتك»، «عزيزي العميل»، «قم بـ»
-العامية:            في العناوين والإشعارات فقط
+العامية:            في الإعلان والإشعار ومحادثات خدمة العملاء
 الإيموجي:           إيموجي واحد على الأكثر في المنشور ☕، لا شيء في الواجهة
 العربيزي:           لا
 نستخدم / نتجنب:     محمصة، بنّ الشهر، باقة، توصيل / «بريميوم»، «تجربة فريدة»، «رحلة القهوة»
 الأرقام:            غربية 0-9
-إعلان:              «قهوتك محمّصة هالأسبوع، وتوصلك قبل ما يخلص كيسك»
+إعلان:              «حمّصنا لك بنّ هالأسبوع»
 إشعار:              «طلبك طلع للتوصيل ☕»
-خطأ:                «تعذّر إتمام الدفع. أعد المحاولة.»
+خطأ:                «تعذّر تحميل مواعيد التوصيل.»
+زرّ:                «إعادة المحاولة»
 خدمة العملاء:       «حيّاك الله، نقدر نغيّر لك موعد التوصيل.»
 ```
 

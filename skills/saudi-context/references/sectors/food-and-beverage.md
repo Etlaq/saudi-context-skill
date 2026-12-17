@@ -6,7 +6,7 @@ Licences, food-handler records and menu disclosures for restaurants, cafés, clo
 
 - The municipality (Ministry of Municipalities and Housing, MOMAH, through Balady) licenses and inspects outlets. SFDA sets food-safety, labelling and menu-disclosure standards, cited directly in MOMAH restaurant requirements.
 - Every food handler needs a Balady health certificate (الشهادة الصحية) before working; the establishment keeps them on file for inspectors.
-- Menus carry calories and allergens in Arabic (another language may sit beside it), on every menu the outlet offers, including screens and delivery listings (**verify** the digital scope with SFDA).
+- Show calories and allergens in Arabic on every menu, including screens and delivery listings (**verify** the digital scope with SFDA). Another language may appear alongside Arabic.
 - Accept electronic payment; refusal is prohibited. Post accepted methods at the entrance or inside.
 - Plan iftar and suhoor menus, night trading and staff hours around Ramadan (`references/core/prayer-and-ramadan.md`; copy in `references/language/copywriting.md`).
 - Use approved ingredients and verify suppliers and halal certification claims (`references/business/business-culture.md`). SFDA certificate rules for imports and composite foods, and the status of the circular on optional halal marks for local manufacturers and importers (**verify** before quoting its proposed 1 Jan 2027 date): `references/core/islam-in-practice.md`.
@@ -26,7 +26,7 @@ Licences, food-handler records and menu disclosures for restaurants, cafés, clo
 | Sweetened or energy drinks on the menu | Excise tax: `references/compliance/tax-einvoicing.md` (see the 2026 note below) |
 | Outlet in Madinah or the Haram central area | Regional localisation and delivery rules differ; check the regional decision |
 
-Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packaged retail) and city; licences and staffing ratios differ, with a separate Madinah localisation decision. Shisha, live entertainment and 24-hour opening each need a permit.
+Ask for the format (dine-in, takeaway, cloud kitchen, kiosk, food truck or packaged retail) and city. Both affect licences and staffing ratios. Madinah has a separate localisation decision. Shisha, live entertainment and 24-hour opening each need a permit.
 
 ## Core knowledge
 
@@ -73,7 +73,7 @@ Confirm each permit's current conditions with its issuer (**verify**).
 ### Ramadan and marketing
 
 - Daytime dine-in is closed during Ramadan fasting hours for most outlets; trade shifts to iftar, after taraweeh and suhoor, with pre-iftar takeaway and delivery peaks (**de facto**; check any municipal circular for the year). Staff hours for Muslim employees: `references/core/prayer-and-ramadan.md`.
-- Food creators at openings, Snap Map and delivery-app promos are the usual levers (`references/business/marketing-channels-and-compliance.md`). Licensed creators only; no Kaaba or Haram imagery in Ramadan or Hajj food ads (`references/language/copywriting.md`, `references/business/imagery-and-taboos.md`).
+- Outlets commonly invite food creators to openings, use Snap Map and run delivery-app promotions (`references/business/marketing-channels-and-compliance.md`). Licensed creators only; no Kaaba or Haram imagery in Ramadan or Hajj food ads (`references/language/copywriting.md`, `references/business/imagery-and-taboos.md`).
 
 ## Sources
 

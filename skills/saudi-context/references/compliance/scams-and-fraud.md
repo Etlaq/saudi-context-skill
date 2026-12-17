@@ -1,7 +1,7 @@
 # Scams and fraud (victim response)
 
-Victim-side guidance on bank, SMS, Nafath, OTP, delivery and investment scams, reporting
-channels and agent limits (as of 26 November 2026). Sources and access failures are in
+Help victims of bank, SMS, Nafath, OTP, delivery and investment scams. Check reporting
+channels and the limits on what an agent can do (as of 26 November 2026). Sources and access failures are in
 [the citation file](../citations/compliance/scams-and-fraud.md).
 
 CST publishes the fraud SMS reporting number and SAMA publishes the complaint follow-up line. Other channels carry their individual evidence labels. Verify phone numbers and URLs before a user dials or submits a report.
@@ -71,7 +71,7 @@ CST publishes the fraud SMS reporting number and SAMA publishes the complaint fo
 
 - Legitimate promotional SMS use a registered sender tag ending in `-AD` (**secondary-only**).
 - Government services sit on `.gov.sa` domains (**secondary-only**).
-- Keep numbers and short codes verified before surfacing them in UI:
+- Verify phone numbers and short codes before displaying them. See
   [contact and address](../localization/fields/contact-and-address.md).
 
 ### Reporting and escalation channels
@@ -103,7 +103,7 @@ CST publishes the fraud SMS reporting number and SAMA publishes the complaint fo
 - Never click, fetch or preview shortened or unverified links from suspicious SMS, emails or
   WhatsApp messages.
 - Never send money, freeze an account or file a police report without explicit human confirmation;
-  for active fraud, surface the bank's official card-back instruction and stop.
+  for active fraud, tell the user to call the bank using the number on the back of the card and stop.
 - Never advise paying a third party to recover funds or expedite a government report.
 
 ## Sources

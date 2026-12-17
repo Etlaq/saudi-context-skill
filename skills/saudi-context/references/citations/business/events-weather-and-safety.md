@@ -1,8 +1,8 @@
 # Sources: Events: weather, heat and safety
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/business/events-weather-and-safety.md`. Open only to verify or cite a claim. Research notes with confidence per item: [events-weather-2026-11-13](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/events-weather-2026-11-13.md) (reader returned no page).
+Open these sources only to verify or cite a claim in `references/business/events-weather-and-safety.md`. Confidence ratings for each claim appear in [events-weather-2026-11-13](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/events-weather-2026-11-13.md) (reader returned no page).
 
 Initial review on 13 Nov 2026. Targeted checks on 14 Dec 2026 are marked below. See [Red Crescent dispatch evidence](../core/emergencies-and-safety.md) for 997. Check event staffing separately.
 
@@ -30,3 +30,5 @@ Initial review on 13 Nov 2026. Targeted checks on 14 Dec 2026 are marked below. 
 ## General knowledge
 
 - US National Weather Service heat index bands and ISO 7243 WBGT: foreign standards, cited only as labelled references for a numeric trigger.
+
+17 Dec 2026. The listed hazards are examples. The current alert determines the scope.

@@ -1,10 +1,10 @@
 # Sources: Saudi Arabic: registers and dialects
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/dialects.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/dialects.md`.
 
-Dialect usage is practice-based, not codified. Confirm official titles against the recipient's own office or the Saudi Press Agency, statute names against official legal databases, and letter format against the issuing body's template.
+Dialect guidance reflects informal usage and is not codified. Check titles with the recipient's office or the Saudi Press Agency. Use official legal databases for statute names and the issuing body's template for letters.
 
 - Wikipedia, Najdi Arabic: https://en.wikipedia.org/wiki/Najdi_Arabic
 - Wikipedia, Hejazi Arabic: https://en.wikipedia.org/wiki/Hejazi_Arabic
@@ -16,3 +16,5 @@ Dialect usage is practice-based, not codified. Confirm official titles against t
 - Census 2022 by region and nationality (GLMM reproducing GASTAT): https://gulfmigration.grc.net/?p=9681 ; https://gulfmigration.grc.net/?p=9655 (reader returned no page)
 
 The single closing honorific is an editorial convention. Defer to the receiving entity’s template.
+
+17 Dec 2026. The [ministry editorial guide, p. 12](https://momah.gov.sa/sites/default/files/2021-11/MOH-Editorial%20Guide.pdf#page=12) gives examples of ministerial address. Extending one ministry’s choices to other recipients is **inferred**.

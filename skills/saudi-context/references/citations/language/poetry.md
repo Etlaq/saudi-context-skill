@@ -1,10 +1,10 @@
 # Sources: Poetry (شعر)
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/poetry.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/poetry.md`.
 
-Nabati meter names and mappings vary by source and region; confirm with the poet. Confirm competition names and seasons before citing them, and read Article 27 of the 2026 Copyright Law before relying on the quotation exception. Full evidence: [arabic-ai-slop-and-poetry](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/arabic-ai-slop-and-poetry.md) (reader returned no page).
+Ask the poet to confirm Nabati meter names and their classical equivalents, which vary by source and region. Confirm competition names and seasons before citing them. Read Article 27 of the 2026 Copyright Law before relying on the quotation exception. See the [arabic-ai-slop-and-poetry report](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/arabic-ai-slop-and-poetry.md) (reader returned no page).
 
 - Year of Arabic Poetry 2023: https://www.aljazeera.net/culture/2023/2/9/احتفاء-بقيمته-المحورية-في-الثقافة ; https://aawsat.com/node/4761411 (reader returned no page)
 - Nabati poetry and meters: https://ar.wikipedia.org/wiki/شعر_نبطي ; https://sotor.com/بحور-الشعر-النبطي/ (**secondary-only**) ; Palva, Bedouin metre study (**secondary-only**): https://asianethnology.org/article/148817.pdf

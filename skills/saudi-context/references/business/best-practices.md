@@ -1,18 +1,18 @@
 # Business best practices in Saudi Arabia
 
-Playbook for entering, selling to and running a business in KSA, ordered by lifecycle. Each row links to its owner; this file owns only sequencing, "Contracting and collection" and "Compliance hygiene". Facts as of 24 Oct 2026.
+Use this sequence to plan market entry, sales and operations in KSA. The linked guides cover each decision except "Contracting and collection" and "Compliance hygiene", which are covered here. Facts as of 24 Oct 2026.
 
 Unsourced practices are synthesis (**inferred**); unmeasured norms are **de facto**. Regulated rules keep their owner's label (`references/core/sources.md`).
 
 ## Defaults
 
 1. Put Saudization, Arabic capability and local presence in the plan and budget from day one.
-2. Decide entity and route first: ownership, MISA registration, and whether government revenue is planned (driving RHQ/Etimad: `references/business/operations.md`, `references/business/b2b-b2g-sales.md`).
+2. Choose an entity and entry route first. Check ownership, MISA registration and whether the plan includes government sales (which affect RHQ and Etimad requirements, see `references/business/operations.md`, `references/business/b2b-b2g-sales.md`).
 3. Build relationships first, find the senior sponsor, and confirm agreements in writing (`references/business/business-culture.md`).
 4. Deal with government via official channels only. No gifts/benefits to officials, joint-stock company staff or banks (Anti-Bribery Law Art. 8; **inferred**).
 5. Write bilingual contracts with prevailing language named (Arabic prevailing is safer). Courts use Arabic, so plan certified Arabic translation (`references/business/official-documents.md`).
 6. Serve customers in Arabic first, on WhatsApp, with a named person, and resolve complaints (`references/business/sales-ecommerce.md`, `references/language/communication-defaults.md`).
-7. Run compliance on a calendar with named owners; check live figures on official platforms (`references/core/sources.md`).
+7. Assign each compliance deadline to a named person and check current figures on official platforms (`references/core/sources.md`).
 8. Give legal information with citations; refer advice on specific facts to a licensed Saudi lawyer (Law Practice Code Arts. 1, 37, **verify**; boundary **inferred**).
 
 ## Decision guide
@@ -35,7 +35,7 @@ Unsourced practices are synthesis (**inferred**); unmeasured norms are **de fact
 | Regulated sector | Read sector playbook before business plan | `references/sectors/*.md` |
 | Rule changing | Check Istitlaa for draft, gazette for final text | Compliance hygiene |
 
-Ask when: shareholder nationality is unknown; government is a buyer; sector is regulated; plan names no cities; live dispute exists (refer to counsel).
+Ask for details if shareholder nationality is unknown, the government is a buyer, the sector is regulated or the plan names no cities. Ask about any active dispute and refer it to counsel.
 
 ## Core knowledge
 
@@ -74,10 +74,10 @@ Ask when: shareholder nationality is unknown; government is a buyer; sector is r
 ### Customers and brand
 - Arabic, service, reviews: native Arabic first (`references/language/transcreation.md`, `references/language/arabic-slop.md`), named human on WhatsApp (`references/business/sales-ecommerce.md`, `references/language/communication-defaults.md`), handle reviews without legal threats or naming customers (`references/business/imagery-and-taboos.md`, `references/business/content-production.md`).
 - Offers and privacy: licence discounts with genuine prior prices and no fake urgency (`references/business/marketing-channels-and-compliance.md`, `references/business/adaptation-and-norms.md`); private profiles, opt-in leaderboards and tracking consent (`references/localization/digital-product-launch.md`, `references/compliance/data-protection.md`).
-- Close the loop: route repeated product/service comments to owners, answer by name, track by city (`references/business/sales-ecommerce.md`, **inferred**).
+- Send recurring product or service comments to the responsible team. Answer by name and track feedback by city (`references/business/sales-ecommerce.md`, **inferred**).
 
 ### Compliance hygiene
-One calendar with named owners; date regulated figures and check official platforms (`SKILL.md` default 9; `references/core/sources.md`). Day counts in CR, shareholders' register and PDPL rows: **verify**.
+Keep one calendar and name the person responsible for each deadline. Date regulated figures and check official platforms (`SKILL.md` default 9; `references/core/sources.md`). Day counts in CR, shareholders' register and PDPL rows: **verify**.
 
 | Item | Rhythm | Owner |
 |---|---|---|

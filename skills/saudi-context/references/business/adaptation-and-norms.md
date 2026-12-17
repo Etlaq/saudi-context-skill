@@ -1,10 +1,10 @@
 # Adaptation pitfalls, rule context and cultural research
 
-Adapting campaigns from other markets, current rules vs outdated assumptions, stated vs measured behaviour, and cultural-dimension research limits. Regions, demographics, heritage and Saudi/expat segments: [cultural differences](cultural-differences.md). Rules/fines: `references/business/imagery-and-taboos.md` and `references/business/business-culture.md`.
+When adapting a campaign for Saudi Arabia, check which rules have changed and whether the evidence comes from surveys or actual purchases. For regions, demographics, heritage and Saudi/expat segments, see [cultural differences](cultural-differences.md). For rules and fines, see `references/business/imagery-and-taboos.md` and `references/business/business-culture.md`.
 
 ## Defaults
 
-- Review the actual creative asset (script, VO, wardrobe, symbols, UX) against Saudi rules rather than assuming an Arab or Gulf campaign transfers cleanly.
+- Check the script, voice-over, wardrobe, symbols and UX against Saudi rules, even if the campaign has already run elsewhere in the Gulf or the Arab world.
 - Treat survey percentages ("boycott", "prefer Saudi-made") separately from measured sales or POS data.
 - Never include Hofstede or GLOBE scores in client deliverables.
 
@@ -12,7 +12,7 @@ Adapting campaigns from other markets, current rules vs outdated assumptions, st
 
 ### Adaptation pitfalls by source market
 
-| From | Pitfall | Saudi-correct alternative | Evidence |
+| From | Pitfall | How to adapt | Evidence |
 |---|---|---|---|
 | Any | Sacred text/religious symbols used to sell | Check asset/placement; for a meal offer, show food | `references/business/imagery-and-taboos.md` Religious symbols |
 | Egypt | Pop Ramadan jingle; Egyptian VO with Saudi words | Saudi artists, Saudi-dialect lyrics/VO; listen for ج, ق, intonation | Egyptian ad-song genre (Orient XXI); check **inferred** |
@@ -24,7 +24,7 @@ Adapting campaigns from other markets, current rules vs outdated assumptions, st
 | Western | Revealing sports/performance wear in mass ads | Modest wardrobe to GAMR standard | WWE Jeddah Apr 2018; GAMR Sep 2025 (**secondary-only**) |
 | Western | Christmas, Valentine's, Halloween themes | Winter/year-end sale; family gifting; "scary weekend"; Arab Mother's Day 21 Mar (**secondary-only**) | Retail **de facto** open (roses 2023, Christmas ~2020, Scary Weekend 2022) |
 | Western | "Cheers" clinks, champagne pops/flutes | Gahwa, dates, juice in plain glassware | Alcohol ban reaffirmed 26 May 2025 (**secondary-only**); glass **inferred** |
-| Western | Skin-tone "purity" wordplay | No colour-goodness link with people in frame | Nivea ME ad pulled 2017 |
+| Western | Skin-tone "purity" wordplay | Avoid linking colour to virtue when people are in frame | Nivea ME ad pulled 2017 |
 | Western UX | Resetting countdowns, fake strike-throughs/scarcity | Licensed discounts, real dates, genuine prior prices (`references/business/marketing-channels-and-compliance.md`) | MoC discount licensing, fines ≤SAR 1M (**verify**); timers **inferred** |
 | Western UX | Confirm-shaming, public-by-default profiles, women's real names/photos | «لاحقاً» / «لا، شكراً»; private-by-default; consented testimonials | Unconsented filming fined (`references/business/imagery-and-taboos.md`); rest **inferred** |
 
@@ -55,7 +55,7 @@ All rows **secondary-only** unless marked.
 | Jul–Oct 2026 | Tamil Facebook comment: 5y, death on appeal, set aside 14 Oct | Sanction set aside |
 | Sep 2026 | Adidas Arabia casting backlash | Public complaint |
 
-Dress (published-content standard, unresolved men's shorts) and gesture myths (thumbs-up allowed; no generic owl/colour/OK taboos): `references/business/imagery-and-taboos.md`.
+For dress standards in published content (men's shorts remain unresolved) and gesture myths (thumbs-up allowed, no generic owl/colour/OK taboos), see `references/business/imagery-and-taboos.md`.
 
 ### Stated versus measured behaviour
 
@@ -72,7 +72,7 @@ Evidence **secondary-only** unless marked:
 
 - **Hofstede:** PDI 95 / IDV 25 came from 141 IBM staff across 7 Arab states (1969–72); IBM destroyed raw data. Current tool shows PDI 72, IDV 48, motivation 43, UAI 64, LTO 27, indulgence 14 (**verify**) from 98 Saudi students with no work experience; authors state scores "cannot be used as a comparison tool" (**inferred**).
 - **GLOBE:** never sampled KSA (Middle East cluster: Egypt, Kuwait, Morocco, Qatar, Turkey; **secondary-only**).
-- **What holds:** only "hierarchical and relationship-based" as a direction (**inferred**).
+- The research supports only the broad description "hierarchical and relationship-based" (**inferred**).
 
 ## Sources
 

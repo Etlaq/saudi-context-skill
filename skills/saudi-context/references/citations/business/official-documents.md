@@ -1,8 +1,8 @@
 # Sources: Official documents
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/business/official-documents.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/business/official-documents.md`.
 
 Check status with the issuer and fees on MOFA and HCCH before relying on them. Many of these portals block traffic from outside the Kingdom.
 
@@ -24,4 +24,4 @@ See [housing evidence](../sectors/tenant-and-housing-rights.md) for enforcement 
 
 14 Dec 2026 · The developer subdomain redirected to the Wathq portal. Verify current package contents and pricing with the provider.
 
-14 Dec 2026 · The BOE Sharia Procedure link encountered an error during review. Check the current Gazette text before citing the article.
+14 Dec 2026 · The BOE Sharia Procedure link failed during review. Check the current Gazette text before citing the article.

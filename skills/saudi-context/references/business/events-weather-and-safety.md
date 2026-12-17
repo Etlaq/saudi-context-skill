@@ -1,11 +1,11 @@
 # Events: weather, heat and safety
 
-Outdoor risk rules for heat, humidity, dust, rain and cold nights, NCM warnings, medical cover and event-planning tools. For permits, approvals, calendar clashes and conduct, see [Events and outdoor activations](events.md).
+Use forecasts and NCM warnings to plan for heat, humidity, dust, rain and cold nights. Confirm medical cover separately. For permits, approvals, calendar clashes and conduct, see [Events and outdoor activations](events.md).
 
 ## Defaults
 
 - **Humid heat is worse than dry heat at the same reading.** Judge heat stress from temperature **and** humidity (heat index or WBGT), not air temperature alone. A summer night in Jeddah or on the Gulf coast can be more dangerous than Riyadh at a higher temperature.
-- **Write a weather trigger into every outdoor plan:** who decides, at what NCM alert or reading, and what happens (delay, shelter, move indoors, cancel).
+- **Every outdoor plan needs a weather trigger.** Name the decision-maker, specify the NCM alert or reading and state what happens next (delay, shelter, move indoors, cancel).
 - Take forecasts and warnings from NCM (`ncm.gov.sa` / Anwaa app), not generic weather apps alone.
 
 ## Decision guide
@@ -42,8 +42,8 @@ Typical summer conditions (monthly means, **secondary-only**: NOAA/WMO 1991–20
 ### NCM warnings and data
 
 - **Early-warning levels** (`ncm.gov.sa/en/early-warning`), by governorate: **Yellow** (area may be affected), **Orange** (area is affected; take care), **Red** (severe weather or floods; follow Civil Defence instructions, tell attendees in Arabic and English on every channel).
-- Phenomena include heavy rain, high winds and raised dust. Heat alerts are reported in press; whether high temperature is a standard EWS type is **unverified**.
-- Public gets forecasts and alerts via NCM's Anwaa app («أنواء»).
+- Warnings include heavy rain, high winds and raised dust. The press reports heat alerts, but whether high temperature is a standard EWS category is **unverified**.
+- The public can get forecasts and alerts via NCM's Anwaa app («أنواء»).
 - **There is no open API.** NCM Direct API Integration, MeteoKSA (10-day forecasts, warning dashboard, 1.6 km model), historical data and climatic studies are paid services for entities with a CR (`ncm.gov.sa`). Public climate data is limited to seasonal ranges and annual station means (1985–2019).
 
 ### Heat stress

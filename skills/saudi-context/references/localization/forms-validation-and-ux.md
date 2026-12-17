@@ -1,7 +1,7 @@
 # Forms: validation, dynamic inputs and UX
 
-Shared input normalization contract, dynamic-input behaviour, screen state/copy inventory and
-wiring. Field formats: [forms-and-fields](forms-and-fields.md).
+Use the same parser for typed and pasted values. Start with the shared rules below, then
+check the [individual field format](forms-and-fields.md).
 
 ## Defaults
 
@@ -48,8 +48,8 @@ wiring. Field formats: [forms-and-fields](forms-and-fields.md).
 - **Keep user's style while typing** (`+966 5X XXX XXXX` vs `05X XXX XXXX`), group digits live,
   switch to product display form on blur. Format on blur only for amounts, email and names (or if
   caret mapping fails; Backspace over an inserted space deletes the digit behind it).
-- **Keep every character:** no `maxLength` (it clips pastes like `+966 50 123 4567`). Live value of
-  a complete input equals the plain normalizer's output. Editable `SA` / `+966` prefixes.
+- **Keep every character:** no `maxLength` (it clips pastes like `+966 50 123 4567`). When input is complete,
+  live validation and the plain normalizer must agree. Keep `SA` / `+966` prefixes editable.
 - **Detect instead of asking:** citizen/resident from ID digit 1 (`مواطن / Citizen` vs
   `مقيم / Resident`), landline/mobile, bank from IBAN, Hijri/Gregorian from 4-digit year (preview
   equivalent), region from city, postal + additional from one paste.
@@ -62,19 +62,23 @@ wiring. Field formats: [forms-and-fields](forms-and-fields.md).
 
 ### State and copy inventory per screen
 
-Specify every screen's states and copy, not just happy paths:
-- **States:** empty, loading, success (after backend/provider confirmation:
-  `references/localization/arabic-ui.md`, `references/business/sales-ecommerce.md`), validation
-  error, service error, permission denied, offline/interrupted, retry.
-- **Copy (both languages if bilingual):** page title, one-line explanation, CTA, labels/hints,
-  validation messages, empty state, confirmation, support route, policy copy. Register:
-  `references/language/dialects.md`; ready copy: `references/language/copywriting.md`.
+Trace the task through the states it can actually reach. A read-only timetable can be
+loading, empty, stale or offline. It has no submission error. A booking can lose a slot
+during review or a connection after submission. Those need different replies.
+
+- For each relevant state, say what the person sees, what they can still do and what they
+  would have to enter again. Keep safe input through validation, permission denial and
+  service interruption. Offer retry only when it is safe. Check [pending outcomes](arabic-ui.md#pending-results-and-language-changes)
+  and [payment confirmation](../business/sales-ecommerce.md).
+- Write the labels, hints, policy, errors, confirmation and help the task calls for in each
+  supported language. A clear label can stand alone. See [register](../language/dialects.md)
+  and [screen copy](../language/copywriting.md#write-for-the-space-and-the-action).
 
 ### Wiring
 
-- **Validators return message keys** (`"id.checksum"`); UI looks up localized brand-voice copy
-  (generic validation locales name programming types). `z.input` = input value; `z.output` =
-  stored value.
+- **Validators return message keys** such as `"id.checksum"`. The UI looks up a localized
+  explanation so users never see programming types. Use `z.input` for the entered value and
+  `z.output` for the stored value.
 - **Lists** (`references/localization/fields/lists.md`): store `id`, derive label; comboboxes index
   both labels + spelling variants (`Jazan/Jizan`, `Asir/Aseer`, `Makkah/Mecca`, `Madinah/Medina`,
   `Al-Jawf/Al-Jouf`, `Qassim/Qaseem`); sort with `Intl.Collator(lang)`.

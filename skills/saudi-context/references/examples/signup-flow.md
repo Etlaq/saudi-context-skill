@@ -1,8 +1,8 @@
 # Example: sign-up flow (mobile + OTP first)
 
-Home-services sign-up: phone first, address when a visit is booked, ID when a provider needs verification. Labels, errors, OTP text, consent and an Arabic privacy-notice summary.
+Start with a mobile number and one-time code. Ask for the address when booking a visit. Only providers need to supply ID before their first payout.
 
-> **Pattern: adapt, don't copy.** «دبّرها» (Dabbirha), the domain `dabbirha.example` and every identifier are invented. Basis, retention and transfer rows are product decisions for counsel to confirm. Nafath, Yakeen and SPL are "designed against"; claim an integration only once it is live.
+> «دبّرها» (Dabbirha), `dabbirha.example` and all identifiers are fictional. Ask counsel to confirm the lawful basis, retention and transfers. The design anticipates Nafath, Yakeen and SPL. Claim an integration only once it is live.
 
 **Rules applied**
 - Field shapes, attributes, dynamic input, ask late: [../localization/forms-and-fields.md](../localization/forms-and-fields.md), [../localization/forms-validation-and-ux.md](../localization/forms-validation-and-ux.md), [../localization/fields/contact-and-address.md](../localization/fields/contact-and-address.md), [../localization/fields/identity.md](../localization/fields/identity.md)
@@ -72,7 +72,7 @@ Buttons: «متابعة» / Continue, «إعادة إرسال الرمز» / Res
 | `network` | تعذّر الاتصال. تحقّق من الإنترنت وأعد المحاولة. | Couldn't connect. Check your internet and try again. |
 
 - `phone.*` and the shape-level `id.*` keys (`id.required`, `id.format`, `id.kind`, `id.checksum`) implement the field-validation rules in [../localization/forms-validation-and-ux.md](../localization/forms-validation-and-ux.md) (Dynamic inputs, Wiring), [../localization/fields/contact-and-address.md](../localization/fields/contact-and-address.md) and [../localization/fields/identity.md](../localization/fields/identity.md) (`phone.incomplete` is held until blur; `id.citizen_only` is unused, since residents can be providers). `otp.*`, `name.*`, `address.*`, `network` and `id.issuer_mismatch` are app or server keys.
-- `id.checksum` is the **de facto** Luhn check: calm wording; the user confirms and continues, and the record is flagged for issuer verification, never a hard block.
+- If the **de facto** Luhn check (`id.checksum`) fails, calmly ask the user to confirm the digits. Flag the record for issuer verification, but never block the user.
 - Remaining-attempt counts use CLDR plural keys, one full sentence per form («تبقّت محاولتان»، «تبقّت 3 محاولات»), not `${n}` in one string.
 - `{time}` is formatted in Asia/Riyadh with Western digits (`ar-SA-u-nu-latn`).
 
@@ -117,7 +117,7 @@ The transfer paragraph is a placeholder. Analytics consent plus signed standard 
 
 English mirrors it section for section. Retention, hosting and the sub-processor list are `[fill]` from the real data map (**verify** the 30-day response, invoice retention and the SDAIA complaint route).
 
-## Slop and register pass
+## Labels, errors and legal wording
 
 - UI labels are verbal nouns or plain nouns; helper and errors are MSA; only the welcome line is spoken Saudi.
 - No «الخاص بك», «قم بـ», «بشكل», «يتم» in prose; «تقرّ بأنك اطّلعت» and «إتلافها» are standard legal MSA.

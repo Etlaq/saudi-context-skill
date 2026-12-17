@@ -1,28 +1,28 @@
 ---
 name: saudi-context
 description: >-
-  Saudi context for writing Arabic or English for Saudi readers, localising apps and sites, planning campaigns, and
-  researching operations, regulation, investment, pilgrimage and public services in the Kingdom.
+  Use for Saudi Arabic and English copywriting, campaign planning, Arabic website design, web and mobile app development,
+  localization for Saudi users, and research on operations, regulation, investment, pilgrimage and public services in the Kingdom.
 ---
-<!-- Maintenance: Source audit 2026-11-27. Unresolved claims and direct-access limits are recorded in citation companions. Review procedure: repository AGENTS.md, Monthly source review. -->
+<!-- Source review 2026-12-17. Sampled per guide. See citation companions and research/coverage-gaps.md. -->
 
 # Saudi context
 
-Start with the deliverable. Use the brief's audience, language and format; if open, use the defaults below.
+Follow the brief’s audience, language and creative direction. Treat design examples as possibilities. Preserve the scope of small edits.
 
 ## How to read this skill
 
 - For simple writing tasks start with Defaults. For regulated, safety or live claims open the relevant guide and check the current primary source before answering.
-- **Open 1–2 guides:** start with 1–2 guides; follow named owner or `references/citations/` links when scope or conflicting evidence requires it; open `examples/` only when drafting.
+- Start with 1–2 guides. Follow links to related rules or `references/citations/` as needed. Use `references/examples/` for drafts.
 - Follow the routes below. Open the food evidence register only for delivery safety or operator rules.
 
 ## Defaults
 
-1. Pick register from audience and channel; ask about region/dialect if it changes wording.
-2. Official text gets Saudi administrative Arabic; conversational copy gets spoken register.
+1. Choose a register for the audience and channel. Ask about dialect only if it affects the wording.
+2. Use Saudi administrative Arabic for official texts and spoken Arabic for conversation.
 3. Match titles to published rank. Check Arabic copy with [Arabic style guide](references/language/arabic-slop.md).
-4. Religion, the flag and royal titles are sensitive: check the references first.
-5. Schedule in Asia/Riyadh; allow for Friday prayer, prayer times, Ramadan and both Eids.
+4. Check the guides before writing about religion, the flag or royal titles.
+5. Schedule in Asia/Riyadh. Allow for daily prayers, Friday prayer, Ramadan and both Eids.
 6. Prices in SAR, VAT-inclusive for consumers where applicable. Follow user preference first; default to `0–9` in digital UI/transactions and `٠–٩` in Islamic, classical or Arabic-only formal print (one system per surface). Accept local phones and ASCII, Arabic-Indic and Persian digits; store mobiles as `+966` and numbers as ASCII `0–9`; lay Arabic RTL; label dates Hijri or Gregorian.
 7. Claim integrations only with live evidence. Label tests, mocks and prototypes as unshipped.
 8. On legal, tax or financial questions, explain the framework and refer decisions to a licensed professional.
@@ -32,6 +32,9 @@ Start with the deliverable. Use the brief's audience, language and format; if op
 
 | Task | Start here |
 |---|---|
+| Design or build a site or app, improve a layout | [art direction](references/localization/interface-design.md), [web and native layouts](references/localization/responsive-layout.md) |
+| Review a generated Arabic UI | [design checks](references/localization/arabic-design.md), [Arabic UI](references/localization/arabic-ui.md) |
+| Arabic copy for screens or campaigns | [copywriting](references/language/copywriting.md), [UI](references/localization/arabic-ui.md) |
 | UI, RTL, fonts | [Arabic UI](references/localization/arabic-ui.md), [typography](references/localization/arabic-typography.md) |
 | Forms, IDs, IBAN, dates | [fields](references/localization/forms-and-fields.md), [calendar](references/core/calendar-time.md) |
 | Checkout, refunds, failed invoices | [payments](references/localization/payment-ux-and-integration.md), [ZATCA](references/compliance/tax-einvoicing.md) |
@@ -117,9 +120,7 @@ Start with the deliverable. Use the brief's audience, language and format; if op
 - [digital product launch](references/localization/digital-product-launch.md), [payment UX](references/localization/payment-ux-and-integration.md): launch, mada/Apple Pay, 3DS2, BNPL
 - [cloud and AI providers](references/localization/cloud-and-ai-providers.md): hosting, AI
 - [developer resources](references/localization/developer-resources.md), [platforms & shipping](references/localization/developer-platforms-and-shipping.md), [Arabic NLP & data](references/localization/arabic-nlp-and-test-data.md): APIs, carriers, ZATCA, NLP
-- [Arabic UI](references/localization/arabic-ui.md): RTL, bidi, digits, riyal
-- [Arabic typography](references/localization/arabic-typography.md), [documents & email](references/localization/arabic-documents-and-email.md): fonts, PDF/A-3, RTL email
-- [Arabic design](references/localization/arabic-design.md): mirroring, flags
+- [Documents & email](references/localization/arabic-documents-and-email.md): PDF/A-3, RTL email
 - [RTL frameworks & testing](references/localization/rtl-frameworks-and-testing.md), [GCC deltas](references/localization/gcc-localization-deltas.md): UI libs, Intl, GCC
 - [search and discovery](references/localization/search-and-discovery.md): SEO, search
 - [forms and fields](references/localization/forms-and-fields.md), [validation & UX](references/localization/forms-validation-and-ux.md): normalization

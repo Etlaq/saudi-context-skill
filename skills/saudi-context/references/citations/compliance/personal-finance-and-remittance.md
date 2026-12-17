@@ -1,6 +1,6 @@
 # Sources: Personal finance, debt enforcement and remittances
 
-Citations for `references/compliance/personal-finance-and-remittance.md`. Open only to verify or cite a claim. Claim register: (repository only, `research/notes/personal-finance-and-remittance/claims.md`).
+Open these sources only to verify or cite a claim in `references/compliance/personal-finance-and-remittance.md`. Claim register available only in the repository at `research/notes/personal-finance-and-remittance/claims.md`.
 
 ## Official (fetched 27 Nov 2026)
 

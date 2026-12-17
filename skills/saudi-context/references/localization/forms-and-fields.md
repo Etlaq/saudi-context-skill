@@ -1,8 +1,8 @@
 # Forms and fields
 
-Collecting, validating, storing and displaying Saudi form data. Field formats:
-`references/localization/fields/`. Shared normalization contract, dynamic inputs, state/copy
-inventory and wiring: [forms-validation-and-ux](forms-validation-and-ux.md).
+Decide what to collect and what to derive before building the form. Look up each format in
+`references/localization/fields/`. Use [validation and UX](forms-validation-and-ux.md) for
+normalization, editing, error messages and submission.
 
 ## Defaults
 
@@ -15,8 +15,8 @@ inventory and wiring: [forms-validation-and-ux](forms-validation-and-ux.md).
    phones, ISO codes, amounts in integer halalas (unit prices at own scale:
    `references/localization/fields/business-and-money.md`), Gregorian `YYYY-MM-DD` keys. Store IDs
    and derive labels at render time.
-4. **Free text stays as typed:** street names, job titles and display names stay in their typed
-   script in both UIs, untranslated and untransliterated.
+4. **Keep free text as typed.** Show street names, job titles and display names in their original
+   script in both interfaces, without translation or transliteration.
 5. **Validation proves shape only:** identity, account ownership and registration are confirmed by
    the issuer (Absher, Yakeen/Nafath, SPL, bank, ZATCA) via backend; Luhn/mod-97 pass is still
    unconfirmed.

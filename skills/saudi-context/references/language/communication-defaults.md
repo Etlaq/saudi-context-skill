@@ -1,6 +1,6 @@
 # Communication by channel
 
-Tone and conventions per channel.
+Choose the language, register and timing for the audience and the message.
 
 ## Defaults
 
@@ -10,7 +10,7 @@ Tone and conventions per channel.
 - Service tone: return greetings («وعليكم السلام»), say what happens next, and reply promptly. Mirror the customer's language and register; use their name and title when known.
 - Transactional messages: short neutral MSA (or bilingual), state the purpose, Western digits for codes.
 - Humour stays observational, aimed at everyday life; national feeling comes from green and heritage cues. Off-limits topics, flag, emblem and leaders' images: `references/business/imagery-and-taboos.md`. Humour mechanics: `references/language/copywriting.md`.
-- Respect the rhythm (`references/core/prayer-and-ramadan.md`): send outside Friday midday prayer and Maghrib/iftar; shift sends later in Ramadan.
+- Avoid Friday midday prayer and Maghrib/iftar when scheduling messages. Send later in Ramadan (`references/core/prayer-and-ramadan.md`).
 
 ## Decision guide
 
@@ -25,9 +25,9 @@ Tone and conventions per channel.
 
 Use MSA for notices and obligations (active or passive as the sentence needs); conversational campaigns can use dialect. In service recovery, acknowledge the problem, act and confirm the outcome in writing.
 
-**Ask the user when:** brand voice is unknown; audience region, gender or nationality mix is unknown; the piece is for a government entity; content involves a promotion, influencer, health/financial/property claim, or SMS marketing; leaders, state symbols or official entities would appear.
+**Ask the user** if you lack the brand voice or the audience's region, gender or nationality mix. Also ask about government work, promotions, influencers, health, financial or property claims, SMS marketing and any use of leaders, state symbols or official entities.
 
-## Core knowledge
+## Writing for each channel
 
 ### Government websites and portals
 - `lang="ar" dir="rtl"` by default; English toggle in the header.
@@ -36,7 +36,7 @@ Use MSA for notices and obligations (active or passive as the sentence needs); c
 - Expected elements on registered portals: a `gov.sa` domain, the Digital Government Authority (DGA) registration banner or badge, accessibility tools, a skip link, privacy and personal-data-rights pages, contact and complaints channels, and a cookie banner with a reject option.
 - Label external links that leave `gov.sa`; use one digit system per page, Western or Arabic-Indic (`references/localization/arabic-ui.md`).
 - Prefer the DGA national design system (Platforms Code, كود المنصات) for government work; target at least WCAG 2.1 AA with RTL screen-reader testing.
-- State name on first mention: `references/language/dialects.md` (Saudi official written style). Use current official entity names; entities get renamed. Leader titles: `references/language/dialects.md`.
+- Check current official entity names. For the state's full name on first mention, see `references/language/dialects.md` (Saudi official written style). Confirm leaders' titles using the honorifics table in `references/language/dialects.md`.
 
 ### Corporate and B2B
 - Arabic-first for consumer-facing firms and government bidders.
@@ -53,7 +53,9 @@ Use MSA for notices and obligations (active or passive as the sentence needs); c
 
 ### Social media
 - X: news, announcements, public complaints. Official accounts post MSA with a label («#تنويه») and a link; acknowledge complaints publicly once, then move to DM. X reach is declining; formal consumer complaints go to MoC («بلاغ تجاري», 1900) (**secondary-only**).
-- Snapchat, TikTok: dialect, face-to-camera, fast hooks, native creators; Snapchat use is higher among women than men, 88.2% against 80.2% (CST 2025, **verify**; use share, not ad reach; figures in `references/business/marketing.md`). Instagram: polished visuals, Arabic-first captions, used by ~41% of internet users (CST 2025, **verify**; figures in `references/business/marketing.md`). LinkedIn: professional MSA or English. WhatsApp: default messaging; marketing is opt-in only.
+- On Snapchat and TikTok, use native creators speaking in dialect directly to camera. Get to the point quickly. Snapchat use is higher among women than men, 88.2% against 80.2% (CST 2025, **verify**). These figures measure usage, not ad reach (`references/business/marketing.md`).
+- On Instagram, pair polished visuals with Arabic-first captions. About 41% of internet users use Instagram (CST 2025, **verify**, `references/business/marketing.md`).
+- Use professional MSA or English on LinkedIn. WhatsApp is the default for messaging. Marketing requires opt-in.
 - Arabic hashtags use underscores (#اليوم_الوطني_السعودي). Pause promotional content during national mourning.
 
 ### Customer service

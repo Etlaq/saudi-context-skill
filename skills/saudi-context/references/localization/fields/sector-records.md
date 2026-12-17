@@ -1,19 +1,17 @@
 # Fields: sector records
 
-Vehicle (plates: `references/localization/license-plates.md`), health, education and real-estate
-records. Most have no public format. Employment-record fields sit elsewhere: National ID and Iqama
-in
-`references/localization/fields/identity.md`, the Unified National Number and salary thresholds in
-`references/localization/fields/business-and-money.md`, pay allowances in
-`references/business/hr-and-workforce.md`.
+Most vehicle, health, education and real-estate records have no public format. Check
+[plates](../license-plates.md) separately. For employment records see [National ID and Iqama](identity.md),
+[Unified National Number and salary thresholds](business-and-money.md) and
+[allowances](../../business/hr-and-workforce.md).
 
 ## Defaults
 
 - Use an internal record ID as the primary key. Collect an MOI or sector identifier only when the
   workflow needs it, and keep its issuer and type. Visitor and other document paths are in
   `references/localization/fields/identity.md`.
-- **Store sector ids as trimmed strings**, digits normalized, leading zeros kept, no checksum unless
-  one is published. Where no format is public, say so.
+- **Store sector IDs as trimmed strings.** Normalize digits and keep leading zeros.
+  Apply a checksum only when one is published. Where no format is public, say so.
 - **Health data is sensitive data** under the PDPL (`references/compliance/data-protection.md`):
   collect it only for the health service itself and keep it out of browser storage, analytics and
   third-party scripts.

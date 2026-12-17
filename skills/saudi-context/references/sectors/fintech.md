@@ -4,7 +4,7 @@ Regulators and licences for payments, BNPL, consumer and SME finance, open banki
 
 ## Defaults
 
-- SAMA covers payments, banking, finance companies (consumer, BNPL, SME, debt crowdfunding through lending platforms) and open banking. The CMA covers securities: investment, robo-advice and equity crowdfunding. A product can touch both.
+- SAMA covers payments, banking, finance companies (consumer, BNPL, SME, debt crowdfunding through lending platforms) and open banking. The CMA covers securities: investment, robo-advice and equity crowdfunding. Both regulators may cover the same product.
 - Check distinct SAMA permissions for holding funds, lending, wallets, payment initiation and account information. User consent to bank-data access or a licensed PSP integration grants no regulated-service permission (`references/business/sales-ecommerce.md`). Say "licensed by SAMA" only for entities on its licensed-entities list.
 - Finance ads show the APR (معدل النسبة السنوي) and finance term where required, never a term-cost rate instead. Use Arabic unless targeting non-Arabic speakers. The ad states that the firm is supervised by SAMA (rules below, **verify**).
 - Remote onboarding for any SAMA-supervised institution uses Nafath biometric verification at high assurance or above. SMS OTP alone is not enough (SAMA circular 44037856, **verify**).
@@ -23,7 +23,7 @@ Regulators and licences for payments, BNPL, consumer and SME finance, open banki
 | Equity crowdfunding, robo-advice, investment app | CMA authorisation: arranging (crowdfunding, including debt instruments and sukuk since Sep 2025, CMA_N_3862, **verify**); Managing Investments or Managing Investments and Operating Funds (robo-advice, CMA announcement of 5 Mar 2026, **verify**); dealing (brokerage). FinTech Lab permit for models outside these. Stock trading and investing abroad: `references/sectors/capital-markets.md` | Arranging, advising or managing? |
 | Unproven model | SAMA Regulatory Sandbox (on-tap) or CMA FinTech Lab | Which regulator owns the activity? |
 
-Checkout through a licensed PSP differs from operating a payment service. Check the product's activity; PSP roles and payment states: `references/business/sales-ecommerce.md`, Payment states.
+Check whether the product operates a payment service or uses a licensed PSP at checkout. See Payment states in `references/business/sales-ecommerce.md` for PSP roles and payment states.
 
 Ask the client's licence status before writing copy or designing onboarding and hosting; confirm the entity on SAMA's or the CMA's official register. For Islamic finance, the Shariah committee approves terms and, for banks, ads.
 
@@ -62,7 +62,7 @@ Ask the client's licence status before writing copy or designing onboarding and 
 - Influencers also need Mawthooq (`references/business/marketing-channels-and-compliance.md`). Whether a creator promoting a finance product counts as the institution's "third party" is **inferred**.
 
 ### Crowdfunding and investment
-- Debt crowdfunding (SAMA), rules of 1 Dec 2021 (**verify**): capital SAR 5m, outstanding finance up to 40× capital and reserves unless SAMA gives written non-objection. The SAR 7.5m per-MSME limit has exceptions for licensed real-estate developers or with written SAMA non-objection, no consumer lending, investor money in a segregated collection account, no cash.
+- Debt crowdfunding (SAMA), rules of 1 Dec 2021 (**verify**): capital SAR 5m, outstanding finance up to 40× capital and reserves unless SAMA gives written non-objection. Exceptions to the SAR 7.5m per-MSME limit apply to licensed real-estate developers or with written SAMA non-objection. Keep investor money in a segregated collection account. No consumer lending and no cash.
 - Equity crowdfunding (CMA): a 2022 amendment to the Capital Market Institutions Regulations lets authorised "arranging" firms run platforms (**secondary-only**).
 - Robo-advice (CMA announcement, 5 Mar 2026): providers need a Managing Investments or Managing Investments and Operating Funds licence; notify strategies and changes to CMA before making them available, test algorithms at least 10 days before client access and show performance net of actual expenses (**verify**).
 - Crowdfunding of debt instruments and sukuk moved from the FinTech Lab into the CMA arranging licence in Sep 2025 (CMA_N_3862, **verify**).

@@ -1,10 +1,10 @@
 # Differences within Saudi audiences
 
-Regions, heritage, urban/rural, generations, and Saudis vs expats. Adaptation pitfalls, dated rule changes (2017–Oct 2026), stated vs measured behaviour and cultural-dimension research: [adaptation and norms](adaptation-and-norms.md). Etiquette/taboos/fines: `references/business/business-culture.md`; country background: `references/core/country-primer.md`.
+Choose a voice for the people the brief names. Use regional or household references only when they fit what you know about the audience. Adaptation pitfalls, dated rule changes (2017–Oct 2026), stated vs measured behaviour and cultural-dimension research: [adaptation and norms](adaptation-and-norms.md). Etiquette/taboos/fines: `references/business/business-culture.md`; country background: `references/core/country-primer.md`.
 
 ## Defaults
 
-1. Settle who the brief reaches and in which language before writing; city of residence tells you neither.
+1. Confirm the audience and language from the brief. Ask if a gap changes the wording. A city of residence alone tells you neither.
 2. Ask about household or residency status only when it changes the service.
 3. Anchor regional creative in a named place, practice or artefact; check official designations with the issuing body.
 4. Show the venue the client names, with its own sections/arrangements, and ask when unknown (`references/business/business-culture.md`).
@@ -22,7 +22,7 @@ Regions, heritage, urban/rural, generations, and Saudis vs expats. Adaptation pi
 
 ### Regions: population, heritage and architecture
 
-2022 census: 32,175,224 residents; Riyadh, Makkah (incl. Jeddah/Taif) and Eastern regions = 21,738,465 (67.6%). Health regions differ. [MOH Statistical Yearbook 2022, table 1-12, GASTAT](https://www.moh.gov.sa/Ministry/Statistics/book/Documents/Statistical-Yearbook-2022.pdf) · [GLMM census shares](https://gulfmigration.grc.net/?p=9681)
+The 2022 census counted 32,175,224 residents. Of those, 21,738,465 (67.6%) lived in Riyadh, Makkah (including Jeddah and Taif) and the Eastern regions. Health regions use different boundaries. [MOH Statistical Yearbook 2022, table 1-12, GASTAT](https://www.moh.gov.sa/Ministry/Statistics/book/Documents/Statistical-Yearbook-2022.pdf) · [GLMM census shares](https://gulfmigration.grc.net/?p=9681)
 
 | Region | Residents (2022) | Non-Saudi | Designated dish |
 |---|---:|---:|---|

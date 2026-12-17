@@ -1,6 +1,6 @@
 # Country primer
 
-History, government, geography and national symbols, so copy and specs avoid generic "Gulf" or pre-2017 assumptions.
+Check Saudi history, government, geography and national symbols so copy and specs avoid generic "Gulf" or pre-2017 assumptions.
 
 ## Defaults
 
@@ -16,7 +16,7 @@ History, government, geography and national symbols, so copy and specs avoid gen
 
 | The task | Do this |
 |---|---|
-| "About Saudi Arabia" page, pitch deck, explainer | Use the timeline and structure below; cite official sources; stay brief and neutral. Investor slides need a date and cited authority on population, exchange-rate and project figures. |
+| "About Saudi Arabia" page, pitch deck, explainer | Use the timeline and structure below; cite official sources; stay brief and neutral. On investor slides, date population, exchange-rate and project figures and cite the authority for each. |
 | Form or dataset with regions or cities | Use the IDs in `references/localization/fields/lists.md`; place descriptions below |
 | Outdoor work, events, deliveries or shoots | Check season/climate below and the summer work ban in `references/business/hr-and-workforce.md` |
 | Selling hardware or appliances | 230 V, 60 Hz, Type G plugs (below); check SASO conformity rules before writing specs |
@@ -83,7 +83,7 @@ For population, dishes, architecture and heritage: `references/business/cultural
 
 Figures, warnings and forecasts: National Center for Meteorology (ncm.gov.sa). Use "Arabian Gulf", not "Persian Gulf" (`references/business/business-culture.md`).
 
-- Mostly desert: Nafud (north), Rub' al-Khali (Empty Quarter, south), Dahna sand belt between, Najd plateau (centre). Hijaz and Sarawat mountains run along the west; Asir and Al-Bahah are cooler green highlands. No permanent rivers; wadis flood after rain.
+- Mostly desert: Nafud (north), Rub' al-Khali (Empty Quarter, south), Dahna sand belt between, Najd plateau (centre). Hijaz and Sarawat mountains run along the west; Asir and Al-Bahah are cooler green highlands. There are no permanent rivers, but wadis flood after rain.
 - Summer (~May–Sep): extreme heat; Riyadh/interior dry, Jeddah/Dammam/coasts humid. Midday outdoor-work ban: `references/business/hr-and-workforce.md`.
 - Winter (~Nov–Feb): mild days; cold nights in the north and highlands, with frost and occasional snow (Tabuk mountains).
 - Rain is low and irregular (mostly Nov–Apr; summer showers in Asir). Heavy storms cause flash floods in wadis and cities with limited drainage (e.g. Jeddah). NCM and Civil Defence issue alerts; schools sometimes switch to remote learning on rain days (**general knowledge**).
@@ -91,7 +91,7 @@ Figures, warnings and forecasts: National Center for Meteorology (ncm.gov.sa). U
 
 Business implications (**inferred**):
 - Deliveries: summer cold chain for food/medicines; rider heat breaks; evening and late-night peaks.
-- Events/shoots: schedule Oct–Apr; summer events indoors or late at night; rain/dust contingency days (`references/business/events-weather-and-safety.md`).
+- Schedule events and shoots for Oct–Apr. In summer, hold events indoors or late at night. Allow extra days for rain or dust (`references/business/events-weather-and-safety.md`).
 - Outdoor ads: high sun and dust wash out fine detail and low contrast; summer footfall moves to malls.
 - Seasons: residents travel in the summer school holiday; domestic tourism goes to Taif, Abha and Al-Bahah (`references/business/marketing.md`).
 

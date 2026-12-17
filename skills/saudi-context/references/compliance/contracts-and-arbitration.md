@@ -1,6 +1,6 @@
 # Contracts, enforcement and arbitration
 
-B2B contracts under the Civil Transactions Law, Enforcement Law 2026 and SCCA arbitration. General legal system, courts, Najiz and citing laws: `references/compliance/legal-system.md`.
+Check B2B contract terms against the Civil Transactions Law and review the Enforcement Law 2026 and SCCA arbitration rules. For the legal system, courts, Najiz and how to cite laws, see `references/compliance/legal-system.md`.
 
 ## Commercial Transactions Law
 
@@ -10,8 +10,8 @@ For a promissory note, establish issue date, parties and governing rules. Check 
 
 ## Enforcement Law 2026
 
-The new Enforcement Law (نظام التنفيذ; Umm al-Qura, 1 May 2026; M/237 of 3/11/1447H) has applied since **29 Oct 2026** (SPA; Art. 65(2): 180 days post-publication), with its 54-article implementing regulation (Umm al-Qura, 23 Oct 2026). It replaces the 1433H Enforcement Law (M/53 of 13/8/1433H; Art. 65(1)). Cite M/237; keep M/53 only for decree transition items:
-- Earlier judgments, orders and decisions stay valid; enforcement courts execute quasi-judicial committee decisions; old precautionary attachment and insolvency chapters continue until replaced.
+The new Enforcement Law (نظام التنفيذ; Umm al-Qura, 1 May 2026; M/237 of 3/11/1447H) has applied since **29 Oct 2026** (SPA; Art. 65(2): 180 days post-publication), with its 54-article implementing regulation (Umm al-Qura, 23 Oct 2026). It replaces the 1433H Enforcement Law (M/53 of 13/8/1433H; Art. 65(1)). Cite M/237. Use M/53 only for matters covered by the decree’s transition provisions.
+- Earlier judgments, orders and decisions stay valid. Enforcement courts execute quasi-judicial committee decisions. The old chapters on precautionary attachment and insolvency continue until replaced.
 - Pre-commencement bills of exchange and promissory notes meeting other legal conditions but unregistered on national e-platforms stay enforcement instruments for one year (decree item 5, **verify**; to 29 Oct 2027 by calculation). New unregistered notes are excluded from this category of enforcement instruments.
 - **Nafith (نافذ)** offers electronic promissory-note creation and registration (MoJ and provider). Distinguish Nafith from Nafath (نفاذ) identity verification and Najiz enforcement services. Confirm the accepted route for the specific instrument. The statute does not establish an exclusive provider.
 - Licensed enforcement-service providers face fines up to SAR 300,000, suspension or cancellation (**verify**).

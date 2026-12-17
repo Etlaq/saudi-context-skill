@@ -1,8 +1,8 @@
 # Sources: Sources
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Direct access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/sources.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/sources.md`.
 
 Re-fetch laws, circulars, fees, thresholds, holiday dates, officeholders, provider support and statistics for every consequential use. This skill maps authorities and engineering questions; legal, tax and compliance opinions come from a licensed adviser.
 
@@ -17,4 +17,4 @@ For health insurance roles see [the IA transfer notice](https://www.ia.gov.sa/en
 Guide links checked directly: https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md (reader returned no page).
 - Council of Ministers Decision 662 merged the Saudi Business Center and National Competitiveness Center. [SCBC mandate](https://scbc.gov.sa/en/aboutus).
 
-The evidence vocabulary is editorial. A dated verification is limited to the source and scope recorded in each companion.
+The editors assign evidence labels. Each dated check covers only the source and scope listed in the guide’s citation notes.

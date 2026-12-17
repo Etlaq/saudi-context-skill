@@ -1,11 +1,12 @@
 # Poetry (شعر)
 
-Saudi verse forms, how to quote and display them, and what generated verse can't do. Meter and attribution get checked before anything is published.
+Before publishing Saudi verse, check who wrote it and whether the lines scan in the claimed meter.
 
 ## Defaults
 
 - **Quote real verse; commission new verse.** For anything published, use attributed lines by a known poet or a poem written by a human poet. AI drafts are sketches for a poet to fix.
-- Call unscanned AI metered verse «كلمات» or a slogan, marked **[verify meter]**; keep «قصيدة» and «شعر» for metered verse that scans, or for a قصيدة نثر the user asked for (no meter to check). A model trained only on Arabic poetry matched the requested meter in about 64% of poems by its own meter classifier; no published meter-breakage rate for general chat models, and no independent Nabati benchmark.
+- Label unscanned AI drafts of metered verse «كلمات» or a slogan and mark them **[verify meter]**. Reserve «قصيدة» and «شعر» for verse that scans or a قصيدة نثر the user requested (no meter to check).
+- A model trained only on Arabic poetry matched the requested meter in about 64% of poems by its own classifier. There is no published meter-breakage rate for general chat models and no independent Nabati benchmark.
 - Match the form to the audience: Nabati for national, heritage and popular occasions; فصيح for formal, institutional, religious-adjacent or pan-Arab contexts. Keep one form per poem.
 - Verify every attribution against a published diwan or the poet's official source. Misattribution is common: famous lines credited to الشافعي are documented as not his, and lines by living poets have been aired as his.
 - Modern verse needs permission. Saudi copyright lasts the poet's life plus 50 years (Copyright Law 2026, Art. 22); attribution (a moral right) applies forever.
@@ -23,7 +24,7 @@ Saudi verse forms, how to quote and display them, and what generated verse can't
 | Hijaz-facing content | Consider Hijazi forms (المجرور in Taif, الينبعاوي) with a local poet |
 | Displaying verse on a page or in print | The layout rules below |
 
-## Core knowledge
+## Verse forms, attribution and publication
 
 ### Forms
 
@@ -59,20 +60,20 @@ Seen in practice (not studied):
 - Unstable rhyme: the روي drifts between letters, or ـة/ـه/ـا endings are treated as rhyming.
 - Mixed forms: Nabati vocabulary in a فصيح poem, or MSA case endings in a Nabati one.
 - Cliché stacks: «يا وطني»، «المجد»، «الشموخ»، «العز»، «رايتنا تعانق السماء» in every line with no image of its own.
-- English free verse in Arabic dress: short unmetered lines presented as عمودي or Nabati verse. A قصيدة نثر the user asked for is a different case.
+- A draft labels short, unmetered lines as عمودي or Nabati verse. A قصيدة نثر the user asked for is a different case.
 
-When drafting anyway, check by form:
+### How to check each form
 - عمودي: one meter and one روي, both stated, with the scansion given.
 - تفعيلة: one repeated foot, stated and scanned; rhyme is free.
 - قصيدة نثر: no meter or rhyme check; check imagery, rhythm and register, and do not call it scanned.
 - Nabati: one Nabati meter, the صدر and عجز rhymes held, scansion by spoken syllables.
 
-Scansion tools:
+### Scansion tools
 - Ashaar (open source, ARBML, فصيح): https://huggingface.co/spaces/arbml/Ashaar. Its meter classifier scored about 94–96% accuracy on held-out lines from its own corpus (with or without diacritics); that is meter classification, not proof a generated line scans, and the 64% generation figure uses the same classifier with a majority vote. Its analysis diacritizes unvocalized input itself (about 14% character and 48% word error), so supplying tashkeel still helps.
 - adabworld tools (فصيح): https://adabworld.com/tools
 - Elyoxe Nabati meter scanner (developer-operated, Gulf Nabati): https://elyoxe.com/en/tools/heritage/nabati-meter/. Its own test of 18 verses put the right meter first 13 times and always in the top three; not independently validated.
 
-A tool result is no substitute for a human reading of the meter, and Nabati drafts need a poet.
+Have a person read the meter even if a tool has checked it. Nabati drafts need a poet.
 
 ### Finding and checking verse: Qafiyah
 

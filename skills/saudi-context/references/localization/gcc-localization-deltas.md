@@ -31,8 +31,8 @@ before shipping.
 | Qatar (`ar-QA`) | VAT not applied (GTA), 29-char IBAN, `NAPS`/`QPay`, `الرقم الشخصي` / QID, P.O. Box fallback |
 | Multi-GCC checkout / forms | Store currency minor unit (`2` or `3`) and tax rate per country; vary ID, phone and address labels by country |
 
-**Ask the user when:** which GCC countries are in scope at launch, whether pricing is settled in
-local currency or SAR/AED, and whether the PSP aggregates local GCC rails.
+Check which GCC countries launch first, whether settlement uses local currency or SAR/AED
+and which local payment networks the provider supports. Ask about any gaps that affect the build.
 
 ## Core knowledge
 

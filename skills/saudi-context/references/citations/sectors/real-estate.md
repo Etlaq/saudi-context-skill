@@ -1,6 +1,6 @@
 # Sources: Sector playbook: Real estate
 
-Citations for `references/sectors/real-estate.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/sectors/real-estate.md`.
 
 Verify on REGA (rega.gov.sa laws and decisions; FAL, Ejar, Wafi platforms), the Saudi Properties portal, Umm al-Qura and MOMAH. Legal or investment decisions need a licensed Saudi adviser.
 
@@ -21,7 +21,7 @@ Verify on REGA (rega.gov.sa laws and decisions; FAL, Ejar, Wafi platforms), the 
 
 [REGA implementing regulations](https://rega.gov.sa/الأنظمة-والقرارات/الأنظمة-واللوائح-والأدلة/اللوائح/اللائحة-التنفيذية-لنظام-تملك-غير-السعوديين-للعقار/) Arts. 2, 8–10 and [the law](https://rega.gov.sa/الأنظمة-والقرارات/الأنظمة-واللوائح-والأدلة/الأنظمة/نظام-تملك-غير-السعوديين-للعقار/) govern eligibility and the disposal fee. Recheck the regulations and Saudi Properties interactive map for the particular transaction. The former Sakani products URL returned 404. Use the ready-unit service above.
 
-On 27 Nov 2026 the zones application exposed no readable map data. Argaam required JavaScript, Eye of Riyadh returned 403, and Greenberg Traurig and Al-Madina were unavailable to the reader. A published zone name does not establish eligibility for a particular plot.
+On 27 Nov 2026 the reviewer could not read map data in the zones application. Argaam required JavaScript, Eye of Riyadh returned 403, and Greenberg Traurig and Al-Madina were unavailable to the reader. A published zone name does not establish eligibility for a particular plot.
 
 ## Review on 14 December 2026
 

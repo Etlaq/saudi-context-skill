@@ -1,11 +1,11 @@
 # Marketing
 
-Audience, market data, calendar, positioning and research. Channels, performance tracking, B2B, landing pages, regulatory map and launch checklists: [marketing channels and compliance](marketing-channels-and-compliance.md). Wording: `references/language/copywriting.md`.
+Use market data and audience research to position a brand and time campaigns. For channels, performance tracking, B2B, landing pages, regulations and launch checklists, see [marketing channels and compliance](marketing-channels-and-compliance.md). Wording: `references/language/copywriting.md`.
 
 ## Defaults
 
-1. Mobile-first, Arabic-first, vertical video. English second; other languages for expat segments.
-2. Snapchat and TikTok lead under-35 reach. Meta and Google carry conversion/intent; X carries news, sports and public conversation; LinkedIn carries B2B.
+1. Plan for mobile first. Favor vertical video where it fits the placement. Start with Arabic, add English second and choose other languages for the expat groups you want to reach.
+2. Snapchat and TikTok lead under-35 reach. Test Meta and Google for bookings, enquiries and sales, X for news, sports and public conversation, and LinkedIn for B2B.
 3. Plan on the Hijri calendar. Ramadan, Eid al-Fitr, Hajj and Eid al-Adha move ~11 days earlier per Gregorian year (`references/core/calendar-time.md`; mark dates provisional until announced).
 4. Time for evenings: daily peak 21:00–23:00, Friday busiest day, March busiest month (CST 2025, **verify**). Thursday night/weekend strong to ~01:00 (**de facto**). Promotional SMS/pushes: 09:00–22:00; Ramadan outside 01:00–12:00 (`references/language/communication-defaults.md`). Ramadan commercial peak ~22:00–02:00, after taraweeh to suhoor (**secondary-only**).
 5. Plan compliance from the start (discount and Mawthooq licences, VAT-inclusive prices, consent/opt-out, sector approvals): see [marketing channels and compliance](marketing-channels-and-compliance.md).
@@ -37,7 +37,7 @@ CST figures describe sampled internet users (check citizenship/weighting). Ad-au
 | Retention | WhatsApp (opt-in), loyalty (Qitaf 19m+ members, Neqaty, Mokafaa **secondary-only**; Qitaf SAR 0.30 is sell price, not redemption value **verify**), push, B2B email |
 | F&B / quick commerce | Delivery apps (HungerStation, Jahez, Keeta), Snap Map, food creators |
 
-Ask the user: Saudis, expats or both? Which region? Regulated category? Who holds discount/Mawthooq licences? Overlap with Ramadan/Hajj/National Day? Budget scale?
+Ask which regions the campaign covers and whether it targets Saudis, expats or both. Is the category regulated? Who holds the discount and Mawthooq licences? Does the campaign overlap with Ramadan, Hajj or National Day? What is the approximate budget?
 
 ## Core knowledge
 

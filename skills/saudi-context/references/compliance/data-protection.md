@@ -1,11 +1,11 @@
 # Data protection and residency
 
-Classify data, choose lawful bases, plan transfers and hosting.
+Classify the data and choose a lawful basis for each use before deciding where to host it and how to handle transfers.
 
 ## Defaults
 
 - The PDPL covers personal data about people in KSA, even when processed abroad. SDAIA regulates it.
-- Consent is the default unless a statutory exception applies: specific, clear, freely given, easy to withdraw; store time, version and text.
+- Consent is the default unless a statutory exception applies. Make consent specific, clear, freely given and easy to withdraw. Record the time, version and text.
 - Choose a lawful basis per purpose (Art. 5–6). Consent must be explicit for sensitive data, credit data and fully automated decisions (Implementing Reg. Art. 11); marketing needs opt-in. Other Art. 6 bases cover sensitive data (unreachable subject's actual interest, another law/prior agreement, public-entity security/judicial needs); **legitimate interest cannot**. Keep sensitive data out of marketing.
 - National ID/Iqama, passport numbers, IBANs, phones, emails and addresses are personal, not sensitive, under the PDPL. Minimize collection, mask UI and logs, and delete on schedule; sector rules or contracts often require masking.
 - Support access, export, correction and deletion requests; log them and respond within 30 days. Self-service is recommended (**inferred**), not legally prescribed.
@@ -19,7 +19,7 @@ Classify data, choose lawful bases, plan transfers and hosting.
 - Confirm classification and hosting rules with client compliance for public bodies, government-owned firms, critical infrastructure and regulated finance or health entities.
 - Identify sensitive data (health, biometric, religious, criminal), children's data and credit data.
 - Map foreign storage, logs, backups, analytics, AI APIs, support access and SaaS sub-processors.
-- Check Implementing Reg. Art. 25 DPIA triggers and complete any triggered DPIA before launch; being public-facing alone is no trigger.
+- Check whether Implementing Reg. Art. 25 requires a DPIA and complete it before launch if required. Public access alone does not trigger this duty.
 - Commercial B2C apps may use foreign regions with a valid transfer route, subject to sector limits/approval; check CST registration or licensing (`references/localization/cloud-and-ai-providers.md`).
 - PDPL Arabic terms: controller «جهة التحكم» (Art. 1(18)), processor «جهة المعالجة» (Art. 1(19)); use these, not «المسؤول عن البيانات».
 - Register controllers that are public entities, process sensitive data, mainly process personal data, or are individuals processing beyond personal/family use. Appoint a DPO for large-scale public-entity processing, regular systematic monitoring or core sensitive-data processing (check SDAIA rules).

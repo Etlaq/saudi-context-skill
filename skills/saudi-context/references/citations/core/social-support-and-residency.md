@@ -1,8 +1,8 @@
 # Sources: Social support, health, Balady and Premium Residency
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Direct access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/social-support-and-residency.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/social-support-and-residency.md`.
 
 - Sehhaty: https://sehhaty.sa/ ; Seha: https://www.seha.sa/ (HTTP 403) ; Balady: https://balady.gov.sa/ar (reader timed out)
 - Insurance Authority FAQ (employer mandate, visitor cover, Premium Residency insurance): https://www.ia.gov.sa/en/help-and-supports/faqs

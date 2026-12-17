@@ -1,6 +1,6 @@
 # Company ownership and equity in Saudi Arabia
 
-Equity in unlisted LLCs, JSCs and SJSCs: cap tables, share classes, transfers, registers, beneficial ownership, startup instruments, family firms. Facts as of 24 Oct 2026.
+Use the company type to determine how to record equity, transfer ownership and identify beneficial owners in unlisted LLCs, JSCs and SJSCs. The guide also covers startup instruments and family firms. Facts as of 24 Oct 2026.
 
 Elsewhere: setup, MISA, CR Law and SVC in `references/business/operations.md`; zakat/income tax in `references/compliance/tax-einvoicing.md`; listed shares in `references/sectors/capital-markets.md`; SAMA/CMA licensing in `references/sectors/fintech.md`.
 
@@ -10,7 +10,7 @@ Articles come from an English translation of the Companies Law (Royal Decree M/1
 
 - Model LLC stakes (حصص) and JSC/SJSC shares (أسهم) separately. Date transfers from CR registration (LLC) or shareholders' register entry (JSC, SJSC), not signing (Art. 25, **verify**).
 - Use the SJSC for venture rounds and employee equity (market practice). Put investor protections in the articles as well as the SHA: only articles bind the company and void non-compliant transfers (both **inferred**).
-- Keep the shareholders' register and UBO register in KSA. Record every holder's nationality: statutory field setting the zakat/income-tax split.
+- Keep the shareholders' register and UBO register in KSA. Record every holder's nationality. This statutory field determines the zakat/income-tax split.
 - Drop repealed 2015 Companies Law figures (e.g. "SAR 5m for a single-person JSC"; **inferred**).
 
 ## Decision guide
@@ -35,14 +35,14 @@ All three unlisted forms allow single ownership (Arts. 98, 150, 156). Old 50-par
 | Varying class rights / senior shares | Art. 110 | special assembly of affected holders + EGM |
 | Convertible debt or sukuk | Art. 117 | EGM resolution setting max conversion shares |
 
-Ask when: entity type is unknown; foreign holder is involved (MISA/tax in `references/business/operations.md`); SAMA/CMA-regulated (sector rules prevail); heir is involved.
+Ask for the entity type if unknown. Get details if a foreign holder is involved (MISA/tax in `references/business/operations.md`), if SAMA or CMA regulates the company (sector rules prevail), or if an heir is involved.
 
 ## Core knowledge
 
 ### The law and its dates
 Unless labelled: **verify**.
 - Companies Law: Royal Decree M/132 of 1/12/1443H (30 Jun 2022), in force 19 Jan 2023. Existing companies had 2 years to conform, to ~19 Jan 2025 (**inferred**; one firm counts from 30 Dec 2022, **secondary-only**).
-- Leaves SAMA (banks), Insurance Authority (insurers) and CMA (listed) powers intact over ownership changes.
+- The law preserves the powers of SAMA over banks, the Insurance Authority over insurers and the CMA over listed companies when ownership changes.
 - SJSC governance (Art. 138): shareholders replace general assemblies; gaps filled from JSC rules except listed articles (English exclusion list looks garbled; check Arabic).
 - SJSC articles state share count, classes, nominal value, rights, transfer rules and quorums (Art. 140), unanimity matters (Art. 145(4)). Holders of ≥10% voting shares can call a meeting on 5 days' notice (Art. 146). Disputes may go to arbitration (Art. 153).
 
@@ -75,7 +75,7 @@ Articles: **verify**.
 - Penalties (Decision 186 of 24/8/1447H, in force 13 Feb 2026, **verify**): warning + 30 days from day after notice; then fine by capital: SAR 4,000 (<SAR 500k), 20,000 (≤2.5m), 40,000 (≤5m), 80,000 (>5m). Repeated failure to file annual confirmation in the following year after a final penalty doubles the fine, up to SAR 500,000.
 
 ### Startup equity and crowdfunding
-- SJSC is onshore VC vehicle. Employee equity: EGM-approved allotments outside pre-emption (Art. 127(2), **verify**) or treasury pool; vesting via contract + Art. 152 compulsory transfer (**inferred**).
+- An SJSC can serve as an onshore VC vehicle. Employee equity: EGM-approved allotments outside pre-emption (Art. 127(2), **verify**) or treasury pool; vesting via contract + Art. 152 compulsory transfer (**inferred**).
 - No statutory share-option concept: ESOP "option" is a contractual promise to allot/transfer later (needs resolution then). LLC has no ESOP route short of making employee a registered partner (**inferred**). No ZATCA ESOP guidance found; KSA has no personal income tax on wages (**secondary-only**).
 - SAFEs/convertibles have no statute/official model; interest raises riba issues. OQAL Note (Sharia-adapted KISS/SAFE with Qard Hassan variant, Nov 2021) and VCPEA term-sheet template: **secondary-only**. No SVC models found.
 - Funding: $1.72bn across 257 deals in 2025; $219m across 72 deals in H1 2026, down 74% (MAGNiTT, **secondary-only**).

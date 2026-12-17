@@ -1,6 +1,6 @@
 # Consumer rights
 
-Consumer-side rules for retail returns, warranties, air-passenger rights and complaint escalation.
+Use the issue and transaction date to find the right complaint channel and deadline for a return, warranty claim, flight or service dispute.
 For seller-side e-commerce obligations, checkout and payment states, see
 [sales and e-commerce](../business/sales-ecommerce.md).
 
@@ -63,14 +63,14 @@ IMF Special Drawing Rights (SDR). Use the exchange rate applicable to the claim 
   - *Tarmac delay (Art. 11):* Toilets, cooling/heating, food/drink and external communication;
     right to disembark at **3 hours** (safety permitting).
   - *Arrival delay compensation:* **50 SDR** for 3–6 hours late arrival; **150 SDR** over 6 hours.
-- **Cancellations (Art. 12):** Check route, carrier, prior compensation and whether the passenger accepted a replacement. If yes, apply delay rules to the time difference and exclude cancellation compensation. If they decline and terminate, refund the ticket including booking extras. Article 17 care ends on termination. Check compensation on the unused portion by notice period, **50%** (60–14 days), **75%** (14 days–24 hours), **150%** (<24 hours). Verify the overlapping 14-day boundary before quoting.
+- **Cancellations (Art. 12):** Check route, carrier, prior compensation and whether the passenger accepted a replacement. If the passenger accepted a replacement, apply delay rules to the time difference and exclude cancellation compensation. If they decline and terminate, refund the ticket including booking extras. Article 17 care ends on termination. Check compensation on the unused portion by notice period, **50%** (60–14 days), **75%** (14 days–24 hours), **150%** (<24 hours). Verify the overlapping 14-day boundary before quoting.
 - **Exceptions:** Check GACA-approved reports. Force majeure can exempt compensation while support duties continue (Art. 20). The Art. 28 safety waiver covers flights brought forward or delayed. Do not extend it automatically to cancellations.
 - **Baggage (Art. 15):**
   - *Delayed:* **148 SDR** for day 1, then **60 SDR/day** from day 2, up to **1,288 SDR** total.
   - *Lost or damaged:* Passengers can request loss treatment after **21 days** from scheduled arrival without delivery; compensation **1,288 SDR**
     for loss, up to **1,288 SDR** for damage (check prior value declarations and inherent defects).
   - For international carriage covered by the Montreal Convention, Art. 22(2) separately limits baggage liability to **1,519 SDR per passenger** from 28 Dec 2024. Check the itinerary, applicable claim route and evidence of loss before quoting a recovery amount (**verify**).
-  - **Written notice (Montreal Art. 31).** For covered checked baggage, send the carrier a written complaint immediately on discovering damage, within **7 days of receipt** at the latest. For delay, send it within **21 days of the bag being made available**. Keep proof of dispatch. Report missing bags immediately. The loss threshold and the GACA complaint process have separate clocks.
+  - **Written notice (Montreal Art. 31).** For covered checked baggage, send the carrier a written complaint immediately on discovering damage, within **7 days of receipt** at the latest. For delay, send it within **21 days of the bag being made available**. Keep proof of dispatch. Report missing bags immediately. Calculate the loss threshold and GACA complaint deadline separately.
 - **GACA escalation (passenger guide p. 13, checked 14 Dec 2026).** Complain to the airline promptly. Allow seven days for resolution and escalate unresolved cases to GACA **within the same 60 days from the incident**. A late filing does not reset the clock. If time is short or the carrier obstructs filing, contact GACA immediately for instructions (1929, `+966 11 525 3333`). Keep the complaint reference or proof of receipt and document any carrier-caused inability to obtain it. Do not file the same complaint in two countries. Preserve shorter treaty notices above.
 
 ### Banking, insurance and telecom disputes

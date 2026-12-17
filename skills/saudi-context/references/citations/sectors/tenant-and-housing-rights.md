@@ -1,6 +1,6 @@
 # Sources: Tenant and housing rights
 
-Citations for `references/sectors/tenant-and-housing-rights.md`. Open only to verify or cite a claim. Full claim register: claims (repository only, `research/notes/tenant-and-housing-rights/claims.md`).
+Open these sources only to verify or cite a claim in `references/sectors/tenant-and-housing-rights.md`. The full claim register is available only in the repository at `research/notes/tenant-and-housing-rights/claims.md`.
 
 - **REGA, Ejar platform overview & FAQs** — unified contract, Cabinet Resolution 405, 199011, `info@ejar.sa` (fetched 2026-11-27): https://rega.gov.sa/en/rega-services/platforms/ejar/
 - **REGA, Restricting rent payment for residential contracts through digital channels** — mada, SADAD biller 153, 5-business-day settlement, exclusion of commercial leases (published 2024-01-02, fetched 2026-11-27): https://rega.gov.sa/en/media-center/news/restricting-rent-payment-for-residential-contracts-through-digital-channels-starting-15-january/
@@ -13,3 +13,5 @@ Citations for `references/sectors/tenant-and-housing-rights.md`. Open only to ve
 
 - [REGA Decision 470000480](https://rega.gov.sa/الأنظمة-والقرارات/الأنظمة-واللوائح-والأدلة/ضوابط/قرار-زيادة-مدة-اشعار-المؤجر-للمستأجر-بعدم-الرغبة-في-تجديد-عقد-الايجار-في-العقود-النموذجية-لإيجار-العقارات-السكنية/) sets the residential personal-use exception for the landlord or a first-degree relative.
 - [REGA follow-up](https://rega.gov.sa/الأنظمة-والقرارات/الأنظمة-واللوائح-والأدلة/ضوابط/قرار-إعلان-بشأن-زيادة-مدة-الإشعار-للعقارات-السكنية-في-حالة-عدم-التجديد-للاستخدام-الشخصي-إلى-365-يوم/) covers existing leases and extension for insufficient notice.
+
+17 Dec 2026. The REGA announcement above was readable through a second reader. It supports the geographic scope of the original suspension. **Verify** subsequent decisions separately.

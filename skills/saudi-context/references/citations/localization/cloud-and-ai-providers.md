@@ -1,8 +1,8 @@
 # Sources: Cloud and AI providers
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/cloud-and-ai-providers.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/cloud-and-ai-providers.md`.
 
 - CST regulation page (Decision 506/1445): https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1550 (reader timed out) ; CST decision approving the regulations and both registration guides: https://www.cst.gov.sa/en/regulations-and-licenses/decisions/approval-on-the-update-of-the-cloud-computing-service-provisioning-regulations-and-its-guides-1482 ; registration service: https://www.cst.gov.sa/en/business/services/Cloud-Computing-Registration ; former register URL (404 on 27 Nov 2026; request the current certificate): https://www.cst.gov.sa/en/knowledge-center/digital-knowledge/cloud-computing/registered-cloud-computing-services-providers (HTTP 404)
 - [CST latency report](https://www.cst.gov.sa/en/knowledge-center/reports/cloud-services-latency-performance-report-2026) covers providers registered under Class C as of December 2025. Its dated sample does not establish present registration.

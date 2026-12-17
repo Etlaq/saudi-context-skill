@@ -1,6 +1,6 @@
 # Official documents
 
-Check a Saudi document's status, pick the attestation route, plan translation, draft documents that will pass the official chain. UNN: Unified National Number. Facts as of 24 Oct 2026. Field formats: `references/localization/fields/identity.md`, `references/localization/fields/business-and-money.md`, `references/localization/fields/sector-records.md`. Entity names and domains: `references/core/government-directory.md`. Court language and contract law: `references/compliance/legal-system.md`.
+Check a Saudi document's status with its issuer, choose the attestation route and confirm translation requirements before drafting. UNN stands for Unified National Number. Facts as of 24 Oct 2026. Field formats: `references/localization/fields/identity.md`, `references/localization/fields/business-and-money.md`, `references/localization/fields/sector-records.md`. Entity names and domains: `references/core/government-directory.md`. Court language and contract law: `references/compliance/legal-system.md`.
 
 ## Defaults
 
@@ -14,7 +14,7 @@ Check a Saudi document's status, pick the attestation route, plan translation, d
 
 ## Decision guide
 
-Which record decides status:
+Use the record for the document you need to check.
 
 | Document | Check with |
 |---|---|
@@ -41,7 +41,7 @@ Apostille or legalisation (rows 1, 2 and 4 **inferred**, row 1 from the Conventi
 
 Ask whether the receiving Saudi body also wants a certified Arabic translation (outside court use: Certified translation).
 
-What MOFA's Apostille search returns: certificate number, issue date, ratification type, signer's capacity, document type, signer, place of issue and issuer. Compare each field with the paper.
+Compare the paper certificate with each field in MOFA's Apostille search results. Check the certificate number, issue date, ratification type, signer's capacity, document type, signer, place of issue and issuer.
 
 ## Core knowledge
 

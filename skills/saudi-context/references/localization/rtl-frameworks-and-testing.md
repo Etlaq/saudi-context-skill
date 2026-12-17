@@ -1,19 +1,19 @@
 # RTL frameworks and testing
 
-Switching UI libraries to RTL, locale defaults for digits and calendars, and testing Arabic
-builds. Layout, bidi, digit and riyal rules: [arabic-ui](arabic-ui.md). Checked 26 Nov 2026
-against vendor docs and Node 22; re-check versions before relying on a flag name.
+Start with [Arabic UI](arabic-ui.md) for layout, mixed text, digits and the riyal sign.
+The library settings below were checked against vendor docs and Node 22 on 26 Nov 2026.
+Confirm the option names in your installed version.
 
 ## Defaults
 
 1. **Set direction twice: on the document and in the library.** `dir` on `<html>` drives CSS;
    direction providers drive JS (arrow keys, popper placement, animation offsets).
-2. **Test portals first.** Dialogs, menus, tooltips, toasts and date pickers render outside the
-   app root and are where RTL fails.
+2. **Open a dialog or date picker.** Menus, tooltips and toasts may also render outside the
+   app root. Check the direction on the element that actually appears.
 3. **Pin locale, digits and calendar in every `Intl` call.** Never rely on bare `ar`, `ar-SA` or
    `ar-AE` (see "Locale defaults").
 4. **Add only Arabic skills and MCP servers you have read.** Those found are small and unreviewed.
-5. **Test in a real Arabic environment.** Emulator locale, device language and OS voice matter.
+5. **Test in Arabic.** Set the emulator locale, device language and screen reader voice separately.
 
 ## Decision guide
 
@@ -27,25 +27,23 @@ against vendor docs and Node 22; re-check versions before relying on a flag name
 | Fixtures, personas, fake IDs | [arabic-nlp-and-test-data](arabic-nlp-and-test-data.md) (Synthetic test data) |
 | Screen readers | "Accessibility" below, then [digital-product-launch](digital-product-launch.md) |
 
-**Ask the user when:** stack is unnamed, product ships on native and web, or the library is a
-fork or private design system.
+Use the project’s stack. For layout changes see [web and native layouts](responsive-layout.md).
+Ask only if the choice changes the deliverable and project context leaves it unresolved.
 
-## Core knowledge
-
-### Web libraries
+## Web libraries
 
 Read from vendor pages on 26 Nov 2026 (sources in the companion file). Keep the DOM in reading
 order; never fix mirroring with `flex-row-reverse` or container flips ([arabic-ui](arabic-ui.md)).
 
 | Library | Direction setup | Watch for |
 |---|---|---|
-| Tailwind (v4.3 docs) | `rtl:` / `ltr:` variants; margin/padding compile to `ms- me- ps- pe-`. | Use `rtl:` only for physical items: icons, gradients, animation offsets. |
-| shadcn/ui | `rtl: true` in `components.json` rewrites physical classes on add; `migrate rtl [path]` converts existing files; `add direction` adds provider; directional icons need `rtl:rotate-180`. | CLI skips some components (listed on page) and limits auto-transform by setup. |
+| Tailwind (v4.3 docs) | `rtl:` / `ltr:` variants; `ms- me- ps- pe-` set logical margins and padding. | Use `rtl:` only for physical items: icons, gradients, animation offsets. |
+| shadcn/ui | `rtl: true` in `components.json` rewrites physical classes on add; `migrate rtl [path]` converts existing files; `add direction` adds provider; check which icons already flip. Mirror a directional glyph once. Reserve `rtl:rotate-180` for arrows symmetric about the shaft. | CLI skips some components (listed on page) and limits auto-transform by setup. |
 | Radix Primitives | `Direction.Provider` at root inherits reading direction (v1.1.5). | Without it, arrow keys and popper side stay LTR in RTL (**inferred**, test it). |
 | Material UI | `dir="rtl"` on root/subtree, theme `direction: 'rtl'`, and Emotion RTL `CacheProvider`. | Emotion RTL cache is easy to miss; subtree `dir` is supported. |
 | Ant Design | `ConfigProvider` takes `direction` prop. | Shipped `ar_SA` locale not checked (**unverified**). |
 
-### Native and cross-platform
+## Native and cross-platform
 
 | Platform | Vendor page note | Status |
 |---|---|---|
@@ -54,7 +52,7 @@ order; never fix mirroring with `flex-row-reverse` or container flips ([arabic-u
 | React Native | RTL blog post describes start/end styles instead of left/right. | Fetched (2016 post; check current docs) |
 | SwiftUI / Compose | `layoutDirection` / `LayoutDirection` exist; pages script-rendered. | **unverified**: read in browser |
 
-### Locale defaults
+## Locale defaults
 
 Node v22.23.1 (ICU 78.2, CLDR 48.0, Unicode 17.0), 26 Nov 2026. Re-run on every target runtime.
 
@@ -79,14 +77,14 @@ Node v22.23.1 (ICU 78.2, CLDR 48.0, Unicode 17.0), 26 Nov 2026. Re-run on every 
   Arabic grammar). `maximize()` gave `ar-Arab-SA`; `getCalendars`/`getNumberingSystems` were
   undefined on Node 22, so feature-detect them.
 
-### Test setup
+## Test setup
 
 - Set browser `locale` (`ar-SA`) and `timezoneId` (`Asia/Riyadh`); Playwright documents both. Run
   flows in `ar-SA` and `en-SA`; screenshot at 375 px and 1280 px, once with Arabic web fonts
   blocked.
 - Test bidi fixtures ([arabic-ui](arabic-ui.md) Bidi) and synthetic IDs/personas
   ([arabic-nlp-and-test-data](arabic-nlp-and-test-data.md)). Latin-only checkers miss Arabic copy.
-- **Font coverage checks:** before shipping a subsetted Arabic font, inspect supported code points
+- **Check the delivered font.** Only subset when [licensed](arabic-typography.md). Inspect supported code points
   and OpenType shaping (`fc-query` for coverage, `hb-shape` for joining/ligatures, `pyftsubset` to
   keep Arabic Presentation Forms `U+FB50–U+FDFF`, `U+FE70–U+FEFF` and `U+20C1`; **inferred**).
 - Compare structure (digit set, calendar, direction) across ICU updates; strip U+200E, U+200F and
@@ -103,7 +101,7 @@ Node v22.23.1 (ICU 78.2, CLDR 48.0, Unicode 17.0), 26 Nov 2026. Re-run on every 
   (**secondary-only**); test on real devices with OS language set to Arabic (English OS falls back
   to wrong voice) alongside [digital-product-launch](digital-product-launch.md):
   1. **OTPs, phones & IDs:** verify digit-by-digit reading, not one large integer.
-  2. **SAR amounts:** verify SAMA SVG `aria-label` reads currency + amount cleanly (no raw "SVG").
+  2. **SAR amounts:** listen for one amount and currency name. Check for duplicate SVG announcements.
   3. **Dates & mixed bidi:** verify slash dates are not read as fractions and LTR brand/order IDs
      read in order without skipping words.
   4. **Focus & arrows:** verify swipe/focus order moves right-to-left and tabs/carousels match.

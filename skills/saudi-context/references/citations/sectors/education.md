@@ -1,6 +1,6 @@
 # Sources: Sector: Education (KSA)
 
-Citations for `references/sectors/education.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/sectors/education.md`.
 
 Verify on `moe.gov.sa` (licences, admission, equivalency), `noor.moe.gov.sa` (Noor), `nelc.gov.sa` (regulation text) and `etec.gov.sa` (tests).
 

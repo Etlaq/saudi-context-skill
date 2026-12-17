@@ -4,7 +4,7 @@ Arabic search behaviour, local SEO, app-store discovery, in-site search and doma
 
 ## Defaults
 
-1. **Research keywords in both scripts and both registers.** Saudis search in MSA-ish Arabic, Saudi spoken Arabic, English and Arabizi, often using English product and brand names. Cover all four where they occur.
+1. **Check how customers spell the product.** Look for Modern Standard Arabic, spoken Saudi Arabic, English and Arabizi in actual queries. Include English product and brand names where people use them.
 2. **Fold spelling variants at search time only.** Store and show the original text. Normalize only the index and query. If names collide, return both, rank exact spelling first and require a unique record selection before acting (**inferred**).
 3. Give Arabic pages their own URL, title, description and structured data, with `hreflang` links to the English page.
 4. Choose discovery channels from audience research and current traffic data. Check Google search, app stores, Snapchat, TikTok and Google Maps where relevant.
@@ -23,7 +23,7 @@ Arabic search behaviour, local SEO, app-store discovery, in-site search and doma
 | Physical stores, restaurants, clinics | Google Business Profile with Arabic and English names, Saudi short address and pin; Snap Map listing; delivery-app listings (`references/business/sales-ecommerce.md`) |
 | Choosing a domain | `.com` or `.sa` / `.com.sa` / `.السعودية` (rules below); match the SAIP-registered name |
 
-**Ask the user when:** the brand name is Arabic, English or both (affects slugs, domain and keywords); the site targets Saudi only or the wider Gulf (`hreflang` and wording).
+Check the brand’s official Arabic and English spellings before choosing slugs, domains or keywords. Confirm whether the audience is in Saudi Arabia alone or across the Gulf before setting `hreflang` and choosing wording.
 
 ## Core knowledge
 
@@ -103,7 +103,7 @@ Unchanged by stemming, including the no-fallback cases: `"باب"`, `"فندق"`
 - `<html lang="ar-SA" dir="rtl">`; reciprocal `hreflang` for each language plus `x-default`, in the head and the sitemap; canonical per language; `og:locale` `ar_SA` for Arabic; a bilingual 404 marked `noindex`.
 - Title and meta description written in Arabic for the Arabic page, not translated from English; put the main keyword early (the right side of the title in RTL is the start).
 - Structured data (`Organization`, `LocalBusiness`, `Product`, `FAQPage`) with Arabic `name` and `description` (or an Arabic `alternateName`), SAR prices with VAT, Saudi address.
-- Arabic web fonts subset and preloaded so text renders fast on mobile (`references/localization/arabic-ui.md` typography).
+- Check the [font licence](arabic-typography.md) before subsetting. Preload only the face needed for the first screen.
 - Check competition for each Arabic query before planning guides or FAQs. A general claim about Arabic content volume does not establish ranking difficulty.
 
 ### App-store discovery

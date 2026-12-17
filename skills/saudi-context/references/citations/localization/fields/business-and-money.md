@@ -1,8 +1,8 @@
 # Sources: Fields: business and money
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/fields/business-and-money.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/fields/business-and-money.md`.
 
 Re-check the Ministry of Commerce (MoC) and SAMA for UNN details and any published bank-code list; confirm payment and KYC rules with SAMA and the payment provider.
 

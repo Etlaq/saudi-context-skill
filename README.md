@@ -22,6 +22,18 @@ For a manual install, copy the [saudi-context folder](skills/saudi-context) into
 
 ## Try it
 
+**Design an Arabic homepage**
+
+> Design a Saudi watch repair homepage. Let customers check their district. Show the Arabic copy and layout on desktop and mobile, including the state when coverage is unknown.
+
+**Explore different ways to browse**
+
+<blockquote dir="rtl" lang="ar">
+أتذكّر صوت الشاعر وناسي اسمه. عندنا مقاطع صوتية وعناوين القصائد وأسماء الشعراء. كيف ألقى القصيدة من جوالي؟ عطِني فكرتين مختلفتين. أبي أرجع للنتائج من غير ما ينقطع الصوت.
+</blockquote>
+
+[See how to write an open design brief](skills/saudi-context/references/localization/interface-design.md#writing-a-design-prompt) · [Compare 23 recent design skills](skills/saudi-context/references/citations/localization/interface-design.md#design-skill-comparison)
+
 **Review a checkout**
 
 > A customer pastes `٠٥٠ ١٢٣ ٤٥٦٧` into our Arabic checkout. Show what to display, what to store, and how to handle an incomplete number.
@@ -41,7 +53,8 @@ For a manual install, copy the [saudi-context folder](skills/saudi-context) into
 | What you’re working on | Where to start |
 | --- | --- |
 | Arabic writing | [Dialects](skills/saudi-context/references/language/dialects.md) · [Writing style](skills/saudi-context/references/language/arabic-slop.md) · [Bilingual copy](skills/saudi-context/references/language/transcreation.md) |
-| Product design and development | [RTL interfaces](skills/saudi-context/references/localization/arabic-ui.md) · [Forms](skills/saudi-context/references/localization/forms-and-fields.md) · [Payments](skills/saudi-context/references/localization/payment-ux-and-integration.md) |
+| Website and app design | [Art direction](skills/saudi-context/references/localization/interface-design.md) · [Responsive layouts](skills/saudi-context/references/localization/responsive-layout.md) · [42 design references](skills/saudi-context/references/citations/localization/interface-design.md) |
+| Product development | [RTL interfaces](skills/saudi-context/references/localization/arabic-ui.md) · [Forms](skills/saudi-context/references/localization/forms-and-fields.md) · [Payments](skills/saudi-context/references/localization/payment-ux-and-integration.md) |
 | Daily life and public services | [Government services](skills/saudi-context/references/core/government-services.md) · [Calendars and time](skills/saudi-context/references/core/calendar-time.md) · [Agent permissions](skills/saudi-context/references/core/agent-operations.md) |
 | Business and compliance | [Operations](skills/saudi-context/references/business/operations.md) · [Data protection](skills/saudi-context/references/compliance/data-protection.md) · [VAT and e-invoicing](skills/saudi-context/references/compliance/tax-einvoicing.md) |
 | Industry guidance | [Food delivery](skills/saudi-context/references/sectors/food-delivery-safety.md) · [Housing](skills/saudi-context/references/sectors/tenant-and-housing-rights.md) · [Fintech](skills/saudi-context/references/sectors/fintech.md) |

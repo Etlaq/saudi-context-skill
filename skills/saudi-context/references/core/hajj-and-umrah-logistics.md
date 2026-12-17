@@ -1,7 +1,7 @@
 # Hajj and Umrah logistics
 
-Resident and visitor logistics for Hajj and Umrah permits, Makkah checkpoints, Rawdah visits,
-seasonal visa cutoffs and Miqat basics. Commercial licensing, 1448 AH Umrah season dates and
+Residents and visitors should check permits, Makkah entry rules and seasonal visa deadlines
+before planning Hajj, Umrah or a Rawdah visit. Commercial licensing, 1448 AH Umrah season dates and
 eVisa rules: `references/sectors/tourism-hospitality.md`. Holy-site access rules:
 `references/core/islam-in-practice.md`.
 
@@ -30,16 +30,16 @@ eVisa rules: `references/sectors/tourism-hospitality.md`. Holy-site access rules
 | Transporting/sheltering unpermitted pilgrims | Fine up to SAR 100,000 (also applies to applying for a visit visa for someone who attempts Hajj) + possible vehicle confiscation | **secondary-only** |
 | Reporting Hajj-rule violations | 911 (Makkah, Madinah, Riyadh, Eastern Region) or 999 elsewhere | **secondary-only** |
 
-- **Visit-visa and Umrah-cutoff trap:** During the pre-Hajj cutoff, visit-visa holders cannot
-  enter Makkah or obtain Umrah permits, and Umrah-visa holders must depart before the season
+- During the **pre-Hajj cutoff**, visit-visa holders cannot
+  enter Makkah or obtain Umrah permits. Umrah-visa holders must depart before the season
   deadline (for 1448 AH, `references/sectors/tourism-hospitality.md` lists last Umrah entry
   23 Mar 2027 and last departure 7 Apr 2027, **verify**). Overstaying triggers fines and
   entry bans (**secondary-only**).
 
 ## Five Miqats (Mawaqit)
 
-Boundaries where pilgrims intending Hajj or Umrah enter Ihram (**general knowledge** /
-**secondary-only**):
+A Miqat is a boundary where pilgrims intending Hajj or Umrah enter Ihram (**general knowledge** /
+**secondary-only**).
 
 | Miqat | Location | Who uses it |
 |---|---|---|

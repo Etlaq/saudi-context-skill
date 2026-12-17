@@ -1,10 +1,10 @@
 # Sources: Editing generated Arabic
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/arabic-slop.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/arabic-slop.md`.
 
-The [A] calques rest on published Arabic usage guidance and the Microsoft Saudi guide; the [D] words on 2025 detection papers whose lists vary by model. Re-check the [W] items as Arabic sources appear. Full evidence: [arabic-ai-slop-and-poetry](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/arabic-ai-slop-and-poetry.md) (reader returned no page).
+Published Arabic usage guides and the Microsoft Saudi guide support the [A] calques. The 2025 detection studies behind [D] found different word lists for different models. Re-check [W] items as Arabic sources appear. See the [arabic-ai-slop-and-poetry report](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/arabic-ai-slop-and-poetry.md) (reader returned no page).
 
 - «العربية الأعجمية.. خطيئة لغة الترجمة» (2023), criticism essay hosted on the Ministry of Culture's Saudi Criticism Lab: https://engage.moc.gov.sa/saudi-criticism-lab/library-page/article-44/ (HTTP 403)
 - Microsoft Arabic (Saudi Arabia) Style Guide: https://download.microsoft.com/download/5/6/d/56d1774f-ac3f-4ad9-80af-a6dfd5df419d/ara-sau-StyleGuide.pdf (unsupported document type)
@@ -23,3 +23,7 @@ The [A] calques rest on published Arabic usage guidance and the Microsoft Saudi 
 - For current downloads use the [Microsoft localization guide directory](https://learn.microsoft.com/ar-sa/globalization/reference/microsoft-style-guides). Its Arabic download was served as binary content and could not be read in the web checker. Keep the Saudi-specific edition above for the examples attributed to it.
 
 The crop example uses the masculine singular محصول for number agreement. The example remains editorial [W], pending native review.
+
+17 Dec 2026. The delivery rewrite and question test are **inferred** editorial examples **[verify]**. No particular service is described. See [copy editing comparison](../localization/interface-design.md#design-skill-comparison).
+
+17 Dec 2026. The email rewrite is an **inferred** example **[verify]**. Use the address itself when it is visible. The usage label applies to the wording under review.

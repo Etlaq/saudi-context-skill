@@ -1,10 +1,10 @@
 # Sources: Saudi glossary: everyday words, formulas, culture and Arabizi
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/language/glossary-everyday.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/language/glossary-everyday.md`.
 
-Word meanings are **general knowledge** from Saudi usage; regional and slang rows need native review.
+Meanings reflect **general knowledge** of Saudi usage. Ask a native speaker to review regional terms and slang.
 
 - Saudi themed years, including 2022 Year of Saudi Coffee and 2024 Year of Camels (fetched 24 Oct 2026): https://saudipedia.com/en/the-saudi-cultural-years-list
 - «همة حتى القمة» as the 89th National Day identity (SPA, 2019; read 25 Oct 2026): https://www.spa.gov.sa/1969388 (no readable page text) ; 2020 use (HRSD): https://www.hrsd.gov.sa/sites/default/files/2022-09/hrsd61.pdf

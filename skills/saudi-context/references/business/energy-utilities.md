@@ -1,6 +1,6 @@
 # Energy and utilities for business
 
-Electricity, water and district cooling for business premises: regulators, suppliers, tariffs, connection charges, billing and small-scale solar. A published tariff revision takes effect 1 January 2027, so quote both the current and the announced table where it matters.
+To estimate utility costs for business premises, identify the electricity, water or district cooling provider and check its connection charges and tariffs. For electricity and water estimates that span 1 January 2027, show which rates apply before and after the change.
 
 ## Defaults
 
@@ -10,13 +10,13 @@ Electricity, water and district cooling for business premises: regulators, suppl
   - MODON industrial cities bill their own water/utilities.
 - Electricity is regulated by the Saudi Electricity Regulatory Authority (SERA). Water services are regulated by the Saudi Water Authority (SWA, ex-SWCC; Council of Ministers Decision 918, 1445H), linked to the Minister of Environment, Water and Agriculture; the National Water Company (NWC) is the main retailer. How water policy is split between MEWA and SWA is **unverified**.
 - Prices below are in halala per kWh or SAR and exclude VAT (15%), which providers add to the bill.
-- The tariff category follows the premise's licensed activity, not the tenant's description. If you take over a premise, read the classification off an existing bill.
+- Use the activity licensed for the premises to identify the tariff category. The tenant's description does not determine it. If you take over existing premises, check the classification on a bill.
 - Portal calculators (including SERA's connection-charge calculator on the National Platform, my.gov.sa) and service listings give estimates only; confirm eligibility and final charges with the serving provider.
 
 ## Decision guide
 
-- New premise or relocation → confirm the distributor for the address, the connection voltage (LV/MV/HV) and the breaker capacity. Breaker capacity drives the connection charge and, from 2027, a fixed monthly tariff.
-- Electricity cost planning → use the SERA tables below. Past 1 January 2027, include the fixed monthly tariff and the new consumption rates.
+- New premises or relocation → confirm the distributor for the address, the connection voltage (LV/MV/HV) and the breaker capacity. Breaker capacity drives the connection charge and, from 2027, a fixed monthly tariff.
+- Electricity cost planning → use the SERA tables below. From 1 January 2027, include the fixed monthly tariff and the new consumption rates.
 - Rooftop solar or on-site generation → solar PV up to 2 MW uses the small-scale solar PV framework (net billing, qualified installer via the Shamsi platform). Other renewable self-consumption above 1 kW and up to 30 MW uses the SERA self-consumption framework and needs a licence.
 - Water cost planning → NWC non-residential tariff; from 1 January 2027 a single consumption tier plus a fixed monthly fee set by meter diameter.
 - Site on a district-cooling network → the price is in the licensed provider's contract, not a national schedule. Check the District Cooling Supply Code obligations.

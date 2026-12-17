@@ -1,8 +1,8 @@
 # Sources: Arabic design
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/arabic-design.md`. Open only to verify or cite a claim. Accessed 2026-11-26.
+Open these sources only to verify or cite a claim in `references/localization/arabic-design.md`. Accessed 2026-11-26.
 
 Only the Apple page, the W3C ALReq page and the GitHub repositories were read as page text. Every other claim comes from a search summary and carries a weaker label. The research record is (repository only, `research/notes/arabic-design-saudi-2026-11-26.md`).
 
@@ -29,3 +29,12 @@ Only the Apple page, the W3C ALReq page and the GitHub repositories were read as
 **Unverified**: DGA primary content, current flag-law penalties, Material, Fluent and Atlassian RTL pages, National Day 2025 kit, studio identities (Diriyah, NEOM, Ithra), and whether Apple states that media controls stay unmirrored. Re-check the National Day portal every September. Cross-source notes: [sources-and-research](https://github.com/Etlaq/saudi-context-skill/blob/main/research/sources-and-research.md) (reader returned no page).
 
 [SPA, 2026 National Day identity](https://www.spa.gov.sa/N2642350) applies to that year. For commercial use restrictions see [adaptation evidence](../business/adaptation-and-norms.md).
+
+## Screen review, 17 December 2026
+
+The defect reporting format is **inferred**. See the dated [composition observations](interface-design.md)
+and [web and native checks](responsive-layout.md). Earlier evidence labels above remain unchanged.
+
+17 Dec 2026. The prompt and motion examples are **inferred**. See [design comparisons](interface-design.md) and [layout checks](responsive-layout.md).
+
+17 Dec 2026. **Inferred** review criteria. Check the impression of official affiliation separately from any store authentication requirement.

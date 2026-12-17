@@ -1,8 +1,8 @@
 # Sources: Food delivery operations and regulation in Saudi Arabia
 
-Citations for `references/sectors/food-delivery-operations.md`. Open only to verify or cite a claim.
+Citations below are only for checking or citing a claim in `references/sectors/food-delivery-operations.md`.
 
-Verify municipal requirements on MOMAH/Balady, SFDA requirements on SFDA and transport licensing on TGA. These are source IDs, not confidence labels. The [claim register](../../../evidence/food-delivery-claims.md) gives direct URLs, document dates, clause locations, legal status and verification. The research report (repository only, `research/reports/food-delivery-safety-2026-11-11.md`) records access failures and validation boundaries.
+Check municipal requirements with MOMAH/Balady, food rules with SFDA and transport licences with TGA. The IDs below identify sources and do not rate confidence. The [claim register](../../../evidence/food-delivery-claims.md) gives direct URLs, document dates, clause locations, legal status and verification. The research report (repository only, `research/reports/food-delivery-safety-2026-11-11.md`) lists the sources reviewers could not access and the limits of their checks.
 
 - S01: MOMAH, [الاشتراطات البلدية لخدمة التوصيل المنزلي](https://momah.gov.sa/sites/default/files/2025-02/alashtratat%20albldyt%20lkhdmt%20altwsyl%20almnzly.pdf), 1446H/2025.
 - S02: SFDA, [المأكولات البحرية](https://sfda.gov.sa/en/node/7528), Arabic content, 11 November 2019, updated 21 July 2024.

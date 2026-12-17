@@ -1,10 +1,10 @@
 # Sales & E-Commerce
 
-Online stores, payments, logistics, retail and F&B. For B2B and government (B2G) sales, see [B2B and B2G sales](b2b-b2g-sales.md).
+Use this guide to plan checkout, delivery, returns and customer service for online stores, retail and F&B. For B2B and government (B2G) sales, see [B2B and B2G sales](b2b-b2g-sales.md).
 
 ## Defaults
 
-1. Arabic-first, bilingual, mobile-first: storefronts, checkout, terms and invoices ship in Arabic with English alongside.
+1. Start with Arabic on mobile. Offer the storefront, checkout, terms and invoices in Arabic with English alongside.
 2. **Show VAT-inclusive prices and the full total before payment,** including shipping and any COD fee, above the pay button.
 3. Offer the local payment stack: mada, Apple Pay, cards, and BNPL (e.g. Tabby, Tamara). Cash on delivery is optional and secondary.
 4. Write a clear return/exchange policy meeting the statutory consumer right. Publish regional delivery times and honour them.
@@ -13,13 +13,13 @@ Online stores, payments, logistics, retail and F&B. For B2B and government (B2G)
 
 ## Decision guide
 
-| Situation | Default approach | Ask the user when… |
+| Situation | Default approach | What to ask |
 |---|---|---|
-| Own online store | Use checklist below; local SaaS (Salla, Zid) for speed, or Shopify/custom for control | Saudi entity or cross-border from abroad is unclear |
-| Marketplace (Noon, Amazon.sa) | Focus on Arabic listings, pricing and fulfilment | Whether they also want a brand store |
-| Imported physical goods | Check SASO/SABER conformity and SFDA scope (food, cosmetics, health) before launch | Product category is unknown |
+| Own online store | Use checklist below; local SaaS (Salla, Zid) for speed, or Shopify/custom for control | Does the seller operate through a Saudi entity or sell from abroad? |
+| Marketplace (Noon, Amazon.sa) | Focus on Arabic listings, pricing and fulfilment | Do you also want a brand store? |
+| Imported physical goods | Check SASO/SABER conformity and SFDA scope (food, cosmetics, health) before launch | Which product category applies? |
 | Retail / F&B | Plan for evening peaks, Ramadan hours, delivery apps, and franchise rules | Franchisor, franchisee, or owner-operated? |
-| Sales copy, offers | Use `references/language/copywriting.md`; discounts need a licence (`references/business/marketing-channels-and-compliance.md`) | Sale dates and licence status |
+| Sales copy, offers | Use `references/language/copywriting.md`; discounts need a licence (`references/business/marketing-channels-and-compliance.md`) | When is the sale? Is the licence in place? |
 
 Register: warm neutral Saudi spoken Arabic for storefront copy; formal MSA for terms and policies (`references/language/dialects.md`).
 

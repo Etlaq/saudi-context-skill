@@ -1,10 +1,10 @@
 # Sources: Tools and live data
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/tools.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/tools.md`.
 
-Each tool's own documentation is the authority for its access terms and limits.
+Check each tool’s documentation for its access terms and limits.
 
 - quran-mcp: https://github.com/quran/quran-mcp
 - hadith-mcp: https://github.com/ovehbe/hadith-mcp
@@ -19,3 +19,5 @@ Each tool's own documentation is the authority for its access terms and limits.
 - SAMA bank holiday schedules: https://www.sama.gov.sa/ar-sa/Supervision/Pages/holidayschedules.aspx
 
 Guide links checked directly: https://mcp.quran.ai (HTTP 403), https://mcp.qafiyah.com/mcp (reader returned no page).
+
+17 Dec 2026. **Verified** the recommended remote URL `https://quran.ai/mcp` in the [maintainer’s quick start](https://github.com/quran/quran-mcp#as-a-remote-mcp-server-recommended). The earlier 403 concerns the previous address. No live tool invocation or check of all tool names.

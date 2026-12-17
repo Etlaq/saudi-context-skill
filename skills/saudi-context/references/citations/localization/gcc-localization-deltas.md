@@ -1,7 +1,6 @@
 # Sources: GCC localization deltas
 
-Citations for `references/localization/gcc-localization-deltas.md`. Open only to verify or cite
-a claim. Checked 27 Nov 2026. Claim register: (repository only, `research/notes/gcc-localization-deltas/claims.md`).
+Open these sources only to verify or cite a claim in `references/localization/gcc-localization-deltas.md`. Checked 27 Nov 2026. Claim register: (repository only, `research/notes/gcc-localization-deltas/claims.md`).
 
 ## Runtime probe (verified fact for that runtime only)
 

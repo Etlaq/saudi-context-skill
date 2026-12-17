@@ -1,8 +1,8 @@
 # Sources: Sector: Fintech (KSA)
 
-Citations for `references/sectors/fintech.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/sectors/fintech.md`.
 
-Verify on the SAMA Rulebook (rulebook.sama.gov.sa), SAMA's licensed-entities list, cma.gov.sa and openbanking.sama.gov.sa. Fintech Saudi (fintechsaudi.sa, the SAMA–CMA initiative launched 2018) publishes the Fintech Access Guide (**unverified**).
+Check the SAMA Rulebook (rulebook.sama.gov.sa), SAMA's licensed-entities list, cma.gov.sa and openbanking.sama.gov.sa. Fintech Saudi (fintechsaudi.sa, the SAMA–CMA initiative launched 2018) publishes the Fintech Access Guide (**unverified**).
 
 - Implementing Regulations, Law of Payments and Payment Services: https://rulebook.sama.gov.sa/en/node/1430
 - BNPL rules: https://rulebook.sama.gov.sa/en/rules-regulating-buy-now-pay-later-bnpl-companies-0 ; cap circular, Arabic: https://rulebook.sama.gov.sa/ar/تعميم-بشأن-رفع-الحد-الأعلى-الوارد-في-الفقرة-1-من-المادة-الثانية-والعشرون-من-قواعد-تنظيم-شركات-الدفع ; English (prior-cap error): https://rulebook.sama.gov.sa/en/circular-re-increase-maximum-limit-stipulated-paragraph-1-article-twenty-second-rules-regulating

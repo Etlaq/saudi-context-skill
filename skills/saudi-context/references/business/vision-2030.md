@@ -1,12 +1,12 @@
 # Vision 2030
 
-Vision 2030 programmes, official KPIs and giga-project status, for proposals, market sizing and B2G pitches. The National Transformation Program is one programme, not the whole plan. Procurement: `references/business/b2b-b2g-sales.md`; tourism: `references/sectors/tourism-hospitality.md`.
+Check the programme, official KPI and current project status before citing Vision 2030 in a proposal, market estimate or B2G pitch. The National Transformation Program is one programme, not the whole plan. Procurement: `references/business/b2b-b2g-sales.md`; tourism: `references/sectors/tourism-hospitality.md`.
 
 VRP list, pillars and KPIs come from the Vision 2030 Annual Report 2025 (fetched Oct 2026); verify current status per deliverable. Project sites and news are **secondary-only**.
 
 ## Defaults
 
-1. When claiming alignment, name the programme and KPI from `vision2030.gov.sa`. The KPI dashboard and 2025 executive summary were located on 14 Dec 2026. Check each programme page separately. Unconfirmed programme descriptions remain **secondary-only**. If unconfirmed, state your own measurable contribution. Many items below (events, clubs, company projects) belong to other owners, not Vision programmes.
+1. When claiming alignment, name the programme and KPI from `vision2030.gov.sa`. The KPI dashboard and 2025 executive summary were located on 14 Dec 2026. Check each programme page separately. If you cannot confirm a programme description, keep it labelled **secondary-only** and state your own measurable contribution. Many items below (events, clubs, company projects) belong to other owners, not Vision programmes.
 2. Never invent or recall KPI numbers. Quote targets only from official pages/documents, with year and check date, labelled **verify**.
 3. Describe giga-projects by current published status (open, under construction, phase one, rescoped), never as finished or at original scope unless the developer says so.
 4. Vision 2030 targets are policy context, never market demand (`references/business/b2b-b2g-sales.md`).
@@ -45,7 +45,7 @@ The 2025 annual report (Apr 2026) lists nine programmes (**verify** yearly; Arab
 Fiscal Sustainability and Privatization concluded after fulfilling objectives; fiscal work moved to MoF, privatization to the National Privatization Strategy (Jan 2026, not a VRP, SPA). Lists of 11 programmes or names like National Character Enrichment / Strategic Partnerships are historical.
 
 ### Citing a programme and KPI
-Record every alignment claim with: Programme; exact published KPI name; Baseline and year; Target and year (**verify**); Source URL and check date; Your measurable contribution.
+For every alignment claim, record the programme, exact published KPI name, baseline and year, and target and year (**verify**). Include the source URL, when you checked it and your measurable contribution.
 
 Headline KPIs in 2025 report, actual → 2030 target (**verify**; 2025 actuals unless noted): homeownership 66.24% → 70%; female labour participation 35.0% → 40%; private-sector GDP share 51% → 65%; foreign Umrah pilgrims 18.03m → 30m; life expectancy 79.7 (2024) → 80. Unemployment was 7.2% vs printed 7% target, while HRSD/SPA cite a revised 5% target (state which you cite). Apr 2026 progress (CEDA, SPA): 93% of indicators achieving/nearing annual targets, 90% of initiatives complete/on track (not "93% done"). Sector strategies (tourism, logistics, industry, mining) have their own owners—cite the owner, not "Vision 2030".
 

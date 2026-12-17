@@ -1,9 +1,8 @@
 # Sources: Arabic NLP, models and test data
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/arabic-nlp-and-test-data.md`. Open only to verify or cite a
-claim.
+Open these sources only to verify or cite a claim in `references/localization/arabic-nlp-and-test-data.md`.
 
 - Arabic models (25 Oct 2026; primary indexed text and synthesis): [Arabic LLM landscape October 2026](https://github.com/Etlaq/saudi-context-skill/blob/main/research/reports/Arabic%20LLM%20landscape%20October%202026.md) (reader returned no page). Vendor docs: https://www.anthropic.com/claude/opus ; https://openai.com/index/introducing-gpt-6-1-sol/ ; https://ai.google.dev/gemini-api/docs/models ; https://ai.google.dev/gemini-api/docs/models/gemini-4-argon ; https://x.ai/news/grok-4-7 ; https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B ; https://www.kimi.ai/ai-models/kimi-k3 ; https://node.humain.com/ ; https://huggingface.co/inception42/Jais-3-32B ; https://huggingface.co/QCRI/Fanar-2-27B-Instruct ; https://huggingface.co/blog/tiiuae/falcon-h1-arabic
 - Saudi models and data: ALLaM model card https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview ; IBM ALLaM 1 licence https://www.ibm.com/docs/en/SSYOK8/wsj/analyze-data/assets/ALLaM_1_License.pdf (HTTP 403) ; SADA https://www.kaggle.com/datasets/sdaiancai/sada2022 (no readable page text)

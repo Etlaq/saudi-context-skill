@@ -1,9 +1,9 @@
 # Sources: Entertainment, dining and local discovery
 
-Citations for `references/core/entertainment-and-dining.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/entertainment-and-dining.md`.
 
-Evidence status, retrieved 27 Nov 2026: GAMR age classifications, Google Maps prohibited-content
-policy and TheChefz live scale were fetched directly; `gea.gov.sa` returned HTTP 403, `gamr.gov.sa`
+The 27 Nov 2026 review checked GAMR age classifications, the Google Maps prohibited-content
+policy and the restaurant count on TheChefz directly. `gea.gov.sa` returned HTTP 403, `gamr.gov.sa`
 timed out (000), `webook.com` returned a JS shell, and `hungerstation.com`/`jahez.net` returned 403.
 Research notes:
 [entertainment-dining](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/entertainment-dining-places-2026-11-27.md)

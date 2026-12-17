@@ -4,8 +4,7 @@ Rules for an always-on agent that acts for a person or household in Saudi Arabia
 do alone, what needs the person's approval, and what it must never do (as of 26 November 2026).
 
 Most rules here are **product default** or **inferred**. The November review found no general Saudi rule
-for AI agents acting for individuals. The Saudi facts they rest on come
-from sibling guides, which carry their own labels and dates.
+for AI agents acting for individuals. The linked guides give the evidence labels and dates for the Saudi practices behind these rules.
 
 ## Defaults
 
@@ -23,10 +22,10 @@ from sibling guides, which carry their own labels and dates.
   screen before payment and show it to the person (government services, Defaults).
 - Ask the person's status first: citizen, resident, visitor or GCC national. Services,
   eligibility and the login route differ.
-- Hold family data to the least needed. A task for one family member does not open the
-  others' records. Children's and dependants' records need the guardian's own approval.
-- Keep a log of every action: time, service, what changed, what it cost. The person can read
-  it. Delete personal data on a set schedule (data protection).
+- Use only the family data the task requires. Permission to help one family member does not grant access to
+  anyone else's records. Children's and dependants' records need the guardian's own approval.
+- Give the person a log of every action. Include the time, service, what changed and what it cost.
+  Delete personal data on a set schedule (data protection).
 - On a legal, tax, medical or financial decision, explain the options and send the decision
   to the person and a licensed professional. See SKILL.md, default 8.
 
@@ -66,7 +65,7 @@ Identity checks in this guide follow the provider's own flow. Their details are 
   Its approval number is shown on the service screen and matched in the app.
 - Registered mobile: citizens and residents use the mobile registered in Absher. A person who
   changed number or lost the SIM must fix that with Absher or the operator before the agent
-  can plan around any code-based task. Do not offer a workaround.
+  can plan a task that requires a code. Do not offer a workaround.
 - An agent that reads SMS can see OTPs. Set it to ignore messages from bank and government
   sender names, or to show them to the person without parsing or storing them (**product
   decision**). Redact codes in logs.
@@ -106,11 +105,11 @@ Identity checks in this guide follow the provider's own flow. Their details are 
 - Time messages to Asia/Riyadh. Do not send ordinary messages at prayer times, late at night,
   on Friday around the midday prayer, or at dawn in Ramadan
   ([calendar time](calendar-time.md)). Urgent safety messages are the exception.
-- Greetings and condolences carry weight. Send none for the person without approval, and
-  never from a template. A death in the family stops all routine reminders to that person
+- For greetings and condolences, send none without the person’s approval and
+  never use a template. A death in the family stops all routine reminders to that person
   until they say to resume.
 - Do not forward a family member's photo, location or message to anyone else. Photographs of women and families need the subject's consent ([imagery and taboos](../business/imagery-and-taboos.md)).
-- A group chat is shared. Put nothing in one that the person would not say to every member.
+- Do not post anything in a group chat that the person would not say to every member.
 
 ## Privacy of family data
 

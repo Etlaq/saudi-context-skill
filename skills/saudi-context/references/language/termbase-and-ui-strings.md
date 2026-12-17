@@ -1,14 +1,14 @@
 # Product termbase and UI string localisation
 
-Saudi product termbase and ICU/CLDR catalog patterns for Arabic UI strings. Translation workflow, brand voice template and machine drafts: `references/language/transcreation.md`. Plural, bidi and digit-pinning rules: `references/localization/arabic-ui.md`.
+Use the table to choose Arabic UI terms, then test the complete message with real counts and names. For translation workflow, brand voice and machine drafts, see `references/language/transcreation.md`. For bidi and digit selection, see `references/localization/arabic-ui.md`.
 
 ## Defaults
 
-1. Termbase rows are **de facto** Saudi product usage (except invoice/VAT rows per `references/compliance/tax-einvoicing.md`); confirm against the client's live product and a native reviewer. Where `references/localization/arabic-ui.md` covers a term, that file wins.
+1. These terms reflect **de facto** Saudi product usage. Invoice and VAT terms follow `references/compliance/tax-einvoicing.md`. Check the client's live product and consult a native reviewer. Where `references/localization/arabic-ui.md` covers a term, follow that guide.
 2. Implement all six Arabic CLDR plural branches (`zero`, `one`, `two`, `few`, `many`, `other`) in one key, and pin digits explicitly (e.g. `ar-SA-u-nu-latn`).
 3. Never concatenate translated fragments; use named placeholders (`{name}`, not `%s`) and verify on RTL screenshots at minimum width.
 
-## Core knowledge
+## Arabic terms and complete UI messages
 
 ### Termbase
 
@@ -50,11 +50,11 @@ Saudi product termbase and ICU/CLDR catalog patterns for Arabic UI strings. Tran
 
 ### When the customer switches language
 
-Carry over the same case ID, requested action, amount, deadline and consent. If the user switches from Arabic to English during a refund, continue in English, preserve the original reference and distinguish a refund request from an initiated refund and a bank posting. Ask for context when «مراجعة الطلب» could mean checking the request or following up. Avoid asking again for sensitive details (**inferred**).
+Keep the case ID, requested action, amount, deadline and consent unchanged. If a customer switches to English during a refund, reply in English using the original reference. Distinguish a refund request from an initiated refund and a bank posting. Ask what «مراجعة الطلب» means if it could refer to checking the request or following up. Avoid asking again for sensitive details (**inferred**).
 
 ### UI string localisation
 
-Plurals: one key, all six branches, plain MSA for UI (JSON values sit on one line or use `\n`):
+Use one key with six plural branches in plain MSA. For Arabic integers, `few` covers remainders 3–10 and `many` covers 11–99 after division by 100. Let ICU choose the branch. In JSON, keep the value on one line or escape line breaks with `\n`.
 
 ```
 "cart.itemCount": "{count, plural,
@@ -71,7 +71,12 @@ Plurals: one key, all six branches, plain MSA for UI (JSON values sit on one lin
 - Prefer «منتج واحد» and «منتجان» in full sentences. Explicit `=0 {…}` overrides `zero`; pick one.
 - Keep count numeric for plural selection, pin numbering (e.g. `ar-SA-u-nu-latn`), and test `#` in runtime.
 
-Gender (in order of preference): (1) verbal/neutral nouns («التسجيل مجاني»، «تم حفظ التغييرات»); (2) impersonal/brand plural («يُرجى إدخال…»، «نرسل لك رمز التحقق»); (3) `select` on declared gender with neutral `other`; (4) generic masculine for second-person CTAs (`references/language/dialects.md`, `references/localization/arabic-ui.md`). Avoid slash forms («عزيزي/عزيزتي»، «سجّل/ي»).
+For gender agreement, try these options in order. Avoid slash forms («عزيزي/عزيزتي»، «سجّل/ي»).
+
+1. Use verbal or neutral nouns («التسجيل مجاني»، «تم حفظ التغييرات»).
+2. Try an impersonal phrase or speak for the brand in the plural («يُرجى إدخال…»، «نرسل لك رمز التحقق»).
+3. Use `select` on declared gender with a neutral `other`.
+4. Use the generic masculine for second-person CTAs (`references/language/dialects.md`, `references/localization/arabic-ui.md`).
 
 ```
 "welcome": "{gender, select,

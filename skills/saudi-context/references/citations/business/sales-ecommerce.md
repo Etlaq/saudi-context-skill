@@ -1,8 +1,8 @@
 # Sources: Sales & E-Commerce
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/business/sales-ecommerce.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/business/sales-ecommerce.md`.
 
 E-commerce, consumer and franchise rules: MoC. Imports: ZATCA, SASO/SABER, SFDA. Payments: SAMA.
 
@@ -36,3 +36,7 @@ See [the legislative sources](../compliance/compliance-laws-map.md) for the publ
 
 - [ZATCA digital economy VAT guide, §§7.1–7.2](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-For-the-Digital-Economy-Sector-under-VAT-Provisions.pdf#page=32) addresses agency and electronic marketplaces. [VAT amendments guide, p. 38](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Amendments-to-the-Implementing-Regulation-of-%28VAT%29.PDF#page=38) discusses Art. 47(3). Check current scope, exclusions and supplier facts (**verify**). The example role matrix is **inferred**.
 - Grocery substitution approval is **inferred** product guidance. All sample prices and quantities are illustrative.
+
+17 Dec 2026. Starting the design in Arabic on a phone is a **product default**.
+
+17 Dec 2026. [E-Commerce Law, Art. 13](https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/360de590-0286-4fa5-a243-aa9100c31979/1). Indexed Arabic text distinguishes goods receipt from service contracting. **Verify** the applicable law and exceptions for the transaction.

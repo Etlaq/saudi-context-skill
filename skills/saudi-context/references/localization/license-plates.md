@@ -8,12 +8,12 @@ rental, insurance and fleet products.
 - **Store `plate_type`, `plate_letters` (printed Latin row, uppercase), `plate_number` (integer)
   and `plate_digits` (entered digits for display); derive everything else.** Dedup/search on
   `type:LATIN-number`, e.g. `private:JBA-3690`.
-- **One letters field (Arabic or Latin) plus one digits field.** Derive and show the other script
-  live; every conversion **reverses the letter sequence** and maps each letter.
+- **Use one field for letters and one for digits.** Accept Arabic or Latin letters and show
+  the other script as the user types. Each conversion **reverses the letter sequence** and maps each letter.
 - **Ask for `plate_type`** on registration forms; it is part of legal identity and changes rules.
 - **Display via a formatter that preserves internal order** (concatenated parts reorder in bidi);
   draw the plate graphic `dir="ltr"`.
-- **Client checks format only.** Registration status requires a backend Absher/Elm integration.
+- **The client can check format only.** To confirm registration, the backend needs an Absher/Elm integration.
 
 ## Decision guide
 

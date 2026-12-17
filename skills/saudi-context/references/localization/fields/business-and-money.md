@@ -11,9 +11,9 @@ fields: `references/compliance/tax-einvoicing.md`.
 - **IBAN:** store 24 chars, uppercase, no spaces; display in groups of four, LTR; derive bank name;
   mask outside owner payout screens and keep out of URLs/logs
   (`references/localization/forms-and-fields.md`).
-- **Money precision:** amounts (totals, VAT, payments, salaries) are 2-decimal: store integer
-  halalas (1 SAR = 100 halalas; `bigint` above `2^53`) or 2-scale decimal. Unit prices/quantities
-  may need more decimals (ZATCA XML v1.2, 7.3: `10000.1234`): store at own scale, never floats.
+- **Totals, VAT, payments and salaries** use two decimal places. Store integer halalas
+  (1 SAR = 100 halalas, `bigint` above `2^53`) or a decimal with scale 2. Unit prices and quantities
+  may need more places (ZATCA XML v1.2, 7.3, `10000.1234`). Keep their own scale and never use floats.
   Round half-up at ZATCA boundaries only. ISO 4217 `SAR`, minor unit 2.
 - **Validate CR, UNN and VAT by shape only:** no check digit is published for them.
 

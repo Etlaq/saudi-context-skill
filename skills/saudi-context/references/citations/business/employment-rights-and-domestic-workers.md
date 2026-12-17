@@ -1,8 +1,8 @@
 # Sources: Employment rights and domestic workers
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/business/employment-rights-and-domestic-workers.md`. Open only to verify or cite a claim. Full claim register: [claims](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/employment-rights-and-domestic-workers/claims.md) (reader returned no page).
+Open these sources only to verify or cite a claim in `references/business/employment-rights-and-domestic-workers.md`. Full claim register: [claims](https://github.com/Etlaq/saudi-context-skill/blob/main/research/notes/employment-rights-and-domestic-workers/claims.md) (reader returned no page).
 
 - **Labor Law (نظام العمل)** — Royal Decree M/51 (23/08/1426H) as amended through Royal Decree M/44 (08/02/1446H), PDF published Nov 2025 by HRSD (fetched 2026-11-26): https://www.hrsd.gov.sa/sites/default/files/2025-11/labor-law.pdf
 - **HRSD Domestic Workers Rights & Duties Booklet (2nd ed.)** — «حقوق وواجبات أصحاب العمل والعمالة المنزلية», quoting Domestic Workers Regulation (`لائحة العمالة المنزلية ومن في حكمهم`, Ministerial Decision 40676 of 17/03/1445H), PDF published Mar 2025 (fetched 2026-11-26): https://www.hrsd.gov.sa/sites/default/files/2025-03/%D8%AD%D9%82%D9%88%D9%82%20%D9%88%D9%88%D8%A7%D8%AC%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%20%D9%88%D8%B5%D8%A7%D8%AD%D8%A8%20%D8%A7%D9%84%D8%B9%D9%85%D9%84.pdf

@@ -1,8 +1,8 @@
 # Sources: Prayer times, Ramadan and Friday scheduling
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/core/prayer-and-ramadan.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/core/prayer-and-ramadan.md`.
 
 - Product defaults (quiet hours, Friday closure window, iqama waits, session breaks, Ramadan session timing, religious-date records): a Saudi fitness app's nutrition and scheduling specification (2026), not an official source.
 - Shop opening at prayer times (July 2021, **secondary-only**): Sabq https://sabq.org/saudia/bpzc4v ; CNN Arabic https://arabic.cnn.com/middle-east/article/2021/07/16/a-decision-to-allow-shops-to-open-during-prayer-times-in-saudi-arabia (reader returned no page)

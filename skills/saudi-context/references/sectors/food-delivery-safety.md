@@ -4,8 +4,8 @@ Consumer guidance on HungerStation, هنقرستيشن, Jahez and other meal del
 
 ## Quick answer (consumer meal decision)
 
-1. Total all time without safe hot/cold holding: restaurant wait, ride, doorstep, table. Arrival does not reset the clock.
-2. Perishable food: >2 hours without safe hot/cold holding, or >1 hour of uncontrolled exposure above 32°C (outdoors or hot car), means discard (SFDA, S02). Unknown worrying history: reject.
+1. Add up all the time food spent without safe hot or cold holding at the restaurant, in transit, on the doorstep and at the table. Arrival does not reset the clock.
+2. Discard perishable food after >2 hours without safe hot or cold holding, or >1 hour of uncontrolled exposure above 32°C (outdoors or in a hot car) (SFDA, S02). Reject it if you don’t know how it was handled and have reason to worry.
 3. Warmth, smell, a seal, a short app timer or a 45°C weather report cannot show safety. Never taste to test.
 4. Hot food that cooled: reheat to 74°C throughout only if history was safe (reheating doesn't remove toxins from warm-held rice). Cold desserts/salads arriving warm: do not reheat; reject if cold-chain failed or history is unknown. Report handling failures to municipality (940).
 5. Illness: new double vision, drooping eyelids, or breathing/swallowing trouble: call 997 (or 911 where active) now. Bloody diarrhoea, repeated vomiting, dehydration or high fever: urgent care. Children, pregnant, older or immunocompromised people: call 937/doctor immediately (no wet nappy 3h or lethargy in a child = emergency). Don't name an organism. Report to SFDA (19999).
@@ -15,7 +15,7 @@ Consumer guidance on HungerStation, هنقرستيشن, Jahez and other meal del
 - Assess the specific meal and history; no platform-wide contamination rate or HungerStation verdict is established. Provider terms state policy, not trip compliance. [S14]
 - Poor temperature control raises risk; only lab/epidemiological investigation establishes cause. [S03, S11, S20]
 - Ask only what changes advice: food type, prep/pickup/arrival times, actual food temperature or holding info, time since receipt, and illness/vulnerability. Give protective advice while facts are missing.
-- Count uncontrolled time across wait, transit, doorstep and home (**inferred**). An app timer bounds post-order time only; bulk rice/meat may predate it. [S02, S09]
+- Count uncontrolled time across wait, transit, doorstep and home (**inferred**). An app timer covers only the time since the order. The restaurant may have cooked bulk rice or meat earlier. [S02, S09]
 - For meal decisions, use consumer guidance. Use S01 legal figures only for compliance, keeping "vehicle/container" and the unspecified measuring point. [S01, S03]
 
 ## Decision guide
@@ -41,7 +41,7 @@ Saudi summer heat is an exposure condition; 45°C examples are hypothetical, not
 
 | Condition | Supported interpretation | Evidence limit |
 |---|---|---|
-| Motorcycle box in sun | Solar load challenges cold holding (**inferred**). | No Saudi bag/food temp or moto-vs-car ranking established. |
+| Motorcycle box in sun | Direct sun makes it harder to keep food cold (**inferred**). | No Saudi bag/food temp or moto-vs-car ranking established. |
 | Car cabin or boot | Car AC doesn't prove bag/boot control; hot-car exposure matters. [S08] | Air, bag and food core differ; don't invent cabin temps. |
 | Insulated bag | Slows heat transfer; doesn't cool/heat. Gel packs help in foreign lab test. [S16] | Foreign test doesn't certify a bag at 45°C in Riyadh. |
 | Openings & mixed loads | Openings break insulation; hot/cold mix exchanges heat (**inferred**). [S01, S13] | No verified °C/opening or safe-stops formula. |
@@ -71,7 +71,7 @@ Never calculate bacterial counts or illness odds from air temp and minutes (**in
 
 ### Suspected illness and official reporting
 
-Stop eating, rehydrate; don't self-diagnose organism. Vulnerable groups (pregnant, older, immunocompromised, infants/children) need prompt doctor advice without adult wait thresholds. [S18–S20] Urgent signs (bloody diarrhoea, severe pain, persistent vomiting, dehydration, high fever, adult >3d; child >1d, infant fever, lethargy, 3h no wet nappy) need immediate care; neuro signs (double vision, drooping eyelids, slurred speech, breathing/swallowing trouble, collapse) require emergency care now (997 / 911; see [contact and address](../localization/fields/contact-and-address.md)). [S19, S21, S23]
+Stop eating and rehydrate. Do not try to identify the organism yourself. Vulnerable groups (pregnant, older, immunocompromised, infants/children) need prompt doctor advice without adult wait thresholds. [S18–S20] Urgent signs (bloody diarrhoea, severe pain, persistent vomiting, dehydration, high fever, adult >3d; child >1d, infant fever, lethargy, 3h no wet nappy) need immediate care; neuro signs (double vision, drooping eyelids, slurred speech, breathing/swallowing trouble, collapse) require emergency care now (997 / 911; see [contact and address](../localization/fields/contact-and-address.md)). [S19, S21, S23]
 
 | Need | Saudi route (**verify**) | Provide |
 |---|---|---|

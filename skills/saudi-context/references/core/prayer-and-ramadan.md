@@ -1,6 +1,6 @@
 # Prayer times, Ramadan and Friday scheduling
 
-Prayer-time calculation, Friday Jumu'ah, Ramadan and Eid product scheduling, and prayer-break defaults. **Product default** values are configurable examples from one Saudi app specification. Core calendar/Hijri rules and public holidays: `references/core/calendar-time.md`. Labels: `references/core/sources.md`.
+**Product default** values are configurable examples from one Saudi app specification. Core calendar/Hijri rules and public holidays: `references/core/calendar-time.md`. Labels: `references/core/sources.md`.
 
 ## Defaults
 
@@ -18,7 +18,7 @@ Prayer-time calculation, Friday Jumu'ah, Ramadan and Eid product scheduling, and
 
 - **Evening demand:** Ramadan shifts traffic into the evening; review traffic and venue schedules before setting support hours or campaigns.
 - **Cross-midnight windows:** a slot like 21:00–02:00 crosses dates. Group by start date, count each session once, and label after-midnight times with weekday and Gregorian date («الثلاثاء 16 فبراير، 00:30 بتوقيت الرياض»), not "tonight". An iftar meal logged at 01:00 belongs to the date it started on; suhoor belongs to the fast that follows (show "last night" as a display label only).
-- **Quiet hours** (**product default**): editable quiet hours from local Fajr + 30 minutes until 12:00, and ±15 minutes around iftar (ask for start time if Fajr is unknown). Discard quiet-hour reminders without catch-up bursts; device quiet hours govern local reminders.
+- **Quiet hours** (**product default**): editable quiet hours from local Fajr + 30 minutes until 12:00, and ±15 minutes around iftar (ask for start time if Fajr is unknown). Discard reminders that fall within quiet hours. Do not send them later in a batch. Use the device’s quiet hours for local reminders.
 - **Service levels** (**product default**): define whether response clocks pause during nights, weekends or Eid; publish Ramadan support hours in Riyadh time. Distinguish ordering from eating (pre-iftar ordering fits; review eating/drinking imagery for audience/placement). State separate purchase and service windows in Riyadh time; moon-date corrections leave accepted orders unchanged.
 - **Billing and greetings:** subscriptions and billing continue unchanged through Ramadan and Eid; offer a user-requested pause with no reason required. Greetings: "Ramadan Kareem" / «رمضان كريم» or «رمضان مبارك», "Eid Mubarak" / «عيد مبارك» (`references/language/copywriting.md`).
 - **Eid:** show a neutral Eid notice; streaks, plans and billing continue (offer a pause or holiday schedule). Eid prayer comes from local announcements, not Fajr calculation. No fasting prompts or templates on Eid or Tashriq days (11–13 Dhu al-Hijjah).
@@ -28,12 +28,12 @@ Prayer-time calculation, Friday Jumu'ah, Ramadan and Eid product scheduling, and
 - Five daily prayers: Fajr, Dhuhr, Asr, Maghrib, Isha.
 - **Umm al-Qura method:** Fajr at 18.5° below horizon; Isha 90 minutes after Maghrib, or 120 minutes in Ramadan (parameters in the Adhan JS implementation; **verify** against the official city timetable). Adhan JS `CalculationMethod.UmmAlQura()` uses 90 minutes and requires a +30-minute Ramadan adjustment per its upstream guide; check each language port separately.
 - Compute per city and date; derive breaks from computed times, not national timetables or fixed gaps.
-- Pin library version; before updating, cross-check several cities across all 12 months against an official timetable for each city (for example, King Fahd Complex’s Riyadh and Madinah calendars) and hold updates with >2-minute differences. If computation fails, show no times and ask users to check locally («تحقق من أوقات الصلاة المحلية قبل تأكيد جدولك.»), flagging stale data to operators («تحتاج أوقات الصلاة إلى مراجعة»).
+- Pin the library version. Before updating, check several cities across all 12 months against each city’s official timetable (for example, King Fahd Complex’s Riyadh and Madinah calendars). Hold updates with >2-minute differences. If computation fails, show no times and ask users to check locally («تحقق من أوقات الصلاة المحلية قبل تأكيد جدولك.»), flagging stale data to operators («تحتاج أوقات الصلاة إلى مراجعة»).
 - **Location:** use venue city for in-person bookings, user city for personal reminders. Makkah and Madinah keep Riyadh's date with their own prayer times; abroad, ask users to confirm local times.
 
 ## Prayer in daily life
 
-| Prayer | Arabic | When | What it touches |
+| Prayer | Arabic | When | Scheduling considerations |
 |---|---|---|---|
 | Fajr | الفجر | At true dawn | Early gym sessions, deliveries, before-work calls |
 | Sunrise (boundary) | الشروق | Ends Fajr window | Not a prayer; show as a time, not a reminder |

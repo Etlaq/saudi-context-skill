@@ -1,10 +1,10 @@
 # Sources: B2B and B2G sales
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/business/b2b-b2g-sales.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/business/b2b-b2g-sales.md`.
 
-Procurement: Ministry of Finance (Etimad) and the local content authority (LCGPA), including the new law's start date. Commercial agencies: MoC.
+Check procurement rules and the new law’s start date with the Ministry of Finance (Etimad) and the local content authority (LCGPA). Check commercial agency rules with MoC.
 
 - Ministry of Commerce: https://mc.gov.sa (reader timed out)
 - Etimad (government procurement): https://etimad.sa

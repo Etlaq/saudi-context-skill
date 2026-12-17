@@ -1,14 +1,14 @@
 # Events and outdoor activations
 
-Planning and permitting events in Saudi Arabia: concerts, festivals, brand activations, conferences, exhibitions, sports and community events. For weather, NCM warnings, heat stress, medical cover and event-planning tools, see [Events: weather and safety](events-weather-and-safety.md).
+Check which permits and site rules apply to Saudi concerts, festivals, brand activations, conferences, exhibitions, sports and community events. For weather, NCM warnings, heat stress, medical cover and event-planning tools, see [Events: weather and safety](events-weather-and-safety.md).
 
 > ⚠️ **Verify permits and forecasts live.** Confirm each requirement with the responsible authority (GEA, National Events Center, Balady/MOMAH, Civil Defence, MOH, HRSD) and check weather on ncm.gov.sa or the Anwaa app before and on the day; report each fact with its evidence label and date.
 
 ## Defaults
 
-- **Weather comes first.** Pick season, city, then hour. May–September: indoors, after Maghrib, or highlands ([weather and safety](events-weather-and-safety.md)).
+- **Weather comes first.** Choose the season, then the city and start time. From May–September, plan for an indoor venue, a start after Maghrib or a highland location ([weather and safety](events-weather-and-safety.md)).
 - **Start times follow sunset and prayer.** In hot months doors open after Maghrib. Build Maghrib and Isha breaks or prayer areas into the run of show (`references/core/prayer-and-ramadan.md`).
-- **Get the permit before you promote.** Public entertainment needs a GEA permit; the National Events Center handles government approvals and non-government licences for conferences and exhibitions. Check the current application and advertising requirements before promotion (**verify**). Balady, Civil Defence, Traffic and MOH approvals come on top; lead times run to weeks.
+- **Get the permit before you promote.** Public entertainment needs a GEA permit; the National Events Center handles government approvals and non-government licences for conferences and exhibitions. Check the current application and advertising requirements before promotion (**verify**). Allow weeks for additional approvals from Balady, Civil Defence, Traffic and MOH.
 - **The midday work ban covers your crew.** No direct-sun work 12:00–15:00 from 15 June to 15 September (private sector; 2026 dates per HRSD; check `references/business/hr-and-workforce.md`).
 - ⚠️ **Alcohol is not allowed at events in Saudi Arabia.** Never plan, serve, sponsor or advertise it.
 
@@ -47,7 +47,7 @@ Confirm current portal steps and fees on each authority's page.
 
 - Religious and public calendar: Ramadan, Eid al-Fitr, Eid al-Adha, Hajj, National Day (23 Sep), Founding Day (22 Feb), school holidays (`references/core/calendar-time.md`). In Ramadan, events move after iftar and run late. Hajj restricts Makkah and tightens Jeddah/Madinah logistics (`references/sectors/tourism-hospitality.md`).
 - Big recurring events (**general knowledge**; confirm announced dates each year): Riyadh Season (~Oct–Mar; 2026 announced 21 Oct for ~10 weeks, **verify**, `references/sectors/tourism-hospitality.md`); Diriyah Season (winter); Jeddah Season (summer); Saudi Cup (Feb; 2027: 5–6 Feb); F1 Saudi GP (Jeddah, usually Mar–Apr night); LEAP (usually Feb–Apr); MDLBEAST Soundstorm (usually Dec); FII (usually late Oct); Esports World Cup (Riyadh, summer).
-- Organisers moved the 2026 Esports World Cup to Paris and LEAP to 31 Aug–3 Sep. Formula 1 removed the April Saudi race. FII Institute rescheduled FII10 to 25–28 October 2027 in Riyadh (**verify** before booking). Do not use 2026 dates as baseline.
+- Organisers moved the 2026 Esports World Cup to Paris and LEAP to 31 Aug–3 Sep. Formula 1 removed the April Saudi race. FII Institute rescheduled FII10 to 25–28 October 2027 in Riyadh (**verify** before booking). Do not use 2026 dates to predict future editions.
 
 ### Conduct and audience
 

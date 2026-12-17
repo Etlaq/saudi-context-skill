@@ -4,7 +4,7 @@ Licensing and driver rules for delivery apps, last-mile fleets and couriers. Del
 
 The Transport General Authority (TGA, الهيئة العامة للنقل) licenses order delivery; the regulation took effect on 2 Sep 2025. Check regional driver rollout separately.
 
-For delivered-meal safety, container duties, meal temperature, motorcycle multi-order assignment (TGA order-delivery text, S35) and the municipal 60-minute delivery violation (S34), use [food delivery operations](food-delivery-operations.md#operator-duties). Climate context remains in the country primer.
+For delivered-meal safety, container duties, meal temperature, motorcycle multi-order assignment (TGA order-delivery text, S35) and the municipal 60-minute delivery violation (S34), use [food delivery operations](food-delivery-operations.md#operator-duties).
 
 ## Defaults
 
@@ -20,20 +20,20 @@ For delivered-meal safety, container duties, meal temperature, motorcycle multi-
 | Product or role | Route | Ask |
 |---|---|---|
 | Delivery app or platform (food, grocery, parcels) | TGA order-delivery licence under the implementing regulation | Is the licence issued, or only a restricted interim licence? |
-| Merchant or restaurant using a licensed app | The app holds the TGA licence; the merchant checks its carrier is licensed (**inferred**) | Does the merchant run any own fleet? |
+| Merchant or restaurant using a licensed app | The app holds the TGA licence; the merchant checks its carrier is licensed (**inferred**) | Does the merchant operate its own fleet? |
 | Merchant's own delivery fleet | Food: the MOMAH home-delivery requirements cover the establishment's own vehicles and couriers through a municipal delivery permit, while third-party delivery companies need TGA licensing (**verify**; `references/sectors/food-delivery-operations.md`, Operator duties). Other goods: whether own-fleet delivery needs the TGA licence is **unverified** | How many vehicles and drivers? Saudi or non-Saudi drivers? |
 | Non-Saudi drivers | Employed through a licensed light-transport company per the 2024 announcement (**unverified** current stage per region) | Which company employs them? Which region? |
 | Saudi freelance drivers | Separate freelance route (**unverified** registration steps) | Is the driver registered on the route TGA accepts? |
 | Parcel courier, postal or freight | Licensing body and route not verified in this review (**unverified**) | Does the service carry parcels, mail or freight? |
 
-Ask whether the business runs its own drivers or mixes Saudi freelancers with company-employed drivers. The answer decides licences, contracts and Saudization.
+To check licensing, contracts and Saudization, ask whether the business employs its own drivers or uses both Saudi freelancers and company employees.
 
 ## Core knowledge
 
 ### TGA order-delivery licence
 - The licence prohibition reads «يُحظر ممارسة النشاط دون الحصول على الترخيص» (**verify**).
 - Article 3(2) requires a valid CR including order delivery, a trademark registration certificate for the technical system, and other organisational and technical conditions. Article 3(4) sets a 3-year licence term (**verify**; TGA board decision dated 24 Aug 2025, PDF p. 6).
-- Article 3(3) provides a restricted licence for 60 days after the CR condition is met, to complete the remaining conditions. It expressly prohibits operating under that restricted licence and cancels it when the period ends (**verify**; PDF p. 6). Don't launch on it.
+- Once the applicant meets the CR condition, Article 3(3) allows a restricted licence for 60 days to meet the remaining conditions. It expressly prohibits operating under that restricted licence and cancels it when the period ends (**verify**; PDF p. 6). Don't launch on it.
 - The regulation took effect on 2 Sep 2025 on publication in Umm Al-Qura, issue 5104, p. 34. Verify the transition provisions for existing licensees.
 
 ### Drivers

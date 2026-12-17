@@ -6,6 +6,26 @@ For a native Saudi copywriter or editor. Generated 26 Oct 2026 (line numbers as 
 
 Reviewer: ______  Region / city: ______  Date: ______
 
+## 17 December 2026 screen drafts
+
+The second editorial pass used models. The items below remain open for a human Saudi editor.
+
+- [ ] Read «وش ناقص البيت؟» beside the download link. Check the word for the order cut-off, the fee at exactly SAR 150 and the wording of the conditional verification badge. Compare the sample with a real store’s policy before adapting it.
+- [ ] In [feedback copy](../skills/saudi-context/references/language/copywriting.md), compare «وش رأيك؟» with «وش رأيك بالتوصيل؟» in a follow-up message. Check «فترة الفوترة» for a range and «موعد الفاتورة القادمة» for a date.
+
+- [ ] Compare «خزف من أستوديو في الأحساء» with «من مشغل خزف في الأحساء». Try «اختر قطعتين وقارن بينهما عن قرب» and «استمع إلى صوت الصانع» beside each piece. Is the wording natural for this studio? Check that neither clay origin nor the subject of the recording is implied.
+
+- [ ] Compare the express delivery cut-off in the [grocery hero and delivery table](../skills/saudi-context/references/examples/landing-page.md) with the English terms. Can readers tell which orders qualify?
+- [ ] Check the [email wording](../skills/saudi-context/references/language/arabic-slop.md) and [delivery schedule retry](../skills/saudi-context/references/language/transcreation.md) for clarity. Record where a shorter phrase works.
+
+- [ ] Read the [family archive prompt](../skills/saudi-context/references/localization/interface-design.md#writing-a-design-prompt) and [poetry prompt](../README.md#try-it) aloud. Check that both sound like requests from real people.
+- [ ] Check the [campaign and recovery lines](../skills/saudi-context/references/language/copywriting-formulas.md), [delivery rewrite](../skills/saudi-context/references/language/arabic-slop.md#delivery-service-copy-before-and-after-editing), [booking request](../skills/saudi-context/references/examples/product-brief.md#sample-build-prompt) and [test drafts](reports/design-skill-comparison-2026-12-17.md). Keep the distinctions between a request, a confirmed outcome and a missing reply.
+
+- [ ] Review «مقاضي البيت لبابك» in the [grocery page](../skills/saudi-context/references/examples/landing-page.md) without a delivery deadline.
+
+- [ ] Review the [district lookup, watch repair updates and market feature](../skills/saudi-context/references/language/copywriting.md#write-for-the-space-and-the-action) as a whole. Check «نخدم حيّك؟», the shift to neutral controls, timeout versus noncoverage, and the summary’s register on a narrow screen.
+- [ ] Check the [watch repair, error and tagline drafts](reports/arabic-web-design-2026-12-17.md) for spoken cadence, unintended promises and regional fit.
+
 ## 14 December 2026 additions awaiting review
 
 Record city, register, keep/change and suggested wording. These lines are drafts. Review the current text when it differs from the October excerpt.

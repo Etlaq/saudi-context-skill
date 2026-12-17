@@ -4,18 +4,18 @@ Use this guide to turn a Saudi app brief into requirements a product team can re
 
 ## Defaults
 
-1. **Read the brief.** Record what is known (product, audience, geography, language, constraints, any existing prompt) and what is unknown. Ask only questions that change the business model, sensitive-data collection, regulated activity or the core journey; keep researching while they stay open.
-2. **Research Saudi first, then GCC, then global.** Attempt Saudi coverage before any fallback and log why each fallback happened. Local-first sets the order of investigation; it does not mean every local pattern wins.
+1. **Read the brief.** Keep the original wording. For each known fact, point to the words that establish it. Separate design choices and open questions. Who uses the service, who orders it and who pays? These can be different people. Ask only what changes the business model, privacy, regulated activity or core journey. Keep researching while answers are pending.
+2. **Research Saudi first, then GCC, then global.** If Saudi sources leave gaps, explain each time you turn to another market. Starting locally does not make every local pattern a good fit.
 3. **Never invent proof.** No invented competitors, customers, testimonials, market sizes, prices, partners or compliance claims. Use placeholders for facts the product owner must supply and flag them as unresolved.
 4. **Show where a decision changes the build.** For example, if the brief leaves payment timing open, describe what changes at checkout for each option.
 5. **Preserve the user's intent.** The output is a proposed build specification for review. Flag every change to the business model; keep the original brief recoverable.
-6. **Search Arabic and English.** Translate the brief into query families in both languages; strip secrets, personal data, internal URLs and unpublished identifiers before public search. Record failed and blocked retrievals; many government sites block automated fetching (`references/core/sources.md`, Decision guide).
+6. **Search Arabic and English.** Prepare search terms for each question in both languages. Remove secrets, personal data, internal URLs and unpublished identifiers before searching publicly. Record failed and blocked retrievals; many government sites block automated fetching (`references/core/sources.md`, Decision guide).
 
 ## Decision guide
 
 Research questions (log a brief reason for any skipped topic):
 
-- Customer segments and jobs; who fulfils or supplies.
+- Customer segments and jobs. If the buyer is unclear, compare two plausible buyers and show where the flow changes. Identify the supplier.
 - Problem frequency and existing alternatives, including offline ones.
 - Demand signals and their limits (cautions below).
 - Direct and adjacent competitors; benchmark grid below.
@@ -28,9 +28,9 @@ Research questions (log a brief reason for any skipped topic):
 
 Asking users directly (recruiting, moderation, language, consent): `references/business/marketing.md` (Research with Saudi users).
 
-**Research what changes decisions first.** Look up the facts that would change the MVP, data collection, business model, payments or launch constraints.
+**Prioritise facts that could change the MVP, data collection, business model, payments or launch constraints.**
 
-**Stop rule.** Stop when each critical decision has evidence or an explicit unresolved status with a safe consequence, not a silent default; under a budget cap, list the open gaps rather than claiming exhaustive coverage.
+**When to stop.** For each critical decision, provide evidence or mark it unresolved and explain how to proceed safely. Do not silently choose a default. If the budget runs out, list the gaps and avoid claiming complete coverage.
 
 ## Core knowledge
 
@@ -39,7 +39,8 @@ Asking users directly (recruiting, moderation, language, consent): `references/b
 Classify the activity and data flow before adding requirements, then route:
 
 - Checkout through a licensed PSP is not operating a payment service (`references/sectors/fintech.md`); PSP roles and payment states: `references/business/sales-ecommerce.md` (Payment states).
-- ZATCA e-invoicing binds the actual taxable invoicing context, not every app (`references/compliance/tax-einvoicing.md`).
+- Check whether ZATCA e-invoicing applies to each transaction (`references/compliance/tax-einvoicing.md`). Making an app alone does not establish an invoicing duty.
+- For a marketplace, follow the [supplier and fee checks](sales-ecommerce.md), including possible deemed supply.
 - Identity-grade checks (Nafath, National ID) only where the activity needs them (`references/localization/digital-product-launch.md`, `references/localization/forms-and-fields.md`).
 - Data-transfer and residency analysis is conditional on the actual flow (`references/compliance/data-protection.md`); there is no blanket residency rule.
 - Sector obligations: the matching file under `references/sectors/`.
@@ -80,13 +81,19 @@ Test a benchmarked feature as a hypothesis rather than importing it as a rule.
 
 ### Writing the build prompt
 
-Before rewriting the prompt, use the findings to specify what the team should build. Include the following where they affect the brief.
+Say what the person is trying to finish, which material or data exists and how to tell
+when the task has worked. A brief can describe a difficult moment in a single sentence.
 
-- Roles, permissions, core entities and the main journey from first use to recovery, not only the home path.
-- Screen or route inventory with navigation and completion criteria; name what is excluded from the MVP and why.
-- State and copy per screen: `references/localization/forms-validation-and-ux.md` (State and copy inventory per screen).
-- Integration boundaries with required credentials or eligibility; mocks stay labelled and no success response is fabricated.
-- Content: terminology, tone and translation ownership. No invented testimonials, prices or compliance statements; use placeholders.
+> A dispatcher in Dammam gets a revised arrival time while assigning a driver. Let them see
+> which trip changed and keep the assignment they were editing.
+
+Name the records people act on and who can change them. Preserve required routes, roles, permissions and exclusions. Keep established terms and voice. Mark provisional copy where it could be mistaken for a fact. Leave screen boundaries open
+where the team can still choose them. For visual work, see [design prompts](../localization/interface-design.md#writing-a-design-prompt).
+
+Specify any [recovery behavior and wording](../localization/forms-validation-and-ux.md#state-and-copy-inventory-per-screen)
+that affects the outcome. Name the owner of translations and the integration requirements,
+including eligibility and credentials. Label mocks and unresolved assumptions. Never invent a
+successful response, testimonial, price or compliance claim.
 
 ### Traceability
 

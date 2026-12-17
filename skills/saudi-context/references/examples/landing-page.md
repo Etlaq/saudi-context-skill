@@ -1,19 +1,32 @@
 # Example: Arabic-first landing page for a grocery app
 
-Arabic and English page copy and metadata for a grocery-delivery app; section order follows `references/business/marketing-channels-and-compliance.md`.
+This grocery ad leads with delivery time because the fictional offer depends on it. A campaign about produce quality could open with the grower and the day’s selection.
 
-> Pattern: adapt, don't copy. «رفّ» (Raff) and every identifier below are invented placeholders. Each `[fill]` is a real figure from the business or the line is cut; reviews are real, attributed customers or nothing. Legal text needs a lawyer's review.
+> «رفّ» (Raff) and every identifier below are fictional. Fill each bracketed field with a documented value or remove the claim. Arabic drafts await review **[verify]**. Publish only genuine, attributed customer reviews. Have a lawyer review the legal text.
 
 **Rules applied**
-- Section order, trust strip, delivery and returns: [../business/marketing-channels-and-compliance.md](../business/marketing-channels-and-compliance.md) (Landing pages)
-- Lines: Saudi spoken H1, verb-first CTAs, MSA FAQ: [../language/copywriting.md](../language/copywriting.md), [../language/copywriting-formulas.md](../language/copywriting-formulas.md)
+- Offer, store details, delivery and returns: [../business/marketing-channels-and-compliance.md](../business/marketing-channels-and-compliance.md) (Landing pages)
+- Voice in this example uses a spoken headline, direct invitations and MSA answers: [../language/copywriting.md](../language/copywriting.md), [../language/copywriting-formulas.md](../language/copywriting-formulas.md)
 - Required disclosures, 7-day window, B2C VAT-inclusive prices: [../business/sales-ecommerce.md](../business/sales-ecommerce.md)
 - Riyal sign, Western digits, bidi isolation, RTL: [../localization/arabic-ui.md](../localization/arabic-ui.md)
 - Arabic title and description, `hreflang`: [../localization/search-and-discovery.md](../localization/search-and-discovery.md)
 - Tracking consent before pixels: [../localization/digital-product-launch.md](../localization/digital-product-launch.md)
 - Slop pass and page-content patterns: [../language/arabic-slop.md](../language/arabic-slop.md)
 
-Rendering notes: prices below are shown in plain text (`9 ر.س`); on the page, one component renders the SAMA riyal SVG to the left of the number with a space, accessible name «ريال سعودي». Phone, CR, VAT number and URLs sit in `<bdi dir="ltr">`. Page: `lang="ar-SA" dir="rtl"` at `/`, English at `/en/`.
+Serve Arabic at `/` with `lang="ar-SA" dir="rtl"` and English at `/en/`. Wrap phone numbers, CR, VAT numbers and URLs in `<bdi dir="ltr">`. Prices here use plain text (`9 ر.س`). On the page, use one component to render the SAMA riyal SVG to the left of the number with a space. Announce the amount and localized currency once. Hide the SVG from assistive technology when the name is provided as text.
+
+## First view
+
+Photograph a grocery bag at an apartment door. Let a bunch of mint break the edge of the bag.
+Keep the wall on the right clear for the Arabic headline. Use live text for the fee and the
+district restriction. Place both near the download link. If the deadline lacks evidence,
+use «مقاضي البيت لبابك» and “Groceries to your door” **[verify]** and remove the time
+claim everywhere, including metadata.
+
+At phone width, try the headline, conditions and download link above a closer crop of the bag.
+Check that a first-visit consent panel leaves the link reachable. In the delivery table,
+wrap the district name before the amount. See [art direction](../localization/interface-design.md)
+and [responsive layouts](../localization/responsive-layout.md).
 
 ## Meta (Arabic page)
 
@@ -30,8 +43,9 @@ Rendering notes: prices below are shown in plain text (`9 ر.س`); on the page, 
 **1. Hero**
 
 > # مقاضيك عند بابك خلال 45 دقيقة
-> في أحياء الرياض المشمولة، من الساعة 7 صباحًا إلى 1 بعد منتصف الليل.
-> رسوم التوصيل 9 ر.س شاملة الضريبة، ومجانًا للطلبات فوق 150 ر.س.
+> في أحياء الرياض المشمولة. نوصّل من 7 صباحًا إلى 1 بعد منتصف الليل.
+> اطلب قبل [وقت إغلاق الطلبات]. لا يشمل التوصيل السريع [الاستثناءات].
+> التوصيل بـ9 ر.س شامل الضريبة، ومجاني للطلبات التي تتجاوز 150 ر.س.
 > **[حمّل التطبيق]**
 
 **2. Benefits, each with its proof**
@@ -49,7 +63,7 @@ Add another benefit only when it describes a real capability and has supporting 
 
 > شركة رفّ للتجارة
 > الرقم الموحد: 7000000000 (مثال)، الرقم الضريبي: 300000000000003 (مثال)
-> متجر موثّق في المركز السعودي للتنافسية والأعمال [شارة التوثيق بعد التحقق من طريقة عرضها الحالية]
+> [عند سريان التوثيق فقط، أدرج شارة المركز السعودي للتنافسية والأعمال وفق تعليماته]
 > [شعارات وسائل الدفع: مدى، Apple Pay، Visa، Mastercard، تابي]
 > «[نص مراجعة حقيقية]»، [الاسم الأول] من [المدينة]
 
@@ -59,7 +73,7 @@ Logos stay unmirrored. Real reviews only, with the customer's permission; no sto
 
 | المنطقة | مدة التوصيل | الرسوم (شاملة الضريبة) |
 |---|---|---|
-| الرياض، الأحياء المشمولة | خلال 45 دقيقة، أو في الموعد الذي تختاره | 9 ر.س، ومجانًا فوق 150 ر.س |
+| الرياض، الأحياء المشمولة | نوصّل من 7 صباحًا إلى 1 بعد منتصف الليل. التوصيل خلال 45 دقيقة للطلبات قبل [وقت إغلاق الطلبات] باستثناء [الاستثناءات]، أو في الموعد الذي تختاره | 9 ر.س، ومجانًا فوق 150 ر.س |
 | الرياض، باقي الأحياء | في اليوم التالي | 15 ر.س |
 | خارج الرياض | لا نوصّل حاليًا | |
 
@@ -79,12 +93,12 @@ Map the statutory window and exclusions to the current E-Commerce Law text (**ve
 
 **6. Closing CTA**
 
-> ## مقاضي الأسبوع؟ خلّها علينا
+> ## وش ناقص البيت؟
 > **[حمّل التطبيق]**   [كلّمنا على واتساب]
 
 ## Page (English)
 
-Transcreated, not word-for-word; same facts, same `[fill]` slots.
+Adapt the phrasing for English while keeping the same facts and matching placeholders.
 
 | Tag | Value |
 |---|---|
@@ -92,29 +106,41 @@ Transcreated, not word-for-word; same facts, same `[fill]` slots.
 | meta description | Order fresh produce and household groceries on the Raff app, delivered within 45 minutes in covered Riyadh districts. Pay with mada, Apple Pay or Tabby. |
 
 > # Groceries at your door in 45 minutes
-> Covered Riyadh districts, 7 am to 1 am. Delivery SAR 9 incl. VAT; free over SAR 150.
+> We deliver in covered Riyadh districts from 7 am to 1 am. Order before [order cut-off]. Express delivery excludes [exceptions].
+> Delivery costs SAR 9 including VAT. It’s free for orders over SAR 150.
 > **[Download the app]**
 
-Benefits: *Delivery in 45 minutes* (covered districts, last 90 days: [fill]% delivered within 45 minutes) · *Fresh, or we replace it* (we replace or refund a damaged item; photo it in the app, ideally within 24 hours, so we can act fast) · *Pick your slot* (hourly slots, changeable until packing starts) · *Pay your way* (mada, Apple Pay, credit cards, Tabby instalments).
+**Benefits**
 
-Trust strip: Raff Trading Company · CR / Unified No. 7000000000 (placeholder) · VAT No. 300000000000003 (placeholder) · Business Platform verified store · payment logos · real reviews with first name and city.
+- *Delivery in 45 minutes.* In the last 90 days, we delivered [fill]% of orders in covered districts within 45 minutes.
+- *Fresh, or we replace it.* We replace or refund damaged items. Take a photo in the app, ideally within 24 hours, so we can help sooner.
+- *Pick your slot.* Choose an hourly slot and change it any time before we start packing.
+- *Pay your way.* Use mada, Apple Pay, credit cards or Tabby instalments.
 
-Delivery and returns: covered Riyadh districts within 45 minutes or your slot (SAR 9, free over SAR 150); other Riyadh districts next day (SAR 15); outside Riyadh not yet served. You may return an eligible item in the seven days following delivery if you have neither used it nor benefited from it. The withdrawal right excludes items liable to spoil during those seven days and items that cannot be resold for health reasons. We replace or refund items that arrive damaged or defective. WhatsApp support daily 8 am–midnight, Riyadh time.
+Trust strip: Raff Trading Company · CR / Unified No. 7000000000 (placeholder) · VAT No. 300000000000003 (placeholder) · [official badge only after confirming current verification and display rules] · accepted payment logos · genuine reviews with consent, first name and city.
+
+**Delivery and returns**
+
+In covered Riyadh districts we deliver from 7 am to 1 am. Order before [order cut-off] for delivery within 45 minutes, excluding [exceptions], or choose a time. Delivery is SAR 9, free over SAR 150. In other Riyadh districts, we deliver the next day for SAR 15. We don't deliver outside Riyadh yet.
+
+You may return an eligible item in the seven days following delivery if you have neither used it nor benefited from it. The withdrawal right excludes items liable to spoil during those seven days and items that cannot be resold for health reasons. We replace or refund items that arrive damaged or defective. WhatsApp support daily 8 am–midnight, Riyadh time.
 
 **FAQ**
 - How can I pay? mada, Apple Pay, credit cards, or Tabby instalments. We don't take cash on delivery yet.
 - Do prices include VAT? Yes. Every price shown includes VAT, and each order comes with an electronic tax invoice.
 - Where do you deliver? Riyadh only for now. Enter your address in the app to see the delivery time to your district.
 - How do I return an item? Open the order in "My orders" and choose "Return an item". We collect it from your door and refund the original payment method within [fill] business days of receiving it.
-- What if an item arrives damaged or missing? Tell us in the app with a photo, and we'll replace or refund it. Please report within 24 hours so we can act fast; that window is a request and doesn't limit your statutory rights for defective items.
+- What if an item arrives damaged or missing? Tell us in the app with a photo, and we'll replace or refund it. Please let us know within 24 hours so we can help sooner. This request doesn't limit your statutory rights for defective items.
 - Are small appliances under warranty? Yes, the manufacturer's warranty shown on each product page applies.
 
-Closing: *Weekly shop? Leave it to us.* [Download the app] · [Chat on WhatsApp]
+Closing: *What’s missing from your grocery list?* [Download the app] · [Chat on WhatsApp]
 
-## Checks run
+## Before publishing
 
-- Slop pass: no «يتم», «بشكل», «الخاص بك» or «قم بـ»; no "leading/innovative" filler. All figures are illustrative and must be replaced with business evidence or removed before publication.
-- Register: H1 and benefit headings Saudi spoken («اللي يناسبك», «خلّها علينا»); proof lines, returns and FAQ in MSA; one register per line.
+- Read the Arabic aloud. Use the [editing checks](../language/arabic-slop.md#slop-pass) to catch filler, shifts in tone and claims the story cannot support.
+
+- Match the order cut-off, delivery hours and exclusions in both languages. Check each number against business records. Remove any unsupported promise from both languages.
+- Register: H1 and benefit headings Saudi spoken («اللي يناسبك», «وش ناقص البيت؟»); proof lines, returns and FAQ in MSA; one register per line.
 - «اللي» in two benefit headings is spoken Saudi; switch to «الذي» if the brand voice is MSA throughout [verify].
 - Free delivery over a threshold is a standing price rule here; if it runs as a time-limited offer, it needs an MoC promotion licence (**verify**).
-- Pixels fire only after the Arabic/English consent banner choice.
+- Check that optional tracking starts only after the visitor grants the matching consent.

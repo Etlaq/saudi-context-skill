@@ -2,6 +2,16 @@
 
 One entry per change set, newest first. Several agents (Claude, Codex, GPT) work on this repo: run one editing session at a time, read this file and `git log` before starting, and add an entry when you finish.
 
+## 2026-12-17
+
+- [Retested the Arabic design and booking prompts](research/reports/design-follow-up-2026-12-17.md), measured mixed-script fallback and checked desktop zoom and screen-reader output. The [monthly source review](research/reports/source-review-2026-12-17.md) covered all 103 guides and examples, refreshed the fuel example and corrected the Quran MCP setup address.
+
+- [Audited the design and editorial changes with AGY](research/reports/agy-review-2026-12-17.md). Fixed text-only story rows, Arabic font inheritance and price isolation. Corrected the Yaqoot sample, tightened booking and delivery examples and tested the revised prompts.
+
+- [Compared 23 recently changed design skills](research/reports/design-skill-comparison-2026-12-17.md) and tested open briefs, competing concepts and small fixes. Removed the fixed store layout and headline quotas, revised Arabic campaign and recovery wording, and added four design scenarios.
+
+- [Compared 42 Arabic web pages](research/reports/arabic-web-design-2026-12-17.md) across desktop and phone layouts. Added [art direction](skills/saudi-context/references/localization/interface-design.md) and [web and native layouts](skills/saudi-context/references/localization/responsive-layout.md), revised Arabic UI, typography and copywriting, and edited the full guide and source collection for clarity. Added four design scenarios and recorded the results.
+
 ## 2026-12-14
 
 - Simplified the [README](README.md) with installation steps, prompts in Arabic and English, and a compact guide directory.

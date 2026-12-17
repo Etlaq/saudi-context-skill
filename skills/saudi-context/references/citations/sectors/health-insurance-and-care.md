@@ -1,7 +1,6 @@
 # Sources: Health insurance and care
 
-Citations for `references/sectors/health-insurance-and-care.md`. Open only to verify or cite a
-claim. Access attempts on 27 Nov 2026. Claim register:
+Open these sources only to verify or cite a claim in `references/sectors/health-insurance-and-care.md`. Access attempts on 27 Nov 2026. Claim register:
 (repository only, `research/notes/health-insurance-and-care/claims.md`).
 
 ## Official sources

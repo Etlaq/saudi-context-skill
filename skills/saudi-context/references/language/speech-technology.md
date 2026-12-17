@@ -1,6 +1,6 @@
 # Speech technology: Arabic speech-to-text and text-to-speech
 
-Speech-to-text (ASR) and text-to-speech (TTS) for products (voice agents, transcription, IVR) and content (dubbing, narration, subtitles). Choose by language register and channel rather than vendor ranking, because no independent public benchmark ranks Saudi-dialect accuracy, so every vendor claim here is **secondary-only** unless an independent source is named.
+Choose speech-to-text (ASR) or text-to-speech (TTS) by register and channel. A phone agent, transcription service, IVR system, dubbed video, narration and subtitles have different needs. No independent public benchmark ranks Saudi-dialect accuracy. Treat vendor claims as **secondary-only** unless an independent source is named.
 
 Voice-over workflow, creator licensing, AI-media review and subtitle RTL handling: `references/business/content-production.md`. Voice and recording consent: PDPL (`references/compliance/data-protection.md`).
 
@@ -10,7 +10,7 @@ Voice-over workflow, creator licensing, AI-media review and subtitle RTL handlin
 - Locale codes differ per provider and mean different things: `ar-SA`, `ar-AE` (Gulf), `ar-EG`, `ar-XA`/`ar-001` (MSA, generic). An `ar-SA` voice is not proof of Saudi dialect quality; test it.
 - Batch transcription, realtime/streaming and subtitles are different jobs with different models and pricing. Check which mode a documented feature covers.
 - Telephony (8 kHz) and studio audio need different models. Some providers ship a dedicated telephony model.
-- For products serving Saudis, run a small in-house eval set of your own audio before choosing a vendor (below). Vendor accuracy percentages are **secondary-only**.
+- Before choosing a vendor for a Saudi audience, test a small sample of your own recordings (below). Vendor accuracy figures are **secondary-only**.
 - Voice-over for campaigns: human casting, direction and native review (`references/business/content-production.md`). Synthetic voice is an option where disclosure and consent rules are met.
 - Never clone a real person's voice without documented consent; providers gate cloning features and PDPL treats voiceprints as sensitive data (below).
 
@@ -20,13 +20,13 @@ Voice-over workflow, creator licensing, AI-media review and subtitle RTL handlin
 - Voice agent or live assistant → need streaming ASR and streaming TTS with low latency plus code-switching (Arabic-English mid-sentence). Test code-switching explicitly.
 - Media subtitling or dubbing → batch ASR plus human review; export/segment per `references/business/content-production.md`.
 - Content needing a Saudi voice → prefer a voice documented as Saudi/Gulf (`ar-SA`, vendor-labelled Najdi/Hijazi, or a Saudi voice actor via `references/business/content-production.md`). Where only `ar-XA`/`ar-001` (MSA) exists, do not claim Saudi dialect output.
-- Quranic or religious recitation evaluation → a general ASR model is a poor fit; dedicated Quranic ASR exists (below) because tajweed and diacritics change the error surface.
+- For Quranic or religious recitation, consider dedicated Quranic ASR (below). General models struggle to account for tajweed and diacritics.
 - Voice cloning of a real person → consent contract first, then provider verification flow; keep provenance records and a takedown path.
 - Saudi data residency required → verify residency per provider contract; vendor marketing claims alone are **secondary-only**.
 
 **Ask the user when:** the audio channel (phone vs studio) is unknown; the required register (MSA vs dialect) is unclear; a real person's voice will be cloned; or the output must be marketed as "Saudi dialect" without a test pass.
 
-## Core knowledge
+## Comparing speech services
 
 ### Vendor list (all vendor-sourced claims are **secondary-only**)
 
@@ -59,7 +59,7 @@ Text-to-speech:
 
 ### Testing a Saudi deployment
 
-Build a fixed eval set from your own recordings and rerun it per vendor release:
+Test each vendor release against the same set of your own recordings.
 
 - Register: neutral spoken Arabic plus any regional variants your audience uses (Najdi, Hijazi, Eastern, Southern) where relevant (`references/language/dialects.md`). Include MSA passages for comparison.
 - Code-switching: Arabic-English mid-sentence (product names, URLs, email, Latin brand names).
@@ -90,7 +90,7 @@ Independent and semi-independent benchmarks and corpora (not vendor rankings):
 
 RTL rendering mechanics, cue formatting and native review (U+200F, Latin-run isolation, per-player testing): `references/business/content-production.md`. Speech-specific points:
 
-- RTL is a rendering/layout problem in the player; keep SRT/VTT files UTF-8 with logical-order Arabic rather than reversing text.
+- Keep Arabic in logical order in UTF-8 SRT/VTT files. The player handles RTL layout, so do not reverse the text.
 - Check timestamp granularity and subtitle export per model. OpenAI documents direct SRT/VTT export for legacy `whisper-1`, scheduled for shutdown on 26 Feb 2027 (**verify**). Test replacement cue timing before migration.
 - Test the actual output file in the target players with Arabic-Latin mixed runs, numerals and punctuation; players differ on bidi handling.
 

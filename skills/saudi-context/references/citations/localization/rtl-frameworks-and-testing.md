@@ -1,7 +1,6 @@
 # Sources: RTL frameworks and testing
 
-Citations for `references/localization/rtl-frameworks-and-testing.md`. Open only to verify or
-cite a claim. Fetched 26 Nov 2026 unless noted. Research record:
+Open these sources only to verify or cite a claim in `references/localization/rtl-frameworks-and-testing.md`. Fetched 26 Nov 2026 unless noted. Research record:
 (repository only, `research/notes/agent-developer-design-resources-2026-11-26.md`).
 
 ## Fetched pages (read from the page)
@@ -50,3 +49,10 @@ Hermes or mobile system ICU.
 - Ant Design Arabic locale existence: not checked (**unverified**).
 
 For Arabic plural forms see [UI string evidence](../language/termbase-and-ui-strings.md).
+
+## Layout follow-up, 17 December 2026
+
+Choosing the current stack and checking the licence before subsetting are **inferred** workflow decisions.
+See [platform evidence](responsive-layout.md) and [type references](arabic-typography.md).
+
+17 Dec 2026. **Inferred** checks for generated components. The direction provider, icon library or component may already mirror the icon.

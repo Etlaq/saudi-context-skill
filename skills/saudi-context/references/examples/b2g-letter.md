@@ -1,8 +1,8 @@
 # Example: proposal letter from a company to a minister
 
-An unsolicited proposal to a minister, copied to the relevant deputy minister, with a bilingual cover email.
+Use this letter for an unsolicited proposal that needs the minister's sponsorship. Copy the relevant deputy minister and include a bilingual cover email.
 
-> **Pattern: adapt, don't copy.** «شركة مرقاة للحلول الرقمية» (Mirqat), its identifiers and the domain `mirqat.example` are invented; the ministry, programme and deputy ministry are placeholders. Confirm each against the ministry's own site or the Saudi Press Agency before sending, and use the ministry's own template or correspondence portal where it has one.
+> Replace the fictional company «شركة مرقاة للحلول الرقمية» (Mirqat), its identifiers and the domain `mirqat.example` with your own details. Confirm the ministry, programme and deputy ministry names on the ministry's site or through the Saudi Press Agency. Use the ministry's template or correspondence portal where available.
 
 **Rules applied**
 - Letter skeleton, formulae, honorifics, one suffix per recipient: [../language/dialects.md](../language/dialects.md) (Saudi official written style)
@@ -11,9 +11,11 @@ An unsolicited proposal to a minister, copied to the relevant deputy minister, w
 - Hijri via Umm al-Qura, both calendars: [../core/calendar-time.md](../core/calendar-time.md)
 - Hosting claims: [../compliance/data-protection.md](../compliance/data-protection.md); slop pass: [../language/arabic-slop.md](../language/arabic-slop.md)
 
-**Before writing:** if the subject is already in an open tender on Etimad, don't write to the minister; use the tender's inquiry channel only. Add a programme and KPI line only when the entity's strategy or the request calls for it, and take both from the programme page. Official Arabic-only letters often use Arabic-Indic digits (`٠–٩`); this template uses Western `0–9` — match the entity's template or portal and keep one digit system throughout (`references/localization/arabic-ui.md`).
+**Check Etimad first.** If an open tender covers the proposal, don't write to the minister. Use the tender's inquiry channel only.
 
-## Routing choice
+Mention a programme and KPI only when the entity's strategy or the request calls for it. Take both from the programme page. Official Arabic-only letters often use Arabic-Indic digits (`٠–٩`). This example uses Western `0–9`. Match the entity's template or portal and keep one digit system throughout (`references/localization/arabic-ui.md`).
+
+## Who should receive the proposal?
 
 | Situation | Address | Copy to |
 |---|---|---|
@@ -111,9 +113,9 @@ Chief Executive Officer, Mirqat Digital Solutions
 Mobile: +966 5X XXX XXXX
 ```
 
-Notes: send in Riyadh business hours, Sunday to Thursday, outside Ramadan's last ten days and Eid; attach the signed letter as PDF with the Arabic font embedded. The office director's title («سعادة») is an assumption [verify]. Follow up by phone or email after about two weeks; a voice note is not a confirmation (`references/business/business-culture.md`).
+The office director's title («سعادة») is an assumption [verify]. Attach the signed letter as a PDF with the Arabic font embedded. Send it during Riyadh business hours, Sunday to Thursday, outside Ramadan's last ten days and Eid. Follow up by phone or email after about two weeks. A voice note is not a confirmation (`references/business/business-culture.md`).
 
-## Slop and register pass
+## Formal wording and tone
 
 - Formulae are the `references/language/dialects.md` set («يسرّ… أن تتقدّم»، «نأمل التكرم بالاطلاع»، «وعليه»، «يُرفق طيّه»); no «يتم + مصدر» chains, no «بشكل», no «قام بـ».
 - No sales superlatives, slang or emoji; evidence before the request.

@@ -6,15 +6,14 @@ Bilingual country and nationality list for Saudi forms. See also [lists](lists.m
 
 - Store ISO 3166-1 alpha-2 as the country ID. Keep GASTAT’s classification code and edition separately. The 44 examples cover only part of the register.
 - Arabic nationality labels agree with the person's gender when known (`سعودي` / `سعودية`).
-- Take names from this list, not a runtime display-name API (engines vary and return
-  "Palestinian Territories" where GASTAT says `دولة فلسطين` / Palestine).
+- Use the names in this list. Some runtime display-name APIs return "Palestinian Territories"
+  where GASTAT uses `دولة فلسطين` / Palestine.
 
 ## Core knowledge
 
 Country names follow GASTAT's National Code of Countries and Nationalities (2017) except short
 forms: Arabic `إندونيسيا`, `إثيوبيا`, `سريلانكا`, `المملكة المتحدة`; English Syria, Türkiye,
-United States, Palestine, United Kingdom. Nationality adjectives are curated (no official Saudi
-list found).
+United States, Palestine, United Kingdom. We found no official Saudi list of nationality adjectives. The adjective pairs here are editorial choices.
 
 | ID | Alpha-3 | GASTAT | Country (Arabic) | Country (English) | Nationality (m / f) | Nationality (English) |
 |---|---|---|---|---|---|---|

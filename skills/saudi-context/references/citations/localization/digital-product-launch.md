@@ -1,8 +1,8 @@
 # Sources: Digital product launch
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/digital-product-launch.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/digital-product-launch.md`.
 
 Owners: CST (telecom, messaging), NCA (cybersecurity), DGA (government digital standards), SDAIA (data protection); app-store billing: Apple and Google policy pages, which change often.
 

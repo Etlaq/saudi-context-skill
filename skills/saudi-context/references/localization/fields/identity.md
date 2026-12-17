@@ -7,7 +7,7 @@ National ID, Iqama, visitor, border, passport, GCC numbers; names, gender, natio
 - Store every MOI number as **10 Western digits in a string**. Accept spaces, dashes, Arabic-Indic
   and Persian digits and pasted bidi marks; mask IDs in lists and keep them out of URLs and logs
   (`references/localization/forms-and-fields.md`, `references/compliance/data-protection.md`).
-- **Derive the holder kind from digit 1** and show it ("مواطن" / "مقيم"); the user picks nothing.
+- **Read the first digit** and show the result ("مواطن" / "مقيم") without asking the user to choose.
 - **Luhn over 10 digits is de facto, not official.** Use it for a calm typo warning; keep an
   operator override.
 - Visitors take a separate path (passport, optionally border number), skipping citizen/resident ID.
@@ -27,7 +27,7 @@ National ID, Iqama, visitor, border, passport, GCC numbers; names, gender, natio
 - **Visitors, pilgrims, GCC citizens:** passport (and border number if needed). A GCC citizen in
   KSA also has an MOI number starting `3` or `5` (SAMA).
 - **Display name, greeting, delivery recipient:** one `{ text, script }` field, shown as typed.
-- **Luhn rejects an issuer-valid ID:** keep the override; loosen client rules only openly.
+- If Luhn rejects an ID the issuer accepts, keep the override. Document any relaxation of client rules.
 
 ## Core knowledge
 
@@ -106,7 +106,7 @@ Failures at steps 1–4 return `ok: false, kind: null, luhn_ok: null`; `citizen_
   `references/localization/license-plates.md`). Store the folded key separately; keep typed name.
 - Optional Latin transliteration suggestion when English is empty: label as a suggestion to check
   against the passport, store source `user` vs `document`/`issuer`, never present as official.
-- **Gender:** `"male" | "female"` (`ذكر` / Male, `أنثى` / Female) where the service specifically requires those categories. Read passport sex from its own field. ICAO TD3 allows `M`, `F` or `<` (unspecified). Self-declared, never inferred from name («لا نستنتجه من اسمك»). Separate a role
+- **Gender:** `"male" | "female"` (`ذكر` / Male, `أنثى` / Female) where the service specifically requires those categories. Read passport sex from its own field. ICAO TD3 allows `M`, `F` or `<` (unspecified). Use self-declared gender. Never infer it from a name («لا نستنتجه من اسمك»). Separate a role
   (`مدرب`/`مدربة`) from who is served (`رجال`/`نساء`/`مجموعات مختلطة`). Display people as
   first + family name («فيصل الحربي»), not initials.
 - **Nationality:** ISO 3166-1 alpha-2 with labels from [nationalities](nationalities.md), not

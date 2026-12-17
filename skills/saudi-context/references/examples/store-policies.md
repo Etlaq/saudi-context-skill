@@ -1,8 +1,8 @@
 # Example: store policies (returns, delivery, consumer terms)
 
-Home-goods store: Arabic and English returns policies, delivery terms by region and an outline of consumer terms.
+These bilingual policies cover returns, regional delivery terms and the consumer terms for a home-goods store.
 
-> Pattern: adapt, don't copy. «نَسَق للأدوات المنزلية» (Nasaq) and every identifier are invented. A drafting start, not legal advice: statutory figures are marked **verify** against the current E-Commerce Law and its Implementing Regulation (MoC), and a Saudi-licensed lawyer reviews the final text. `[fill]` slots are business decisions.
+> «نَسَق للأدوات المنزلية» (Nasaq) and every identifier are fictional. This draft does not provide legal advice. Check statutory figures marked **verify** against the current E-Commerce Law and its Implementing Regulation (MoC). Replace each `[fill]` with the store's own terms and have a Saudi-licensed lawyer review the final text.
 
 **Rules applied**
 - Statutory withdrawal window, late-delivery right, disclosures, terms checklist, refunds: [../business/sales-ecommerce.md](../business/sales-ecommerce.md)
@@ -78,11 +78,39 @@ All values are `[fill]` from the carrier's contract; publish only zones the carr
 8. Exchanges: another size or colour of the same item within the same period, or a different item with the price difference paid or refunded.
 9. Contact: WhatsApp +966 5X XXX XXXX or care@nasaq.example, Sunday to Thursday, 9 am–9 pm Riyadh time.
 
-Delivery (business days, Sunday to Thursday excluding public holidays; fees include VAT): Riyadh 1–2 days, SAR 15, free over SAR 300 · Jeddah and Makkah 2–3 days, SAR 20 · Dammam, Khobar and Dhahran 2–3 days, SAR 20 · other main cities 3–5 days, SAR 25 · outlying governorates 5–7 days, SAR 35. Orders confirmed before 2 pm Riyadh time ship the same day. Before Ramadan we publish the last order date for delivery before Eid and the Eid holiday schedule; a later change to the Eid date never moves a confirmed order. Two delivery attempts, then a refund less the delivery fee [fill].
+**Delivery**
 
-Terms skeleton: 1 Definitions · 2 Seller identity (legal name, Unified No., VAT No., National Address, contacts, Business Platform verification) · 3 Acceptance · 4 Prices (VAT-inclusive) and payment · 5 Order summary confirmed before payment · 6 Delivery · 7 Withdrawal and returns, never below statutory rights · 8 Warranty, honoured in the Kingdom · 9 Promotions only under an MoC licence · 10 Personal data (privacy notice, PDPL) · 11 Suspension only on listed grounds, with written reasons · 12 Complaints: reply within [fill] business days; the right to complain to MoC is kept · 13 Changes: [fill] days' notice; no reduction of rights for orders already confirmed · 14 Saudi law and the competent court in [city] · 15 Language: the Arabic text prevails; the English translation is for reference.
+Business days run from Sunday to Thursday, excluding public holidays. Fees include VAT.
 
-## Slop and register pass
+| Area | Business days | Fee |
+|---|---|---|
+| Riyadh | 1–2 | SAR 15, free over SAR 300 |
+| Jeddah and Makkah | 2–3 | SAR 20 |
+| Dammam, Khobar and Dhahran | 2–3 | SAR 20 |
+| Other main cities | 3–5 | SAR 25 |
+| Outlying governorates | 5–7 | SAR 35 |
+
+Orders confirmed before 2 pm Riyadh time ship the same day. Before Ramadan we publish the last order date for delivery before Eid and the Eid holiday schedule. A later change to the Eid date never moves a confirmed order. If both delivery attempts fail, we refund your payment less the delivery fee [fill].
+
+**Outline of terms**
+
+1. Definitions
+2. Seller identity (legal name, Unified No., VAT No., National Address, contacts, Business Platform verification)
+3. Acceptance
+4. Prices (VAT-inclusive) and payment
+5. Order summary confirmed before payment
+6. Delivery
+7. Withdrawal and returns, never below statutory rights
+8. Warranty honoured in the Kingdom
+9. Promotions only under an MoC licence
+10. Personal data (privacy notice, PDPL)
+11. Suspension only on listed grounds, with written reasons
+12. Replies to complaints within [fill] business days, preserving the right to complain to MoC
+13. Changes with [fill] days' notice and no reduction of rights for orders already confirmed
+14. Saudi law and the competent court in [city]
+15. The Arabic text prevails. The English translation is for reference.
+
+## Legal terms and formatting
 
 - MSA throughout; commitments stated plainly, without «إن شاء الله» or «بإذن الله».
 - No «يتم», «بشكل», «قم بـ», «الخاص بك»; ranges written in words («من يومين إلى 3 أيام»), not `2–3`.

@@ -1,8 +1,8 @@
 # Sources: Saudi license plates
 
-Direct-link access notes are from 27 Nov 2026. An indexed copy or alternate official source may still be readable.
+Access notes date from 27 Nov 2026. If a link fails, try an indexed copy or another official source.
 
-Citations for `references/localization/license-plates.md`. Open only to verify or cite a claim.
+Open these sources only to verify or cite a claim in `references/localization/license-plates.md`.
 
 Check whether MoI, Moroor or SASO/GSO now publish a letter table or strip colours; if so, use it and settle the grey-strip disagreement. Reviewed 27 Nov 2026.
 
